@@ -1,0 +1,42 @@
+{
+  "version": "1.2",
+  "date": "2026-11-26",
+  "approver": "총감독 (사용자)",
+  "scope": {
+    "operator_design": "approved",
+    "operator_dialogue": "approved",
+    "portrait_sets": "approved",
+    "expression_assignments": "approved",
+    "title": "approved",
+    "title_concept": "approved"
+  },
+  "game": {
+    "ko": "먼빛의 항로",
+    "en": "FAR LIGHT",
+    "tagline": "머나먼 별을 향하여",
+    "project": "AKASHA PROJECT"
+  },
+  "expression_assignment_source": "03_content/approved/operator_expressions/EXPRESSION_ASSIGNMENTS.json",
+  "source_status_override": {
+    "proposed_expression_assignment": "approved by user after review",
+    "rubelia_pending_review": "approved by user before integration"
+  },
+  "operator_costs": {
+    "louis": 2,
+    "rubelia": 2,
+    "borden": 1,
+    "sirius": 2,
+    "risha": 2,
+    "baekha": 2
+  },
+  "counts": {
+    "characters": 6,
+    "operator_abilities": 12,
+    "briefings": 246,
+    "additional": 48,
+    "expression_assignments": 294,
+    "portraits": 42
+  },
+  "implementation": "stage02 complete per user; stage03 onward not verified implemented",
+  "note": "원본 ZIP/JSON/MD의 과거 상태 값은 변경하지 않았다. 이 승인 오버레이가 현재 상태 기준."
+}

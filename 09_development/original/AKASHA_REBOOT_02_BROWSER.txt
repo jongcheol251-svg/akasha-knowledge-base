@@ -1,0 +1,3 @@
+web: registration, 5×3, saves, facilities, formation, presets, failed trial, rest, relic log/ban/carry passed
+offline: registration, 5×3, saves, facilities, formation, presets, failed trial, rest, relic log/ban/carry passed
+touch: registration, 5×3, saves, facilities, formation, presets, failed trial, rest, relic log/ban/carry passed

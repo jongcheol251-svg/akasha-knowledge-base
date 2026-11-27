@@ -1,0 +1,24 @@
+{
+  "status": "proposal_not_approved",
+  "speechExample": {
+    "kind": "speech",
+    "speakerId": "sirius",
+    "text": "상점이군요. 갖고 싶은 물건이 있는데 자금이 부족하십니까? 마침 제가 아주 훌륭한 대부업체를 하나 알고 있습니다. 시리우스 론이라고 들어보셨습니까, 휴먼?",
+    "expression": "sales_pitch"
+  },
+  "operatorLineExample": {
+    "id": "BAE-14-C",
+    "speakerId": "baekha",
+    "text": "새로운 구역이군요. 기왕이면 서늘한 곳이었으면 좋겠습니다만…… 아, 제가 직접 들어가는 것은 아니었지요.",
+    "expression": "sly_smile"
+  },
+  "characterRegistryExample": {
+    "id": "sirius",
+    "portrait": "portraits/sirius.png",
+    "expressions": {
+      "neutral": "portraits/sirius.png",
+      "sales_pitch": "portraits/sirius/sales_pitch.png"
+    }
+  },
+  "note": "경로는 구조 예시이며 해당 표정 파일의 존재를 의미하지 않음. 승인 대사 JSON에는 expression 미지정."
+}

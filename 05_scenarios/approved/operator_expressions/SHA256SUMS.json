@@ -1,0 +1,22 @@
+{
+  "characters/louis.json": "419c33a31ebb43fb71413407803e57ce8f0276654a2402ca4818eda216bf6547",
+  "characters/louis.tsv": "b1b3e9dae6a0c1b3be4cfc1d46631505fdcaf2607a2123a49dbb1a6d20432394",
+  "characters/rubelia.json": "1a3fff27037b4305631551d5a9b29284df06ddd8f96d9913f9e4b935f0b33909",
+  "characters/rubelia.tsv": "f59b4e194853385990e5ca0d7b0cb052b018c292e5fac35d9c90aee170f2cfef",
+  "characters/borden.json": "9e851c99b2bc4f2b8ecd3f664cba9f473caf0082cc5dd768c094940b3c1322ca",
+  "characters/borden.tsv": "9475380937e31551c9e3a71989081dfcf6b00cbdb5a23665ccf4af0e83f40965",
+  "characters/sirius.json": "b46a3e1896af5b26990773b14f7cc2539c93701a45b315d6af608a7e03efb205",
+  "characters/sirius.tsv": "6a41eaaa53be411c593e99aa8eaad141057ad70ef35f115642a0a14d0e82be08",
+  "characters/risha.json": "a5637a72c389f67761be4f1408cbb2658afac876262ca1b3d091052d286b97e2",
+  "characters/risha.tsv": "ee3a7b8d7f4b9458062353a7d2f93c17c614f84efb8103847bc594423a65285a",
+  "characters/baekha.json": "d92dbc710da3a02f45af64960a861c025a12cc8cd15631997bd5453303996685",
+  "characters/baekha.tsv": "dd5ea21a470ddb53a16ff04788a0c9493946af3306360f4061519173e0931343",
+  "OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json": "42f34c82912b8ae20d6d57901296ca8add50e4514934d976eb2e0c8b7b4c4c3c",
+  "EXPRESSION_ASSIGNMENTS.json": "5f86de9e3460b56c9444b8157a47bb808421819b5b3cd1d4606b07438273d59a",
+  "PORTRAIT_REGISTRY.json": "6de6ca2c7be82232738ab42e16789b05a0079564e929beb013a700ace42422d5",
+  "OPERATOR_EXPRESSION_REVIEW.md": "6a23772d08d0e6074edd1a0e3d4ce51c60c1fdd6af0628dda2203d021312a608",
+  "SOURCE_SHA256.json": "97b30f1e899ac5b24e3bf5fbb000b0ff989b4fa95e451d1a92704aa31dad7856",
+  "COUNTS.json": "a43ba281e12bf4913ba14040f83d89470b84e72fdf6610f9dea7a8e911aefa3e",
+  "START_HERE.md": "0b7a166c181121862e049f5962ad30977b255cf7dfe3c7827fcffb4b4eac1730",
+  "VALIDATION.md": "3320e3fba6fc73eb9754d9a11b12600631eefd0f6ba9b44f901d17c639f3a25d"
+}

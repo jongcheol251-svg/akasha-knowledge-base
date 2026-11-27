@@ -1,0 +1,403 @@
+{
+  "characterId": "risha",
+  "name": "리샤 티리어드",
+  "approvedVersion": "v0.1",
+  "operatorCost": 2,
+  "lines": [
+    {
+      "id": "RIS-01-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "exploration_start",
+      "text": "다들 제 목소리 들리세요? 이쪽은 준비됐어요! 오늘도 무사히 다녀오시는 거예요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-01-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "exploration_start",
+      "text": "직접 따라가지 못하는 건 조금 아쉽지만…… 그래도 제가 할 수 있는 일은 열심히 할게요!",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-01-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "exploration_start",
+      "text": "좋아요, 출발이네요! 서로 잘 챙겨 주시고, 도움이 필요하면 언제든 말씀해 주세요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-02-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "rest_discovered",
+      "text": "앗, 앞에 쉴 수 있는 곳이 있어요! 다들 힘드셨을 텐데 잠시 쉬어가요.",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-02-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "rest_discovered",
+      "text": "다친 곳이 있다면 이번 기회에 제대로 치료해 주세요. 괜찮을 거라고 그냥 넘어가면 안 돼요!",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-02-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "rest_discovered",
+      "text": "저기서 잠깐 쉴 수 있겠네요! 아직 갈 길이 남아 있으니까 체력을 아껴 두는 것도 좋겠어요.",
+      "expression": "neutral"
+    },
+    {
+      "id": "RIS-03-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "enemy_discovered",
+      "text": "앞에 적이 있어요! 공격하는 분도, 막아주는 분도 서로 잘 살펴주세요.",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-03-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "enemy_discovered",
+      "text": "적이 나타났네요. 혼자서 너무 앞서가지 않도록 조심해 주세요!",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-03-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "enemy_discovered",
+      "text": "아, 저쪽에 적이 보이네요! 싸우게 되면 저도 이쪽에서 최대한 도울게요.",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-04-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "elite_discovered",
+      "text": "저 녀석은 다른 적들보다 강해 보여요. 싸우기 전에 다들 괜찮은지 한번 확인해 주세요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-04-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "elite_discovered",
+      "text": "쉽지 않은 상대겠지만 다들 힘을 합치면 해낼 수 있을 거예요! 저도 열심히 도울게요.",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-04-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "elite_discovered",
+      "text": "꼭 지금 싸워야 하는 건 아니잖아요? 준비가 부족하다면 다른 길로 가도 좋을 것 같아요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-05-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "boss_discovered",
+      "text": "저 녀석이 이번 탐사의 가장 큰 난관인가 봐요. 다들 준비됐죠? 저도 끝까지 함께할게요!",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-05-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "boss_discovered",
+      "text": "……제가 직접 옆에서 막아드릴 수 있으면 좋을 텐데요. 그래도 여기서 할 수 있는 일은 전부 해볼게요!",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-06-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "gather_discovered",
+      "text": "저쪽에 챙길 만한 것들이 있네요! 모아 두면 먼빛에도 도움이 되겠죠?",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-06-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "gather_discovered",
+      "text": "작은 것들이라도 모이다 보면 꽤 큰 도움이 되더라고요. 한번 살펴보는 건 어때요?",
+      "expression": "neutral"
+    },
+    {
+      "id": "RIS-06-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "gather_discovered",
+      "text": "아, 저기 채집할 수 있는 곳이 있어요! 주변이 안전하다면 챙겨 와 주세요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-07-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "shop_discovered",
+      "text": "상점이 있네요! 방어에 도움이 될 만한 물건이 있는지도 한번 살펴봐 주세요.",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-07-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "shop_discovered",
+      "text": "필요한 물건을 살 기회네요. 아끼는 것도 중요하지만, 안전을 위해서라면 써야 할 때도 있겠죠?",
+      "expression": "neutral"
+    },
+    {
+      "id": "RIS-08-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "treasure_discovered",
+      "text": "와, 저쪽에 뭔가 있어요! 좋은 물건이면 좋겠네요!",
+      "expression": "surprised"
+    },
+    {
+      "id": "RIS-08-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "treasure_discovered",
+      "text": "저런 걸 발견하면 모험하러 온 보람이 느껴지죠! 어떤 물건인지 저도 궁금해요.",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-08-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "treasure_discovered",
+      "text": "귀중한 물건이라면 앞으로도 큰 도움이 되겠어요. 조심해서 확인해 봐 주세요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-09-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "hidden_triggered",
+      "text": "와아! 이런 행운도 있네요! 다들 정말 잘됐어요!",
+      "condition": "positive",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-09-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "hidden_triggered",
+      "text": "전혀 예상하지 못했어요! 힘든 일만 있는 게 아니라 이런 좋은 일도 생기네요!",
+      "condition": "positive",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-09-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "hidden_triggered",
+      "text": "어, 무슨 일이 생긴 건가요? 다들 괜찮으세요? 우선 주변부터 살펴봐 주세요!",
+      "condition": "challenge_or_unresolved",
+      "expression": "surprised"
+    },
+    {
+      "id": "RIS-10-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "ally_low_hp",
+      "text": "많이 다치셨잖아요! 지금은 더 싸우지 말고 치료할 곳을 찾아보는 게 좋겠어요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-10-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "ally_low_hp",
+      "text": "제발 너무 무리하지 마세요. 아픈 걸 계속 참는다고 괜찮아지는 건 아니니까요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-10-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "ally_low_hp",
+      "text": "괜찮으실 리가 없잖아요……! 다른 분들도 좀 도와주세요. 잠시 쉬어갈 수 있도록요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-11-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "ally_ko",
+      "text": "괜찮으세요?! 제 목소리 들리세요? 다들, 부탁드려요! 쓰러진 분의 상태를 확인해 주세요!",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-11-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "ally_ko",
+      "text": "……제가 거기 있었더라면…… 아니에요, 지금은 그게 중요한 게 아니죠. 모두 무사히 돌아올 방법부터 찾아요.",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-12-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "support_exhausted",
+      "text": "앗, 준비했던 지원을 전부 사용했네요…… 그래도 계속 지켜보고 있을 테니까 너무 걱정하지 마세요!",
+      "expression": "surprised"
+    },
+    {
+      "id": "RIS-12-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "support_exhausted",
+      "text": "죄송해요. 이제 전투 중에 더 지원해 드리기는 어려워요. 남은 여정에서는 서로를 잘 지켜주세요.",
+      "expression": "sad"
+    },
+    {
+      "id": "RIS-13-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "boss_defeated",
+      "text": "해냈어요! 다들 정말 잘하셨어요! 정말, 정말 고생 많으셨어요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-13-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "boss_defeated",
+      "text": "와아! 역시 혼자보다 함께 싸우는 게 훨씬 든든하네요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-13-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "boss_defeated",
+      "text": "다들 정말 멋졌어요! 저도 다음에는 함께 싸우고 싶어지네요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-14-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "next_floor",
+      "text": "더 깊은 곳으로 가시는군요. 좋아요! 저도 계속 함께할 테니 조심해서 나아가요.",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-14-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "next_floor",
+      "text": "지금까지 정말 고생하셨어요. 아직 끝난 건 아니지만, 여기까지 오신 것도 대단한 일이에요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-14-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "next_floor",
+      "text": "새로운 구역이네요! 혹시라도 위험한 게 있다면 서로 꼭 알려주세요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-15-A",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "return",
+      "text": "다들 고생 많으셨어요! 돌아오시면 푹 쉬세요. 정말 열심히 싸우셨으니까요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-15-B",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "return",
+      "text": "이제 돌아오시는 거죠? 다행이에요! 먼빛에서 기다리고 있을게요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-15-C",
+      "speakerId": "risha",
+      "group": "briefing",
+      "trigger": "return",
+      "text": "오늘도 함께 모험할 수 있어서 좋았어요. 다음에도 또 함께해요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-SP-01",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "assigned",
+      "text": "이번에는 제가 먼빛에서 지원하는 거군요! 네, 알겠어요. 다들 무사히 돌아올 수 있도록 최선을 다할게요!",
+      "expression": "happy"
+    },
+    {
+      "id": "RIS-SP-02",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "support_used",
+      "text": "다들 서로를 엄호해 주세요! 혼자서 모든 공격을 막으려고 하지 않아도 돼요!",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-SP-03",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "support_used",
+      "text": "공격에 대비해 주세요! 제가 알려드리는 대로 움직이면 피해를 줄일 수 있을 거예요!",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-SP-04",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "support_used",
+      "text": "아직 괜찮아요! 서로의 빈틈을 지켜주면서 싸우는 거예요!",
+      "expression": "determined"
+    },
+    {
+      "id": "RIS-SP-05",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "cooldown",
+      "text": "조금만 기다려 주세요! 어떻게 도와드리는 게 좋을지 생각하고 있어요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-SP-06",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "no_charges",
+      "text": "죄송해요…… 준비해 둔 지원은 더 이상 남아 있지 않아요.",
+      "expression": "sad"
+    },
+    {
+      "id": "RIS-SP-07",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "failed_return",
+      "text": "괜찮아요, 다시 도전하면 되잖아요! 그러니까 지금은 다른 생각하지 마시고 무사히 돌아와 주세요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "RIS-SP-08",
+      "speakerId": "risha",
+      "group": "additional",
+      "trigger": "failed_return",
+      "text": "실패한 건 안타깝지만…… 그래도 모두 돌아올 수 있다면 다시 시작할 수 있어요. 기다리고 있을게요.",
+      "expression": "sad"
+    }
+  ]
+}

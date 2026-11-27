@@ -1,0 +1,39 @@
+{
+  "characters": [
+    {
+      "id": "linea",
+      "name": "리네아 벨로엔",
+      "latin": "Linea Velloen",
+      "speciesId": "elf",
+      "gender": "여성",
+      "age": 126,
+      "hub": "피리나",
+      "portrait": "portraits/linea.png",
+      "profile": "온화하고 사려 깊으며 은근히 장난스러움. 버섯주 품평, 균수원 산책. 무모한 모험가에게 단호함."
+    },
+    {
+      "id": "aaron",
+      "name": "에런 밀러",
+      "latin": "Aaron Miller",
+      "speciesId": "human",
+      "gender": "남성",
+      "age": 34,
+      "hub": "브리지포트",
+      "portrait": "portraits/aaron.png",
+      "profile": "실용적이고 유쾌하며 붙임성이 좋음. 오래된 기계 수리, 진한 커피. 맡은 일은 끝까지 처리."
+    },
+    {
+      "id": "xiaoyan",
+      "name": "백소연",
+      "latin": "Bai Xiaoyan",
+      "hanja": "白小燕",
+      "speciesId": "beastfolk",
+      "subtype": "여우형",
+      "gender": "여성",
+      "age": 29,
+      "hub": "청운성",
+      "portrait": "portraits/xiaoyan.png",
+      "profile": "침착하고 예의 바르며 재치가 있음. 차를 우리기, 여행자의 이야기 듣기. 약속을 중요시함."
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+# 카드 찾기
+
+동료 원본 JSON의 위치는 JSON Pointer로, 주인공과 공용 카드는 승인 설계표의 행 번호로 표시한다. KB-CARD ID는 원본에 ID가 없는 항목을 구분하기 위한 검색 키다. 기본·강화 전문은 해당 원본에서 읽는다.
+
+- [연속 타격](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_combo_strike · L25
+- [강타](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_heavy_strike · L26
+- [정밀 사격](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_precision_shot · L27
+- [열상](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_laceration · L28
+- [견제 사격](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_suppressive_shot · L29
+- [급소 공격](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_vital_strike · L30
+- [방어 태세](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_defensive_stance · L31
+- [긴급 엄폐](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_emergency_cover · L32
+- [엄호](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_cover_ally · L33
+- [집중](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_focus · L34
+- [전술 분석](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_tactical_analysis · L35
+- [심호흡](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_deep_breath · L36
+- [전투 각성](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_combat_awakening · L37
+- [방어 집중](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_guard_focus · L38
+- [응급처치](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_first_aid · L39
+- [잔여 전력](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_remaining_force · L40
+- [임기응변](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_improvise · L41
+- [난도질](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_flurry · L47
+- [상처 벌리기](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_open_wound · L48
+- [무장 해제](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_disarm · L49
+- [전투 훈련](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_combat_training · L50
+- [방어 훈련](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_guard_training · L51
+- [전술 재편](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_tactical_reform · L52
+- [정신 집중](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_mental_focus · L53
+- [해독제](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_antidote · L54
+- [의료 키트](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_medkit · L55
+- [회복 촉진제](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_regen_booster · L56
+- [방어 장비](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_defensive_gear · L57
+- [전술 교본](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_tactics_manual · L58
+- [되감기](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_rewind · L59
+- [최후의 수단](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_last_resort · L60
+- [과잉 행동](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_overaction · L61
+- [후불제](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_deferred_payment · L62
+- [비장의 수](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_trump_card · L63
+- [재순환](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_recycle · L64
+- [적응](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_adaptation · L65
+- [한계 초월](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_transcendence · L71
+- [전투 본능](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_combat_instinct · L72
+- [불굴의 의지](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_indomitable_will · L73
+- [준비된 전술](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_prepared_tactics · L74
+- [블레이즈 샷](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_blaze_shot · L54
+- [히트 베일](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_heat_veil · L55
+- [이그니션](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_ignition · L56
+- [플레어 버스트](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_flare_burst · L57
+- [스파크](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_spark · L58
+- [블레이징 엣지](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_blazing_edge · L59
+- [플레임 실드](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_flame_shield · L60
+- [히트 사이클](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_heat_cycle · L61
+- [리이그니션](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_reignition · L62
+- [애쉬 필드](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_ash_field · L63
+- [인페르노](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_inferno · L64
+- [애프터번](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_afterburn · L65
+- [백드래프트](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_backdraft · L66
+- [체인 이럽션](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_chain_eruption · L67
+- [피닉스 플레임](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_phoenix_flame · L68
+- [와일드파이어](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_wildfire · L69
+- [플래시포인트](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_flashpoint · L70
+- [오버히트](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_overheat · L71
+- [이터널 플레임](design/AKASHA_EMBER_DESIGN_v0.1.md) · ember · ember_eternal_flame · L72
+- [그래비티 샷](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_shot · L60
+- [그래비티 가드](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_guard · L61
+- [그래비티 바인드](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_bind · L62
+- [크러시 임팩트](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_crush_impact · L63
+- [제로 포인트](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_zero_point · L64
+- [그래비티 실드](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_shield · L65
+- [오비탈 슬링](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_orbital_sling · L66
+- [헤비 프레셔](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_heavy_pressure · L67
+- [오비탈 웨이브](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_orbital_wave · L68
+- [중압](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_pressure · L69
+- [인력](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_attraction · L70
+- [중력 왜곡](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_distortion · L71
+- [그래비티 앵커](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_anchor · L72
+- [싱귤러 필드](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_singular_field · L73
+- [이벤트 호라이즌](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_event_horizon · L74
+- [오비탈 월](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_orbital_wall · L75
+- [페이즈 시프트](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_phase_shift · L76
+- [싱귤러 코어](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_singular_core · L77
+- [제로 그래비티](design/AKASHA_GRAVITY_DESIGN_v0.1.md) · gravity · gravity_zero_gravity · L78
+- [프리즘 슬래시](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_slash · L66
+- [라이트 실드](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_light_shield · L67
+- [미라주 베일](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_mirage_veil · L68
+- [프리즘 버스트](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_relay · L69
+- [리플렉트 엣지](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_edge · L70
+- [크리스탈 월](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · bulwark · L71
+- [레이디언트 커버](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_reserve · L72
+- [글리머](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_layer · L73
+- [플래시 배리어](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_flash_barrier · L74
+- [프리즘 임팩트](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · shieldcast · L75
+- [판타즘](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_phantasm · L76
+- [스펙트럼 돔](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_bulwark · L77
+- [루미너스 리커버리](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_guard · L78
+- [레이저 리플렉션](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_facet · L79
+- [프리즘 코어](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_core · L80
+- [이터널 프리즘](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_reflect · L81
+- [희귀](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_mirror_armor · L167
+- [희귀](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_hologram_decoy · L168
+- [특별](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_absolute_prism · L169
+- [임팩트 너클](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_strike · L64
+- [아이언 가드](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_guard · L65
+- [리미트 브레이커](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_drive · L66
+- [파워 펌프](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_pump · L67
+- [래피드 크래시](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_flurry · L68
+- [카운터 임팩트](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_counter · L69
+- [블리츠 러시](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_rush · L70
+- [그라운드 제로](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_fault · L71
+- [아머 브레이커](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_crack · L72
+- [포스 차징](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_brace · L73
+- [기가 브레이크](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_finish · L74
+- [풀 스로틀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_full_throttle · L75
+- [머슬 포트리스](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_muscle_fortress · L76
+- [오버드라이브](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_limit · L77
+- [일반](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_combat_booster · L140
+- [희귀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_hyper_muscle · L141
+- [희귀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_accelerator · L142
+- [희귀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_max_out · L143
+- [특별](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_breakthrough · L144
+- [장검 공격](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-45554631c24b · /cards/0
+- [검술 방어](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-10ce9622c8bb · /cards/1
+- [어검 전개](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-42286b477ea5 · /cards/2
+- [부유 준비](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-763c2e9c9408 · /cards/3
+- [기동 검격](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-6c10afe34be5 · /cards/4
+- [어검 연격](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-6a9d3e480241 · /cards/5
+- [비검](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-13ee7ab903ca · /cards/6
+- [진악산장류 검격](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-b74dd9d391b2 · /cards/7
+- [검세 정돈](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-73f2169ee053 · /cards/8
+- [어검방진](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-688f1732eda9 · /cards/9
+- [어검경공](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-58eb182bbfcb · /cards/10
+- [검진 압박](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-d050c9216669 · /cards/11
+- [기운 전달](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-dd884b859567 · /cards/12
+- [발도](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-bc1fe396b31e · /cards/13
+- [검의 속삭임](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-71e7b7e5679e · /cards/14
+- [쾌검(快劍)](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-3dce070d6898 · /cards/15
+- [쌍검 전개](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-4834626f0670 · /cards/16
+- [삼검합격](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-d3abef00d031 · /cards/17
+- [귀검](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-180be06d6fb0 · /cards/18
+- [연환검](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-3503da33d9ea · /cards/19
+- [삼재검진](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-0e68b962dc73 · /cards/20
+- [호위 검진](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-c61f697869d8 · /cards/21
+- [검의 장막](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-a2981ab103db · /cards/22
+- [온화한 기운](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-145cb9366f42 · /cards/23
+- [교차 발도](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-f34c6e1a7e1a · /cards/24
+- [검로 읽기](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-5e44f7b18df3 · /cards/25
+- [섬광(閃光)](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-d0c1dfc2d4e9 · /cards/26
+- [진악산장의 검법](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-a6dedfc9da61 · /cards/27
+- [회류(回流)](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-0121a729354e · /cards/28
+- [굳건한 검진](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-d544f027ac67 · /cards/29
+- [진악산장류 · 어검진](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-579ad8fbd0a4 · /cards/30
+- [청명검(淸明劍)](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-0afcefeb7ea7 · /cards/31
+- [만검귀일(萬劍歸一)](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-b8894ffbfc99 · /cards/32
+- [참(斬)](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-6eee65cdfdde · /generated_cards/0
+- [기관권총](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-a5964603f442 · /cards/0
+- [중형 방패](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-9e51b745b697 · /cards/1
+- [정확한 사격](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-6c2d63a3ea3d · /cards/2
+- [무차별 연사](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-e1d8fa04c97f · /cards/3
+- [총알은 거짓말하지 않는다](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-af2a189aa010 · /cards/4
+- [베테랑의 감각](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-c13d11d4d1df · /cards/5
+- [근거 없는 비난](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-1a1ece2c107e · /cards/6
+- [악의적인 편집](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-a2d134ed834a · /cards/7
+- [논점 흐리기](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-0d22b73c6063 · /cards/8
+- [피해자 코스프레](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-bcb20017cb83 · /cards/9
+- [특종 확보](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-c56626579010 · /cards/10
+- [엠바고 무시](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-1cc8eb9a21bf · /cards/11
+- [유료 후원](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-cd312491b60d · /cards/12
+- [조회수 폭발](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-4d0be71892a3 · /cards/13
+- [사과 방송](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-3b2d9234b9e8 · /cards/14
+- [수상한 제보](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-910a5afd6918 · /cards/15
+- [알고리즘의 선택](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-450e9077f2fe · /cards/16
+- [악플도 관심이다](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-2479f1c9b2d1 · /cards/17
+- [이 모든 것은 음모입니다!](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-61a94eb1074d · /cards/18
+- [실시간 급상승](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-0c111ca0d360 · /cards/19
+- [자신감 과잉](../02_characters/borden/BORDEN_V03_DATA.json) · 보든 · KB-CARD-borden-9d07aae2cd73 · /cards/20
+- [번개의 창](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-3450840f5f1e · /cards/0
+- [이능 방패](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-32826b6618d2 · /cards/1
+- [마력 유도](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-0f0865a6a6e6 · /cards/2
+- [볼트, 부탁해!](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-614fb5128a4e · /cards/3
+- [스크류드라이버](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-df4a8d89962b · /cards/4
+- [마법 미사일](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-b6fcdaef4217 · /cards/5
+- [전격 돌진](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-ada902499db7 · /cards/6
+- [전광석화](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-937af979cac9 · /cards/7
+- [보호의 팔찌](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-86065b088e86 · /cards/8
+- [고속 충전](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-650935b71a2d · /cards/9
+- [마공학적 해체](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-9eea2b78e378 · /cards/10
+- [비상용 배터리](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-0cb68ae97352 · /cards/11
+- [정령 방호](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-d1325e4753fc · /cards/12
+- [보조 연산](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-fe9770bd20d7 · /cards/13
+- [번개 송곳니](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-f716750eef7a · /cards/14
+- [교차 전격](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-8c6c1f5ca712 · /cards/15
+- [연쇄 번개](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-a7bc30f7350d · /cards/16
+- [스파크 폭발](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-d1b41202bc67 · /cards/17
+- [전력 공급](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-c43348ba1293 · /cards/18
+- [잔류 전력](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-8bab7d369f5b · /cards/19
+- [완전 동기화](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-a509891a4160 · /cards/20
+- [모든 톱니바퀴는 맞물린다!](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-72a9f1e1389e · /cards/21
+- [볼트, 마음껏 뛰어놀아!](../02_characters/louis/LOUIS_V05_DATA.json) · 루이 · KB-CARD-louis-0d3e9845616d · /cards/22
+- [장검 공격](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-45554631c24b · /cards/0
+- [결속 방패](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-5e342261e096 · /cards/1
+- [회복의 일격](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-6e4e2586925e · /cards/2
+- [흔들리지 않는 자세](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-58fc2dfea529 · /cards/3
+- [전열 압박](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-6e3b52310c9a · /cards/4
+- [도발](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-73bf6c1628dc · /cards/5
+- [굳건한 의지](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-8de3e325adaa · /cards/6
+- [동료의 방패](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-56c420c39d79 · /cards/7
+- [생명력 활성화](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-fe6f9f84caaa · /cards/8
+- [무리한 돌격](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-a86804b10f23 · /cards/9
+- [신경 가속](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-b4792ac83fed · /cards/10
+- [기회 포착](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-b913e979c571 · /cards/11
+- [무지개 방패 투척](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-a475aaed542e · /cards/12
+- [방패 회수](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-303369aad753 · /cards/13
+- [방패 강타](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-0452a2b381e9 · /cards/14
+- [대신 맞겠습니다](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-cd2b09bd2b74 · /cards/15
+- [몸을 던져서라도](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-9ff7e446cdda · /cards/16
+- [사력을 다해](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-3951b9a81f23 · /cards/17
+- [강한 육체](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-da1cda6c7af7 · /cards/18
+- [고통을 딛고](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-3deeb98ac53e · /cards/19
+- [응급 회복](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-7c751df07fb2 · /cards/20
+- [자가 치유 촉진](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-214384b66d7a · /cards/21
+- [이를 악물고](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-c9b4fe454d7e · /cards/22
+- [재생 촉진](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-4a012b993071 · /cards/23
+- [아직 쓰러지지 않아요](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-ebb4caca4dd9 · /cards/24
+- [흔들림 없는 전진](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-0209e0cdbfd6 · /cards/25
+- [이제 괜찮아요](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-eb8e0fb12ab6 · /cards/26
+- [물러서지 않겠어요](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-7f54e38a19c7 · /cards/27
+- [한계를 넘어서](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-1d6500bd8540 · /cards/28
+- [과생명](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-2677f9126127 · /cards/29
+- [지켜야 할 것들](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-1e3431de7eb6 · /cards/30
+- [신경 임플란트](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-339a2b59be95 · /cards/31
+- [다시 일어서는 힘](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-ec63e0f709ab · /cards/32
+- [다시 일어서겠습니다](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-93039bb0c31f · /cards/33
+- [불굴의 연격](../02_characters/risha/RISHA_V08_DATA.json) · 리샤 · KB-CARD-risha-41c2575b646a · /cards/34
+- [장검 공격](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-45554631c24b · /cards/0
+- [원형 방패](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-df6bbad3f4f6 · /cards/1
+- [치유의 물](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-82cc644c4036 · /cards/2
+- [고요한 샘물](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-a4bf23dc9b21 · /cards/3
+- [생명의 샘](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-be45c371c22e · /cards/4
+- [정화의 샘](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-bfde4095f4b6 · /cards/5
+- [생명을 품은 물결](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-6c0677f85b20 · /cards/6
+- [대지의 수호](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-0f32e91cf83b · /cards/7
+- [가시 돋친 암석](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-a24edb6b2a5a · /cards/8
+- [대지의 축복](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-ab2e4ae3f32c · /cards/9
+- [굳건한 수호](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-60f245a638e6 · /cards/10
+- [대지의 반격](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-113d8031128f · /cards/11
+- [속박 주술](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-2b66ccef7e80 · /cards/12
+- [균열 주술](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-6b6094acea07 · /cards/13
+- [억제 주술](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-d8d224e8caaa · /cards/14
+- [반전 파동](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-5b9a61275420 · /cards/15
+- [해체 주술](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-dff550b8a022 · /cards/16
+- [침묵의 장막](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-de95c265bfc9 · /cards/17
+- [강제 속박](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-af5275698173 · /cards/18
+- [정신 집중](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-b519cb21dc07 · /cards/19
+- [검과 주술](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-9781d3b061e6 · /cards/20
+- [주술의 잔향](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-3e5f416d2c12 · /cards/21
+- [잔향의 방벽](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-e2981955e265 · /cards/22
+- [신비술의 이해](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-9782a977782c · /cards/23
+- [깊은 유대](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-51aab481b5ea · /cards/24
+- [서로를 지켜주는 마음](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-d9bd1bba2889 · /cards/25
+- [소중한 동반자들](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-6ce44c92abdc · /cards/26
+- [순환하는 물](../02_characters/rubelia/RUBELIA_V04_DATA.json) · 루벨리아 · KB-CARD-rubelia-c34b9dfd13e9 · /generated_cards/0
+- [근접 격투술](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-9624dbe7fce1 · /cards/0
+- [중갑 방어](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-8d97fd0d3b46 · /cards/1
+- [기체 오버클럭](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-692246337507 · /cards/2
+- [긴급 방호 체계](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-5b705f1e3e5d · /cards/3
+- [무리한 투자](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-3ef8f570997e · /cards/4
+- [외상 거래](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-3c5fa467f6fd · /cards/5
+- [고위험 고수익](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-3c06f1d87b6b · /cards/6
+- [한도 초과](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-e18d0864f478 · /cards/7
+- [오류 수정](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-32063306401a · /cards/8
+- [손실 처리](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-0072e1cd0086 · /cards/9
+- [부실채권 정리](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-46dd8bc848fc · /cards/10
+- [채무불이행](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-fe5939b966e3 · /cards/11
+- [손실의 전가](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-7d26b2e2ba4a · /cards/12
+- [자동 오류 검출](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-3225376b984a · /cards/13
+- [손실의 자산화](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-df42979562fd · /cards/14
+- [채권 설정](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-aff1d3876d9a · /cards/15
+- [독촉장](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-3677e404e10a · /cards/16
+- [강압적 협상](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-66ffcee0d040 · /cards/17
+- [미쳤습니까, 휴먼?](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-89f313fb71de · /cards/18
+- [담보 압류](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-ac16f4d3b974 · /cards/19
+- [정당한 물리적 추심](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-8b6627af0f5c · /cards/20
+- [강제 집행](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-32b028a9e6e4 · /cards/21
+- [채무자 명단](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-e7b67156c37b · /cards/22
+- [미수금 회수](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-792c827a2336 · /cards/23
+- [시리우스 론](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-9f6d12a18fed · /cards/24
+- [채무 재조정](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-30f5ccf405fa · /cards/25
+- [협상 결렬](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-3e50b84054a2 · /cards/26
+- [전력 강타](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-980d00e96f50 · /cards/27
+- [준비 운동](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-e1e479ae2f88 · /cards/28
+- [기계의 육체](../02_characters/sirius/SIRIUS_V05_DATA.json) · 시리우스 · KB-CARD-sirius-68fbde52013b · /cards/29

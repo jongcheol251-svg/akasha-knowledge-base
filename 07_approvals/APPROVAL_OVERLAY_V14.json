@@ -1,0 +1,18 @@
+{
+  "base": "v1.3",
+  "date": "2026-11-27 KST",
+  "reboot03_2": {
+    "design_and_scripts": "APPROVED",
+    "implementation": "RETURNED_V12_HASH_VERIFIED",
+    "baseline_source_sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+    "director_request": "include corrected return and proceed planning",
+    "independent_test_execution": false
+  },
+  "phase_d": {
+    "planning": "STARTED_4A",
+    "implementation": "NOT_AUTHORIZED_BY_THIS_UPDATE"
+  },
+  "release": "NOT_APPROVED",
+  "continuity": "V13_RULE_00_UNCHANGED",
+  "precedence": "only explicitly updated status supersedes older records"
+}

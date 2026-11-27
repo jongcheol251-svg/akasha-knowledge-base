@@ -1,0 +1,23 @@
+{
+  "outputs": {
+    "AKASHA_REBOOT_01_DEVELOPMENT.html": "0d274976360aef4faaea971d6d50d00c6b05c116921f780d76649dbb3993338b",
+    "AKASHA_REBOOT_01_SOURCE.zip": "a6ac3f77149b267d858c23cab62827ced0f6abd8a3a970a1d01fcb074ea52e31"
+  },
+  "legacy_members_unchanged": 159,
+  "legacy_download_matches": true,
+  "registration_sha256": "33301a96b35ecd06f6439ea2ae1786f3ad78c2c36906cefd3f732457e2c062d7",
+  "new_source_members": [
+    "adventure-development.html",
+    "dist/adventure.css",
+    "dist/adventure.html",
+    "dist/downloads/neon-oath.html",
+    "dist/js/adventure-app.js",
+    "dist/js/adventure-save.js",
+    "dist/js/adventure-state.js",
+    "docs/adventure/SCRIPT_REQUESTS.md",
+    "docs/adventure/STAGE01_SAVE_SPEC.md",
+    "scripts/package-adventure.py",
+    "tests/adventure-stage01-browser.cjs",
+    "tests/adventure-stage01.test.cjs"
+  ]
+}

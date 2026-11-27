@@ -1,0 +1,31 @@
+✔ five fixed identities and four unchanged ability IDs are independent of initial stats (3.8136ms)
+✔ species, origin, identity and power are independent across all development combinations (23.006ms)
+✔ loaded current planet can differ from the permanent origin; the prologue entry stays pinned (1.2236ms)
+✔ registration rejects invalid identity, power and name; display values are not internal IDs (0.4938ms)
+✔ commands are immutable and registration cannot be changed after creation (0.3404ms)
+✔ absolute time is monotonic across midnight and rejects invalid or overflowing values (0.5646ms)
+✔ camera uses 7 columns × 5 rows, clamps corners, and handles smaller maps (0.187ms)
+✔ 15 fixed choices reserve the last slot for a continuation without dropping choices (0.2484ms)
+✔ one automatic and ten manual keys never touch legacy or development lab storage (0.746ms)
+✔ round-trip and invalid imports preserve existing bytes (0.7305ms)
+✔ stale confirmations and storage write failures do not erase a previous slot (0.6146ms)
+✔ corrupt slot is visible and stays intact until an explicit write or deletion (0.2168ms)
+✔ stage1 saves stay unmodified and require an explicit species choice (3.6108ms)
+✔ eight facilities, all 19 tracks, every quoted step and original cost tier (22.3915ms)
+✔ four opening costs, atomic denial, duplicate opening and cargo caps (1.3223ms)
+✔ party checks 5/8/11, duplicates, operator lock, retirement and capacity (2.4679ms)
+✔ presets revalidate conditions and participation charges 1/2/3/4 across roles (2.9099ms)
+✔ inactive streak resets for each outcome; only success recovers and failure injures only front companions (2.1164ms)
+✔ day rest uses following date at 08:00; midnight alone does not heal (1.5823ms)
+✔ shared and personal relics use the same rarity budget and cannot change owners (3.2842ms)
+✔ fatigue upgrades preserve spent amount and injury upgrades affect only new injuries (1.2427ms)
+✔ per-power bans and common bans are independent; starter and approved effects are unchanged (3.3178ms)
+✔ relic discovery survives failed trial; carry validates power, uniqueness, cap and permits a banned relic (2.5029ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 159.1078

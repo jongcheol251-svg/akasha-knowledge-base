@@ -1,0 +1,27 @@
+<onlyinclude>
+{|class="metadata" style="background:#f2f2f2; width:400px; margin: 5px 5px 5px 5px;" cellspacing="10" align="l" 
+|-
+! colspan="2" style="background:#562222; color:#ffffff; font-size:150%; text-align:center;" | '''버카루 그룹'''
+|- 
+| style="width:80px; text-align:center;" |'''단체 상징''' || {{{단체 상징|소총을 든 카우보이}}}
+|- 
+| style="text-align:center;"|'''회장''' || {{{회장|-}}}
+|- 
+| style="text-align:center;"|'''위험도''' || {{{위험도|-}}}
+|- 
+| style="text-align:center;"|'''위치''' || {{{위치|[[리빌 자유 민주주의 공화국]]}}}
+|- 
+|}
+</onlyinclude>
+
+= 개요 =
+
+버카루 그룹은 리빌의 민간군사기업이자 군수산업 회사로. 주로 변방 개척지에서의 물자 호송 및 위험 생물 토벌 또는 경비 업무를 맡고 있으며 각종 총기 및 방탄복 등 보병용 장비들을 주로 생산합니다. 버카루 그룹은 약자를 돕고 지원한다는 것을 표방하며, 실제로 약자들을 위해 무료로 서비스를 제공하는 PMC이자 무력 봉사단체인 굿맨 컴퍼니를 산하에 두고 있습니다. 버카루 그룹은 거대 노동 조합인 은하 광산조합과 친분을 가지고 있으며, 그 외에도 [[헤겔 학회]]라 불리는 연구 집단과도 연을 맺고 있는 것으로 알려져 있습니다.
+
+== 산하 기업 ==
+굿맨 컴퍼니
+
+버카루 공업
+
+버카루 PMC
+[[분류:기업]]

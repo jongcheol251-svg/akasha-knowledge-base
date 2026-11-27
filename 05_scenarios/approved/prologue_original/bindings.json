@@ -1,0 +1,262 @@
+{
+  "status": "technical-proposal",
+  "requestId": "SCRIPT_REQ_REBOOT_PROLOGUE_001",
+  "requestVersion": 3,
+  "entry": "reboot.prologue.name",
+  "exit": "reboot.prologue.end",
+  "bindings": [
+    {
+      "sceneId": "reboot.prologue.name",
+      "choiceId": "confirm_name",
+      "command": "setDraftName",
+      "input": "name"
+    },
+    {
+      "sceneId": "reboot.prologue.species",
+      "choiceId": "human",
+      "command": "setDraftSpecies",
+      "value": "human"
+    },
+    {
+      "sceneId": "reboot.prologue.species",
+      "choiceId": "elf",
+      "command": "setDraftSpecies",
+      "value": "elf"
+    },
+    {
+      "sceneId": "reboot.prologue.species",
+      "choiceId": "beastfolk",
+      "command": "setDraftSpecies",
+      "value": "beastfolk"
+    },
+    {
+      "sceneId": "reboot.prologue.species",
+      "choiceId": "drake",
+      "command": "setDraftSpecies",
+      "value": "drake"
+    },
+    {
+      "sceneId": "reboot.prologue.species",
+      "choiceId": "dwarf",
+      "command": "setDraftSpecies",
+      "value": "dwarf"
+    },
+    {
+      "sceneId": "reboot.prologue.origin",
+      "choiceId": "luana",
+      "command": "setDraftOrigin",
+      "value": "luana",
+      "previousTestId": "dev-planet-a"
+    },
+    {
+      "sceneId": "reboot.prologue.origin",
+      "choiceId": "havenridge",
+      "command": "setDraftOrigin",
+      "value": "havenridge",
+      "previousTestId": "dev-planet-b"
+    },
+    {
+      "sceneId": "reboot.prologue.origin",
+      "choiceId": "qinghe",
+      "command": "setDraftOrigin",
+      "value": "qinghe",
+      "previousTestId": "dev-planet-c"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.identity",
+      "choiceId": "mage",
+      "command": "setDraftIdentity",
+      "value": "mage"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.identity",
+      "choiceId": "psychic",
+      "command": "setDraftIdentity",
+      "value": "psychic"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.identity",
+      "choiceId": "invoker",
+      "command": "setDraftIdentity",
+      "value": "invoker"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.identity",
+      "choiceId": "martial_artist",
+      "command": "setDraftIdentity",
+      "value": "martial_artist"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.identity",
+      "choiceId": "shaman",
+      "command": "setDraftIdentity",
+      "value": "shaman"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.confirm",
+      "choiceId": "next",
+      "command": "registerOnce"
+    },
+    {
+      "sceneId": "reboot.prologue.luana.registered",
+      "choiceId": "next",
+      "command": "returnToShip"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.identity",
+      "choiceId": "mage",
+      "command": "setDraftIdentity",
+      "value": "mage"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.identity",
+      "choiceId": "psychic",
+      "command": "setDraftIdentity",
+      "value": "psychic"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.identity",
+      "choiceId": "invoker",
+      "command": "setDraftIdentity",
+      "value": "invoker"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.identity",
+      "choiceId": "martial_artist",
+      "command": "setDraftIdentity",
+      "value": "martial_artist"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.identity",
+      "choiceId": "shaman",
+      "command": "setDraftIdentity",
+      "value": "shaman"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.confirm",
+      "choiceId": "next",
+      "command": "registerOnce"
+    },
+    {
+      "sceneId": "reboot.prologue.havenridge.registered",
+      "choiceId": "next",
+      "command": "returnToShip"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.identity",
+      "choiceId": "mage",
+      "command": "setDraftIdentity",
+      "value": "mage"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.identity",
+      "choiceId": "psychic",
+      "command": "setDraftIdentity",
+      "value": "psychic"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.identity",
+      "choiceId": "invoker",
+      "command": "setDraftIdentity",
+      "value": "invoker"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.identity",
+      "choiceId": "martial_artist",
+      "command": "setDraftIdentity",
+      "value": "martial_artist"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.identity",
+      "choiceId": "shaman",
+      "command": "setDraftIdentity",
+      "value": "shaman"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.confirm",
+      "choiceId": "next",
+      "command": "registerOnce"
+    },
+    {
+      "sceneId": "reboot.prologue.qinghe.registered",
+      "choiceId": "next",
+      "command": "returnToShip"
+    },
+    {
+      "sceneId": "reboot.prologue.power",
+      "choiceId": "strength",
+      "command": "setInitialPower",
+      "value": "strength"
+    },
+    {
+      "sceneId": "reboot.prologue.power",
+      "choiceId": "prism",
+      "command": "setInitialPower",
+      "value": "prism"
+    },
+    {
+      "sceneId": "reboot.prologue.power",
+      "choiceId": "ember",
+      "command": "setInitialPower",
+      "value": "ember"
+    },
+    {
+      "sceneId": "reboot.prologue.power",
+      "choiceId": "gravity",
+      "command": "setInitialPower",
+      "value": "gravity"
+    },
+    {
+      "sceneId": "reboot.prologue.complete",
+      "choiceId": "next",
+      "command": "finishPrologueOnce"
+    }
+  ],
+  "choiceDetails": {
+    "reboot.prologue.origin": {
+      "luana": {
+        "name": "루아나",
+        "nationSystem": "스툴루손 왕국 · 나르베리아",
+        "description": "거대한 버섯 나무와 마법 문명이 공존하는 농업 행성"
+      },
+      "havenridge": {
+        "name": "헤이븐리지",
+        "nationSystem": "리빌 · 오리언",
+        "description": "새로운 도시와 산업시설이 세워지고 있는 개척 행성"
+      },
+      "qinghe": {
+        "name": "칭허",
+        "nationSystem": "귀 황국 · 닝싱",
+        "description": "산맥과 강, 무인과 상인이 모여드는 교역 행성"
+      }
+    },
+    "reboot.prologue.power": {
+      "strength": {
+        "name": "괴력",
+        "description": "공격을 반복하며 추진력을 축적하고 강력한 공격으로 이어갑니다."
+      },
+      "prism": {
+        "name": "광막",
+        "description": "공격을 막아 잔광을 축적하고 방어 및 반격에 활용합니다."
+      },
+      "ember": {
+        "name": "화염",
+        "description": "적에게 화상을 부여하고 축적된 열기를 활용합니다."
+      },
+      "gravity": {
+        "name": "중력",
+        "description": "적에게 해로운 상태를 부여하여 결속과 붕괴를 일으킵니다."
+      }
+    }
+  },
+  "identityLabels": {
+    "mage": "마법사",
+    "psychic": "초능력자",
+    "invoker": "신성술사",
+    "martial_artist": "무술가",
+    "shaman": "주술사"
+  },
+  "tokens": {
+    "[주인공 이름]": "protagonist.name (plain text only)"
+  }
+}

@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 1,
+  "scenes": [
+    {
+      "id": "reboot.prologue.name",
+      "track": "prologue",
+      "title": "이름",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "한동안 화면을 바라보고 있었다.\n\n그 위에는 한 사람의 신원 기록이 떠 있었다.\n\n오래전에 실종된 것으로 처리되었던 사람. 최근에야 생존이 확인되어 다시 신원을 인정받은 사람.\n\n그리고 지금, 화면 앞에 앉아 있는 나.\n\n분명 내 기록일 텐데, 그 안에 적힌 내용들은 어딘가 남의 이야기처럼 느껴졌다.\n\n가족도, 친구도, 나를 기다리는 사람도 없었다. 실종되기 이전부터 그랬다고 한다.\n\n그나마 다행이라고 해야 할까. 내가 기억하지 못하는 누군가를 실망하게 할 일은 없을 테니까.\n\n문득 시선이 기록의 가장 위쪽으로 향했다."
+        },
+        {
+          "kind": "system",
+          "text": "신원 기록에 기재된 주인공의 이름을 설정하십시오."
+        }
+      ],
+      "choices": [
+        {
+          "id": "confirm_name",
+          "kind": "action",
+          "text": "[이름 입력]",
+          "target": "reboot.prologue.name.confirmed"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.name.confirmed",
+      "track": "prologue",
+      "title": "이름",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "……[주인공 이름].\n\n이게 내 이름…… 이었다고 한다.\n\n몇 번이고 입 밖으로 그 이름을 내뱉어 보았다.\n\n아무것도 떠오르지 않았다.\n\n그래도 앞으로는 이 이름으로 살아가야겠지."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.species"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.species",
+      "track": "prologue",
+      "title": "나라는 존재",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "이름 아래에는 나의 종족에 관한 정보가 적혀 있었다.\n\n거울에 비친 모습을 바라보았다.\n\n적어도 내가 어떤 종족인지는 의심할 필요가 없었다."
+        },
+        {
+          "kind": "system",
+          "text": "주인공의 종족을 선택하십시오."
+        }
+      ],
+      "choices": [
+        {
+          "id": "human",
+          "kind": "action",
+          "text": "인간",
+          "target": "reboot.prologue.species.human"
+        },
+        {
+          "id": "elf",
+          "kind": "action",
+          "text": "엘프",
+          "target": "reboot.prologue.species.elf"
+        },
+        {
+          "id": "beastfolk",
+          "kind": "action",
+          "text": "수인",
+          "target": "reboot.prologue.species.beastfolk"
+        },
+        {
+          "id": "drake",
+          "kind": "action",
+          "text": "용인",
+          "target": "reboot.prologue.species.drake"
+        },
+        {
+          "id": "dwarf",
+          "kind": "action",
+          "text": "난쟁이",
+          "target": "reboot.prologue.species.dwarf"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.species.human",
+      "track": "prologue",
+      "title": "나라는 존재",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "거울 속에는 은하 어디에서나 볼 수 있을 법한 인간의 모습이 있었다."
+        },
+        {
+          "kind": "narration",
+          "text": "그런데 저 모습이 정말 내가 기억을 잃기 전의 모습과 같은 것일까.\n\n확인할 방법은 없었다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.memory"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.species.elf",
+      "track": "prologue",
+      "title": "나라는 존재",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "머리카락 사이로 드러난 길쭉한 귀. 거울 속에는 분명 엘프의 모습이 있었다."
+        },
+        {
+          "kind": "narration",
+          "text": "그런데 저 모습이 정말 내가 기억을 잃기 전의 모습과 같은 것일까.\n\n확인할 방법은 없었다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.memory"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.species.beastfolk",
+      "track": "prologue",
+      "title": "나라는 존재",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "익숙하게 움직이는 귀와 몸을 덮은 털. 기억이 흐릿해도 몸의 감각까지 잊은 것은 아니었다."
+        },
+        {
+          "kind": "narration",
+          "text": "그런데 저 모습이 정말 내가 기억을 잃기 전의 모습과 같은 것일까.\n\n확인할 방법은 없었다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.memory"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.species.drake",
+      "track": "prologue",
+      "title": "나라는 존재",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "빛을 반사하는 갑피와 단단한 신체. 거울 속의 존재는 분명 용인이었다."
+        },
+        {
+          "kind": "narration",
+          "text": "그런데 저 모습이 정말 내가 기억을 잃기 전의 모습과 같은 것일까.\n\n확인할 방법은 없었다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.memory"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.species.dwarf",
+      "track": "prologue",
+      "title": "나라는 존재",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "작은 체격과 단단한 몸. 거울 속에는 난쟁이의 모습이 비쳤다."
+        },
+        {
+          "kind": "narration",
+          "text": "그런데 저 모습이 정말 내가 기억을 잃기 전의 모습과 같은 것일까.\n\n확인할 방법은 없었다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.memory"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.memory",
+      "track": "prologue",
+      "title": "남아 있는 기억",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "기억을 떠올리려 할 때면 언제나 비슷한 광경이 나타났다.\n\n차가운 실내.\n\n낯선 기계가 내는 소리.\n\n내 몸을 내려다보던 누군가의 모습.\n\n그리고…… 고통.\n\n누군가가 내게 무언가를 주입하고 있었다.\n\n그것이 무엇인지 정확히 기억나지는 않았다. 다만 그날 이후 내 안에는 본래 존재하지 않았던 여러 이능이 자리 잡고 있었다.\n\n신비술사.\n\n서로 다른 이능을 함께 다루는 자들을 그렇게 부른다는 사실은 알고 있었다.\n\n그리고 그 이름이 은하에서 그리 좋은 대접을 받는 것도 아니라는 사실 역시.\n\n가능하다면 다른 사람에게는 알리지 않는 편이 좋겠지.\n\n기억의 끝자락에는 또 다른 인물이 있었다.\n\n검은 생체 장갑으로 몸을 덮은 티탄.\n\n알레이스터 크로울리.\n\n그가 나를 이곳으로 보냈다.\n\n어째서 나를 도왔는지, 지금은 어디에 있는지 알 수 없었다.\n\n하지만 한 가지는 분명했다.\n\n나를 실험했던 자들은 외우주에 있다.\n\n언젠가는 그곳으로 돌아가야 한다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.origin"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.origin",
+      "track": "prologue",
+      "title": "새로운 출발점",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "내가 지금 당장 외우주로 갈 수는 없다.\n\n항로를 이용할 자격도 부족하고, 함선의 상태도 좋지 않다. 무엇보다 외우주가 얼마나 위험한 장소인지 정도는 기억하고 있었다.\n\n필요한 것은 자격과 자원, 그리고 그곳까지 나아갈 수 있는 능력.\n\n모험가 동맹.\n\n그곳이라면 내가 원하는 곳으로 향할 방법을 찾을 수 있을지도 모른다."
+        },
+        {
+          "kind": "system",
+          "text": "모험을 시작할 행성을 선택하십시오."
+        },
+        {
+          "kind": "system",
+          "text": "선택한 행성에 따라 최초의 이야기와 만나는 인물, 활동 지역이 달라집니다. 이후 다른 시작 행성에도 방문할 수 있습니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "luana",
+          "kind": "action",
+          "text": "루아나",
+          "target": "reboot.prologue.luana.arrival"
+        },
+        {
+          "id": "havenridge",
+          "kind": "action",
+          "text": "헤이븐리지",
+          "target": "reboot.prologue.havenridge.arrival"
+        },
+        {
+          "id": "qinghe",
+          "kind": "action",
+          "text": "칭허",
+          "target": "reboot.prologue.qinghe.arrival"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.luana.arrival",
+      "track": "prologue",
+      "title": "버섯나무 아래",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "먼빛의 출입문이 열렸다.\n\n바깥에서 흘러들어온 공기는 축축했고, 은은한 흙냄새를 머금고 있었다.\n\n고개를 들자 거대한 버섯이 시야를 가득 채웠다.\n\n나무라고 불러도 이상하지 않을 만큼 거대한 줄기. 넓게 펼쳐진 갓 사이로 햇빛이 스며들고 있었다.\n\n그 아래에는 작은 집들과 재배지가 자리하고 있었다. 주민들은 바구니를 들고 오가며 저마다의 일을 하고 있었다.\n\n루아나 행성의 피리나 마을.\n\n함선의 정박장에서 내려와 마을로 향했다.\n\n기억을 잃었다고 해서 모든 지식을 잃어버린 것은 아니었다. 이곳이 어떤 행성인지, 무엇으로 유명한 곳인지 정도는 알고 있었다.\n\n하지만 직접 보는 풍경은 어쩐지 처음 보는 것처럼 낯설었다.\n\n마을 안쪽으로 조금 더 걸어가자 모험가 동맹의 표식이 눈에 들어왔다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "모험가 동맹으로 들어간다.",
+          "target": "reboot.prologue.luana.desk"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.luana.desk",
+      "track": "prologue",
+      "title": "피리나 지점",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "문을 열자 종소리가 가볍게 울렸다.\n\n접수대 너머에서 서류를 정리하던 엘프 여성이 고개를 들었다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "어서 오세요. 모험가 동맹 피리나 지점입니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "처음 뵙는 얼굴이네요. 의뢰를 맡기러 오셨나요, 아니면 의뢰를 받으러 오셨나요?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "모험가로 등록하고 싶습니다.",
+          "target": "reboot.prologue.luana.verify"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.luana.verify",
+      "track": "prologue",
+      "title": "피리나 지점",
+      "blocks": [
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "신규 등록이군요. 좋아요. 저는 이곳에서 등록과 의뢰 업무를 맡고 있는 리네아 벨로엔이라고 합니다."
+        },
+        {
+          "kind": "narration",
+          "text": "그녀는 손을 내밀었다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "신원 정보를 확인할 수 있을까요?"
+        },
+        {
+          "kind": "narration",
+          "text": "준비해 온 기록을 건넸다.\n\n리네아는 화면과 나를 번갈아 바라보더니, 잠시 눈썹을 움직였다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "장기 실종 기록이…… 아, 최근에 복귀 확인이 이루어졌군요."
+        },
+        {
+          "kind": "narration",
+          "text": "그녀는 더 묻지 않았다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "신원 확인에는 문제가 없어요. 그럼 등록 절차를 진행해 볼까요?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.luana.identity"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.havenridge.arrival",
+      "track": "prologue",
+      "title": "개척의 풍경",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "함선 밖으로 나오자 가장 먼저 들려온 것은 기계의 소리였다.\n\n거대한 화물 운반기가 정박장 사이를 이동하고 있었고, 그 너머에서는 새로운 건물의 골조가 세워지고 있었다.\n\n작업복을 입은 사람들이 쉴 새 없이 오갔다. 멀리서는 아직 완공되지 않은 도로를 따라 운송 차량들이 줄지어 이동하고 있었다.\n\n헤이븐리지 행성. 브리지포트.\n\n누군가에게 이곳은 새로운 기회의 땅일 것이고, 누군가에게는 하루하루를 힘겹게 버텨야 하는 일터일 것이다.\n\n적어도 모험가가 할 일은 많아 보였다.\n\n화물시장 입구를 지나자 건물 외벽에 걸린 모험가 동맹의 표식이 보였다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "모험가 동맹으로 들어간다.",
+          "target": "reboot.prologue.havenridge.desk"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.havenridge.desk",
+      "track": "prologue",
+      "title": "브리지포트 지점",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "접수대에는 서류와 단말기가 어지럽게 놓여 있었다.\n\n짙은 갈색 머리의 남성이 커피를 한 모금 마시고는 나를 바라보았다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "잠시만요. 이거 하나만 마무리하고…… 됐습니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "모험가 동맹 브리지포트 지점입니다. 무슨 일로 오셨습니까?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "모험가로 등록하고 싶습니다.",
+          "target": "reboot.prologue.havenridge.verify"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.havenridge.verify",
+      "track": "prologue",
+      "title": "브리지포트 지점",
+      "blocks": [
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "신규 등록! 좋네요. 오늘 들은 이야기 중에서 제일 반가운 소식입니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "에런 밀러라고 합니다. 등록하고, 의뢰 처리하고, 민원 받고…… 뭐, 이것저것 다 하고 있죠."
+        },
+        {
+          "kind": "narration",
+          "text": "그는 신원 기록을 받아 단말기에 입력했다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "오랫동안 실종 상태셨군요. 최근 복귀 확인…… 음."
+        },
+        {
+          "kind": "narration",
+          "text": "잠깐 나를 바라본 그는 화면으로 시선을 돌렸다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "신원은 정상입니다. 과거에 무슨 일이 있었든 여기서 일할 수 있으면 그만이죠."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "자, 등록부터 합시다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.havenridge.identity"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.qinghe.arrival",
+      "track": "prologue",
+      "title": "강을 따라",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "정박장의 출입구를 지나자 바람이 얼굴에 닿았다.\n\n멀리에는 산맥이 이어져 있었고, 그 사이로 거대한 강이 흐르고 있었다.\n\n강을 따라 늘어선 건물들은 전통적인 지붕과 장식을 지니고 있었지만, 그 위로는 화물 운송선들이 오가고 있었다.\n\n상인들의 목소리와 여행객들의 발걸음, 어디선가 들려오는 수련 소리가 뒤섞였다.\n\n칭허 행성. 청운성.\n\n은하의 여러 지역을 오가는 이들이 이곳에서 잠시 머물며 다음 여정을 준비한다고 한다.\n\n나 역시 그들 중 하나가 될 수 있을까.\n\n교역 거리를 지나자 모험가 동맹의 표식이 걸린 건물이 나타났다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "모험가 동맹으로 들어간다.",
+          "target": "reboot.prologue.qinghe.desk"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.qinghe.desk",
+      "track": "prologue",
+      "title": "청운성 지점",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "문을 열자 은은한 차 향기가 풍겨왔다.\n\n접수대에 앉아 있던 여우 수인 여성이 찻잔을 내려놓고 나를 바라보았다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "어서 오십시오. 모험가 동맹 청운성 지점입니다."
+        },
+        {
+          "kind": "narration",
+          "text": "그녀의 귀가 가볍게 움직였다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "먼 길을 오신 듯하군요. 어떤 용무로 찾아오셨습니까?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "모험가로 등록하고 싶습니다.",
+          "target": "reboot.prologue.qinghe.verify"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.qinghe.verify",
+      "track": "prologue",
+      "title": "청운성 지점",
+      "blocks": [
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "그러시군요. 저는 이곳의 업무를 담당하고 있는 백소연이라 합니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "먼저 신원을 확인하겠습니다. 관련 기록을 보여주시겠습니까?"
+        },
+        {
+          "kind": "narration",
+          "text": "그녀는 내가 건넨 기록을 차분하게 살펴보았다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "장기간 실종되셨다가 돌아오신 분이군요."
+        },
+        {
+          "kind": "narration",
+          "text": "잠시 침묵하던 그녀가 다시 입을 열었다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "돌아오셨으니 다행입니다. 신원 확인은 정상적으로 마쳤습니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "그럼 새로운 여정을 준비해 볼까요?"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "다음",
+          "target": "reboot.prologue.qinghe.identity"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.luana.identity",
+      "track": "prologue",
+      "title": "등록 신분",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "등록 절차가 진행되었다.\n\n이름과 종족, 신원을 확인하는 것까지는 별다른 문제가 없었다.\n\n그러나 한 가지 문제가 남아 있었다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "마지막으로 활동하실 신분을 등록해야 해요. 어떤 분야의 이능을 다루시나요?"
+        },
+        {
+          "kind": "narration",
+          "text": "……어떤 이능을 다루느냐고.\n\n그 질문에 사실대로 대답하는 것은 좋은 생각이 아닐 것이다.\n\n서로 다른 이능을 다룬다는 사실을 굳이 이곳에서 알릴 필요는 없다.\n\n적당한 신분 하나를 선택하자."
+        },
+        {
+          "kind": "system",
+          "text": "모험가 동맹에 등록할 신분을 선택하십시오."
+        },
+        {
+          "kind": "system",
+          "text": "등록 신분은 일부 대화와 서술에 영향을 미칩니다. 전투 능력이나 실제 사용할 수 있는 이능에는 영향을 주지 않습니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "mage",
+          "kind": "action",
+          "text": "마법을 다룹니다.",
+          "target": "reboot.prologue.luana.confirm"
+        },
+        {
+          "id": "psychic",
+          "kind": "action",
+          "text": "초능력을 사용합니다.",
+          "target": "reboot.prologue.luana.confirm"
+        },
+        {
+          "id": "invoker",
+          "kind": "action",
+          "text": "신성술을 사용합니다.",
+          "target": "reboot.prologue.luana.confirm"
+        },
+        {
+          "id": "martial_artist",
+          "kind": "action",
+          "text": "무공을 익혔습니다.",
+          "target": "reboot.prologue.luana.confirm"
+        },
+        {
+          "id": "shaman",
+          "kind": "action",
+          "text": "주술을 다룹니다.",
+          "target": "reboot.prologue.luana.confirm"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.luana.confirm",
+      "track": "prologue",
+      "title": "등록 신분",
+      "blocks": [],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "등록 내용을 확인한다.",
+          "target": "reboot.prologue.luana.registered"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.luana.registered",
+      "track": "prologue",
+      "title": "수습 파견원",
+      "blocks": [
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "등록이 완료되었습니다. 이제 정식으로 수습 파견원이 되셨네요."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "처음부터 너무 무리하지는 마세요. 의뢰를 하나씩 해결하며 실적을 쌓다 보면 더 넓은 곳으로 갈 수 있을 거예요."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "linea",
+          "text": "앞으로 잘 부탁드려요, [주인공 이름] 님."
+        },
+        {
+          "kind": "narration",
+          "text": "수습 파견원.\n\n아직 외우주에는 한참 못 미치는 자격이다.\n\n그래도 첫걸음을 내디뎠다."
+        },
+        {
+          "kind": "system",
+          "text": "모험가 동맹 등록 완료.\n\n현재 등급: 수습 파견원\n누적 실적: 0\n파티 편성 코스트 상한: 5"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "우주선으로 돌아간다.",
+          "target": "reboot.prologue.ship"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.havenridge.identity",
+      "track": "prologue",
+      "title": "등록 신분",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "등록 절차가 진행되었다.\n\n이름과 종족, 신원을 확인하는 것까지는 별다른 문제가 없었다.\n\n그러나 한 가지 문제가 남아 있었다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "이능 분야도 하나 등록해야 합니다. 주로 어떤 능력을 사용하십니까?"
+        },
+        {
+          "kind": "narration",
+          "text": "……어떤 이능을 다루느냐고.\n\n그 질문에 사실대로 대답하는 것은 좋은 생각이 아닐 것이다.\n\n서로 다른 이능을 다룬다는 사실을 굳이 이곳에서 알릴 필요는 없다.\n\n적당한 신분 하나를 선택하자."
+        },
+        {
+          "kind": "system",
+          "text": "모험가 동맹에 등록할 신분을 선택하십시오."
+        },
+        {
+          "kind": "system",
+          "text": "등록 신분은 일부 대화와 서술에 영향을 미칩니다. 전투 능력이나 실제 사용할 수 있는 이능에는 영향을 주지 않습니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "mage",
+          "kind": "action",
+          "text": "마법을 다룹니다.",
+          "target": "reboot.prologue.havenridge.confirm"
+        },
+        {
+          "id": "psychic",
+          "kind": "action",
+          "text": "초능력을 사용합니다.",
+          "target": "reboot.prologue.havenridge.confirm"
+        },
+        {
+          "id": "invoker",
+          "kind": "action",
+          "text": "신성술을 사용합니다.",
+          "target": "reboot.prologue.havenridge.confirm"
+        },
+        {
+          "id": "martial_artist",
+          "kind": "action",
+          "text": "무공을 익혔습니다.",
+          "target": "reboot.prologue.havenridge.confirm"
+        },
+        {
+          "id": "shaman",
+          "kind": "action",
+          "text": "주술을 다룹니다.",
+          "target": "reboot.prologue.havenridge.confirm"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.havenridge.confirm",
+      "track": "prologue",
+      "title": "등록 신분",
+      "blocks": [],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "등록 내용을 확인한다.",
+          "target": "reboot.prologue.havenridge.registered"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.havenridge.registered",
+      "track": "prologue",
+      "title": "수습 파견원",
+      "blocks": [
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "좋습니다. 등록 완료! 이제 수습 파견원입니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "게시판에서 의뢰를 확인하고, 끝낸 일은 제대로 정산받으세요. 실적이 쌓이면 승급할 기회도 주어집니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "aaron",
+          "text": "그리고 가능하면 살아서 돌아오십시오. 서류가 복잡해지는 건 질색이거든요."
+        },
+        {
+          "kind": "narration",
+          "text": "수습 파견원.\n\n아직 외우주에는 한참 못 미치는 자격이다.\n\n그래도 첫걸음을 내디뎠다."
+        },
+        {
+          "kind": "system",
+          "text": "모험가 동맹 등록 완료.\n\n현재 등급: 수습 파견원\n누적 실적: 0\n파티 편성 코스트 상한: 5"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "우주선으로 돌아간다.",
+          "target": "reboot.prologue.ship"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.qinghe.identity",
+      "track": "prologue",
+      "title": "등록 신분",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "등록 절차가 진행되었다.\n\n이름과 종족, 신원을 확인하는 것까지는 별다른 문제가 없었다.\n\n그러나 한 가지 문제가 남아 있었다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "이제 활동 분야를 기재할 차례입니다. 어떤 이능을 수련하고 계십니까?"
+        },
+        {
+          "kind": "narration",
+          "text": "……어떤 이능을 다루느냐고.\n\n그 질문에 사실대로 대답하는 것은 좋은 생각이 아닐 것이다.\n\n서로 다른 이능을 다룬다는 사실을 굳이 이곳에서 알릴 필요는 없다.\n\n적당한 신분 하나를 선택하자."
+        },
+        {
+          "kind": "system",
+          "text": "모험가 동맹에 등록할 신분을 선택하십시오."
+        },
+        {
+          "kind": "system",
+          "text": "등록 신분은 일부 대화와 서술에 영향을 미칩니다. 전투 능력이나 실제 사용할 수 있는 이능에는 영향을 주지 않습니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "mage",
+          "kind": "action",
+          "text": "마법을 다룹니다.",
+          "target": "reboot.prologue.qinghe.confirm"
+        },
+        {
+          "id": "psychic",
+          "kind": "action",
+          "text": "초능력을 사용합니다.",
+          "target": "reboot.prologue.qinghe.confirm"
+        },
+        {
+          "id": "invoker",
+          "kind": "action",
+          "text": "신성술을 사용합니다.",
+          "target": "reboot.prologue.qinghe.confirm"
+        },
+        {
+          "id": "martial_artist",
+          "kind": "action",
+          "text": "무공을 익혔습니다.",
+          "target": "reboot.prologue.qinghe.confirm"
+        },
+        {
+          "id": "shaman",
+          "kind": "action",
+          "text": "주술을 다룹니다.",
+          "target": "reboot.prologue.qinghe.confirm"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.qinghe.confirm",
+      "track": "prologue",
+      "title": "등록 신분",
+      "blocks": [],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "등록 내용을 확인한다.",
+          "target": "reboot.prologue.qinghe.registered"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.qinghe.registered",
+      "track": "prologue",
+      "title": "수습 파견원",
+      "blocks": [
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "등록이 완료되었습니다. 오늘부로 수습 파견원이십니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "모험가 동맹은 맡은 일을 성실히 마친 분에게 그에 걸맞은 평가를 내립니다. 실적을 쌓으시면 더 넓은 항로를 이용하실 수 있을 것입니다."
+        },
+        {
+          "kind": "speech",
+          "speakerId": "xiaoyan",
+          "text": "부디 뜻하시는 바를 이루시길 바랍니다."
+        },
+        {
+          "kind": "narration",
+          "text": "수습 파견원.\n\n아직 외우주에는 한참 못 미치는 자격이다.\n\n그래도 첫걸음을 내디뎠다."
+        },
+        {
+          "kind": "system",
+          "text": "모험가 동맹 등록 완료.\n\n현재 등급: 수습 파견원\n누적 실적: 0\n파티 편성 코스트 상한: 5"
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "우주선으로 돌아간다.",
+          "target": "reboot.prologue.ship"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.ship",
+      "track": "prologue",
+      "title": "먼빛",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "다시 함선으로 돌아왔다.\n\n출입문 옆의 외벽에는 빛바랜 글자가 새겨져 있었다.\n\nFAR LIGHT.\n\n먼빛.\n\n알레이스터가 나를 태워 보냈던 함선이다.\n\n외관만 보면 언제 멈춰도 이상하지 않을 것 같지만, 이 함선은 실제로 외우주에서 나를 데려온 적이 있다.\n\n제대로 정비하기만 한다면 다시 그곳으로 갈 수도 있겠지.\n\n출입문이 닫히고, 익숙한 기계음이 들려왔다.\n\n조종실의 낡은 계기판. 텅 빈 선원실. 아직 작동하지 않는 여러 시설.\n\n지금은 나 혼자뿐이다.\n\n언젠가는 이곳에도 다른 사람들의 목소리가 들리게 될까.\n\n……글쎄.\n\n우선은 내가 해야 할 일부터 생각하자."
+        },
+        {
+          "kind": "system",
+          "text": "우주선 먼빛의 기본 시설을 이용할 수 있습니다.\n\n조종실, 선원실, 의료실, 화물실은 최초부터 개방되어 있습니다. 나머지 시설은 자원을 확보하여 개방할 수 있습니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "개인 공간으로 이동한다.",
+          "target": "reboot.prologue.power"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.power",
+      "track": "prologue",
+      "title": "내 안의 이능",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "개인 공간의 문을 닫았다.\n\n이곳이라면 다른 사람의 시선을 신경 쓰지 않아도 된다.\n\n손을 들어 올렸다.\n\n힘을 집중하자 평소에는 느낄 수 없었던 감각들이 의식의 표면으로 떠올랐다.\n\n신체를 강화하는 힘.\n\n빛으로 이루어진 막.\n\n열과 불꽃.\n\n중력을 뒤틀 수 있는 감각.\n\n어느 것도 낯설지만은 않았다.\n\n마치 아주 오래전부터 사용해 온 것처럼, 그 힘을 어떻게 다루어야 하는지 알고 있었다.\n\n다만 여러 힘을 한꺼번에 사용하려 하면 어느 것도 제대로 제어할 수 없었다.\n\n지금의 나에게는 하나의 힘에 집중하는 편이 좋을 것이다."
+        },
+        {
+          "kind": "system",
+          "text": "주인공이 사용할 이능을 선택하십시오."
+        },
+        {
+          "kind": "system",
+          "text": "사용 능력은 우주선의 개인 공간에서 언제든지 무료로 변경할 수 있습니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "strength",
+          "kind": "action",
+          "text": "신체에 힘을 집중한다.",
+          "target": "reboot.prologue.complete"
+        },
+        {
+          "id": "prism",
+          "kind": "action",
+          "text": "빛을 응집시킨다.",
+          "target": "reboot.prologue.complete"
+        },
+        {
+          "id": "ember",
+          "kind": "action",
+          "text": "열기를 불러일으킨다.",
+          "target": "reboot.prologue.complete"
+        },
+        {
+          "id": "gravity",
+          "kind": "action",
+          "text": "중력의 흐름에 집중한다.",
+          "target": "reboot.prologue.complete"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.complete",
+      "track": "prologue",
+      "title": "첫걸음",
+      "blocks": [
+        {
+          "kind": "narration",
+          "text": "선택한 힘을 가라앉혔다.\n\n언젠가는 이 힘이 어디에서 왔는지도 알게 될 것이다.\n\n내가 누구였는지.\n\n어째서 그런 일을 겪게 되었는지.\n\n그리고 나를 이곳으로 보낸 알레이스터는 지금 어디에 있는지.\n\n지금은 아무것도 확신할 수 없다.\n\n하지만 앞으로 무엇을 해야 하는지는 알고 있다.\n\n모험가로서 실적을 쌓고, 함선을 정비하고, 나와 함께 여행할 사람들을 찾아야 한다.\n\n그리고 언젠가 외우주로 향한다.\n\n창밖에는 내가 아직 가보지 못한 수많은 세계가 존재한다.\n\n먼빛의 조명이 조용히 켜졌다.\n\n이제 출발할 시간이다."
+        },
+        {
+          "kind": "system",
+          "text": "프롤로그 완료.\n\n자유로운 모험을 시작합니다."
+        }
+      ],
+      "choices": [
+        {
+          "id": "next",
+          "kind": "action",
+          "text": "우주선 메인 화면으로 이동한다.",
+          "target": "reboot.prologue.end"
+        }
+      ]
+    },
+    {
+      "id": "reboot.prologue.end",
+      "track": "prologue",
+      "title": "",
+      "blocks": [],
+      "choices": []
+    }
+  ]
+}

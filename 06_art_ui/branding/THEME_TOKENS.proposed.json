@@ -1,0 +1,15 @@
+{
+  "status": "implementation_visual_baseline_pending_screen_review",
+  "colors": {
+    "space": "#101522",
+    "panel": "#1B2435",
+    "border": "#38475D",
+    "text": "#E8E2D5",
+    "accent": "#D7BD8A",
+    "info": "#83AEC9",
+    "danger": "#C4757C",
+    "heal": "#83B5A0",
+    "special": "#AA97C9",
+    "warning": "#D29B68"
+  }
+}

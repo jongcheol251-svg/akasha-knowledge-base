@@ -1,0 +1,3 @@
+web passed · enemy selection, real play, intent, save, blockade, auto, campaign opening
+offline passed · enemy selection, real play, intent, save, blockade, auto, campaign opening
+touch passed · enemy selection, real play, intent, save, blockade, auto, campaign opening

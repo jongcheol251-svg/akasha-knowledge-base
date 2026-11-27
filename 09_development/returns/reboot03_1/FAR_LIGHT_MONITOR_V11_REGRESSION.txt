@@ -1,0 +1,427 @@
+Legacy suite (package.json scripts.test)
+PASS 시드가 같으면 이력과 시작 RNG가 재현된다
+PASS 조건부 과거 이력: 늦은 발현과 아카데미 수석은 동시에 생성되지 않는다
+PASS 날짜: 1일 월요일, 11일 목요일, 31일 2월1일 수요일
+PASS 미해금 저녁 다음은 다음날 아침이고 심야를 사용할 수 없다
+PASS 심야 해금 시 저녁→심야→다음날 아침 순서로 흐른다
+PASS 고정 날짜 사건은 해당 시점에 큐에 들어가고 중복 재생되지 않는다
+PASS 다중 시간대 이동도 고정 사건이 발생하는 시점을 건너뛰지 않는다
+PASS 구조 선택은 2일 뒤 조건부 연쇄 사건으로 이어지고 한 번만 보상된다
+PASS F급에서는 동료를 소유해도 편성할 수 없고 주인공은 교전조에 남는다
+PASS E급은 주인공 포함2명이며 대기 동료 수는 슬롯과 별개다
+PASS 최대 등급에서 교전5/지원0과 교전1/지원4를 모두 편성할 수 있다
+PASS 전투 중에는 편성을 변경할 수 없다
+PASS 일반 동료 생성도 시드로 재현되고 네임드 중복 영입은 비용을 소비하지 않는다
+PASS 신뢰 경고를 보고 이탈을 선택하면 동료와 편성·고유 카드가 함께 정리된다
+PASS 이탈한 네임드 동료를 즉시 다시 영입하여 관계 결과를 우회할 수 없다
+PASS 시설은 진영·해금·비용을 검사하고 카드 강화는 시간대1개를 소비한다
+PASS 상점 구매는 설명된 카드를 지급하고 시간을 소비하지 않는다
+PASS 첫 승급은 날짜만으로 일어나지 않고 1회 승리 후 정해진 사건을 거친다
+PASS 캐릭터별 순발력은 독립적으로 소모된다
+PASS 전투 시작은 기존 전투를 덮어쓰지 않고 동일 시드의 손패·적 대상을 재현한다
+PASS 순발력 부족/잘못된 대상/기본행동 재사용은 자원을 소모하지 않는다
+PASS 공용 카드는 지정한 시전자의 순발력과 방어도에만 적용된다
+PASS 교전 동료 전술 세트 3장이 추가되고 지원/대기 전환시 제거된다
+PASS 동료 고유 카드의 잘못된 시전자는 손패와 순발력을 잃지 않는다
+PASS 교전 인원에 따라 시작 손패는 5~7장으로 제한된다
+PASS 초근력 전술 세트는 순수한 피해·방어 카드 3장으로 출전하고 개량은 한 장에만 남는다
+PASS 진행 중인 이전 저장의 시그니처 재사용 수치를 무시하고 손패와 행동 상태를 보존한다
+PASS 시그니처 명령은 사용할 수 없으며 순발력이나 전투 상태를 바꾸지 않는다
+PASS 적의 예고 공격은 표시된 대상과 피해량으로 수행된다
+PASS 적의 무작위 예고 대상은 아군 체력이 달라져도 턴 중에 변경되지 않는다
+PASS 지원조에는 전투 체력과 순발력이 없고 사용은 인당 전투당 제한된다
+PASS 지원4명 편성도 팀 전체 턴당2회 제한을 넘지 않는다
+PASS 전투불능 동료와 종료된 전투에서는 명령을 사용할 수 없다
+PASS 각 초능력의 기본 공격은 고유 부가 효과를 실제로 적용한다
+PASS 약화는 예고 피해를 갱신하고 화상은 적 행동 종료 후 감소한다
+PASS 소멸 복구는 실제 소멸 카드만 반환하며 복구 카드 자신은 소멸한다
+PASS 20턴의 드로우와 재편 후에도 카드가 증식하거나 손패20장을 넘지 않는다
+PASS 잔액이 없어도 여러 달을 차감, 미납, 전투 없이 넘긴다
+PASS 대기 중인 청구와 예방 고지는 제거하고 정상 예약, 납부 기록, 캐릭터는 보존한다
+PASS 자동·번호 슬롯 원본을 보존하고 손상된 저장을 읽을 때 쓰지 않는다
+PASS 복원한 징수관 전투는 패배 엔딩과 최초 승리 보상을 마무리한다
+PASS 징수관 유일 카드는 최초 승리에만 지급되고 일반 보상에 섞이지 않는다
+PASS 징수관 격파 뒤 예약된 사건, 카드, 히든 엔딩과 자유 활동 분기를 복원한다
+PASS 전투 보상은 한 번만 지급되고 카드 보상도 한 장만 선택된다
+PASS 저장/복원은 날짜·관계·덱·경고·이벤트큐·전투와 RNG를 보존한다
+PASS 브라우저 저장소가 차단되면 실패 이유를 반환하고 메모리 게임은 유지된다
+PASS 로컬 저장/불러오기는 전체 상태를 복원하고 잘못된 미래 버전을 거부한다
+PASS 손상된 저장 데이터는 날짜·능력·카드·중복 편성·심야 규칙 검사를 통과하지 못한다
+PASS 손상된 중첩 전투·이벤트 데이터는 복원 전에 거부된다
+
+49 passed, 0 failed, 49 total
+PASS 화상 축적 뒤 수확은 현재 화상으로 피해를 늘리고 화상을 보존한다
+PASS 약화 조건부 피해는 예고와 실제 효과가 일치한다
+PASS 방어 축적과 투사는 방어를 유지하고 소멸하므로 재활용에 제약이 있다
+PASS 세 가지 시작 덱은 각 능력의 준비와 결실을 제공한다
+PASS 같은 시드의 만남이 재현되며 미결정 상태를 저장하고 거절해도 20Cr만 소비한다
+PASS 네임드도 공통추첨에서 나오고 상시 목록 없이 합류 제안으로 영입된다
+PASS 합류 비용이 모자라면 사건과 RNG를 소모하지 않는다
+PASS 교류는 대답 후 신뢰가 오르고 다음 대화가 이어진다
+PASS 훈련장 교본은 기존 덱을 보존하며 1회만 지급한다
+PASS 네임드는 서로 다른 고유 능력이며 일반 추첨/플레이어 생성에 섞이지 않는다
+PASS 구버전 네임드는 다음 도시 로드에서 고유 능력을 얻고 체력은 보존한다
+11 feedback regression checks passed
+✔ EVS v0.1의 계수, 실험 기준과 0코스트 검토 표기 (3.0978ms)
+✔ 공격 보정의 순서·합산, 타격별 버림, 방어 흡수와 관통 (24.3837ms)
+✔ 간접 피해와 강제·자발 소모는 방어와 공격 반응에서 분리되며 비용 실패는 원자적 (5.5245ms)
+✔ 첫 파티·적 턴의 개전 방어 보존, 기량과 무방비를 카드마다 적용 (7.9082ms)
+✔ 화상·출혈·재생과 턴 종료 중 최초 부여 보류 및 기존 중첩 반영 (15.2101ms)
+✔ 면역 소비, 정화/해제 대상, 약화 지속시간 합산, 보호 상대 턴 만료 (5.4028ms)
+✔ 적·아군 기절, 정화 가능성, 연속 기절 저항 및 적별 충전/면역 (9.1823ms)
+✔ 유인 대상 재지정/독점/사망과 단일 다중 타격 및 광역 예외 (6.2576ms)
+✔ 지참 우선, 휘발과 유지 순서, 생성 및 손패 상한, 사용 중인 카드 재드로우 불가 (4.2426ms)
+✔ 적 출혈은 일반 공격 완료 시 한 번이며, 죽은 전방은 재생할 수 없다 (2.0008ms)
+✔ 종료 정리, 자원·회복 낭비 통계, 로그 절단과 v2 복원 결정성, v1과 버전 격리 (83.5637ms)
+✔ 기본 방어 상한 없이 합산하고 완전히 막힌 공격도 적중으로 기록한다 (11.0476ms)
+✔ 유인 대상이 먼저 쓰러지면 같은 적 턴의 다음 공격을 원래 대상으로 재지정한다 (11.5833ms)
+✔ 명시적으로 고른 여러 대상은 유인으로 덮어쓰지 않는다 (2.9486ms)
+✔ 잔화 덱은 19종·38판본, 스타팅 8장, 후보 15종, 소멸 7종과 소유권을 지킨다 (85.5206ms)
+✔ 직접 공격·방어·화상·드로우의 기본·강화 값과 공통 전투 보정 (50.6523ms)
+✔ 자연 화상 실제 HP 피해만 살아 있는 전방 잔화마다 독립적으로 누적한다 (15.3444ms)
+✔ 잔열은 직접 화상에만 카드당 한 번 소비하고 광역·면역·처치·실패를 분리한다 (52.3133ms)
+✔ 전량·부분·광역 소비는 실제 소비를 읽고 방어층·공격 보정·면역을 우회한다 (44.6512ms)
+✔ 인페르노는 증폭, 애프터번은 강제 틱이며 면역·잔열·자연 배율을 독립 처리한다 (22.6354ms)
+✔ 리이그니션은 다음 소비 후 한 번만 재부여하고 면역·0·사망·턴 만료를 처리한다 (28.8451ms)
+✔ 와일드파이어는 사망 전 화상을 사용하고 최종 처치·소비·면역·활성 소유자를 구분한다 (29.9966ms)
+✔ 플래시포인트는 실제 부여자의 10 단위 진입만 세며 동일 인과 경로의 반복을 차단한다 (47.4975ms)
+✔ 오버히트·이터널 플레임은 자연 피해만 증폭하고 모든 생존 발동 뒤에 한 번 감소한다 (33.9824ms)
+✔ 신규 부여 유예·정화·KO/부활·반응 한도·이전 저장과 같은 시드의 결정성 (96.5637ms)
+✔ 네 능력 76종·152판본, 중력매듭 19종 사용·개별 강화·스타팅과 소멸을 검증한다 (452.6516ms)
+✔ 일반 카드의 기본·강화 효과와 결속 2→붕괴→피해 16의 스타팅 순서 (45.1999ms)
+✔ 붕괴·취약 합산은 공격에만 적용하며 보호·방어·관통과 파티 턴 만료를 지킨다 (23.0724ms)
+✔ 면역, 중복 붕괴, 정화와 앵커 기본/강화의 소멸 차이만 유지한다 (44.8074ms)
+✔ 헤비 프레셔와 중압은 일반 전투 보정 전에 실제 해로운 상태를 평가한다 (72.2443ms)
+✔ 중력 왜곡은 다른 디버프 종류에서만 지속시간을 늘리고 필드와 기절의 효과를 분리한다 (37.2631ms)
+✔ 인력은 카드 실행과 대상별 한 번, 공통 완료 반응 뒤 간섭과 간접 피해를 처리한다 (59.7151ms)
+✔ 코어는 자기 결속 2를 즉시 소비하고 복수 소유자의 기준·공유 붕괴·면역을 구별한다 (13.7255ms)
+✔ 제로 그래비티는 소유자별 처음 성공에서만 생존 전열 개인 덱을 1/2장 읽는다 (39.1445ms)
+✔ 오비탈 월·페이즈 시프트의 대상과 개인 비용·드로우, 상한 및 순환을 검증한다 (37.1731ms)
+✔ 소유자 전투 불능·복원·동일 시드 및 독립 저장과 로그 통계를 검증한다 (123.7076ms)
+✔ v0.3에는 두 능력 19종씩 있으며 기존 30종·스타팅 및 신규 16판본을 확인한다 (54.7134ms)
+✔ 일시 및 전투 지속 근력은 합산하고 턴 종료 시 일시 근력만 제거한다 (19.7029ms)
+✔ 액셀러레이터는 완료한 공격 카드당 한 번만 더하고 명시 획득량과 상한을 유지한다 (31.5026ms)
+✔ 맥스 아웃은 소비 전 최대 추진력을 기본·강화 소비 공격 전체에 고정한다 (44.7671ms)
+✔ 맥스 아웃은 타격별 공통 보정과 합성되며 독립 반응은 실시간 추진력을 읽는다 (8.0873ms)
+✔ 브레이크스루는 활성화 이후 실제 소비만 추적하고 카드 효과 이후 근력을 부여한다 (31.0967ms)
+✔ 미러 아머는 양수의 완막 타격별로만 반격하고 잔광 지급 이후 기록한다 (31.5852ms)
+✔ 홀로그램 디코이는 실제 바뀐 단일 공격에서 첫 타격 전 방어를 한 번만 만든다 (50.0749ms)
+✔ 앱솔루트 프리즘은 초기화 뒤 잔광 비례 방어를 지급하고 저장·중첩·순환을 유지한다 (32.9071ms)
+✔ 새 세션과 기존 세션을 각자의 규칙으로 복원하고 혼합 2·4인 및 후방에 격리한다 (18.3223ms)
+✔ 1·2·4 전방과 1 후방, 빈 슬롯, 역할 및 계통을 독립 저장한다 (40.4395ms)
+✔ 카드 소유권, 비용, 선택 전환 및 독립 드로우와 더미 (7.2536ms)
+✔ 동일 카드 각각 강화 및 제거, 카드별 강화 비용·효과·지속시간 (0.9847ms)
+✔ 아군 카드가 다른 전방의 회복·방어·행동 자원·손패를 바꾸고 자기 소멸 더미로 간다 (9.583ms)
+✔ 주인공이 전투 불능이어도 동료가 이어서 행동하고, 후방만 남으면 패배한다 (23.0923ms)
+✔ 후방 고유 충전·자동 효과·수동 행동과 사용 간격, 일반 공격 대상 제외 (34.0454ms)
+✔ 턴 마감·정리·상태 틱·적 행동·다음 시작 순서와 상태 적용 출처 (4.5076ms)
+✔ 반응 우선순위와 선언 순서, 연쇄 중복 차단 및 턴당 발동 제한 (2.0618ms)
+✔ 임시 카드 수정은 전투와 소유 인스턴스에만 적용된다 (2.133ms)
+✔ 최종 처치 즉시 승리하고 카드에 붙은 후속 일반 처리를 중단한다 (4.4067ms)
+✔ 진행 중인 전방 전투 불능의 복귀 전환과 확정 패배의 경계를 지킨다 (7.1065ms)
+✔ 연속 폐기·재드로우가 명령 안전 한도를 넘으면 세션을 변경하지 않는다 (12.2801ms)
+✔ 전투 저장 복원 후 같은 명령이 같은 RNG와 상태, 카드, 반응 기록을 만든다 (13.2401ms)
+✔ 편광막 스타팅은 승인된 여덟 기본 인스턴스이며 카드 16종의 판본과 소유권을 검증한다 (98.9974ms)
+✔ 일반 방어→기존 잔광→HP→신규 잔광과 다중 타격별 흡수를 검증한다 (9.9203ms)
+✔ 관통, 간접 피해, 체력 소모, 개전 방어, 턴 초기화, 잔광 120에 상한이 없다 (13.8109ms)
+✔ 잔광 분수는 턴과 저장을 넘어 보존되고 비율이 이전 분수를 소급 증폭하지 않는다 (27.8774ms)
+✔ 글리머는 버림한 양만 원자적으로 옮기며 상태·획득 보정을 다시 적용하지 않는다 (6.607ms)
+✔ 일반 방어의 조건값·대상 기량·전방 전체를 독립 계산한다 (10.5947ms)
+✔ 버스트와 임팩트가 방어 소모 없이 단일 공격으로 보정·상한·강화 비용을 처리한다 (7.6058ms)
+✔ 잔광 소비의 실제 수량, 회복과 초과 회복, 불가능한 명령의 원자성을 검증한다 (57.9166ms)
+✔ 일시 및 전투 지속 기량, 무방비, 연계 순서를 확인한다 (96.551ms)
+✔ 광역·복수 예고는 유인이 바꾸지 않으며 보호·유인 만료와 기존 피해 반응을 보존한다 (16.9315ms)
+✔ 초근력 전량 관통은 양쪽 방어를 우회하고 종전 저장·로그 제한을 보존한다 (141.8001ms)
+✔ 해제는 일반 상태만 제거하며 중도 전투 불능과 부활에서 잔광은 시험 정책에 따라 유지된다 (3.7277ms)
+✔ R10–R11 가속 증폭기·오버드라이브와 관성 실제 추진력·브레이크스루의 독립 집계 (75.7122ms)
+✔ R12–R13 개시 잔광·잔열과 굴절 및 자연 화상 분모만 변경한다 (19.36ms)
+✔ R14–R15 개시 결속·면역과 사건의 핵 출처 배율을 보존한다 (34.2082ms)
+✔ R16–R18 카드 분류·공격 첫 타격·디버프 성공 경계를 소비한다 (41.3518ms)
+✔ R19–R20 할인 사용 전 실패는 원자적이고 첫 턴 자원·드로우를 별도로 계산한다 (11.3968ms)
+✔ R21–R23 승리 회복, 탐사 덱 규모, 실제 재편과 턴 간 소멸 집계 (32.5952ms)
+✔ R24 유지할 일반 인스턴스를 미리 검증하고 휘발을 우선한다 (9.9409ms)
+✔ R26–R27 복제 실제 피해·소비, 단일 완료 및 격파 경계를 구분한다 (31.0564ms)
+✔ R28–R30 타격·처형 경계와 시작 방어, 보존·완막 예약을 처리한다 (17.7912ms)
+✔ R31–R32 분석기 성공만 소비, 직접 아군 회복·방어와 자동 효과를 분리한다 (16.7977ms)
+✔ R33–R34 후열 지원 제한과 전투 종료·새 탐사의 상태 분리를 검증한다 (58.871ms)
+✔ R34 쓰러진 소유자는 반응을 멈추고 부활 시 현재 턴 보정을 복구한다 (7.3981ms)
+✔ R27–R35 휘발·복제 반응의 안전 한도와 검증 실패의 원본 보존 (21.4068ms)
+strength {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+prism {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+ember {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+gravity {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+✔ 정확한 능력별 1,200개 시드로 총 4,800개 보상과 4,800건 지급을 검증한다 (675.3284ms)
+✔ 공용·타 능력·동일 계통 오염·소유권 누락·미등록·보상 부족을 차단한다 (1.7634ms)
+✔ 실제 캐릭터·판본·제시·저장 검증과 중복 보상 방지, 재획득과 포기 (13.37ms)
+✔ 공용 40종·80판본 및 전체 116종·232판본, 정식 스타팅과 전체 판본 실행 (435.7486ms)
+✔ 기존 지참·유지·휘발 우선과 공격·관통·출혈 완료 순서를 보호한다 (33.4373ms)
+✔ 잔여 전력·임기응변·최후의 수단·과잉 행동은 현재 개인 영역과 완료만 참조한다 (62.0031ms)
+✔ 전술 재편과 되감기는 실제 인스턴스·영역·RNG를 구분하고 잘못된 선택을 롤백한다 (10.7154ms)
+✔ 일시 보정, 예약 합산, 전투 기본 자원·드로우 증가 및 복원을 검증한다 (21.9475ms)
+✔ 준비된 전술과 전술 교본은 실제 지불·0코스트 횟수·설치 시점·실패를 공유한다 (35.8544ms)
+✔ 방어 장비·재순환·적응의 자동 방어와 실제 소멸을 따로 검증한다 (33.2688ms)
+✔ 회복·모든 해로운 상태 정화와 불굴의 의지의 치명 사건을 검증한다 (40.727ms)
+✔ 네 능력 패시브, 혼합 독립성, 공통 안전 한도와 구형 저장을 검증한다 (61.0814ms)
+✔ 승인 스타팅 덱과 14개 정의·28판본, 희귀도 및 레거시 ID 충돌 검사 (58.6168ms)
+✔ 14개 기본·강화판을 각각 실행해 피해, 방어, 추진력과 행동 자원을 검증 (72.062ms)
+✔ 기본 카드 조합과 추진력 0·상한·사용 실패 및 미리보기 (11.5565ms)
+✔ 오버드라이브의 순서·합산과 소비당 공격 보정, 방어 미적용 (5.6894ms)
+✔ 전량 관통은 공격 보정을 받으며 기존 방어도를 차감하지 않는다 (3.3414ms)
+✔ 전방 2~4인과 후방·자동 반격·간접 효과는 소유한 추진력에 간섭하지 않는다 (7.9775ms)
+✔ 턴 유지와 전투 종료 정리 및 규칙 세트별 저장·결정성 (25.5496ms)
+✔ 기절 저항을 먼저 판정하여 면역을 보존하며 정화·해제로 저항을 지우지 않는다 (1.9325ms)
+✔ all card descriptions are generated for base and improved copies (6.4825ms)
+✔ two-cost attacks fill distinct roles before and after improvements (13.3922ms)
+✔ positive route metadata is independent of rarity (0.4296ms)
+✔ cards usable by the same power have no exact or strictly dominated matching effect template (20.2068ms)
+✔ hero completes and saves every phase of the prologue (47.2416ms)
+✔ villain completes and saves every phase of the prologue (4.2159ms)
+✔ skip is equivalent for allowances, date, landmark discovery without an initial charge (20.7872ms)
+✔ legacy save keeps date, credits and formation while gaining the matching hub coordinates (4.4602ms)
+✔ movement costs 3 minutes, blocks walls and grade gates; services charge once at their tile (3.2903ms)
+✔ rail changes region only from rail tiles; market gate and transit discovery stay separate (1.2144ms)
+✔ a discovered route stops on its first risky arrival and only bills the cells reached (29.2775ms)
+✔ hero can request the first fight and apply on Monday at the faction office (10.5051ms)
+✔ villain can request the first fight and apply on Monday at the faction office (11.4287ms)
+✔ a legacy city evaluation saved away from the office can be requested at the office (1.2228ms)
+✔ sleep crosses month end at 0 Cr and still stops for a regular event (1.3332ms)
+✔ movement and time-consuming facilities run through the monthly boundary (1.2184ms)
+✔ retired onboarding notices resume at the same guide location without a new charge (0.8328ms)
+✔ clinic dialogue and direct treatment charge the same minute, price and recovery (1.6754ms)
+✔ a legacy fight phase away from the encounter can arrive, lose and retry without payout (2.2139ms)
+✔ weekly promotion uses 08:00 inclusive and 20:00 exclusive and locks failed attempts (13.9903ms)
+✔ legacy deleted cells relocate to a safe station and retain existing team and credits (1.7594ms)
+✔ separate two-cell lift and safe streets retain movement cost without random encounters (5.2138ms)
+✔ touching market tiles without a corridor need a detour (0.7689ms)
+✔ hero canal contract survives reload and pays once without a fight (2.7287ms)
+✔ villain canal contract survives reload and pays once without a fight (2.6894ms)
+✔ hero continues an old completed canal job via field (2.9287ms)
+✔ villain continues an old completed canal job via office (11.5714ms)
+✔ station name stays hidden until the introduction and survives reload (1.0222ms)
+✔ v0.8.10 colossus policy resolves the documented seed with visible party attacks (998.1808ms)
+✔ v0.8.10 development trials edit only the specified HP, damage or disruption order (3.7125ms)
+✔ v0.8.11 promotes exactly the approved values and resumes unversioned enemy saves (17.0145ms)
+✔ E01/E46: approved definitions, fixed layouts, acquisition separation and power decks (2.0749ms)
+✔ E02/E03/E06: one immunity per event, stun first, submerge effective limit / expiry (9.3104ms)
+✔ E04/E05: thorns aggregate, trigger on lethal and full block, never on indirect (5.0441ms)
+✔ E07/E08: duelist total card damage including replica, ward shields any positive hit (6.4719ms)
+✔ E09–E13: shooter, dormancy, mimic, overreaction, seal, immunity rebuild, spore, energy, pattern, revenge (34.5766ms)
+✔ E14–E18: link, all eight traits, armor break, frenzy expiry and damage adaptation (20.2452ms)
+✔ E19/E41/E42: lockdown remains playable, generation positions, expiry and temporary cleanup (16.2449ms)
+✔ E20–E21: full preparation round precedes colossus discharge at 4/12/20 (13.2109ms)
+✔ E22–E24: pressure thresholds, diver part isolation, capacitor overdrive (11.3579ms)
+✔ E25–E28: designated tribute, no retarget, empowered attack before deferred revival (15.7505ms)
+✔ E29–E33: immune conductor, maximum-HP links, delayed revival and focused intent (16.3196ms)
+✔ E34–E38: rule violation only once, reward state, seeded fixed summon and phase (15.402ms)
+✔ E39–E45: information discard count and aliases, legal interactions, pure replay (5.0387ms)
+✔ simulator uses real commands and deterministic state, never converts limit into defeat (667.9245ms)
+✔ E03/E05: resistance precedes immunity; burn tick and interruption stay independent (4.5066ms)
+✔ E20/E24: fatal enemy-turn burn starts a new preparation round and stun cannot suppress overload (4.2859ms)
+✔ E25/E27: a stunned absorption or revival retains its reservation; boss defeat stops survivors (10.8245ms)
+✔ E33/E34: all three focus patterns and all four laws are expressed as separate public checks (8.6756ms)
+✔ E41–E43: discard and exhaust interactions include disruptions, startup memory excludes generated cards (3.4152ms)
+✔ three districts have distinct valid content and single-source rewards (4.8677ms)
+✔ legacy saves preserve date, deck and RNG and initialize exploration (8.2476ms)
+✔ first meeting can be deferred while regular local incidents continue (16.7234ms)
+✔ recruitment closes the boss branch and aftermath plays only once (5.772ms)
+✔ boss confirmation, retreat, defeat retry, real combat and unique reward (8.9156ms)
+✔ ordinary district combat charges time once and offers only ordinary cards (3.0954ms)
+✔ exploration is available on the final evening and survives save and reload (0.7408ms)
+✔ district contacts are excluded from the ordinary recruitment pool (4.2246ms)
+✔ four copies and a companion card keep separate enhancement levels after save and removal (4.1866ms)
+✔ legacy upgrade migrates the first copy, including during an active battle (10.4797ms)
+✔ draw, energy and exhaust recovery play their upgraded amounts (1.9084ms)
+✔ former city event has distinct narratives and real deltas routed through exploration (1.7918ms)
+✔ ordinary rewards, facilities, and all new starter decks exclude level-only cards (48.1428ms)
+✔ two wins level up the owner, save candidates, choose one or skip; tier guarantees hold (37.6906ms)
+✔ support can learn but does not add cards; reserve and losing parties get no XP (3.3031ms)
+✔ temporary and persistent drive, fracture and repeat hits agree with preview (5.2964ms)
+✔ finisher heals only on its kill and set cards need a valid owner (0.927ms)
+✔ legacy polluted decks and pending rewards migrate without losing the per-copy upgrade index (1.7971ms)
+✔ 승인 파일은 지정 SHA-256 그대로이며 장면 13개와 목표 문구가 모두 연결된다 (5.9208ms)
+✔ v1.2 오리엔테이션 중간 저장의 읽기 위치가 v1.3에서 그대로 열린다 (17.2998ms)
+✔ hero은 실제 진영·등록·신원 공개·이동·승리·숙박·자유 활동으로 연결된다 (16.6558ms)
+✔ hero 패배는 안전 구역 회복과 재입장을 거쳐 재도전하고 첫 보상을 한번 받는다 (7.3877ms)
+✔ villain은 실제 진영·등록·신원 공개·이동·승리·숙박·자유 활동으로 연결된다 (8.1529ms)
+✔ villain 패배는 안전 구역 회복과 재입장을 거쳐 재도전하고 첫 보상을 한번 받는다 (5.604ms)
+✔ 허브의 세 양방향 연결은 셀 비용·발견·동행·저장 상태를 보존한다 (5.1738ms)
+✔ 비교전구역과 라이브 입구의 안전 셀에서는 전투를 생성하지 않는다 (2.8776ms)
+✔ 10개 슬롯에서 프롤로그 장면·진영·동행·전투·정산을 보존한다 (12.0882ms)
+✔ 숙박료가 부족하면 지도에 머물며 기존 도시 일감으로 비용을 마련할 수 있다 (9.1749ms)
+✔ 오래 탐험한 프롤로그도 날짜 전환 후 저장·재개할 수 있다 (3.17ms)
+✔ 초능력 계통은 실제 능력 데이터에서 검증하며 기존 저장은 능력을 보존한다 (1.5606ms)
+✔ 첫 자유교전 안내는 세이브에서 복구되고 조기 패배 뒤 재개되며 완료 후 일반 교전에 나오지 않는다 (3.4697ms)
+✔ 조건부 블록을 제외하고 첫 블록에서 시작하며 마지막 블록에만 선택지를 연다 (4.6282ms)
+✔ 10개 슬롯과 파일 저장은 현재 블록과 선택지 표시를 보존하고 onEnter를 다시 실행하지 않는다 (9.071ms)
+✔ 과거 저장에는 첫 블록 기본값을 주고 잘못된 진행도와 진행 불능 콘텐츠를 검출한다 (6.5586ms)
+strength shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+strength event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+strength elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+strength boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+strength treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+prism shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+prism event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+prism elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+prism boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+prism treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+ember shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+ember event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+ember elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+ember boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+ember treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+gravity shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+gravity event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+gravity elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+gravity boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+gravity treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+✔ R01 승인 목록 40종의 ID·표기·희귀도·소유·분류를 대조하고 232판본을 보존한다 (9.8751ms)
+✔ R02–R09 다수 보유, 정확한 정체성·계통·배치, 부족과 거래 재검증 (14.6139ms)
+✔ R07–R08 4능력 × 5채널 × 1,000시드 후보와 실제 지급은 부적격·이미 획득·중복 0 (3042.9745ms)
+✔ R25 상점 가격과 맞춤형 교본의 2/1/0장 강화가 원자적이다 (3.1577ms)
+✔ R02 파티 공유 정의 여러 개에 동일한 획득·보존 규칙을 적용한다 (3.4447ms)
+✔ R05 네 솔로와 혼합 2–4인 및 후열에서 같은 후보 자격을 공유한다 (41.1311ms)
+✔ 네 지역은 서로 다른 희소 구조이며 모든 기능 장소가 연결되고 무의미한 막다른 보행로가 없다 (6.5181ms)
+✔ 5×7 카메라는 지역 크기와 무관하며 중앙 추적과 지도 경계 제한을 지킨다 (1.3388ms)
+✔ v2 위치·발견·방문·목적지는 의미가 같은 v3 장소로 변환되고 재저장에 안정적이다 (48.8828ms)
+✔ 등록 구역의 별도 승인 원고는 그대로 출력하고 조건부/최초 방문 서술은 구분한다 (1.0135ms)
+✔ 목적지는 연결 통로에 표시되고 도달한 뒤 별도 이동해야 하며 동행과 3분 이동을 보존한다 (2.0194ms)
+✔ 장소 승인 원고 변경은 외부 로더에서 감지한다 (14.4691ms)
+✔ v1의 폐기 좌표와 v2의 10개 슬롯은 현행 위치로 복원되며 현행의 손상 좌표는 거부한다 (2.7948ms)
+✔ 프롤로그 v1.3의 13개 장면을 승인 해시 그대로 등록했다 (14.2699ms)
+✔ A/B 선택은 실제 조건을 분기하고 메인과 진영 상태를 독립적으로 저장한다 (5.0595ms)
+✔ 진영·위치·시간·등급·단서·관계·공개·완료·선택 조건을 조합한다 (1.3165ms)
+✔ 미작성 장면과 불가능한 다음 장면은 진행을 완료하거나 일부 변경하지 않는다 (5.0161ms)
+✔ 잘못된 화자·연결·조건·중복 ID·임의 효과를 배포 전에 거부한다 (1.6269ms)
+✔ 이름·종족·두 활동명은 독립적으로 공개되며 양 진영에서 같은 과거를 참조한다 (1.1387ms)
+✔ 서술·발화·시스템과 문장 공백·기호를 보존하고 큰따옴표를 한 쌍만 적용한다 (0.6515ms)
+✔ 기존 저장은 story 없이 읽고 10개 슬롯은 현재 장면·조건·선택을 독립 보존한다 (6.3826ms)
+✔ 승인 해시는 문장·공백·장면 추가를 감지하며 미등록 원고도 거부한다 (77.2162ms)
+✔ 외부 JSON 로더는 개발 장면을 일반 모드에서 제외하고 오프라인과 같은 원문을 읽는다 (22.9251ms)
+✔ 외부 승인 파일의 변경은 런타임에서도 거부한다 (2.234ms)
+ℹ tests 212
+ℹ suites 0
+ℹ pass 212
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4204.5134
+
+✔ five fixed identities and four unchanged ability IDs are independent of initial stats (6.0567ms)
+✔ species, origin, identity and power are independent across all development combinations (41.9745ms)
+✔ loaded current planet can differ from the permanent origin; the prologue entry stays pinned (2.1904ms)
+✔ registration rejects invalid identity, power and name; display values are not internal IDs (0.5048ms)
+✔ commands are immutable and registration cannot be changed after creation (0.4433ms)
+✔ absolute time is monotonic across midnight and rejects invalid or overflowing values (0.598ms)
+✔ camera uses 7 columns × 5 rows, clamps corners, and handles smaller maps (0.24ms)
+✔ 15 fixed choices reserve the last slot for a continuation without dropping choices (0.3271ms)
+✔ one automatic and ten manual keys never touch legacy or development lab storage (1.6903ms)
+✔ round-trip and invalid imports preserve existing bytes (3.0742ms)
+✔ stale confirmations and storage write failures do not erase a previous slot (1.7909ms)
+✔ corrupt slot is visible and stays intact until an explicit write or deletion (0.8203ms)
+✔ stage1 saves stay unmodified and require an explicit species choice (8.9304ms)
+✔ eight facilities, all 19 tracks, every quoted step and original cost tier (40.8692ms)
+✔ four opening costs, atomic denial, duplicate opening and cargo caps (2.4376ms)
+✔ party checks 5/8/11, duplicates, operator lock, retirement and capacity (4.8978ms)
+✔ presets revalidate conditions and participation charges 1/2/3/4 across roles (4.715ms)
+✔ inactive streak resets for each outcome; only success recovers and failure injures only front companions (1.9546ms)
+✔ day rest uses following date at 08:00; midnight alone does not heal (1.9423ms)
+✔ shared and personal relics use the same rarity budget and cannot change owners (3.6702ms)
+✔ fatigue upgrades preserve spent amount and injury upgrades affect only new injuries (2.1494ms)
+✔ per-power bans and common bans are independent; starter and approved effects are unchanged (6.1041ms)
+✔ relic discovery survives failed trial; carry validates power, uniqueness, cap and permits a banned relic (2.9583ms)
+✔ SC-02/03 paragraph breaks alone change, all scenes retain their original block order (1.7052ms)
+✔ SC-04–10, SV-02/03 300 complete runs through the new confirmation flow (6846.6189ms)
+✔ SV-01 earlier name/species saves and 200 re-selections restore without history growth (45.3351ms)
+✔ SH/SV exact facilities costs, valid facility saves, one charge and first visit state (34.3181ms)
+C01 combinations=300, largest progressed save UTF-8=4025
+{"floor":1,"seeds":1000,"hidden":113,"lucky":66,"fallback":0,"enhanced":682,"normal":6515}
+{"floor":2,"seeds":1000,"hidden":158,"lucky":99,"fallback":0,"enhanced":1680,"normal":8428}
+{"floor":3,"seeds":1000,"hidden":181,"lucky":105,"fallback":0,"enhanced":3165,"normal":10520}
+C06 largest sampled map UTF-8=1611
+✔ C01 approved manuscript hash, graph, bindings and portrait fallback (5.3093ms)
+✔ C01 actual engine 300 combinations, intermediate restore and literal input (1080.3062ms)
+✔ C02 shortest routes, discount, waypoints, rank and isolated permit edge (1.3453ms)
+✔ C03 templates, deterministic registration, deadlines and no settlement rewards (2.1096ms)
+✔ C04/C05 3,000 deterministic maps: counts, connectivity, fallback and hidden rate (2025.7658ms)
+✔ C04 moves and waits are atomic, actual route reveals hidden only on entry (2.3508ms)
+✔ C04/C05 locked preparation, no-cost rejected reroll and saved forward floor traversal (2.2778ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7124.3279
+PASS 시스템 모달의 양방향 Tab 경계와 닫기 후 포커스 복귀를 지킨다
+PASS 포커스된 전투 버튼의 Enter가 선택한 카드를 사용하지 않으며 연타와 키 반복을 차단한다
+PASS HTML 초기화와 캐릭터 생성은 실제 form·진영·능력 선택을 통해 저장된다
+PASS 도시·임무·팀·덱·시설·기록의 실제 메뉴 버튼이 각 화면을 연다
+PASS 모달 내부 클릭은 창을 닫지 않으며 배경 클릭과 Escape는 닫는다
+PASS 실제 임무 전투에서 DOM 명령으로 승리하고 카드 보상을 한 장 받는다
+PASS 캐릭터를 바꾸어 기본 명령을 내려도 각자의 순발력만 소모된다
+PASS 카드 우선과 캐릭터 우선 선택을 모두 사용할 수 있다
+PASS 고유 카드의 가능 캐릭터 강조와 실행 버튼의 사용 불가 상태가 일치한다
+PASS 전투5명 또는 지원4명 UI가 편성 규칙과 맞게 렌더된다
+PASS 이전 전투의 아군 대상이 사라지면 현재 생존 아군으로 보정된다
+PASS 전투 저장·로드는 손패·자원을 보존하고 더미·기록·적 정보 모달을 연다
+PASS 기존 월말 세이브를 열어도 청구, 경고 또는 개발 실행 버튼을 표시하지 않는다
+PASS 징수관 패배 엔딩과 새 이야기 흐름을 열 수 있다
+PASS 공개 다운로드 모달은 오프라인 게임 파일만 제공한다
+PASS 세이브 내보내기와 정상·손상 파일 가져오기가 실제 change 이벤트로 작동한다
+PASS 단축키는 전투 명령에 연결되고 입력칸에서는 실행되지 않는다
+PASS 반응형 CSS·viewport·모달 의미구조가 있다(실제 배치 검증은 별도)
+PASS 지도 지부와 훈련장은 서로 다른 시설과 기능을 연다
+PASS 모집 화면에는 상시 네임드 목록이 없고 추첨 뒤 선택해야 합류한다
+PASS 교류 버튼은 대화를 열고 답변 후에 신뢰를 올린다
+PASS 카드의 시너지와 기본공격 비교 및 키워드 안내를 실제 DOM에서 확인한다
+PASS 도시 탐사 버튼으로 단서, 자유 탐사, 별도 만남과 합류를 진행한다
+PASS 보스 경고, 철회, 전투 저장과 다시 열기가 실제 버튼으로 작동한다
+PASS 구매 및 휴식 알림과 사건 결괏값을 실제 DOM에서 확인한다
+PASS 새 게임에서 초근력을 고르고 전술 세트와 개량 화면의 출처를 확인한다
+PASS 덱·손패·더미·보상의 공통 카드 표기와 개량 효과를 확인한다
+PASS 장면 레이아웃에서 NPC 응답, 단축키, 이동 제한과 두 치료 경로가 일치한다
+PASS 새 이야기는 승인된 입항 장면에서 시작하며 이전 캐릭터와 번호 슬롯을 분리한다
+PASS 장소 경로와 인물 카드·현재 목표·퀘스트는 실제 위치 및 의뢰 상태를 공유한다
+PASS 외부 원고 샘플은 개발 모드에서만 열리고 화면은 원문과 발화자를 구분한다
+PASS 잠긴 인접 셀에는 방향 표시가 없고 열린 뒤에는 표시와 키 이동이 같은 목적지를 사용한다
+PASS 서유라 대화 종료와 연락 종료 후 같은 등록 구역의 별도 승인 설명과 목표를 복구한다
+
+33 passed, 0 failed, 33 DOM checks total
+PASS 시스템 모달의 양방향 Tab 경계와 닫기 후 포커스 복귀를 지킨다
+PASS 포커스된 전투 버튼의 Enter가 선택한 카드를 사용하지 않으며 연타와 키 반복을 차단한다
+PASS HTML 초기화와 캐릭터 생성은 실제 form·진영·능력 선택을 통해 저장된다
+PASS 도시·임무·팀·덱·시설·기록의 실제 메뉴 버튼이 각 화면을 연다
+PASS 모달 내부 클릭은 창을 닫지 않으며 배경 클릭과 Escape는 닫는다
+PASS 실제 임무 전투에서 DOM 명령으로 승리하고 카드 보상을 한 장 받는다
+PASS 캐릭터를 바꾸어 기본 명령을 내려도 각자의 순발력만 소모된다
+PASS 카드 우선과 캐릭터 우선 선택을 모두 사용할 수 있다
+PASS 고유 카드의 가능 캐릭터 강조와 실행 버튼의 사용 불가 상태가 일치한다
+PASS 전투5명 또는 지원4명 UI가 편성 규칙과 맞게 렌더된다
+PASS 이전 전투의 아군 대상이 사라지면 현재 생존 아군으로 보정된다
+PASS 전투 저장·로드는 손패·자원을 보존하고 더미·기록·적 정보 모달을 연다
+PASS 기존 월말 세이브를 열어도 청구, 경고 또는 개발 실행 버튼을 표시하지 않는다
+PASS 징수관 패배 엔딩과 새 이야기 흐름을 열 수 있다
+PASS 공개 다운로드 모달은 오프라인 게임 파일만 제공한다
+PASS 세이브 내보내기와 정상·손상 파일 가져오기가 실제 change 이벤트로 작동한다
+PASS 단축키는 전투 명령에 연결되고 입력칸에서는 실행되지 않는다
+PASS 반응형 CSS·viewport·모달 의미구조가 있다(실제 배치 검증은 별도)
+PASS 지도 지부와 훈련장은 서로 다른 시설과 기능을 연다
+PASS 모집 화면에는 상시 네임드 목록이 없고 추첨 뒤 선택해야 합류한다
+PASS 교류 버튼은 대화를 열고 답변 후에 신뢰를 올린다
+PASS 카드의 시너지와 기본공격 비교 및 키워드 안내를 실제 DOM에서 확인한다
+PASS 도시 탐사 버튼으로 단서, 자유 탐사, 별도 만남과 합류를 진행한다
+PASS 보스 경고, 철회, 전투 저장과 다시 열기가 실제 버튼으로 작동한다
+PASS 구매 및 휴식 알림과 사건 결괏값을 실제 DOM에서 확인한다
+PASS 새 게임에서 초근력을 고르고 전술 세트와 개량 화면의 출처를 확인한다
+PASS 덱·손패·더미·보상의 공통 카드 표기와 개량 효과를 확인한다
+PASS 장면 레이아웃에서 NPC 응답, 단축키, 이동 제한과 두 치료 경로가 일치한다
+PASS 새 이야기는 승인된 입항 장면에서 시작하며 이전 캐릭터와 번호 슬롯을 분리한다
+PASS 장소 경로와 인물 카드·현재 목표·퀘스트는 실제 위치 및 의뢰 상태를 공유한다
+PASS 외부 원고 샘플은 개발 모드에서만 열리고 화면은 원문과 발화자를 구분한다
+PASS 잠긴 인접 셀에는 방향 표시가 없고 열린 뒤에는 표시와 키 이동이 같은 목적지를 사용한다
+PASS 서유라 대화 종료와 연락 종료 후 같은 등록 구역의 별도 승인 설명과 목표를 복구한다
+
+33 passed, 0 failed, 33 DOM checks total
+{"approvedFiles":1,"pendingScenes":0}

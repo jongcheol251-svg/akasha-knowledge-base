@@ -1,0 +1,66 @@
+[
+  {
+    "name": "AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md",
+    "bytes": 9142,
+    "sha256": "bacd0100ebdd2f7519a22a6c236881d1fb2e474fc1f68767a7ea750d5e11d1ff",
+    "previous_upload_identical": true,
+    "reported_sha256": null,
+    "report_match": null
+  },
+  {
+    "name": "AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "bytes": 20759801,
+    "sha256": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132",
+    "previous_upload_identical": true,
+    "reported_sha256": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132",
+    "report_match": true
+  },
+  {
+    "name": "FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif",
+    "bytes": 303831,
+    "sha256": "f64dfe1d82726671c56f4781ea66efc37a43c50aec24fc9cd48f4c7f112f1be3",
+    "previous_upload_identical": true,
+    "reported_sha256": "72e068c3e402bc6ba4fa318952e4ba7f67c36e9b14e383ac18fe8e1446a3a5d4",
+    "report_match": false
+  },
+  {
+    "name": "FAR_LIGHT_MONITOR_V11_BROWSER.txt",
+    "bytes": 1858,
+    "sha256": "172c7261a2fb2f70da11debcdb50f6b50e3843b0aae2e51f8e9da9e3f50ae36c",
+    "previous_upload_identical": true,
+    "reported_sha256": "172c7261a2fb2f70da11debcdb50f6b50e3843b0aae2e51f8e9da9e3f50ae36c",
+    "report_match": true
+  },
+  {
+    "name": "FAR_LIGHT_MONITOR_V11_INTEGRITY.json",
+    "bytes": 7300,
+    "sha256": "863f3409840ede3ffe00d0ad480684f5a2a93c34c126c7a82400a3722d21862b",
+    "previous_upload_identical": true,
+    "reported_sha256": null,
+    "report_match": null
+  },
+  {
+    "name": "FAR_LIGHT_MONITOR_V11_REGRESSION.txt",
+    "bytes": 41896,
+    "sha256": "62b93a9e3cf80b49d6ff8f14563069490ffb0bfaeb33788e7a531d26a5aa1592",
+    "previous_upload_identical": true,
+    "reported_sha256": "62b93a9e3cf80b49d6ff8f14563069490ffb0bfaeb33788e7a531d26a5aa1592",
+    "report_match": true
+  },
+  {
+    "name": "FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip",
+    "bytes": 16508173,
+    "sha256": "8a274da5ec7832ee35fa724ef246e7e8e0e56b5991ff001d719a4b85214885e4",
+    "previous_upload_identical": true,
+    "reported_sha256": "8a274da5ec7832ee35fa724ef246e7e8e0e56b5991ff001d719a4b85214885e4",
+    "report_match": true
+  },
+  {
+    "name": "FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html",
+    "bytes": 8029195,
+    "sha256": "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679",
+    "previous_upload_identical": true,
+    "reported_sha256": "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679",
+    "report_match": true
+  }
+]

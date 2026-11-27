@@ -1,0 +1,62 @@
+[
+  {
+    "source": "AKASHA_MASTER_CHECKPOINT_v1.1.zip",
+    "sha256": "eea2d956df51b093dfce9b69a48fd19e4382d1e2649726c44dfee22b11724a73",
+    "bytes": 104143908,
+    "preservation": "전체 내부 파일 보존; START_HERE.md 및 MANIFEST_SHA256.tsv는 history/v1.1/로 이동. 원본 ZIP 중복 미수록."
+  },
+  {
+    "source": "AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "path": "07_previous_packages/operators/AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "bytes": 78650,
+    "sha256": "ee4ad977033133546972a2aa15976651b866623bb1a45a67ee3c423720473639"
+  },
+  {
+    "source": "AKASHA_OPERATOR_EXPRESSION_ASSIGNMENT_V1.0.zip",
+    "path": "07_previous_packages/operators/AKASHA_OPERATOR_EXPRESSION_ASSIGNMENT_V1.0.zip",
+    "bytes": 78708,
+    "sha256": "f8404a21f3edb39b9cf8e87c462ad57578207b0840a8cd674c3305aa54287a45"
+  },
+  {
+    "source": "AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "path": "05_assets/portrait_packages/AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 19456729,
+    "sha256": "f64b5dd5ede8488a030c1411368fdf17cf981e5f90397bb968e88b6720e6a3b8"
+  },
+  {
+    "source": "AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "path": "05_assets/portrait_packages/AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 19009155,
+    "sha256": "5da70ed606ed4ac0b021363c217929f6f1b07460f044d23d8131024afab10292"
+  },
+  {
+    "source": "AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "path": "05_assets/portrait_packages/AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 15863053,
+    "sha256": "0d1a4f1dd532464d22e69eb00af6933fc6b7bbabe977aa0d11f3e14e128d144c"
+  },
+  {
+    "source": "AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "path": "05_assets/portrait_packages/AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 12508578,
+    "sha256": "596153ff66f9a9b59ef3f46e9c484027b8490bd84bc1e9180b631fe0ff17ced7"
+  },
+  {
+    "source": "AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "path": "05_assets/portrait_packages/AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 17619674,
+    "sha256": "db1270efc0ff81d70b52960900ea8ceffeb15ba2e26404918a2756599ec5a208"
+  },
+  {
+    "source": "AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "path": "05_assets/portrait_packages/AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 21017022,
+    "sha256": "732090545797110c84a03fa5bb39d78c97bd178df734bc27c424d69be314a8b2"
+  },
+  {
+    "source": "a_detailed_pixel_art_game_title_screen_in_high_det.png",
+    "path": "05_assets/branding/FAR_LIGHT_TITLE_APPROVED_CONCEPT.png",
+    "bytes": 2498204,
+    "sha256": "cf78bc27b091a9fbe4d5d6b0754039c78e0f61c25c3f5f4f9b61c645165de053"
+  }
+]
