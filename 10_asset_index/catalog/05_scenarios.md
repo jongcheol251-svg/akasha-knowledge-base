@@ -95,6 +95,8 @@
 - 파생 SHA-256 · 6de6ca2c7be82232738ab42e16789b05a0079564e929beb013a700ace42422d5
 - 공개 · 개별 공개 범위 확인
 - 보완 / 대체 · 
+- 현행 초상화 · KB-PORTRAITS-CURRENT
+
 
 ### SHA256SUMS.json
 
