@@ -4,8 +4,8 @@
 
 - 기준 main · 9da13e6b9b2535db0aaca7a4e68d67d5455d3259. 비공개 저장소와 PR #1 병합을 확인했다. 병합 트리와 초기 지식베이스 863개 파일의 차이는 0개였다.
 - 작업 브랜치 · knowledge-base-v1.1-refinement
-- 자료 구축 커밋 · 이 보고서와 함께 최초 제출
-- 신규 PR · 제출 시 검토 주소 기록
+- 자료 구축 커밋 · 716bb913d2481fd500b36c966170cfca50fc34fb
+- 신규 PR · https://github.com/jongcheol251-svg/akasha-knowledge-base/pull/2
 
 ## 원본 접근과 개인정보
 

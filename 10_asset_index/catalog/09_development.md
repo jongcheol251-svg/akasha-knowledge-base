@@ -1091,7 +1091,7 @@
 - version · KB v1.1
 - source · CURRENT_STATUS.md
 - source_sha256 · 151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87
-- derived_sha256 · 3277aa900c04477e5f18290725c1679777e6eed8586babee96928c0b7a6a0cd3
+- derived_sha256 · 00c4788924152e7a229a0df79339bef8ae3dd824fd8608f3a41d4696fe555556
 - currency · 현행 열람본
 - supplements · ['KB-bc321b84b62e85d2', 'KB-0e6721e15cc1b4d5']
 - player_disclosure · 비공개 제작 자료
