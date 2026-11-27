@@ -41,3 +41,7 @@
 - 전력 강타 · KB-CARD-sirius-980d00e96f50 · /cards/27
 - 준비 운동 · KB-CARD-sirius-e1e479ae2f88 · /cards/28
 - 기계의 육체 · KB-CARD-sirius-68fbde52013b · /cards/29
+
+## v1.1 선택 열람
+
+[현행 규칙](CURRENT_RULES.md) · [원작과 제안](LORE_FULL.md) · [시트 전문](TRPG_SHEET_REDACTED.md) · [절별 출처](SOURCE_MAP.json)

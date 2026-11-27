@@ -382,7 +382,8 @@
     "filename": "original_TRPG_sheet.pdf",
     "bytes": 2892438,
     "sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
-    "handling": "바이너리·실행물 외부 보관"
+    "handling": "바이너리·실행물 외부 보관",
+    "redacted_access": "02_characters/baekha/TRPG_SHEET_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/portrait.png",
@@ -396,7 +397,8 @@
     "filename": "original_TRPG_sheet.pdf",
     "bytes": 2086770,
     "sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
-    "handling": "바이너리·실행물 외부 보관"
+    "handling": "바이너리·실행물 외부 보관",
+    "redacted_access": "02_characters/borden/TRPG_SHEET_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/portrait.png",
@@ -410,7 +412,8 @@
     "filename": "original_TRPG_sheet.pdf",
     "bytes": 3255072,
     "sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
-    "handling": "바이너리·실행물 외부 보관"
+    "handling": "바이너리·실행물 외부 보관",
+    "redacted_access": "02_characters/louis/TRPG_SHEET_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/portrait.png",
@@ -424,7 +427,8 @@
     "filename": "original_TRPG_sheet.pdf",
     "bytes": 2475415,
     "sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
-    "handling": "바이너리·실행물 외부 보관"
+    "handling": "바이너리·실행물 외부 보관",
+    "redacted_access": "02_characters/risha/TRPG_SHEET_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/portrait.png",
@@ -438,7 +442,8 @@
     "filename": "original_TRPG_sheet.pdf",
     "bytes": 1578873,
     "sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
-    "handling": "바이너리·실행물 외부 보관"
+    "handling": "바이너리·실행물 외부 보관",
+    "redacted_access": "02_characters/rubelia/TRPG_SHEET_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/portrait.png",
@@ -452,7 +457,8 @@
     "filename": "original_TRPG_sheet.pdf",
     "bytes": 1226484,
     "sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
-    "handling": "바이너리·실행물 외부 보관"
+    "handling": "바이너리·실행물 외부 보관",
+    "redacted_access": "02_characters/sirius/TRPG_SHEET_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/portrait.png",
@@ -935,14 +941,16 @@
     "filename": "CHARACTER_BIBLE.md",
     "bytes": 8392,
     "sha256": "aa25a19d56b0d5bc372ff93877cc2e942aa5ba16d4d06b43cca9c1265a87c008",
-    "handling": "참가자 식별정보 포함 · 원본 보관"
+    "handling": "참가자 식별정보 포함 · 원본 보관",
+    "redacted_access": "02_characters/CHARACTER_BIBLE_REDACTED.md"
   },
   {
     "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
     "filename": "LOUIS_V05_APPROVED.md",
     "bytes": 7338,
     "sha256": "ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701",
-    "handling": "참가자 식별정보 포함 · 원본 보관"
+    "handling": "참가자 식별정보 포함 · 원본 보관",
+    "redacted_access": "02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md"
   },
   {
     "location": "인수인계/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",

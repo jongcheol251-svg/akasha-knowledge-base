@@ -32,3 +32,7 @@
 - 이 모든 것은 음모입니다! · KB-CARD-borden-61a94eb1074d · /cards/18
 - 실시간 급상승 · KB-CARD-borden-0c111ca0d360 · /cards/19
 - 자신감 과잉 · KB-CARD-borden-9d07aae2cd73 · /cards/20
+
+## v1.1 선택 열람
+
+[현행 규칙](CURRENT_RULES.md) · [원작과 제안](LORE_FULL.md) · [시트 전문](TRPG_SHEET_REDACTED.md) · [절별 출처](SOURCE_MAP.json)

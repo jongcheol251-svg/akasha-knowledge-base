@@ -39,3 +39,7 @@
 - 서로를 지켜주는 마음 · KB-CARD-rubelia-d9bd1bba2889 · /cards/25
 - 소중한 동반자들 · KB-CARD-rubelia-6ce44c92abdc · /cards/26
 - 순환하는 물 · KB-CARD-rubelia-c34b9dfd13e9 · /generated_cards/0
+
+## v1.1 선택 열람
+
+[현행 규칙](CURRENT_RULES.md) · [원작과 제안](LORE_FULL.md) · [시트 전문](TRPG_SHEET_REDACTED.md) · [절별 출처](SOURCE_MAP.json)

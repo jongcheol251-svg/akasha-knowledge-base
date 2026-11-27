@@ -34,3 +34,7 @@
 - 완전 동기화 · KB-CARD-louis-a509891a4160 · /cards/20
 - 모든 톱니바퀴는 맞물린다! · KB-CARD-louis-72a9f1e1389e · /cards/21
 - 볼트, 마음껏 뛰어놀아! · KB-CARD-louis-0d3e9845616d · /cards/22
+
+## v1.1 선택 열람
+
+[현행 규칙](CURRENT_RULES.md) · [원작과 제안](LORE_FULL.md) · [시트 전문](TRPG_SHEET_REDACTED.md) · [절별 출처](SOURCE_MAP.json) · [v0.5 승인 전열 설계서](LOUIS_V05_APPROVED_REDACTED.md)

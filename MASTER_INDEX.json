@@ -28525,7 +28525,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/02_characters/louis/README.md",
     "source_sha256": null,
-    "derived_sha256": "1cd52f5c3e7bff690fa7b15884e5bfc4ca0c03667bdd34c40254495966404633",
+    "derived_sha256": "a30ce2f325c2d0d2276cf382b77e3a86f8dcc732102fd799fefcb7028b2300bd",
     "currency": "현행",
     "supplements": [
       "KB-3d998aa3041f6b10",
@@ -28578,7 +28578,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/02_characters/rubelia/README.md",
     "source_sha256": null,
-    "derived_sha256": "0d4845215bb60eed011f2c59e078d4a59a8418d8014f0c013deab8eda633c84e",
+    "derived_sha256": "43a59cb15eb5e01d55074f9aaaeb6dd0b75b67798b60a9a73b1644558c59c233",
     "currency": "현행",
     "supplements": [
       "KB-0763d53990b6385f",
@@ -28631,7 +28631,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/02_characters/borden/README.md",
     "source_sha256": null,
-    "derived_sha256": "8f3e4c038002bf2a2eaa6bd41c0f40f87b53fc2380d88fdcceca5a77e0678c5d",
+    "derived_sha256": "5acc1c807bfa2edda3308918c71c13c35323ca797d705ea5ec85e458be45ab39",
     "currency": "현행",
     "supplements": [
       "KB-49e5801be92aed5b",
@@ -28684,7 +28684,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/02_characters/sirius/README.md",
     "source_sha256": null,
-    "derived_sha256": "531a3495b2beb0d67c9ecf627a3fe1f76b34923442bdf7f4db4634b51328f468",
+    "derived_sha256": "2497e77b9a6cbe37330c7119452ff899b8282bffd1f5111550b7f7aea363d735",
     "currency": "현행",
     "supplements": [
       "KB-b2546ac15cf7777f",
@@ -28737,7 +28737,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/02_characters/risha/README.md",
     "source_sha256": null,
-    "derived_sha256": "1aa4acb21e12e3ad91f06a6125ad4f94c1407af2121c654aa06eaf1ccf40c7ef",
+    "derived_sha256": "2d399574e41596fb24d9c72124cf893604ade925dfa16a0e4baf0eec3cc0b795",
     "currency": "현행",
     "supplements": [
       "KB-bde67ace760bf921",
@@ -28790,7 +28790,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/02_characters/baekha/README.md",
     "source_sha256": null,
-    "derived_sha256": "9125b16f7e6e3a32bd3e1ca3ea63e580f442cc9400d893e362e05403ad92b00c",
+    "derived_sha256": "e73aed881e8903fca11bfc9bb1b44585cf0660e9496272c49b155d57e8f7b6c2",
     "currency": "현행",
     "supplements": [
       "KB-d13ab8a07a402f0a",
@@ -30722,7 +30722,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CORE_CONTEXT.md",
     "source_sha256": null,
-    "derived_sha256": "5199b339e5adc813e7f11f1142e0cbbdfa356e96ca1a20b1865ae676b2ad6952",
+    "derived_sha256": "f91e0cfe5affcc598b9153b90bfa1e894c184f8bb9be79a4afa26e3e1773caa1",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -30763,7 +30763,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "e9c78a7541e04fa24bdd978b3cb2ccbe04be6084ac50a7b105ec4ea097efedcc",
+    "derived_sha256": "022443e7c3bf124bb8a525a32cebf18de0e65b65100c58ceba5ec8ff610b5c22",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -30805,12 +30805,770 @@
     "version": "KB 1.0",
     "source": "KB 편집/README.md",
     "source_sha256": null,
-    "derived_sha256": "2b9ad8d6327856267e1aa2170400c7cf291828301fade4181161e053160d0b60",
+    "derived_sha256": "82fdd22977938884739560624b18eec46283a8b7ddd06ce9c8083837cdb99d7c",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
       "KB-7d16064ff4ab16cb"
     ],
     "player_disclosure": "공개 승인 확인 필요"
+  },
+  {
+    "id": "KB11-d816653024b96875",
+    "title": "CHARACTER_BIBLE_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/CHARACTER_BIBLE_REDACTED.md",
+    "keywords": [
+      "CHARACTER_BIBLE_REDACTED",
+      "v1.1"
+    ],
+    "related": [],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/CHARACTER_BIBLE.md",
+    "source_sha256": "aa25a19d56b0d5bc372ff93877cc2e942aa5ba16d4d06b43cca9c1265a87c008",
+    "derived_sha256": "90fc06ded231b93f2b47f49a8d78c010f55a01934b932882209c5255746d06a0",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-915391c8276355ab"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-0c4eba0cdfe65cb9",
+    "title": "LOUIS_V05_APPROVED_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md",
+    "keywords": [
+      "LOUIS_V05_APPROVED_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "루이"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
+    "source_sha256": "ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701",
+    "derived_sha256": "e2f8c20c9f8db092e60aa94276672035b4b5d357e3812d2383534c93de1b781e",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-233cf8765b3c2b69"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-2150dcccf8317298",
+    "title": "TRPG_SHEET_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/louis/TRPG_SHEET_REDACTED.md",
+    "keywords": [
+      "TRPG_SHEET_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "루이"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf",
+    "source_sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
+    "derived_sha256": "48e4608760866c3741300c56ca454d5ff2bc8bff48506306f66ceb40bc5fc39c",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1e72ff6ef712b83c"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-5cbdd96f77ae0cab",
+    "title": "루이 원작 서사 안내",
+    "category": "02_characters",
+    "path": "02_characters/louis/LORE_FULL.md",
+    "keywords": [
+      "루이 원작 서사 안내",
+      "v1.1"
+    ],
+    "related": [
+      "루이"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf",
+    "source_sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
+    "derived_sha256": "b86857f88b026a35a89b3f388b3fb139eb60c6024b19ab1a2534b68e0a51ca27",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1e72ff6ef712b83c",
+      "KB-915391c8276355ab",
+      "KB-d0298b136d93ac55",
+      "KB-3d998aa3041f6b10"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-80b9406bdf0ead4d",
+    "title": "루이 현행 규칙",
+    "category": "02_characters",
+    "path": "02_characters/louis/CURRENT_RULES.md",
+    "keywords": [
+      "루이 현행 규칙",
+      "v1.1"
+    ],
+    "related": [
+      "루이"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
+    "source_sha256": "ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701",
+    "derived_sha256": "6e1380bb483cdf9569e7a5638b07264a4b46a944be44f315d1c1410a16233861",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-233cf8765b3c2b69",
+      "KB-4f8b2c4e4e584add",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-3d998aa3041f6b10"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-3c351dea9c680593",
+    "title": "루이 절별 출처",
+    "category": "02_characters",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "keywords": [
+      "루이 절별 출처",
+      "v1.1"
+    ],
+    "related": [
+      "루이"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf",
+    "source_sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
+    "derived_sha256": "9e1605005edef60f662a4f7fa0749aa36dad4366b79f8db8c014ab5ce4e80952",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1e72ff6ef712b83c",
+      "KB-915391c8276355ab",
+      "KB-4f8b2c4e4e584add",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-d78569e4ee078afe",
+    "title": "TRPG_SHEET_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/rubelia/TRPG_SHEET_REDACTED.md",
+    "keywords": [
+      "TRPG_SHEET_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "루벨리아"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf",
+    "source_sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
+    "derived_sha256": "a41d21b024edad920003c90586540d5988b676a4af908f46b6cfa18b04ff974f",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1be75768d89faf71"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-c68a4b0205187ad5",
+    "title": "루벨리아 원작 서사 안내",
+    "category": "02_characters",
+    "path": "02_characters/rubelia/LORE_FULL.md",
+    "keywords": [
+      "루벨리아 원작 서사 안내",
+      "v1.1"
+    ],
+    "related": [
+      "루벨리아"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf",
+    "source_sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
+    "derived_sha256": "e3da1ba5e4a5d6c1fe65a75492f366a145ef12074b4157ad06611c4415848ada",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1be75768d89faf71",
+      "KB-915391c8276355ab",
+      "KB-d0298b136d93ac55",
+      "KB-0763d53990b6385f"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-43f3e800e0e93daf",
+    "title": "루벨리아 현행 규칙",
+    "category": "02_characters",
+    "path": "02_characters/rubelia/CURRENT_RULES.md",
+    "keywords": [
+      "루벨리아 현행 규칙",
+      "v1.1"
+    ],
+    "related": [
+      "루벨리아"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/RUBELIA_V04_APPROVED.md",
+    "source_sha256": "97b71385090506fd79ee1243e005f6127e0452267ee7b4980263499930c02e1d",
+    "derived_sha256": "5ddd9fbb59e5bbefe8ddd26b16a58b6bfd152047b0c64756401d78e29cd13360",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-019c39323cc0618b",
+      "KB-3048be5f6e0cbc06",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-0763d53990b6385f"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-9e9ee4cf2a6cf180",
+    "title": "루벨리아 절별 출처",
+    "category": "02_characters",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "keywords": [
+      "루벨리아 절별 출처",
+      "v1.1"
+    ],
+    "related": [
+      "루벨리아"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf",
+    "source_sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
+    "derived_sha256": "730dbb44f20602c2b786bbb60df2719ec7d99691af5a01df4bb58259344cfdd3",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1be75768d89faf71",
+      "KB-915391c8276355ab",
+      "KB-3048be5f6e0cbc06",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-a0b349148af49a97",
+    "title": "TRPG_SHEET_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/borden/TRPG_SHEET_REDACTED.md",
+    "keywords": [
+      "TRPG_SHEET_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "보든"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf",
+    "source_sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
+    "derived_sha256": "83cc1690aa951e57a29e55e02b36269d2f14f65ecaf96d20601e4b22e88b229d",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-0afce0bc3ece69b3"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-8054ac0f03d341ed",
+    "title": "보든 원작 서사 안내",
+    "category": "02_characters",
+    "path": "02_characters/borden/LORE_FULL.md",
+    "keywords": [
+      "보든 원작 서사 안내",
+      "v1.1"
+    ],
+    "related": [
+      "보든"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf",
+    "source_sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
+    "derived_sha256": "220feeca6ca6f65dd16b156eab0ef1caf6c3de37d5ceae74aac3c36018498f6d",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-0afce0bc3ece69b3",
+      "KB-915391c8276355ab",
+      "KB-d0298b136d93ac55",
+      "KB-49e5801be92aed5b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-82ffc87138cbc6a5",
+    "title": "보든 현행 규칙",
+    "category": "02_characters",
+    "path": "02_characters/borden/CURRENT_RULES.md",
+    "keywords": [
+      "보든 현행 규칙",
+      "v1.1"
+    ],
+    "related": [
+      "보든"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/BORDEN_V03_APPROVED.md",
+    "source_sha256": "6da41ad4073b20ef113bd017041d568ab3b49bab62f1012a30ca9903a9199764",
+    "derived_sha256": "69bedd99df23956dd476e1e42583f5a8e9202ed0f8e181deed406cb903263010",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-7c64c7a4ef131ab0",
+      "KB-cd6fd81572100872",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-49e5801be92aed5b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-3c40c6c4cb0dbc22",
+    "title": "보든 절별 출처",
+    "category": "02_characters",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "keywords": [
+      "보든 절별 출처",
+      "v1.1"
+    ],
+    "related": [
+      "보든"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf",
+    "source_sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
+    "derived_sha256": "f47b58cd9c69d156b6191da8755bc193b3285b2ca3db2c09efba138cbb6d0b35",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-0afce0bc3ece69b3",
+      "KB-915391c8276355ab",
+      "KB-cd6fd81572100872",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-7246039824204083",
+    "title": "TRPG_SHEET_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/sirius/TRPG_SHEET_REDACTED.md",
+    "keywords": [
+      "TRPG_SHEET_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "시리우스"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf",
+    "source_sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
+    "derived_sha256": "358a6215cae6e8d2c84cf5f0adf24c0c83f6486c02c7838f8441fe3d0cf41f96",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1d20cfeda080c565"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-cf797e00db04baa4",
+    "title": "시리우스 원작 서사 안내",
+    "category": "02_characters",
+    "path": "02_characters/sirius/LORE_FULL.md",
+    "keywords": [
+      "시리우스 원작 서사 안내",
+      "v1.1"
+    ],
+    "related": [
+      "시리우스"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf",
+    "source_sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
+    "derived_sha256": "9c83284c5462453e6890fc5acae3d5d4715297b097d69782f827110303fc1a15",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1d20cfeda080c565",
+      "KB-915391c8276355ab",
+      "KB-d0298b136d93ac55",
+      "KB-b2546ac15cf7777f"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-4184d55c0b1f208c",
+    "title": "시리우스 현행 규칙",
+    "category": "02_characters",
+    "path": "02_characters/sirius/CURRENT_RULES.md",
+    "keywords": [
+      "시리우스 현행 규칙",
+      "v1.1"
+    ],
+    "related": [
+      "시리우스"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/SIRIUS_V05_APPROVED.md",
+    "source_sha256": "612b61cae5732171ed6c6454838891891a8a25ebedec18fe4a1645a7a8c7bc83",
+    "derived_sha256": "0ec6845a05d96b0d7c504eb51a1e03367c28ae740767bf03a8b3d7b7fe50885f",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-82b1b8317b638ee1",
+      "KB-1daba905874ebcc7",
+      "KB-a27d9fa8dba39ac9",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-b2546ac15cf7777f"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-2b1710f936c2c129",
+    "title": "시리우스 절별 출처",
+    "category": "02_characters",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "keywords": [
+      "시리우스 절별 출처",
+      "v1.1"
+    ],
+    "related": [
+      "시리우스"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf",
+    "source_sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
+    "derived_sha256": "598c1a816de5033be7766374a9ff604312b85aa1147e05a7f7b6e07ecbf5438b",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-1d20cfeda080c565",
+      "KB-915391c8276355ab",
+      "KB-1daba905874ebcc7",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-3055d6872161e453",
+    "title": "TRPG_SHEET_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/risha/TRPG_SHEET_REDACTED.md",
+    "keywords": [
+      "TRPG_SHEET_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "리샤"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf",
+    "source_sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
+    "derived_sha256": "056d06ec7d62f9cddaf5cd3c7056bed9fb01e2387567e872bc5a3a52006bafde",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-f6c37911e3072ebc"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-c869b995a5ee2813",
+    "title": "리샤 원작 서사 안내",
+    "category": "02_characters",
+    "path": "02_characters/risha/LORE_FULL.md",
+    "keywords": [
+      "리샤 원작 서사 안내",
+      "v1.1"
+    ],
+    "related": [
+      "리샤"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf",
+    "source_sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
+    "derived_sha256": "cd78a901806580c7d3cff641da0458d30c76166137f94d4b6d59ce5bf5bff104",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-f6c37911e3072ebc",
+      "KB-915391c8276355ab",
+      "KB-d0298b136d93ac55",
+      "KB-bde67ace760bf921"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-290b4824254efe5f",
+    "title": "리샤 현행 규칙",
+    "category": "02_characters",
+    "path": "02_characters/risha/CURRENT_RULES.md",
+    "keywords": [
+      "리샤 현행 규칙",
+      "v1.1"
+    ],
+    "related": [
+      "리샤"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/RISHA_V08_APPROVED.md",
+    "source_sha256": "adb63c0e1c269014b658c43842066587b3fb854fcac9e0272f934b6d53bd4ce1",
+    "derived_sha256": "26aab3394b3b4950b4bb178b52881c6ff9dd4c7726f714b2f9a45f89c9b4fb73",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-dc400020fe10b9d8",
+      "KB-7ac79c8fdf6667c5",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-bde67ace760bf921"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-2288d55c073da96a",
+    "title": "리샤 절별 출처",
+    "category": "02_characters",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "keywords": [
+      "리샤 절별 출처",
+      "v1.1"
+    ],
+    "related": [
+      "리샤"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf",
+    "source_sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
+    "derived_sha256": "09ddc4eb9ecf45ea8f43bdbb3368070cde094bba86e9beb8c77d9b57577f37bd",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-f6c37911e3072ebc",
+      "KB-915391c8276355ab",
+      "KB-7ac79c8fdf6667c5",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-1e3d023a3a7f6626",
+    "title": "TRPG_SHEET_REDACTED",
+    "category": "02_characters",
+    "path": "02_characters/baekha/TRPG_SHEET_REDACTED.md",
+    "keywords": [
+      "TRPG_SHEET_REDACTED",
+      "v1.1"
+    ],
+    "related": [
+      "백하"
+    ],
+    "approval": "개인정보 제거 열람본",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
+    "source_sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
+    "derived_sha256": "393f545edcf3c6ee89ce716cac1356936c638dff002bdb3eb179cf5c13966919",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-eb9da8fa66a268d7"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-b5bdd4a8f78cfd7e",
+    "title": "백하 원작 서사 안내",
+    "category": "02_characters",
+    "path": "02_characters/baekha/LORE_FULL.md",
+    "keywords": [
+      "백하 원작 서사 안내",
+      "v1.1"
+    ],
+    "related": [
+      "백하"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
+    "source_sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
+    "derived_sha256": "ce4d58a40d9c9f429c715de69050963bb3df9292fa8906c6028beb77f73ed2d5",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-eb9da8fa66a268d7",
+      "KB-915391c8276355ab",
+      "KB-d0298b136d93ac55",
+      "KB-d13ab8a07a402f0a"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-b67da62616c8bcd3",
+    "title": "백하 현행 규칙",
+    "category": "02_characters",
+    "path": "02_characters/baekha/CURRENT_RULES.md",
+    "keywords": [
+      "백하 현행 규칙",
+      "v1.1"
+    ],
+    "related": [
+      "백하"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/BAEKHA_V03_APPROVED.md",
+    "source_sha256": "cd49885b5266a77f5153184bb4661bbb844a3c4f992bc51633cfdfed18e609d9",
+    "derived_sha256": "c0108c4f70b79975194e0d8dbfcd905cf25647553ed1e2015b19634ba34f4d7b",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-9123d2ea1f2e442f",
+      "KB-cb04e98a468309e8",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-d13ab8a07a402f0a"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-a24fa2c8281cb431",
+    "title": "백하 절별 출처",
+    "category": "02_characters",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "keywords": [
+      "백하 절별 출처",
+      "v1.1"
+    ],
+    "related": [
+      "백하"
+    ],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
+    "source_sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
+    "derived_sha256": "5979456929543c567e1d2a38388cb24a268cb2de33c586c68f8c9c681709df88",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-eb9da8fa66a268d7",
+      "KB-915391c8276355ab",
+      "KB-cb04e98a468309e8",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-23c01b8071e30890",
+    "title": "동료별 조항 대체 관계",
+    "category": "07_approvals",
+    "path": "07_approvals/CLAUSE_HISTORY.json",
+    "keywords": [
+      "동료별 조항 대체 관계",
+      "v1.1"
+    ],
+    "related": [],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt",
+    "source_sha256": "ca57e4a88d51ee7dde12dcccb8100ef908f980267f95c46ea0db08c1ca3f5554",
+    "derived_sha256": "2b702185c729d0754ae27cecc7ab95eda88b33158168d71bb0160143b93f2382",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-0e6721e15cc1b4d5",
+      "KB-4f8b2c4e4e584add",
+      "KB-3048be5f6e0cbc06",
+      "KB-cd6fd81572100872",
+      "KB-1daba905874ebcc7",
+      "KB-7ac79c8fdf6667c5",
+      "KB-cb04e98a468309e8"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-227fb07313903f8a",
+    "title": "빠른 찾기",
+    "category": "00_안내",
+    "path": "QUICK_INDEX.md",
+    "keywords": [
+      "빠른 찾기",
+      "v1.1"
+    ],
+    "related": [],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "CURRENT_STATUS.md",
+    "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
+    "derived_sha256": "9bb3ed9db4ead18be4fe531b554b8ee756c358e0127aec266a9797efaef77a4c",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-bc321b84b62e85d2",
+      "KB-e7d509008980173a",
+      "KB-0e6721e15cc1b4d5"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-c69c1fcfac745310",
+    "title": "작업별 선택 열람",
+    "category": "08_roadmap",
+    "path": "08_roadmap/TASK_CONTEXT_GUIDE.md",
+    "keywords": [
+      "작업별 선택 열람",
+      "v1.1"
+    ],
+    "related": [],
+    "approval": "자료관리 안내",
+    "version": "KB v1.1",
+    "source": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
+    "source_sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
+    "derived_sha256": "26f7d3efca0b65af7341623809f0f5cac700e0ac1c6274ef2bafff2d2ab50a0c",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-7d16064ff4ab16cb",
+      "KB-0e6721e15cc1b4d5",
+      "KB-127bf7a6d9406a4b"
+    ],
+    "player_disclosure": "비공개 제작 자료"
+  },
+  {
+    "id": "KB11-3f0023133de9368b",
+    "title": "KB v1.1 구축·검수 보고서",
+    "category": "09_development",
+    "path": "09_development/KB_V11_BUILD_REPORT.md",
+    "keywords": [
+      "KB v1.1 구축·검수 보고서",
+      "v1.1"
+    ],
+    "related": [],
+    "approval": "자료관리 검수",
+    "version": "KB v1.1",
+    "source": "CURRENT_STATUS.md",
+    "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
+    "derived_sha256": "3277aa900c04477e5f18290725c1679777e6eed8586babee96928c0b7a6a0cd3",
+    "currency": "현행 열람본",
+    "supplements": [
+      "KB-bc321b84b62e85d2",
+      "KB-0e6721e15cc1b4d5"
+    ],
+    "player_disclosure": "비공개 제작 자료"
   }
 ]

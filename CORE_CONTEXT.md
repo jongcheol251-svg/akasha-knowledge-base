@@ -54,3 +54,5 @@ PDF에서 인용할 때는 원본 파일명과 페이지를 남긴다. 페이지
 - [시스템 기준](03_systems/AKASHA_MASTER_SYSTEM.md) · KB-4e0da46658f5c933
 - [4-B 승인 원문](07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 - [4-C 인수인계](08_roadmap/HANDOFF_V15_REBOOT_04_C.md) · KB-7d16064ff4ab16cb
+
+[빠른 찾기](QUICK_INDEX.md) · [작업별 선택 열람](08_roadmap/TASK_CONTEXT_GUIDE.md)

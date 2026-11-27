@@ -1,0 +1,72 @@
+[
+  {
+    "character": "루이",
+    "previous_document_id": "KB-4f8b2c4e4e584add",
+    "previous_clause": "충전 설계 이전안",
+    "subsequent_document_id": "KB-233cf8765b3c2b69",
+    "subsequent_clause": "v0.5 공통 키워드 및 기믹",
+    "status": "SUPERSEDED",
+    "replaced_scope": "충전량, 자체 충전, 일반 발동 횟수 제한을 폐기했다.",
+    "preserved_scope": "모드 활성과 카드별 조건"
+  },
+  {
+    "character": "루벨리아",
+    "previous_document_id": "KB-3048be5f6e0cbc06",
+    "previous_clause": "v0.1 교대 / 패시브 초기안",
+    "subsequent_document_id": "KB-019c39323cc0618b",
+    "subsequent_clause": "v0.4 정령 명령·배치 및 패시브 세부",
+    "status": "SUPERSEDED",
+    "replaced_scope": "이전 정령 교대 방식과 초기 수치형 패시브 3종은 폐기했다.",
+    "preserved_scope": "최종 27종과 승인 패시브"
+  },
+  {
+    "character": "보든",
+    "previous_document_id": "KB-cd6fd81572100872",
+    "previous_clause": "v0.2까지의 선택 UI",
+    "subsequent_document_id": "KB-7c64c7a4ef131ab0",
+    "subsequent_clause": "v0.3 승인 이력 / 4-B §06-3",
+    "status": "SUPERSEDED",
+    "replaced_scope": "대상 지정 후 운 사용 확인 팝업과 매 턴 자연 회복은 폐기했다. UI의 ‘행운’ 표기는 v0.3 카드 JSON의 ‘운’에 대한 일괄 개명 승인이 아니다.",
+    "preserved_scope": "기존 원문·키와 예약→유효 대상 확정 순서"
+  },
+  {
+    "character": "보든",
+    "previous_document_id": "KB-7c64c7a4ef131ab0",
+    "previous_clause": "v0.3 고유 기믹 — 운빨 판정",
+    "subsequent_document_id": "KB-0e6721e15cc1b4d5",
+    "subsequent_clause": "§06-3",
+    "status": "CURRENT",
+    "replaced_scope": "현행 UI의 표시명은 행운",
+    "preserved_scope": "승인 원고·데이터의 운, 예약·확정 시점. 전역 통일은 UNRESOLVED."
+  },
+  {
+    "character": "시리우스",
+    "previous_document_id": "KB-1daba905874ebcc7",
+    "previous_clause": "v0.5 보류 후보",
+    "subsequent_document_id": "KB-a27d9fa8dba39ac9",
+    "subsequent_clause": "v0.5 추가 승인 · 총감독 추가 확정",
+    "status": "SUPERSEDED",
+    "replaced_scope": "강타·뒤엉킴·기체 자가 정비의 보류는 확정 배제로 대체되었다. 전력 강타는 유지한다. 별도 이능·가열식 진압봉 후보는 채택하지 않았다.",
+    "preserved_scope": "활성 카드 30종·수치·스타팅 덱·패시브와 원작 TRPG 보유 기술"
+  },
+  {
+    "character": "리샤",
+    "previous_document_id": "KB-7ac79c8fdf6667c5",
+    "previous_clause": "v0.1~0.3 기본 기믹",
+    "subsequent_document_id": "KB-dc400020fe10b9d8",
+    "subsequent_clause": "v0.4 전환 및 v0.8 전열 설계",
+    "status": "SUPERSEDED",
+    "replaced_scope": "독립 과생명 방어막, 기본 초과 HP, 초재생과 승리 회복을 현행 기본 기믹에서 제외했다.",
+    "preserved_scope": "원작 과생명·자가 치유 서사 및 최대 HP 증가 특별 카드"
+  },
+  {
+    "character": "백하",
+    "previous_document_id": "KB-d13ab8a07a402f0a",
+    "previous_clause": "프로필의 초기 제외 권장 / 퀘스트 전용 해금",
+    "subsequent_document_id": "KB-9123d2ea1f2e442f",
+    "subsequent_clause": "v0.2 이력 및 v0.3 승인 규칙·스타팅 덱",
+    "status": "SUPERSEDED",
+    "replaced_scope": "프로필의 초기 전투 카드 제외 권장은 과거 제안이다. 개인 퀘스트 보상으로만 제한한 구안은 폐기했다.",
+    "preserved_scope": "원작 작약 사건·청명검의 저주 및 개인 서사의 미결 상태"
+  }
+]

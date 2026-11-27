@@ -45,3 +45,7 @@
 - 청명검(淸明劍) · KB-CARD-baekha-0afcefeb7ea7 · /cards/31
 - 만검귀일(萬劍歸一) · KB-CARD-baekha-b8894ffbfc99 · /cards/32
 - 참(斬) · KB-CARD-baekha-6eee65cdfdde · /generated_cards/0
+
+## v1.1 선택 열람
+
+[현행 규칙](CURRENT_RULES.md) · [원작과 제안](LORE_FULL.md) · [시트 전문](TRPG_SHEET_REDACTED.md) · [절별 출처](SOURCE_MAP.json)
