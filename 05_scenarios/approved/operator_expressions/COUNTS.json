@@ -1,0 +1,56 @@
+{
+  "louis": {
+    "neutral": 5,
+    "happy": 14,
+    "angry": 0,
+    "sad": 2,
+    "concerned": 10,
+    "surprised": 3,
+    "curious": 15
+  },
+  "rubelia": {
+    "neutral": 15,
+    "happy": 3,
+    "angry": 0,
+    "sad": 1,
+    "concerned": 15,
+    "surprised": 1,
+    "gentle_smile": 14
+  },
+  "borden": {
+    "neutral": 5,
+    "happy": 5,
+    "angry": 0,
+    "sad": 2,
+    "concerned": 9,
+    "surprised": 5,
+    "broadcast_grin": 23
+  },
+  "sirius": {
+    "neutral": 28,
+    "happy": 6,
+    "angry": 3,
+    "sad": 1,
+    "concerned": 8,
+    "surprised": 1,
+    "sales_pitch": 2
+  },
+  "risha": {
+    "neutral": 3,
+    "happy": 18,
+    "angry": 0,
+    "sad": 3,
+    "concerned": 11,
+    "surprised": 3,
+    "determined": 11
+  },
+  "baekha": {
+    "neutral": 16,
+    "happy": 7,
+    "angry": 0,
+    "sad": 2,
+    "concerned": 11,
+    "surprised": 3,
+    "sly_smile": 10
+  }
+}

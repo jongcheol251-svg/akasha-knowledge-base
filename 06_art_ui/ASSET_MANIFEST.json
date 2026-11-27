@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "louis",
+      "label": "루이",
+      "path": "05_assets/approved/louis.png",
+      "source_filename": "장난스러운_마도공학자_루이와_볼트.png",
+      "sha256": "62efe073d3abfca65aca961510c4a33be89a12bb4373acee3c51110880ad9213",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "approval": "approved_base_portrait",
+      "gen_id": "d3242b10-5fb6-4bf3-9ef2-ba3feb3a2fac",
+      "notes": "원본 승인본; 최종 UI 크기 미정."
+    },
+    {
+      "id": "rubelia",
+      "label": "루벨리아",
+      "path": "05_assets/approved/rubelia.png",
+      "source_filename": "루벨리아_장막을_쓴_반룡_귀족_warrior.png",
+      "sha256": "23623b9a27728173160753c18907aa3b80039d7b9ea6b3f7517a32b5eaf7a3f8",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "approval": "approved_base_portrait",
+      "gen_id": "2675d3d5-dc6d-4a67-b994-8e2c3f002624",
+      "notes": "원본 승인본; 최종 UI 크기 미정."
+    },
+    {
+      "id": "borden",
+      "label": "보든 이튼스",
+      "path": "05_assets/approved/borden.png",
+      "source_filename": "a_highly_detailed_pixel_art_pixel_illustration_s.png",
+      "sha256": "6e9a0a3e1d5508dacab0a041d8177a607ae3e538345583a388940dd8bf313063",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "approval": "approved_base_portrait",
+      "gen_id": "5c9fd788-0537-46dc-9340-bbf6c101e538",
+      "notes": "원본 승인본; 최종 UI 크기 미정."
+    },
+    {
+      "id": "sirius",
+      "label": "시리우스",
+      "path": "05_assets/approved/sirius.png",
+      "source_filename": "a_detailed_pixel_art_portrait_32_bit_style_of.png",
+      "sha256": "ef9f5da84c1f480beba7b64ae5635ff5a6e478c6e63d385633bc2e56d3ad0cec",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "approval": "approved_base_portrait",
+      "gen_id": "b4a922df-2b09-4440-8f9d-cd1aca64da3c",
+      "notes": "원본 승인본; 최종 UI 크기 미정."
+    },
+    {
+      "id": "risha",
+      "label": "리샤 티리어드",
+      "path": "05_assets/approved/risha.png",
+      "source_filename": "a_detailed_pixel_art_portrait_in_the_same_unified.png",
+      "sha256": "27222ff29fb4fa57e55d364fd65dafe968609e2fb1ea71d9cc93697560abd062",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "approval": "approved_base_portrait",
+      "gen_id": "d2ef8ea2-7313-4d69-a354-360a3f353f95",
+      "notes": "원본 승인본; 최종 UI 크기 미정."
+    },
+    {
+      "id": "baekha",
+      "label": "백하",
+      "path": "05_assets/approved/baekha.png",
+      "source_filename": "a_detailed_pixel_art_anime_style_portrait_illustra.png",
+      "sha256": "d2d1326e219346009b23f558f875b11e4b07609fcd3aa59ef3073610e20c87da",
+      "pixels": [
+        1254,
+        1254
+      ],
+      "approval": "approved_base_portrait",
+      "gen_id": "4eb002af-1bcf-4fdc-bd57-6a461b791d84",
+      "notes": "원본 승인본; 최종 UI 크기 미정."
+    },
+    {
+      "id": "far_light_art_bible",
+      "label": "먼빛 미술 설정 시안",
+      "path": "05_assets/approved/far_light_art_bible.png",
+      "source_filename": "a_detailed_pixel_art_game_art_bible_scene_pack.png",
+      "sha256": "8efc56d42c77460325212d29641754a1cda18e193d6c38eb36f98642ff9413ff",
+      "pixels": [
+        1536,
+        1024
+      ],
+      "approval": "approved_visual_only",
+      "gen_id": null,
+      "notes": "시안 내 미승인 평면도·설명·공방 장비 제작/개량 표기 적용 금지. 함선 단독 배경은 미제작."
+    },
+    {
+      "id": "linea",
+      "path": "05_assets/approved/linea.png",
+      "source_filename": "linea.png",
+      "sha256": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+      "pixels": [
+        724,
+        724
+      ],
+      "approval": "approved_base_portrait",
+      "notes": "기존 프롤로그 패키지의 분리 원본 그대로."
+    },
+    {
+      "id": "aaron",
+      "path": "05_assets/approved/aaron.png",
+      "source_filename": "aaron.png",
+      "sha256": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+      "pixels": [
+        724,
+        724
+      ],
+      "approval": "approved_base_portrait",
+      "notes": "기존 프롤로그 패키지의 분리 원본 그대로."
+    },
+    {
+      "id": "xiaoyan",
+      "path": "05_assets/approved/xiaoyan.png",
+      "source_filename": "xiaoyan.png",
+      "sha256": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+      "pixels": [
+        724,
+        724
+      ],
+      "approval": "approved_base_portrait",
+      "notes": "기존 프롤로그 패키지의 분리 원본 그대로."
+    }
+  ]
+}

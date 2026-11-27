@@ -1,0 +1,57 @@
+{
+  "v13_manifest_entries_verified": 322,
+  "outputs": {
+    "AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md": {
+      "expected": "5f3c896be0cdf0d7680ecb723375fa392072309b0cd33640eede372cca0b76b1",
+      "actual": "5f3c896be0cdf0d7680ecb723375fa392072309b0cd33640eede372cca0b76b1",
+      "bytes": 11802,
+      "match": true
+    },
+    "AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip": {
+      "expected": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+      "actual": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+      "bytes": 30828178,
+      "match": true
+    },
+    "FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif": {
+      "expected": "c37e48e0e22b3fcc9fc4913a3302842dbc2ac58655f70eed601c84e940e6e46b",
+      "actual": "ebb9bf27764f25f676c53950b894bcc6c9968e8e2292488459b63aa162114edf",
+      "bytes": 171495,
+      "match": false
+    },
+    "FAR_LIGHT_MONITOR_V12_BROWSER.txt": {
+      "expected": "3610976cb700abf4b5915ed70fcffef685928b75ea4e16f36643b95b634d25fd",
+      "actual": "3610976cb700abf4b5915ed70fcffef685928b75ea4e16f36643b95b634d25fd",
+      "bytes": 57933,
+      "match": true
+    },
+    "FAR_LIGHT_MONITOR_V12_REGRESSION.txt": {
+      "expected": "0600a990bb7d6cbdb5b1ebcd100933ccfeec93b21cce20ed0bcf9ba2cb2cd467",
+      "actual": "0600a990bb7d6cbdb5b1ebcd100933ccfeec93b21cce20ed0bcf9ba2cb2cd467",
+      "bytes": 42861,
+      "match": true
+    },
+    "FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip": {
+      "expected": "93026ca0455a0680b9c836f7761f2fe95754e3dc5f083c53a4d4e25f5f747dcd",
+      "actual": "93026ca0455a0680b9c836f7761f2fe95754e3dc5f083c53a4d4e25f5f747dcd",
+      "bytes": 59018301,
+      "match": true
+    },
+    "FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html": {
+      "expected": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+      "actual": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+      "bytes": 10790141,
+      "match": true
+    }
+  },
+  "source_count": 222,
+  "previous_source_count": 208,
+  "unchanged": 200,
+  "changed": 8,
+  "added": 14,
+  "removed": 0,
+  "changed_added_hashes_match": true,
+  "independent_tests_rerun": false,
+  "reported_font_fallback": "Malgun Gothic for missing Hanja",
+  "browser_menu_zoom": "NOT_RUN"
+}

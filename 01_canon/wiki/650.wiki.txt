@@ -1,0 +1,27 @@
+<onlyinclude>
+{|class="metadata" style="background:#f2f2f2; width:400px; margin: 5px 5px 5px 5px;" cellspacing="10" align="l" 
+|-
+! colspan="2" style="background:#00008B; color:#ffffff; font-size:150%; text-align:center;" | '''오카와라'''
+|- 
+| style="width:80px; text-align:center;" |'''행성 종류''' || {{{행성 종류|지구형 행성}}}
+|- 
+| style="text-align:center;"|'''기술 수준''' || {{{기술 수준|높음}}}
+|- 
+| style="text-align:center;"|'''주요 세력''' || {{{주요 세력|호소카가 가문, [[텐구]]}}}
+|- 
+| style="text-align:center;"|'''위험도''' || {{{위험도|낮음}}}
+|- 
+| style="text-align:center;"|'''위치''' || {{{위치|아이노 행성계}}}
+|- 
+|}
+</onlyinclude>
+오카와라는 한때 사쿠라를 지배하는 가문이었던 호소카가 가문이 위치한 곳으로, 텐구를 비롯한 요괴들과 평화롭게 사는 몇 안되는 [[사쿠라 별 왕국]] 내의 행성입니다.
+
+== 세부 지역 ==
+* 오카와라 시
+행성의 이름과 같은 오카와라는 가장 큰 도시입니다.
+** 호소카가 성(중심지에 위치)
+* 아타고야마 산
+아타고야마 산은 텐구들이 주로 모여 사는 지역입니다.
+
+[[분류:행성]]

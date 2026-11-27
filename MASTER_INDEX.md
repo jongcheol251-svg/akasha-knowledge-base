@@ -1,0 +1,1400 @@
+# 전체 자료 색인
+
+제목·소유자·검색 ID로 찾은 뒤 원문 경로를 연다. 분류별 상세표에는 원본 출처, 양쪽 SHA-256, 판본·공개 범위·대체 관계가 들어 있다. 단일 파일로 조회할 때는 [MASTER_INDEX.json](MASTER_INDEX.json)을 사용한다.
+
+## 00_안내
+
+[상세 메타데이터](10_asset_index/catalog/00_%EC%95%88%EB%82%B4.md) · 4개
+
+- [현재 상태 · 2026-11-27 KST](CURRENT_STATUS.md) · KB-bc321b84b62e85d2
+- [먼빛의 항로 · 창작 담당자 탐색 안내](CORE_CONTEXT.md) · KB-60d945b1f6f9c8a7
+- [자료실 작업 규칙](AGENTS.md) · KB-06e04a07f413d16b
+- [AKASHA PROJECT — 먼빛의 항로](README.md) · KB-ab7e71c62a20e262
+
+## 01_canon
+
+[상세 메타데이터](10_asset_index/catalog/01_canon.md) · 560개
+
+- [AKASHA_MASTER_CANON.md](01_canon/AKASHA_MASTER_CANON.md) · KB-e7d509008980173a
+- [13일단](01_canon/wiki/554.wiki.txt) · KB-d37cc7db0f8c11ec
+- [ANN](01_canon/wiki/388.wiki.txt) · KB-823c5583e73a5a9b → 모험가 뉴스 네트워크
+- [BRDS](01_canon/wiki/104.wiki.txt) · KB-998a45c3789297de → 거품 항행 항법
+- [BearBear](01_canon/wiki/637.wiki.txt) · KB-91d4f7f0553f4042
+- [DEADCOL](01_canon/wiki/644.wiki.txt) · KB-e3fc9944bf59b455
+- [HAM](01_canon/wiki/61.wiki.txt) · KB-969c44e918abf6ec → 인간형 장갑 기계 체계
+- [R-12 패스트호크](01_canon/wiki/155.wiki.txt) · KB-d8f5dbd929a1eb3f
+- [ZNIA](01_canon/wiki/641.wiki.txt) · KB-62a69535f5294c02
+- [가고일](01_canon/wiki/543.wiki.txt) · KB-58b4a939efd65119
+- [가르간투아](01_canon/wiki/647.wiki.txt) · KB-4255357ad64c4c8d
+- [가르드 온라인](01_canon/wiki/197.wiki.txt) · KB-e80b18d7b76c0310
+- [가야](01_canon/wiki/375.wiki.txt) · KB-94dd90b803094991 → 분류:가야
+- [가야/가야군](01_canon/wiki/519.wiki.txt) · KB-e5e60803b2205159 → 분류:가야군
+- [가야군](01_canon/wiki/461.wiki.txt) · KB-dea3510fe641f672 → 가야/가야군
+- [갈까마귀 전투기](01_canon/wiki/284.wiki.txt) · KB-366ca6f4c041d6f8
+- [갈벤테렌토](01_canon/wiki/678.wiki.txt) · KB-96c2adc476069223
+- [갑사](01_canon/wiki/312.wiki.txt) · KB-9261ca546bf4aac6
+- [강철의 수도사](01_canon/wiki/231.wiki.txt) · KB-cbb9b7a142bfa572
+- [강화 동력복](01_canon/wiki/309.wiki.txt) · KB-f5cbfd79fdba778a
+- [개방](01_canon/wiki/552.wiki.txt) · KB-52c6109b84d28e31
+- [거인](01_canon/wiki/278.wiki.txt) · KB-74f6eae55a62d4fc
+- [거품 항행 항법](01_canon/wiki/99.wiki.txt) · KB-2a2f4f907dbee24e
+- [걷는 시체](01_canon/wiki/171.wiki.txt) · KB-bc4a44abbc3baeca
+- [검은 안개 벌레](01_canon/wiki/88.wiki.txt) · KB-a674cd471adc8b90
+- [검은 영주](01_canon/wiki/586.wiki.txt) · KB-e34ec96e1b86f9be
+- [결계술](01_canon/wiki/252.wiki.txt) · KB-206abe11d62f6c9c → 반전 물질 공학
+- [경제](01_canon/wiki/151.wiki.txt) · KB-82f89c38efc78bb7 → 분류:경제
+- [고대 엘프](01_canon/wiki/660.wiki.txt) · KB-86bd988949532bb1 → 엘프
+- [고대룡](01_canon/wiki/479.wiki.txt) · KB-5294ea3e3299abbf → 고대용
+- [고대용](01_canon/wiki/167.wiki.txt) · KB-6e07043569cb0147
+- [고르기스 신앙](01_canon/wiki/357.wiki.txt) · KB-f50964ff56ca1255
+- [고블린](01_canon/wiki/248.wiki.txt) · KB-2dad11b1b3925508
+- [고향 행성](01_canon/wiki/55.wiki.txt) · KB-4d3c7a72a3f39405 → 고향 행성계
+- [고향 행성계](01_canon/wiki/54.wiki.txt) · KB-e1bd190f1eb6efb9
+- [골렘](01_canon/wiki/270.wiki.txt) · KB-61f8e42efc0e739e
+- [공양의 전투](01_canon/wiki/346.wiki.txt) · KB-8196437175a13d35
+- [공허 신](01_canon/wiki/548.wiki.txt) · KB-59d7117e3cee3fd3
+- [광배](01_canon/wiki/160.wiki.txt) · KB-5d58263843a390bd
+- [광속사](01_canon/wiki/90.wiki.txt) · KB-06cc9266993680e1
+- [구름 가스](01_canon/wiki/364.wiki.txt) · KB-6bc6f93b335d0166
+- [구미호](01_canon/wiki/560.wiki.txt) · KB-1fe57dd85d0567bf
+- [구울](01_canon/wiki/226.wiki.txt) · KB-209096aae94fa8da → 뱀파이어
+- [국가](01_canon/wiki/43.wiki.txt) · KB-581cef449ce2e884 → 분류:국가
+- [국제여단](01_canon/wiki/694.wiki.txt) · KB-7a127d550e324798
+- [군사](01_canon/wiki/269.wiki.txt) · KB-40e214c3f2321082 → 분류:군사
+- [굴란드르 본 차임](01_canon/wiki/317.wiki.txt) · KB-901b24c7ce1952c2
+- [굿 맨 컴퍼니](01_canon/wiki/397.wiki.txt) · KB-e9374fb13661e5b4
+- [궤도 폭격](01_canon/wiki/328.wiki.txt) · KB-2b8e95dc2edc8bd0
+- [귀 황국](01_canon/wiki/430.wiki.txt) · KB-6ac61e42b9aa3508 → 분류:귀 황국
+- [귀 황국군](01_canon/wiki/522.wiki.txt) · KB-632f6af97d564af7 → 분류:귀 황국군
+- [귀황국](01_canon/wiki/416.wiki.txt) · KB-f38cfad82589bb36 → 귀 황국
+- [그다니아](01_canon/wiki/665.wiki.txt) · KB-dbbbaca3c1b20eb4
+- [그레이](01_canon/wiki/419.wiki.txt) · KB-e729e76efddd0c6a → 텔레그리아스 그레이
+- [그렘린](01_canon/wiki/564.wiki.txt) · KB-775105adb5e4e272
+- [그리폰](01_canon/wiki/367.wiki.txt) · KB-5bfa0add2eaeda88
+- [근원의 언어](01_canon/wiki/176.wiki.txt) · KB-71e5f0cee948520a → 마법 체계
+- [글루나크](01_canon/wiki/541.wiki.txt) · KB-ff9bf9ff43343c96
+- [기술](01_canon/wiki/296.wiki.txt) · KB-459bffdd422a8b0b → 분류:기술
+- [긴급조정국](01_canon/wiki/685.wiki.txt) · KB-a6e47a8c338020a8
+- [나르팡간의 사냥꾼](01_canon/wiki/127.wiki.txt) · KB-66d4fa1cb3e2e1e1 → 나르팡간의 사냥꾼들
+- [나르팡간의 사냥꾼들](01_canon/wiki/126.wiki.txt) · KB-42728335a1345688
+- [나이야](01_canon/wiki/697.wiki.txt) · KB-798c2f0b148a2c9b → 나이야 대 공동체
+- [나이야 대 공동체](01_canon/wiki/62.wiki.txt) · KB-1458f212caebf98b
+- [나하트 행성계](01_canon/wiki/502.wiki.txt) · KB-fd623e4424211e2a → 비앙토스 행성계
+- [난쟁이](01_canon/wiki/123.wiki.txt) · KB-9290c5f944e984f5
+- [남바야](01_canon/wiki/662.wiki.txt) · KB-73dbc6c448980021
+- [내우주](01_canon/wiki/94.wiki.txt) · KB-8ac4a999f6afc1c0 → 아카샤 은하계
+- [내우주 문학 협회](01_canon/wiki/389.wiki.txt) · KB-b725429ce155b2dd
+- [네소스 성계](01_canon/wiki/686.wiki.txt) · KB-80e676edb303fe4e → 네소스 행성계
+- [네소스 행성계](01_canon/wiki/344.wiki.txt) · KB-cfa03f5c7f434b6a
+- [네크로아 스캐럽](01_canon/wiki/262.wiki.txt) · KB-e4b1a1b581b621d7
+- [넬라누스](01_canon/wiki/153.wiki.txt) · KB-d03ae9947dd3596a → 넬라누스 연합국
+- [넬라누스 연합국](01_canon/wiki/125.wiki.txt) · KB-91327413c800a476
+- [노기온 공동체](01_canon/wiki/133.wiki.txt) · KB-6462e50483a36a83
+- [놀](01_canon/wiki/333.wiki.txt) · KB-f250fa4f68651864
+- [뉴 앤젤레스 행성계](01_canon/wiki/509.wiki.txt) · KB-bea09e30563ea72b → 아이리스 행성계
+- [늑대 상어](01_canon/wiki/374.wiki.txt) · KB-7797ffc1433c4fd3
+- [늑대인간](01_canon/wiki/538.wiki.txt) · KB-7898f3411ae64f75
+- [다글리람](01_canon/wiki/318.wiki.txt) · KB-81472edaf518a4a7
+- [다브니아](01_canon/wiki/658.wiki.txt) · KB-07f513edcb8ff37e
+- [다이달로스 마동 갑주](01_canon/wiki/194.wiki.txt) · KB-a4d3fe3057cd92c7
+- [다이버즈](01_canon/wiki/156.wiki.txt) · KB-e535a8ee93f5100c
+- [다크 엘프](01_canon/wiki/659.wiki.txt) · KB-cd28c77b6f4901ca → 엘프
+- [단체](01_canon/wiki/150.wiki.txt) · KB-06f380700cde99db → 분류:단체
+- [단풍과 나무](01_canon/wiki/85.wiki.txt) · KB-73bde667e0f939b3
+- [당가](01_canon/wiki/556.wiki.txt) · KB-76ff37ec1fa5d8fe
+- [대문](01_canon/wiki/2.wiki.txt) · KB-ed408c34e05a67a3
+- [더 코어](01_canon/wiki/684.wiki.txt) · KB-bfc954ee40ee0e93 → 아카샤 은하계
+- [도깨비](01_canon/wiki/582.wiki.txt) · KB-7be578dc5c4cf1a1
+- [동물](01_canon/wiki/629.wiki.txt) · KB-86ede92de77aaf64 → 분류:생물
+- [동전풍뎅이](01_canon/wiki/453.wiki.txt) · KB-ec444f560791f52e
+- [두뇌 복제](01_canon/wiki/298.wiki.txt) · KB-6be0237d7b083bbe
+- [두번째 자아](01_canon/wiki/440.wiki.txt) · KB-deb7f401f3161437
+- [두정갑](01_canon/wiki/405.wiki.txt) · KB-581b44bca429edbb → 두정갑 강화 동력복
+- [두정갑 강화 동력복](01_canon/wiki/290.wiki.txt) · KB-f02b0cc781f53c1f
+- [드래곤](01_canon/wiki/478.wiki.txt) · KB-0b1c4ec60f937f98 → 고대용
+- [드레이크](01_canon/wiki/35.wiki.txt) · KB-52a163b94ffa8e7d → 용인
+- [드베르그 조합 연맹](01_canon/wiki/656.wiki.txt) · KB-52053842fb271aac
+- [드워프](01_canon/wiki/124.wiki.txt) · KB-96526768e94c82b5 → 난쟁이
+- [딜리어스 왕국](01_canon/wiki/209.wiki.txt) · KB-38fc1a9198167fc9
+- [땅요정](01_canon/wiki/475.wiki.txt) · KB-13e3f29789bc66ab → 난쟁이
+- [라디오사 성계](01_canon/wiki/497.wiki.txt) · KB-97265a036a38a32f → 아키르누스 행성계
+- [라이미온 항성계](01_canon/wiki/706.wiki.txt) · KB-7cb2ea9d01f7fdcc
+- [라프라첼 사회주의 연방](01_canon/wiki/196.wiki.txt) · KB-82768dfeb27ba8e3
+- [래비터](01_canon/wiki/363.wiki.txt) · KB-595e464f69f60568
+- [러프](01_canon/wiki/700.wiki.txt) · KB-d6296858c0863959 → 러프 독립국
+- [러프 독립국](01_canon/wiki/698.wiki.txt) · KB-6aaef29ea4184d24
+- [레르니안 히드라](01_canon/wiki/482.wiki.txt) · KB-533e3f379a170735
+- [레일러](01_canon/wiki/532.wiki.txt) · KB-a725afe604045e0a
+- [레코드 행성계](01_canon/wiki/67.wiki.txt) · KB-878ecf50236126d8
+- [레프러콘 은행](01_canon/wiki/476.wiki.txt) · KB-4c009a06890d118d
+- [로랑도](01_canon/wiki/257.wiki.txt) · KB-296dcecb0d2fb612 → 로랑도 마법 교육 대학
+- [로랑도 마법 교육 대학](01_canon/wiki/235.wiki.txt) · KB-4cde8929c2938b96
+- [로비고 성계](01_canon/wiki/494.wiki.txt) · KB-964999eecca44f3f → 쿼리오투스 행성계
+- [로샬로프 제국](01_canon/wiki/294.wiki.txt) · KB-52274b23c5ec5de9
+- [로스먼](01_canon/wiki/521.wiki.txt) · KB-7d64b8c7561fe366 → 로스먼 마틴
+- [로스먼 마틴](01_canon/wiki/403.wiki.txt) · KB-67e8a0b6b36b84f9
+- [로얄 글로브 경매회](01_canon/wiki/50.wiki.txt) · KB-b3965adf8cdcc1e5
+- [로토루](01_canon/wiki/653.wiki.txt) · KB-ba008b24a7017886
+- [루시우스 성계](01_canon/wiki/492.wiki.txt) · KB-bc5f4d436d181df0 → 솔라리스 행성계
+- [루아나 나무 버섯](01_canon/wiki/527.wiki.txt) · KB-4567f6b1f20e5ad7
+- [루아나 행성](01_canon/wiki/526.wiki.txt) · KB-9d9a3fb8ab70ee62
+- [리바이어선](01_canon/wiki/230.wiki.txt) · KB-3859f3c2c31c5c75
+- [리베티아 스툴루손](01_canon/wiki/550.wiki.txt) · KB-c735ce5ca6fb7657
+- [리빌](01_canon/wiki/39.wiki.txt) · KB-1a94d1c3b5f1c858 → 분류:리빌 자유 민주주의 공화국
+- [리빌 공화국](01_canon/wiki/91.wiki.txt) · KB-264603b0f1fd10d5 → 분류:리빌 자유 민주주의 공화국
+- [리빌 민주 공화국](01_canon/wiki/143.wiki.txt) · KB-67e8c3e9be171729 → 리빌 자유 민주주의 공화국
+- [리빌 연방군](01_canon/wiki/518.wiki.txt) · KB-fbb496c9a0dda98e → 분류:리빌 연방군
+- [리빌 자유 무역 동맹](01_canon/wiki/137.wiki.txt) · KB-62faeaab31055d32 → 리빌 자유 민주주의 공화국
+- [리빌 자유 무역 연맹](01_canon/wiki/48.wiki.txt) · KB-c9b07b863993804e → 리빌 자유 민주주의 공화국
+- [리빌 자유 민주주의 공화국](01_canon/wiki/434.wiki.txt) · KB-c7aadf7a42bc10fb → 분류:리빌 자유 민주주의 공화국
+- [리빌 자유민주주의 공화국](01_canon/wiki/487.wiki.txt) · KB-f5cb88dff3071715 → 분류:리빌 자유 민주주의 공화국
+- [리빌 항공 우주국](01_canon/wiki/535.wiki.txt) · KB-7a451e60ea49b8b9
+- [리빌군](01_canon/wiki/485.wiki.txt) · KB-b174a1be4961aaba → 분류:리빌 연방군
+- [리치](01_canon/wiki/327.wiki.txt) · KB-9691d1903fa9ee8e
+- [마교](01_canon/wiki/557.wiki.txt) · KB-1fc4c05c2c44a2e5
+- [마나 램프](01_canon/wiki/162.wiki.txt) · KB-ca0c0d3d4376a568
+- [마도 공학](01_canon/wiki/311.wiki.txt) · KB-b442e786d30e2ca1 → 반전 물질 공학
+- [마란](01_canon/wiki/254.wiki.txt) · KB-0cce707cc9f1f24c
+- [마리아나 왕국](01_canon/wiki/250.wiki.txt) · KB-57d236768e1beee0
+- [마리아나 크라켄](01_canon/wiki/411.wiki.txt) · KB-e1ef9ccacec1f4e8
+- [마법](01_canon/wiki/78.wiki.txt) · KB-dda910fa6b01b76c → 마법 체계
+- [마법 지팡이](01_canon/wiki/313.wiki.txt) · KB-e4a4791617502e99
+- [마법 체계](01_canon/wiki/77.wiki.txt) · KB-889c44bd50bd2ff7
+- [마법사](01_canon/wiki/79.wiki.txt) · KB-b5fc10cfe3e18bb8 → 마법 체계
+- [마왕](01_canon/wiki/663.wiki.txt) · KB-2e7399a07867e5ba → 흑마도 제국
+- [마정석](01_canon/wiki/17.wiki.txt) · KB-676155157e37202e
+- [마케](01_canon/wiki/308.wiki.txt) · KB-9fac938b0531b6ee
+- [만디브리움](01_canon/wiki/314.wiki.txt) · KB-46eb1e951c6f94be
+- [멸망](01_canon/wiki/338.wiki.txt) · KB-fd6201ba424c3cf6 → 분류:멸망
+- [모래벌레](01_canon/wiki/359.wiki.txt) · KB-534ff08fca15fa0b
+- [모순 억제](01_canon/wiki/163.wiki.txt) · KB-1e2c3b8abb1d2a11
+- [모험가](01_canon/wiki/264.wiki.txt) · KB-ee22a2f5e78c34f6 → 모험가 동맹
+- [모험가 SNS '알피'](01_canon/wiki/640.wiki.txt) · KB-75b10f133a3fb8ea
+- [모험가 뉴스 네트워크](01_canon/wiki/387.wiki.txt) · KB-19e99e770f45526d
+- [모험가 동맹](01_canon/wiki/227.wiki.txt) · KB-c946a20e32c36950
+- [모험가 연맹](01_canon/wiki/627.wiki.txt) · KB-cf203453430954cd → 모험가 동맹
+- [모험가 정보공유 '페리쿨룸'](01_canon/wiki/639.wiki.txt) · KB-506766c2e350e3b0
+- [몬테베르디 행성계](01_canon/wiki/189.wiki.txt) · KB-d07cf0d36f25a8d8
+- [무공](01_canon/wiki/63.wiki.txt) · KB-3bba1492a2bf1e76
+- [무림](01_canon/wiki/190.wiki.txt) · KB-e677484b61a33ca3
+- [무림맹](01_canon/wiki/431.wiki.txt) · KB-612b0c87b3a5a724
+- [무명사](01_canon/wiki/184.wiki.txt) · KB-70ed6ddfeef8669b
+- [무툴루스 분쟁](01_canon/wiki/437.wiki.txt) · KB-ef02f49929d428c0
+- [무툴루스 성계](01_canon/wiki/449.wiki.txt) · KB-dc46712d808657ae → 라디오사 성계
+- [무툴루스 행성](01_canon/wiki/498.wiki.txt) · KB-5982ceb7eda9fa8b
+- [무한 탐사 주식회사](01_canon/wiki/490.wiki.txt) · KB-cdd4e008669a5ad0
+- [문명의 고리](01_canon/wiki/15.wiki.txt) · KB-b0733a8e9149630d → 아카샤 은하계
+- [문화](01_canon/wiki/354.wiki.txt) · KB-ee5625acf19996a2 → 분류:문화
+- [미라](01_canon/wiki/452.wiki.txt) · KB-eb0d214ebb126f58
+- [미먼](01_canon/wiki/26.wiki.txt) · KB-a938d8681a5688d1
+- [미스랄](01_canon/wiki/193.wiki.txt) · KB-799fc64e1567f8f2
+- [미에츠 성계](01_canon/wiki/513.wiki.txt) · KB-ad72d586387df2e9 → 카자치야 행성계
+- [미추홀 그룹](01_canon/wiki/141.wiki.txt) · KB-143afb2e32446153
+- [미추홀 그룹 특수 품질 관리과](01_canon/wiki/142.wiki.txt) · KB-8cc09ab4b3d97e78 → 미추홀 그룹
+- [바니타스 성계](01_canon/wiki/679.wiki.txt) · KB-e6d77cf8943383d3 → 바니타스 행성계
+- [바니타스 행성계](01_canon/wiki/464.wiki.txt) · KB-1d00fb2999b1b987
+- [바스커빌 분견대](01_canon/wiki/249.wiki.txt) · KB-203de9161125b16b
+- [반딧불 벌](01_canon/wiki/369.wiki.txt) · KB-ca220c2f76db47d5
+- [반딫불 벌](01_canon/wiki/600.wiki.txt) · KB-d55aa8d861bd427b → 반딧불 벌
+- [반전 물질](01_canon/wiki/116.wiki.txt) · KB-6b5bfd9c275d61cf → 반전 세계
+- [반전 물질 공학](01_canon/wiki/310.wiki.txt) · KB-b57233a9fdcae735
+- [반전 물질 구조체](01_canon/wiki/161.wiki.txt) · KB-940d833db93650b4 → 반전 세계
+- [반전 물질 생물](01_canon/wiki/132.wiki.txt) · KB-b64cf1e1ca0a450e → 반전 세계
+- [반전 생물](01_canon/wiki/695.wiki.txt) · KB-10c398876c1032c6 → 반전 세계
+- [반전 세계](01_canon/wiki/16.wiki.txt) · KB-05a3d9bd50f4c967
+- [반전계](01_canon/wiki/136.wiki.txt) · KB-f706d9f374f87b2a → 반전 세계
+- [반전세계](01_canon/wiki/574.wiki.txt) · KB-0faa1bab21c094df → 반전 세계
+- [반전세계학](01_canon/wiki/305.wiki.txt) · KB-cab769dc8a7996f5
+- [방어 장벽](01_canon/wiki/299.wiki.txt) · KB-bc6218e903d8346c
+- [방어막](01_canon/wiki/315.wiki.txt) · KB-afa476527e616ee6 → 방어 장벽
+- [백검](01_canon/wiki/149.wiki.txt) · KB-37cc221ed072e99e
+- [백연](01_canon/wiki/561.wiki.txt) · KB-d8815af97ee611d4
+- [뱀파이어](01_canon/wiki/218.wiki.txt) · KB-b0317f50591d58d4 → 흡혈귀
+- [버블 항행 항법](01_canon/wiki/102.wiki.txt) · KB-c3e088e7522a11d0 → 거품 항행 항법
+- [버카루 그룹](01_canon/wiki/655.wiki.txt) · KB-28d77025c0ef1fba
+- [번역 보주](01_canon/wiki/575.wiki.txt) · KB-d09a2b549c87e6a2
+- [범언어 번역기](01_canon/wiki/576.wiki.txt) · KB-6f7fae5533f2ca85
+- [베어베어](01_canon/wiki/699.wiki.txt) · KB-55e54c0a6c9d05c8 → BearBear
+- [베어볼프 부대](01_canon/wiki/177.wiki.txt) · KB-5dc02405d49806ab
+- [벨루인](01_canon/wiki/631.wiki.txt) · KB-90e7828aaf645d7f
+- [벨루인 행성](01_canon/wiki/651.wiki.txt) · KB-55fd82b538623bc6 → 벨루인
+- [변경 우주](01_canon/wiki/352.wiki.txt) · KB-b43693fc7bb160cc → 분류:변경 우주
+- [별난 물질](01_canon/wiki/100.wiki.txt) · KB-2d8b535b5ad664b1 → 반전 세계
+- [별빛거인](01_canon/wiki/701.wiki.txt) · KB-2b92e8cdf7550a6c
+- [보브와르 성계](01_canon/wiki/506.wiki.txt) · KB-742f4db715cda117 → 프론타이르 행성계
+- [보알랫 행성](01_canon/wiki/529.wiki.txt) · KB-e093dbd7880c227a
+- [보일](01_canon/wiki/25.wiki.txt) · KB-9313f68ae9511012 → 분류:보일 기사 연맹
+- [보일 기사 연맹](01_canon/wiki/420.wiki.txt) · KB-c9450fa9b463e7bb → 분류:보일 기사 연맹
+- [보일 기사 연합국](01_canon/wiki/23.wiki.txt) · KB-3dda713dbde1afc6 → 보일 기사 연맹
+- [보일 기사단](01_canon/wiki/499.wiki.txt) · KB-6b8b036e20964c21
+- [보존 수면](01_canon/wiki/303.wiki.txt) · KB-6e7649f368f17167
+- [보행 병기](01_canon/wiki/271.wiki.txt) · KB-9c475f3700b9dccc → 인간형 장갑 기계 체계
+- [보호자 빛 교단](01_canon/wiki/83.wiki.txt) · KB-21e232162f0bba51
+- [볼가 행성계](01_canon/wiki/195.wiki.txt) · KB-7556901d0ee63a59
+- [볼크 행성계](01_canon/wiki/514.wiki.txt) · KB-400110bd7666a245 → 볼가 행성계
+- [부양석](01_canon/wiki/108.wiki.txt) · KB-1d0da84698963bad
+- [브라보 라이딩](01_canon/wiki/105.wiki.txt) · KB-d3d19ff6abf396f6 → 거품 항행 항법
+- [브랑티아](01_canon/wiki/401.wiki.txt) · KB-e1db513f0458cc53 → 브랑티아 성 왕국
+- [브랑티아 마법 사관](01_canon/wiki/350.wiki.txt) · KB-7c4896b1c1c56ed7
+- [브랑티아 성 왕국](01_canon/wiki/511.wiki.txt) · KB-f452e2802522b35f → 분류:브랑티아 성 왕국
+- [브랑티아 왕국](01_canon/wiki/673.wiki.txt) · KB-e28bb871f8f1c7fa → 분류:브랑티아 성 왕국
+- [브루트급 우주 구축함](01_canon/wiki/179.wiki.txt) · KB-e68d25a7abeef8ba
+- [브루트급 우주 순양함](01_canon/wiki/180.wiki.txt) · KB-41c7b1d32a818d56 → 브루트급 우주 구축함
+- [블래스터](01_canon/wiki/208.wiki.txt) · KB-9d678f64240a62da → 블래스터 과두정
+- [블래스터 과두정](01_canon/wiki/207.wiki.txt) · KB-f493dd839e1d289a
+- [블러드팩 컴퍼니](01_canon/wiki/585.wiki.txt) · KB-e4111bf5a5667360
+- [비룡](01_canon/wiki/168.wiki.txt) · KB-6e9ce043a271183b
+- [비앙토스 행성계](01_canon/wiki/202.wiki.txt) · KB-2ad3b09c122e9c88
+- [뿔토끼](01_canon/wiki/289.wiki.txt) · KB-22ce93ad69c93fa3
+- [사가](01_canon/wiki/413.wiki.txt) · KB-b857e4ca39e5173c
+- [사브로스](01_canon/wiki/342.wiki.txt) · KB-4473fd4892282920
+- [사우루시온](01_canon/wiki/652.wiki.txt) · KB-e681714b42f176b7
+- [사이나이트](01_canon/wiki/213.wiki.txt) · KB-92d6bc37e3b0a8f5 → 원천석
+- [사쿠라](01_canon/wiki/232.wiki.txt) · KB-ed01bbee18dbdb84 → 사쿠라 별 왕국
+- [사쿠라 별 왕국](01_canon/wiki/214.wiki.txt) · KB-74cc5163f9fec06c
+- [사쿠라 제도](01_canon/wiki/215.wiki.txt) · KB-49283c8547270c88 → 사쿠라 별 왕국
+- [상아호](01_canon/wiki/674.wiki.txt) · KB-369d781e78eea70e → 우주모함 상아
+- [상어 보안 특무대](01_canon/wiki/285.wiki.txt) · KB-7d17b5a4627ce0c2
+- [상어 특수부대](01_canon/wiki/286.wiki.txt) · KB-2e4a934023f43b11 → 상어 특전부대
+- [상어 특전부대](01_canon/wiki/424.wiki.txt) · KB-f8bc7d3f5d6f5a02 → 상어 보안 특무대
+- [샌드윔](01_canon/wiki/360.wiki.txt) · KB-964f529d82f7d40b → 모래벌레
+- [샹젤리제 가문](01_canon/wiki/49.wiki.txt) · KB-14922dbe04625778
+- [서리 늑대](01_canon/wiki/84.wiki.txt) · KB-93e69a466af3b1ab
+- [서리늑대](01_canon/wiki/86.wiki.txt) · KB-6c51c362a0252d0e → 서리 늑대
+- [선각자](01_canon/wiki/138.wiki.txt) · KB-867597ecd1dfe0e2
+- [선도교](01_canon/wiki/260.wiki.txt) · KB-6dad15ee68544c20 → 선인
+- [선인](01_canon/wiki/259.wiki.txt) · KB-649423b6b0d87806
+- [성](01_canon/wiki/547.wiki.txt) · KB-426b3a9c4df3c2e6
+- [성계](01_canon/wiki/380.wiki.txt) · KB-abcc86c57d43cd3b → 분류:행성계
+- [성배 기사단](01_canon/wiki/353.wiki.txt) · KB-15249a1fc7cf6bb6
+- [세계수](01_canon/wiki/239.wiki.txt) · KB-f5ecec0caf241c5a
+- [세이렌](01_canon/wiki/295.wiki.txt) · KB-0779cd0978504869
+- [센티랄 행성계](01_canon/wiki/536.wiki.txt) · KB-316af4eaffe7821b
+- [소환술사 월드 챔피언쉽](01_canon/wiki/407.wiki.txt) · KB-58b81cb7e9301cdd
+- [소환술사 카드 게임](01_canon/wiki/332.wiki.txt) · KB-03c1a433fa13350e
+- [솔라리스 행성계](01_canon/wiki/611.wiki.txt) · KB-cc9c79becd842018 → 솔라리움 행성계
+- [솔라리움 행성계](01_canon/wiki/429.wiki.txt) · KB-0021a2b77700a3f5
+- [송싱 행성계](01_canon/wiki/329.wiki.txt) · KB-b07685c4a290dca9
+- [수액 순례](01_canon/wiki/203.wiki.txt) · KB-c05d889291c54d54
+- [수염용](01_canon/wiki/237.wiki.txt) · KB-9b3cabe91157b595
+- [수인](01_canon/wiki/201.wiki.txt) · KB-aac9d0aa6b6c8948
+- [스컬 다이버즈](01_canon/wiki/537.wiki.txt) · KB-16e10a1f9cd2fb63 → 다이버즈
+- [스컬 스페이드](01_canon/wiki/140.wiki.txt) · KB-2faa86fb3aa878e2
+- [스키테스](01_canon/wiki/657.wiki.txt) · KB-6a4c89b8e9ba8d60
+- [스툴루손](01_canon/wiki/68.wiki.txt) · KB-c913e0f13922a20e → 스툴루손 왕국
+- [스툴루손 왕국](01_canon/wiki/466.wiki.txt) · KB-1471cfcf05910fe1 → 분류:스툴루손 왕국
+- [스툴루손 왕국군](01_canon/wiki/468.wiki.txt) · KB-a942d6021f2b5ec4 → 분류:스툴루손 왕국군
+- [스파크 드라이브](01_canon/wiki/69.wiki.txt) · KB-9b8e4dea7874fed7
+- [스페이스크래프트](01_canon/wiki/558.wiki.txt) · KB-f718986584de2316
+- [스피릿](01_canon/wiki/70.wiki.txt) · KB-3a121d00494749b2
+- [슬라임](01_canon/wiki/223.wiki.txt) · KB-e7ef140462aed13b
+- [신령 성계](01_canon/wiki/508.wiki.txt) · KB-faa7eeb3aca898e2 → 송싱 행성계
+- [신백국](01_canon/wiki/96.wiki.txt) · KB-59dd38f8157362ce → 가야
+- [신비학](01_canon/wiki/173.wiki.txt) · KB-0c68444c75383bd3
+- [신성술](01_canon/wiki/157.wiki.txt) · KB-f8bc041c0e5ed2ea
+- [신의 창](01_canon/wiki/555.wiki.txt) · KB-c9b295df06ea620f
+- [실반 성계](01_canon/wiki/391.wiki.txt) · KB-667ab81af084a7ab → 무툴루스 성계
+- [실피에타 구축함](01_canon/wiki/240.wiki.txt) · KB-7338671d14260a20
+- [아녹](01_canon/wiki/322.wiki.txt) · KB-f6f5a7abd507334e
+- [아다만틴](01_canon/wiki/192.wiki.txt) · KB-5b1a3c023804fc5c
+- [아델](01_canon/wiki/263.wiki.txt) · KB-31dafe808d34735e → 아델 문화 박물관
+- [아델 문화 박물관](01_canon/wiki/246.wiki.txt) · KB-8b38a248c62b0b9f
+- [아디브 행성계](01_canon/wiki/276.wiki.txt) · KB-27e1fdd2268765c7
+- [아르고급 우주 모함](01_canon/wiki/241.wiki.txt) · KB-f672398473d85b15
+- [아르쉬베르 행성계](01_canon/wiki/243.wiki.txt) · KB-a7cdf2115399bb92
+- [아르스 행성](01_canon/wiki/520.wiki.txt) · KB-79946cfae008499a
+- [아르카디아](01_canon/wiki/523.wiki.txt) · KB-e99a24f1d1789080
+- [아리온 우편 사업](01_canon/wiki/147.wiki.txt) · KB-8891c23295e196a2
+- [아마란스](01_canon/wiki/282.wiki.txt) · KB-bb3869952845430c
+- [아발론 시스템](01_canon/wiki/570.wiki.txt) · KB-0a33092910cf3120
+- [아수라](01_canon/wiki/291.wiki.txt) · KB-626da568e7bba53e
+- [아스터](01_canon/wiki/82.wiki.txt) · KB-22c9aa71fe1d29f4 → 아즈하르 술탄국
+- [아스터 술탄국](01_canon/wiki/80.wiki.txt) · KB-672bfc52a6d5abd5 → 아즈하르 술탄국
+- [아스트랄계](01_canon/wiki/577.wiki.txt) · KB-83253f316644432a → 반전 세계
+- [아우르네스 행성계](01_canon/wiki/244.wiki.txt) · KB-1886f4ffdcf8788c
+- [아이-비](01_canon/wiki/174.wiki.txt) · KB-2ec64af7839b6078
+- [아이리스 행성계](01_canon/wiki/245.wiki.txt) · KB-4910df7fc276a894
+- [아이슬레이프](01_canon/wiki/441.wiki.txt) · KB-30854c314ac45241 → 두번째 자아
+- [아이즈반](01_canon/wiki/421.wiki.txt) · KB-e470f20771d2e57b → 아르쉬베르 행성계
+- [아이즈반 행성계](01_canon/wiki/504.wiki.txt) · KB-8767a6b06608d928 → 아르쉬베르 행성계
+- [아이토시스](01_canon/wiki/645.wiki.txt) · KB-0b593092d4ee187f
+- [아자드](01_canon/wiki/670.wiki.txt) · KB-a0df83e63a478ebb
+- [아즈하르](01_canon/wiki/81.wiki.txt) · KB-771ee803ed6e17d8 → 아즈하르 술탄국
+- [아즈하르 술탄국](01_canon/wiki/427.wiki.txt) · KB-d8dd8d0e58654078 → 분류:아즈하르 술탄국
+- [아카르 칸 국](01_canon/wiki/676.wiki.txt) · KB-22d761c18803c8af → 아카르 칸국
+- [아카르 칸국](01_canon/wiki/341.wiki.txt) · KB-99a4b7fcc075e975
+- [아카샤 은하](01_canon/wiki/46.wiki.txt) · KB-db81dc5a5f906bf2 → 아카샤 은하계
+- [아카샤 은하계](01_canon/wiki/45.wiki.txt) · KB-6e8fb2a2c0f6998b
+- [아키르누스 행성계](01_canon/wiki/385.wiki.txt) · KB-1050a3fa325752ed
+- [아키츠 공화국](01_canon/wiki/635.wiki.txt) · KB-f1c2ae32255e9bc5
+- [아틀란티스 공화국](01_canon/wiki/682.wiki.txt) · KB-dca09377db164173
+- [악마](01_canon/wiki/457.wiki.txt) · KB-4a243f5b55e40e64 → 분류:악마
+- [안티 누멘](01_canon/wiki/188.wiki.txt) · KB-12173cfed833a270 → 안티 스피릿 합금
+- [안티 스피릿 합금](01_canon/wiki/186.wiki.txt) · KB-50c0da1ccd1e5908
+- [알루카드 사교회](01_canon/wiki/565.wiki.txt) · KB-0c3bca3a25b0c6dc
+- [알피](01_canon/wiki/689.wiki.txt) · KB-df46b67d20e4746f → 모험가 SNS '알피'
+- [암흑 성도 교회](01_canon/wiki/590.wiki.txt) · KB-6fead1f66e1fc3d8
+- [앙코르 행성계](01_canon/wiki/182.wiki.txt) · KB-3b151f09ca936cd0
+- [야수 연맹](01_canon/wiki/242.wiki.txt) · KB-6d1deadb297a8d1a
+- [야쿠티아 행성계](01_canon/wiki/496.wiki.txt) · KB-707b19a9bbdfa240 → 아우르네스 행성계
+- [야테베오](01_canon/wiki/368.wiki.txt) · KB-0e36ca23b6d78431
+- [어룡](01_canon/wiki/339.wiki.txt) · KB-7be20b231ec92814
+- [얼라이즈드](01_canon/wiki/571.wiki.txt) · KB-481cc7d380403404
+- [에고](01_canon/wiki/205.wiki.txt) · KB-dedb184ae3575a4a
+- [에헤카틀](01_canon/wiki/361.wiki.txt) · KB-4cd65bb27e3b1344
+- [엔터프라이즈급 우주 모함](01_canon/wiki/581.wiki.txt) · KB-0a7e4ce355a95e50
+- [엔티티 기업 동맹](01_canon/wiki/671.wiki.txt) · KB-9be4800985d2987d
+- [엘로힘](01_canon/wiki/283.wiki.txt) · KB-db8ccdcaa6d22559
+- [엘프](01_canon/wiki/199.wiki.txt) · KB-b15d86b83bb0f803
+- [역사](01_canon/wiki/335.wiki.txt) · KB-cfa33f167662b093 → 분류:역사
+- [역사 관련 문서 목록](01_canon/wiki/426.wiki.txt) · KB-511d4284776ab3f3 → 분류:역사
+- [연대표](01_canon/wiki/439.wiki.txt) · KB-5e9d1a048d26585e → BPMN:아카샤 역사표
+- [영사 고양이](01_canon/wiki/87.wiki.txt) · KB-3c2c4f1ff6dee501
+- [영항력](01_canon/wiki/693.wiki.txt) · KB-465dda04245e2e85 → 반전 세계
+- [영혼석](01_canon/wiki/187.wiki.txt) · KB-ca0426feeb6e9f33
+- [영혼술](01_canon/wiki/71.wiki.txt) · KB-e9063799cc51ece3
+- [영혼술사](01_canon/wiki/76.wiki.txt) · KB-0c0be9c41b26f4c7 → 영혼술
+- [오리콘](01_canon/wiki/191.wiki.txt) · KB-7c594caa0e6d1bf5
+- [오만 성계](01_canon/wiki/491.wiki.txt) · KB-2ed489a85f1145bf → 아디브 행성계
+- [오숀](01_canon/wiki/648.wiki.txt) · KB-dc8075d53bd0e058
+- [오카와라](01_canon/wiki/650.wiki.txt) · KB-d881156c179df4b7
+- [오크](01_canon/wiki/568.wiki.txt) · KB-338240b16d65f379
+- [올림푸스 첨단 전투 체계](01_canon/wiki/59.wiki.txt) · KB-fcf07e24f90167da → 올림푸스 첨단 전투 체계 연구 프로젝트
+- [올림푸스 첨단 전투 체계 연구 프로젝트](01_canon/wiki/52.wiki.txt) · KB-f91ad78addd1fa99
+- [올림푸스 체계](01_canon/wiki/53.wiki.txt) · KB-d763220314609842 → 올림푸스 첨단 전투 체계
+- [올림푸스 프로젝트](01_canon/wiki/60.wiki.txt) · KB-3d81cadae3e1a177 → 올림푸스 첨단 전투 체계 연구 프로젝트
+- [와이번](01_canon/wiki/477.wiki.txt) · KB-7b72bc30a881eb6c → 비룡
+- [외우주](01_canon/wiki/95.wiki.txt) · KB-25be7ada0348e94c → 아카샤 은하계
+- [요정](01_canon/wiki/281.wiki.txt) · KB-6608a2595ae06f51
+- [용암 거인](01_canon/wiki/253.wiki.txt) · KB-2ecd998819d736e0 → 콜로서스
+- [용의 자식](01_canon/wiki/643.wiki.txt) · KB-e75f522ad6a6a601
+- [용인](01_canon/wiki/198.wiki.txt) · KB-1a9c8f03e7e9cb71
+- [우주 갈고리](01_canon/wiki/130.wiki.txt) · KB-1e5a8cf7393fbdc8
+- [우주 통로](01_canon/wiki/118.wiki.txt) · KB-0b7a7570e61fc91c
+- [우주 항해](01_canon/wiki/266.wiki.txt) · KB-e57ef70235235245
+- [우주 항행](01_canon/wiki/306.wiki.txt) · KB-5aecbdd11cdf4576 → 우주 항해
+- [우주모함 상아](01_canon/wiki/646.wiki.txt) · KB-6092789d673cd549
+- [우주법](01_canon/wiki/273.wiki.txt) · KB-6d172b8f9c4b2841 → 은하 의회
+- [우주선](01_canon/wiki/681.wiki.txt) · KB-5b85d96caa87c8b9 → 우주 항해
+- [우주전](01_canon/wiki/267.wiki.txt) · KB-db7bf7d553b91981
+- [우주함](01_canon/wiki/680.wiki.txt) · KB-60a8a1a4ec581e7c → 우주 항해
+- [우천 도장](01_canon/wiki/236.wiki.txt) · KB-0d201f8f1aa944f0
+- [우천 세가](01_canon/wiki/432.wiki.txt) · KB-bf61122f1c8ab69a
+- [운룡](01_canon/wiki/238.wiki.txt) · KB-916f96cb0152f674 → 수염용
+- [운명 문고](01_canon/wiki/566.wiki.txt) · KB-c5ad0e6bae45ca77
+- [움타리아 행성계](01_canon/wiki/255.wiki.txt) · KB-de8eb1feeaf22637
+- [움티리아](01_canon/wiki/683.wiki.txt) · KB-b1196a464e023d51
+- [워프](01_canon/wiki/103.wiki.txt) · KB-4246bd12094110e4 → 거품 항행 항법
+- [원시 엘프](01_canon/wiki/661.wiki.txt) · KB-23f68866ab0f691e → 엘프
+- [원천석](01_canon/wiki/212.wiki.txt) · KB-4fc75c97d6de7da7
+- [웜홀](01_canon/wiki/128.wiki.txt) · KB-11eacab61d4d0431 → 우주 통로
+- [위대한 시간선](01_canon/wiki/164.wiki.txt) · KB-1c65e7fe16feeacc → 모순 억제
+- [윈드테일 공방](01_canon/wiki/222.wiki.txt) · KB-01cdbe4a5a93de37
+- [윌리엄 제이든 시디스](01_canon/wiki/531.wiki.txt) · KB-9526badde9d48a67
+- [유니그랄텐](01_canon/wiki/37.wiki.txt) · KB-d06c70cc761fe4f5 → 분류:유니그랄텐 패권정
+- [유니그랄텐 검은 탄환 사수대](01_canon/wiki/351.wiki.txt) · KB-0962d32cf2d14b7c
+- [유니그랄텐 국방군](01_canon/wiki/528.wiki.txt) · KB-2c592caad0c9e021 → 분류:유니그랄텐 국방군
+- [유니그랄텐 사회주의 공화국](01_canon/wiki/22.wiki.txt) · KB-3d27b13039ff33ae → 유니그랄텐 패권정
+- [유니그랄텐 왕국](01_canon/wiki/21.wiki.txt) · KB-12de61b45e077c5c → 분류:유니그랄텐 패권정
+- [유니그랄텐 정교회](01_canon/wiki/578.wiki.txt) · KB-77aa834b66a2a2b4
+- [유니그랄텐 패권국](01_canon/wiki/415.wiki.txt) · KB-410b44ac0090ea7d → 유니그랄텐 패권정
+- [유니그랄텐 패권정](01_canon/wiki/512.wiki.txt) · KB-ae5e6456a9e6d56e → 분류:유니그랄텐 패권정
+- [유살리스 제국](01_canon/wiki/256.wiki.txt) · KB-6c58a169880c79b2
+- [유프리스](01_canon/wiki/287.wiki.txt) · KB-21df12bb1a22c0ca
+- [유한회사 명암](01_canon/wiki/51.wiki.txt) · KB-23274f220653ca7f
+- [은하 보존단](01_canon/wiki/247.wiki.txt) · KB-68dd7f68ed7b67cb
+- [은하 의회](01_canon/wiki/228.wiki.txt) · KB-c704411382568581
+- [은하 표준시](01_canon/wiki/687.wiki.txt) · KB-927b53bf2b2913a1 → 협정 세계시
+- [은하 회의](01_canon/wiki/229.wiki.txt) · KB-971bc5d4637062b0 → 은하 의회
+- [이나다](01_canon/wiki/649.wiki.txt) · KB-462d215bb175946e
+- [이능](01_canon/wiki/19.wiki.txt) · KB-5d457b6d7df1099a → 반전 세계
+- [이능 각인](01_canon/wiki/579.wiki.txt) · KB-d539219d40f59ff8
+- [이능 공학](01_canon/wiki/348.wiki.txt) · KB-0f8db649dbfc42e0 → 반전 물질 공학
+- [이능 차단](01_canon/wiki/340.wiki.txt) · KB-ac026a83dc2e8fb1
+- [이능 통신](01_canon/wiki/691.wiki.txt) · KB-d090cded2bd498b6 → 초광속 통신
+- [이반](01_canon/wiki/319.wiki.txt) · KB-5c2bb859c1fdf179
+- [인간](01_canon/wiki/233.wiki.txt) · KB-bf95045384bd90e4
+- [인간형 장갑 기계](01_canon/wiki/58.wiki.txt) · KB-90560600f11eb568 → 인간형 장갑 기계 체계
+- [인간형 장갑 기계 체계](01_canon/wiki/57.wiki.txt) · KB-b4ef4ab445ff7334
+- [인디아나 찰스](01_canon/wiki/145.wiki.txt) · KB-34621fffb2555446
+- [임프](01_canon/wiki/572.wiki.txt) · KB-5ed730ee959a746c
+- [자귀뿌리](01_canon/wiki/139.wiki.txt) · KB-2c02d6d68da3285a
+- [자원](01_canon/wiki/524.wiki.txt) · KB-e8b9de41acf1a019 → 분류:자원
+- [자유 대전](01_canon/wiki/148.wiki.txt) · KB-d055e2baf70d172a
+- [적수은](01_canon/wiki/642.wiki.txt) · KB-05ae946fe87c2430
+- [적하 성계](01_canon/wiki/507.wiki.txt) · KB-03f08668ae8b627f → 주쑤 행성계
+- [전자 두뇌](01_canon/wiki/321.wiki.txt) · KB-bcb80e8c3e48e2ac
+- [전자 폭탄](01_canon/wiki/666.wiki.txt) · KB-b6068631cbd8af43 → ZNIA
+- [정령](01_canon/wiki/18.wiki.txt) · KB-c70611a52d7ab287
+- [정령 신앙](01_canon/wiki/323.wiki.txt) · KB-f15e4887200ae82f
+- [정령술](01_canon/wiki/569.wiki.txt) · KB-59bf37b3129e21ef → 정령
+- [정령왕의 분노](01_canon/wiki/516.wiki.txt) · KB-5bd66ad845246917
+- [정령화 마법](01_canon/wiki/573.wiki.txt) · KB-4ed22f0956ee4fa8
+- [정보 수송](01_canon/wiki/320.wiki.txt) · KB-b185272da1c3c417
+- [제국부](01_canon/wiki/587.wiki.txt) · KB-0e537ea6e6382d01
+- [제승전](01_canon/wiki/588.wiki.txt) · KB-abfe49f3a94aa7fc
+- [좀비](01_canon/wiki/172.wiki.txt) · KB-dce0efe394cd4bf1 → 걷는 시체
+- [종교](01_canon/wiki/410.wiki.txt) · KB-273253cd60c493f3 → 분류:종교
+- [주쑤 행성계](01_canon/wiki/331.wiki.txt) · KB-bcc4b57a2fc88e48
+- [중재관](01_canon/wiki/272.wiki.txt) · KB-bf06c9604305b94f → 진리 협회
+- [즈하우저](01_canon/wiki/436.wiki.txt) · KB-290bc5e9c2e519f6 → 즈하우저 총통국
+- [즈하우저 총통국](01_canon/wiki/73.wiki.txt) · KB-30067a5d53618bea
+- [지즈](01_canon/wiki/211.wiki.txt) · KB-ab1138c205afc9e0
+- [진](01_canon/wiki/158.wiki.txt) · KB-09edf03cf82d088b
+- [진리 협회](01_canon/wiki/41.wiki.txt) · KB-a8df8a0f2d5ab8b0
+- [진리협회](01_canon/wiki/159.wiki.txt) · KB-d6480c9675347a27 → 진리 협회
+- [짜라투스트라 사건](01_canon/wiki/225.wiki.txt) · KB-df2c35aa1344763a → 짜라투스트라 성계
+- [짜라투스트라 성계](01_canon/wiki/224.wiki.txt) · KB-ccc74c9f63dda89f
+- [차원 관문](01_canon/wiki/122.wiki.txt) · KB-dc330844cd321137 → 초공간로 관문 기술
+- [차원파](01_canon/wiki/300.wiki.txt) · KB-b6c616ee021dd928
+- [차원파 감지 기술](01_canon/wiki/301.wiki.txt) · KB-bcf87fd6460eab2d → 차원파
+- [천사](01_canon/wiki/131.wiki.txt) · KB-09d9c9e055ea3a43
+- [철쭉의 교단](01_canon/wiki/144.wiki.txt) · KB-4c4dd55e8bdc8d83
+- [체인질링](01_canon/wiki/169.wiki.txt) · KB-e285d8f64c0f62b4
+- [초공간로 관문 기술](01_canon/wiki/106.wiki.txt) · KB-bf5acfe7000219d8
+- [초공간로 항행 항법](01_canon/wiki/107.wiki.txt) · KB-620011b33968971b → 초공간로 관문 기술
+- [초광속 통신](01_canon/wiki/324.wiki.txt) · KB-22f85e5250095716
+- [초광속 통신망](01_canon/wiki/636.wiki.txt) · KB-fa6850afa183d8c2 → 아카샤 은하계
+- [초능력](01_canon/wiki/134.wiki.txt) · KB-fcdad42e86ec0833
+- [초차원로 관문 기술](01_canon/wiki/121.wiki.txt) · KB-1bcf4954fc1663bd → 초공간로 관문 기술
+- [축지법](01_canon/wiki/101.wiki.txt) · KB-969b573ad57e845c → 거품 항행 항법
+- [축퇴로](01_canon/wiki/545.wiki.txt) · KB-bbfb214cfb90f59e
+- [치우](01_canon/wiki/330.wiki.txt) · KB-4545c0f4ebc3d54b
+- [카다히븐조이 전갈](01_canon/wiki/92.wiki.txt) · KB-87d9abad5a8545a9
+- [카이사르 행성](01_canon/wiki/493.wiki.txt) · KB-68994992e42eef02
+- [카자치야 행성계](01_canon/wiki/277.wiki.txt) · KB-d78c75fb10e54cdc
+- [칸 더 블러드비어러](01_canon/wiki/356.wiki.txt) · KB-796747ba96373654
+- [칼날 거미](01_canon/wiki/370.wiki.txt) · KB-c93bc5682ad21125
+- [칼레아코 비틀](01_canon/wiki/293.wiki.txt) · KB-4fe7a2ae6dbb781a
+- [칼바스 행성](01_canon/wiki/551.wiki.txt) · KB-ab00e40762000f74
+- [컨베이어 항성계](01_canon/wiki/181.wiki.txt) · KB-298d9dcdc012d10b
+- [컨베이어 행성계](01_canon/wiki/704.wiki.txt) · KB-019f06cdb492145a → 컨베이어 항성계
+- [컨스텔레이션](01_canon/wiki/428.wiki.txt) · KB-f1a7590bd7327051
+- [켄타우로스](01_canon/wiki/563.wiki.txt) · KB-d37284da8ef636c2
+- [코랄트론](01_canon/wiki/412.wiki.txt) · KB-a7a0393ec14d5fb7
+- [코볼트](01_canon/wiki/414.wiki.txt) · KB-abd72ccfd29a41fa
+- [코스테 행성계](01_canon/wiki/503.wiki.txt) · KB-0440543bff67be1e → 앙코르 행성계
+- [코어](01_canon/wiki/688.wiki.txt) · KB-1c51823c30102bc8 → 아카샤 은하계
+- [코카트리스](01_canon/wiki/390.wiki.txt) · KB-cb873ef2da79d46c
+- [콜 암스](01_canon/wiki/542.wiki.txt) · KB-aa5c4afa91da96bc
+- [콜로서스](01_canon/wiki/183.wiki.txt) · KB-20cbee1111edc3c8
+- [쿠 람카 공동체](01_canon/wiki/219.wiki.txt) · KB-e61e55ffbaca6d3d
+- [쿠람카](01_canon/wiki/221.wiki.txt) · KB-e816493559ef3c7b → 쿠 람카 공동체
+- [쿠람카 공동체](01_canon/wiki/220.wiki.txt) · KB-5b2c59e28c5b4b4f → 쿠 람카 공동체
+- [쿼리오투스 행성계](01_canon/wiki/358.wiki.txt) · KB-dabef668fbee3503
+- [큐버스](01_canon/wiki/480.wiki.txt) · KB-754043bef11fab96
+- [크라릴리즈](01_canon/wiki/89.wiki.txt) · KB-3bf123c4549ca3e0
+- [크로복클](01_canon/wiki/481.wiki.txt) · KB-360e0fec630fb6a8
+- [클리포트 종합상사](01_canon/wiki/110.wiki.txt) · KB-c1b1fc9c27b4a48c
+- [키린 코노챠 제국](01_canon/wiki/44.wiki.txt) · KB-54fbabb28654247b
+- [타임 패러독스](01_canon/wiki/302.wiki.txt) · KB-1c330278b5bd0f2f → 모순 억제
+- [태양 제국](01_canon/wiki/454.wiki.txt) · KB-1437b567b1839a84 → 분류:태양 제국
+- [태양신교](01_canon/wiki/455.wiki.txt) · KB-1309fc10060ac570
+- [태양제국](01_canon/wiki/261.wiki.txt) · KB-3e97fce2d959341b → 분류:태양 제국
+- [태평성왕](01_canon/wiki/549.wiki.txt) · KB-18374c3438c697fb → 칸 더 블러드비어러
+- [테라포밍](01_canon/wiki/365.wiki.txt) · KB-57b4efd8ba045663
+- [테스트](01_canon/wiki/451.wiki.txt) · KB-f6969b465ff14f8d
+- [텐구](01_canon/wiki/275.wiki.txt) · KB-2210397ae904d3db
+- [텔레그리아스 그레이](01_canon/wiki/373.wiki.txt) · KB-76cf7ef45a3d85c8
+- [텔레리움](01_canon/wiki/488.wiki.txt) · KB-cde4e181ab7e6b79
+- [텔레즈마](01_canon/wiki/115.wiki.txt) · KB-7d3951378b5f6724 → 반전 물질
+- [토쿠즈샤르 카간국](01_canon/wiki/675.wiki.txt) · KB-6857aca9903c98e9
+- [통신 변환기](01_canon/wiki/692.wiki.txt) · KB-19d19ded1fd5ae2d → 초광속 통신
+- [통일물리론](01_canon/wiki/630.wiki.txt) · KB-5a1daa070edc648f
+- [트라이퀘트러 순수 교단](01_canon/wiki/129.wiki.txt) · KB-95c716d3dffc674a
+- [트롤](01_canon/wiki/280.wiki.txt) · KB-33bc8c47e45e2b45 → 거인
+- [트롤레 왕국](01_canon/wiki/279.wiki.txt) · KB-3dd8a85af018b5d7
+- [틈새](01_canon/wiki/200.wiki.txt) · KB-950dbb0d7b274dd9
+- [티탄](01_canon/wiki/47.wiki.txt) · KB-d4788b99a588b7df
+- [파난](01_canon/wiki/13.wiki.txt) · KB-dde7a4b7cee8ab3e → 분류:파난 신성 우주 제국
+- [파난 신성 우주 제국](01_canon/wiki/366.wiki.txt) · KB-71d1eb71a1cc5cd9 → 분류:파난 신성 우주 제국
+- [파난 제국](01_canon/wiki/117.wiki.txt) · KB-c7910530e7ed0823 → 분류:파난 신성 우주 제국
+- [파난 제국군](01_canon/wiki/517.wiki.txt) · KB-4381d1ad4b5c23ef → 분류:파난 제국군
+- [파난 황제교](01_canon/wiki/546.wiki.txt) · KB-8a6b9bcc35ca7046
+- [파울 막시밀리안 스루치나](01_canon/wiki/316.wiki.txt) · KB-ff8e00e142536323
+- [파충인류](01_canon/wiki/362.wiki.txt) · KB-e46d7464f07e2ca3 → 사브로스
+- [파텔루스급 우주 구축함](01_canon/wiki/425.wiki.txt) · KB-f967179c1f86208a
+- [팽배수](01_canon/wiki/251.wiki.txt) · KB-dfdc8f57a420f671
+- [페리쿨룸](01_canon/wiki/690.wiki.txt) · KB-e761b7dd6266b5e9 → 모험가 정보공유 '페리쿨룸'
+- [펠로메틴](01_canon/wiki/175.wiki.txt) · KB-ac59b32e7e5329a1
+- [폴라노 연맹](01_canon/wiki/345.wiki.txt) · KB-d71d95f3375ada12
+- [폴라노 제국](01_canon/wiki/349.wiki.txt) · KB-4ec2acba477598a7 → 폴라노 연맹
+- [폴라리스](01_canon/wiki/98.wiki.txt) · KB-f014dbacd52f4f62 → 폴라리스 왕국
+- [폴라리스 왕국](01_canon/wiki/97.wiki.txt) · KB-5b1beb53d0a9d321
+- [퓨리델](01_canon/wiki/206.wiki.txt) · KB-803bcc5ca501aa43 → 퓨리델 왕국
+- [퓨리델 왕국](01_canon/wiki/185.wiki.txt) · KB-d5b8e70867bd5d17
+- [프란츠 샤버](01_canon/wiki/292.wiki.txt) · KB-da309502e67c60fc
+- [프레반](01_canon/wiki/634.wiki.txt) · KB-3a06ad09e9957c74
+- [프로토버스 신드롬](01_canon/wiki/376.wiki.txt) · KB-e343058ae0387789
+- [프론타이르 행성계](01_canon/wiki/400.wiki.txt) · KB-a379e3754b6f2225
+- [플로란](01_canon/wiki/628.wiki.txt) · KB-d33d12ec9f3550e4 → 피레아 행성계
+- [플로터](01_canon/wiki/418.wiki.txt) · KB-23902be3ee20c77a → 텔레그리아스 그레이
+- [피 신앙](01_canon/wiki/325.wiki.txt) · KB-b97293a1a9889b80
+- [피레아 행성계](01_canon/wiki/274.wiki.txt) · KB-6a6f98d577169a38
+- [피에드라타](01_canon/wiki/672.wiki.txt) · KB-fa5f895d8a450334
+- [피오네 행성](01_canon/wiki/530.wiki.txt) · KB-b2265f46ce0e3bc8
+- [핀셋 전투 공조 체계](01_canon/wiki/64.wiki.txt) · KB-a7768827f3f131cd
+- [핀셋 화력 지원 체계](01_canon/wiki/65.wiki.txt) · KB-7b19ad7967f77e33 → 핀셋 전투 공조 체계
+- [하데스 전쟁](01_canon/wiki/66.wiki.txt) · KB-c0079cc3f1db0d91 → 행성 지도국 연맹
+- [하디아 성계](01_canon/wiki/382.wiki.txt) · KB-1d8d1d26ea9633ee
+- [하오문](01_canon/wiki/553.wiki.txt) · KB-1ba814bc727ea761
+- [하이디 성계](01_canon/wiki/510.wiki.txt) · KB-35abd077a5f8c36b → 피레아 행성계
+- [하이퍼레인](01_canon/wiki/307.wiki.txt) · KB-0a4564f4d2f8708a → 초공간로 관문 기술
+- [하프 큐버스](01_canon/wiki/633.wiki.txt) · KB-d8f54f1cc97dc958
+- [항성술 학회](01_canon/wiki/567.wiki.txt) · KB-0a3ecfe6fd7b4d8a
+- [해츨러](01_canon/wiki/371.wiki.txt) · KB-fe6bb8972de88d44
+- [행성](01_canon/wiki/562.wiki.txt) · KB-9ad6355ae767abfa → 분류:행성
+- [행성 지도국 연맹](01_canon/wiki/56.wiki.txt) · KB-001eaf561697a09e
+- [헤겔 학회](01_canon/wiki/654.wiki.txt) · KB-edffacbd20530aae
+- [헤이젤](01_canon/wiki/544.wiki.txt) · KB-246d0efa028840f7
+- [헤토스 행성](01_canon/wiki/495.wiki.txt) · KB-fb342415dab51520
+- [현실계](01_canon/wiki/93.wiki.txt) · KB-ed497a0d34ee0826 → 아카샤 은하계
+- [현율](01_canon/wiki/347.wiki.txt) · KB-c039efad041e50f8
+- [현자의 눈](01_canon/wiki/433.wiki.txt) · KB-97047fba9a844940
+- [협정 세계시](01_canon/wiki/204.wiki.txt) · KB-f7a41b9b7a916487
+- [홈월드](01_canon/wiki/580.wiki.txt) · KB-e461d0a299aec7ff → 고향 행성계
+- [화연성](01_canon/wiki/210.wiki.txt) · KB-90386ce4d5b52bd0
+- [황금 가지 왕국](01_canon/wiki/343.wiki.txt) · KB-f1727a340d3f1296
+- [황제 게](01_canon/wiki/372.wiki.txt) · KB-79a4b040994ea931
+- [후마니타스](01_canon/wiki/178.wiki.txt) · KB-df4109a06265be10
+- [후미니타스](01_canon/wiki/258.wiki.txt) · KB-91c9a9f0d5a82fcb → 후마니타스
+- [흉물스러운 영혼들](01_canon/wiki/170.wiki.txt) · KB-c4fd1881095b1dee
+- [흑마도 제국](01_canon/wiki/288.wiki.txt) · KB-7eb5f2bef852aebb
+- [흑마법](01_canon/wiki/75.wiki.txt) · KB-3e90fafcf9b1aa5d → 영혼술
+- [흡혈귀](01_canon/wiki/217.wiki.txt) · KB-2688cb832f5f0dd9
+- [히드라](01_canon/wiki/483.wiki.txt) · KB-652fff00d2bd1190 → 레르니안 히드라
+- [힘의 혈투](01_canon/wiki/664.wiki.txt) · KB-6d950433b63ba7e1 → 검은 영주
+- [귀 황국.pdf 페이지별 텍스트](01_canon/original/%EA%B7%80%20%ED%99%A9%EA%B5%AD.pages.txt) · KB-9e141d467230a77c
+- [난쟁이.pdf 페이지별 텍스트](01_canon/original/%EB%82%9C%EC%9F%81%EC%9D%B4.pages.txt) · KB-6170da190ba53126
+- [리빌.pdf 페이지별 텍스트](01_canon/original/%EB%A6%AC%EB%B9%8C.pages.txt) · KB-f6cc931c71f28a87
+- [미먼.pdf 페이지별 텍스트](01_canon/original/%EB%AF%B8%EB%A8%BC.pages.txt) · KB-62d799bda107d4a0
+- [반전세계.pdf 페이지별 텍스트](01_canon/original/%EB%B0%98%EC%A0%84%EC%84%B8%EA%B3%84.pages.txt) · KB-37b58b13c6f5caf2
+- [수인.pdf 페이지별 텍스트](01_canon/original/%EC%88%98%EC%9D%B8.pages.txt) · KB-b6c4b0ec4c5e28e4
+- [스툴루손.pdf 페이지별 텍스트](01_canon/original/%EC%8A%A4%ED%88%B4%EB%A3%A8%EC%86%90.pages.txt) · KB-a8010a9b56094c17
+- [엘프.pdf 페이지별 텍스트](01_canon/original/%EC%97%98%ED%94%84.pages.txt) · KB-7cae2cd5dca13573
+- [용인.pdf 페이지별 텍스트](01_canon/original/%EC%9A%A9%EC%9D%B8.pages.txt) · KB-f215a9b1521bfff9
+- [인간.pdf 페이지별 텍스트](01_canon/original/%EC%9D%B8%EA%B0%84.pages.txt) · KB-59675a9ddd19a02d
+- [티탄.pdf 페이지별 텍스트](01_canon/original/%ED%8B%B0%ED%83%84.pages.txt) · KB-892b69d5bd12587b
+
+## 02_characters
+
+[상세 메타데이터](10_asset_index/catalog/02_characters.md) · 239개
+
+- [COMBAT_DESIGN.md](02_characters/COMBAT_DESIGN.md) · KB-a49fdbae31f7ade3
+- [FRONTLINE_INDEX.json](02_characters/FRONTLINE_INDEX.json) · KB-18d7a258d29187f6
+- [APPROVAL_AND_OPEN_ITEMS.md](02_characters/baekha/APPROVAL_AND_OPEN_ITEMS.md) · KB-cb04e98a468309e8
+- [BAEKHA_V03_APPROVED.md](02_characters/baekha/BAEKHA_V03_APPROVED.md) · KB-9123d2ea1f2e442f
+- [BAEKHA_V03_DATA.json](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-2ade312b08bc8149
+- [장검 공격](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-7d0b0e9c533384ed · KB-CARD-baekha-45554631c24b
+- [검술 방어](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-b2002646ec53035e · KB-CARD-baekha-10ce9622c8bb
+- [어검 전개](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-018aad714d0993c1 · KB-CARD-baekha-42286b477ea5
+- [부유 준비](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-bb6fa09a72a61a45 · KB-CARD-baekha-763c2e9c9408
+- [기동 검격](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-8e8f9ab259645de4 · KB-CARD-baekha-6c10afe34be5
+- [어검 연격](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-01a34733411d5d4f · KB-CARD-baekha-6a9d3e480241
+- [비검](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-145bd2a537e95296 · KB-CARD-baekha-13ee7ab903ca
+- [진악산장류 검격](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-5bb94d22a1cc3245 · KB-CARD-baekha-b74dd9d391b2
+- [검세 정돈](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-429b77a47cad6bc9 · KB-CARD-baekha-73f2169ee053
+- [어검방진](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-84dc2aa71666f44c · KB-CARD-baekha-688f1732eda9
+- [어검경공](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-55592f298de276b9 · KB-CARD-baekha-58eb182bbfcb
+- [검진 압박](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-97d035dfadd61b7f · KB-CARD-baekha-d050c9216669
+- [기운 전달](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-3f521faf887a1548 · KB-CARD-baekha-dd884b859567
+- [발도](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-dab1e43ef9d65c47 · KB-CARD-baekha-bc1fe396b31e
+- [검의 속삭임](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-789c92c68c1805c5 · KB-CARD-baekha-71e7b7e5679e
+- [쾌검(快劍)](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-efff781c71a9219a · KB-CARD-baekha-3dce070d6898
+- [쌍검 전개](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-6ee626fafd6053da · KB-CARD-baekha-4834626f0670
+- [삼검합격](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-d672e01e6964f5c2 · KB-CARD-baekha-d3abef00d031
+- [귀검](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-24d77a574ad22c6d · KB-CARD-baekha-180be06d6fb0
+- [연환검](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-f632db28633f6d50 · KB-CARD-baekha-3503da33d9ea
+- [삼재검진](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-a960bf957ad8530d · KB-CARD-baekha-0e68b962dc73
+- [호위 검진](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-b7fd616c843730e3 · KB-CARD-baekha-c61f697869d8
+- [검의 장막](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-eb499d050785375d · KB-CARD-baekha-a2981ab103db
+- [온화한 기운](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-ea1cd7040a34195e · KB-CARD-baekha-145cb9366f42
+- [교차 발도](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-d487c06f7be00770 · KB-CARD-baekha-f34c6e1a7e1a
+- [검로 읽기](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-65cc2bbd7d7e5ba5 · KB-CARD-baekha-5e44f7b18df3
+- [섬광(閃光)](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-6485735613cf6162 · KB-CARD-baekha-d0c1dfc2d4e9
+- [진악산장의 검법](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-cc7a0a33dd9d7243 · KB-CARD-baekha-a6dedfc9da61
+- [회류(回流)](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-d8573dd04f99dce8 · KB-CARD-baekha-0121a729354e
+- [굳건한 검진](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-8c70e09f587a808b · KB-CARD-baekha-d544f027ac67
+- [진악산장류 · 어검진](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-f6875aa6fb3bec24 · KB-CARD-baekha-579ad8fbd0a4
+- [청명검(淸明劍)](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-b6a023c9fb505ce1 · KB-CARD-baekha-0afcefeb7ea7
+- [만검귀일(萬劍歸一)](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-1be8e40220334482 · KB-CARD-baekha-b8894ffbfc99
+- [참(斬)](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-66f85d8e1192bf73 · KB-CARD-baekha-6eee65cdfdde
+- [MANIFEST_SHA256.tsv](02_characters/baekha/MANIFEST_SHA256.tsv) · KB-bd82bf5f6e286c3a
+- [START_HERE.md](02_characters/baekha/START_HERE.md) · KB-e1827a8c22f939c8
+- [APPROVAL_AND_OPEN_ITEMS.md](02_characters/borden/APPROVAL_AND_OPEN_ITEMS.md) · KB-cd6fd81572100872
+- [BORDEN_V03_APPROVED.md](02_characters/borden/BORDEN_V03_APPROVED.md) · KB-7c64c7a4ef131ab0
+- [BORDEN_V03_DATA.json](02_characters/borden/BORDEN_V03_DATA.json) · KB-1cbab3b054a6d6aa
+- [기관권총](02_characters/borden/BORDEN_V03_DATA.json) · KB-7a26ac71138a0a91 · KB-CARD-borden-a5964603f442
+- [중형 방패](02_characters/borden/BORDEN_V03_DATA.json) · KB-75733108f8c820ad · KB-CARD-borden-9e51b745b697
+- [정확한 사격](02_characters/borden/BORDEN_V03_DATA.json) · KB-d9c58f957917351f · KB-CARD-borden-6c2d63a3ea3d
+- [무차별 연사](02_characters/borden/BORDEN_V03_DATA.json) · KB-9866a12df60ab0a8 · KB-CARD-borden-e1d8fa04c97f
+- [총알은 거짓말하지 않는다](02_characters/borden/BORDEN_V03_DATA.json) · KB-bdc577de59c2c241 · KB-CARD-borden-af2a189aa010
+- [베테랑의 감각](02_characters/borden/BORDEN_V03_DATA.json) · KB-f6601f858b4f951f · KB-CARD-borden-c13d11d4d1df
+- [근거 없는 비난](02_characters/borden/BORDEN_V03_DATA.json) · KB-89f59417b07f562b · KB-CARD-borden-1a1ece2c107e
+- [악의적인 편집](02_characters/borden/BORDEN_V03_DATA.json) · KB-f6c3b139cec8f651 · KB-CARD-borden-a2d134ed834a
+- [논점 흐리기](02_characters/borden/BORDEN_V03_DATA.json) · KB-f0fe9530239c5161 · KB-CARD-borden-0d22b73c6063
+- [피해자 코스프레](02_characters/borden/BORDEN_V03_DATA.json) · KB-6653d38a5237bda1 · KB-CARD-borden-bcb20017cb83
+- [특종 확보](02_characters/borden/BORDEN_V03_DATA.json) · KB-e9cb9f96d2ec58ff · KB-CARD-borden-c56626579010
+- [엠바고 무시](02_characters/borden/BORDEN_V03_DATA.json) · KB-a599f877a0feb963 · KB-CARD-borden-1cc8eb9a21bf
+- [유료 후원](02_characters/borden/BORDEN_V03_DATA.json) · KB-70f74919fc6cf274 · KB-CARD-borden-cd312491b60d
+- [조회수 폭발](02_characters/borden/BORDEN_V03_DATA.json) · KB-8d312cc92d5bd7fb · KB-CARD-borden-4d0be71892a3
+- [사과 방송](02_characters/borden/BORDEN_V03_DATA.json) · KB-f5c16c8adb35417f · KB-CARD-borden-3b2d9234b9e8
+- [수상한 제보](02_characters/borden/BORDEN_V03_DATA.json) · KB-3a1dd20461615f09 · KB-CARD-borden-910a5afd6918
+- [알고리즘의 선택](02_characters/borden/BORDEN_V03_DATA.json) · KB-2093b6d3f761c421 · KB-CARD-borden-450e9077f2fe
+- [악플도 관심이다](02_characters/borden/BORDEN_V03_DATA.json) · KB-1640ed283c43fa1e · KB-CARD-borden-2479f1c9b2d1
+- [이 모든 것은 음모입니다!](02_characters/borden/BORDEN_V03_DATA.json) · KB-376426685ba1e649 · KB-CARD-borden-61a94eb1074d
+- [실시간 급상승](02_characters/borden/BORDEN_V03_DATA.json) · KB-c7d7e5f56477a13d · KB-CARD-borden-0c111ca0d360
+- [자신감 과잉](02_characters/borden/BORDEN_V03_DATA.json) · KB-6df7ff23a6233f71 · KB-CARD-borden-9d07aae2cd73
+- [MANIFEST_SHA256.tsv](02_characters/borden/MANIFEST_SHA256.tsv) · KB-6c39c6c55159f33d
+- [START_HERE.md](02_characters/borden/START_HERE.md) · KB-46fc0fbdc5b2f379
+- [APPROVAL_AND_OPEN_ITEMS.md](02_characters/louis/APPROVAL_AND_OPEN_ITEMS.md) · KB-4f8b2c4e4e584add
+- [LOUIS_V05_DATA.json](02_characters/louis/LOUIS_V05_DATA.json) · KB-c28d791c1ecec54e
+- [번개의 창](02_characters/louis/LOUIS_V05_DATA.json) · KB-da5481618c024c03 · KB-CARD-louis-3450840f5f1e
+- [이능 방패](02_characters/louis/LOUIS_V05_DATA.json) · KB-5f612d30c8780a05 · KB-CARD-louis-32826b6618d2
+- [마력 유도](02_characters/louis/LOUIS_V05_DATA.json) · KB-8d1a8c75dbf15518 · KB-CARD-louis-0f0865a6a6e6
+- [볼트, 부탁해!](02_characters/louis/LOUIS_V05_DATA.json) · KB-c4a8c44c01013893 · KB-CARD-louis-614fb5128a4e
+- [스크류드라이버](02_characters/louis/LOUIS_V05_DATA.json) · KB-3e88ca716cc8bab9 · KB-CARD-louis-df4a8d89962b
+- [마법 미사일](02_characters/louis/LOUIS_V05_DATA.json) · KB-5210df7fab8cf1ec · KB-CARD-louis-b6fcdaef4217
+- [전격 돌진](02_characters/louis/LOUIS_V05_DATA.json) · KB-bfa99d7bd7bfcb57 · KB-CARD-louis-ada902499db7
+- [전광석화](02_characters/louis/LOUIS_V05_DATA.json) · KB-085084f060d9a521 · KB-CARD-louis-937af979cac9
+- [보호의 팔찌](02_characters/louis/LOUIS_V05_DATA.json) · KB-602e738d0f430be9 · KB-CARD-louis-86065b088e86
+- [고속 충전](02_characters/louis/LOUIS_V05_DATA.json) · KB-5fe3e21924750ee1 · KB-CARD-louis-650935b71a2d
+- [마공학적 해체](02_characters/louis/LOUIS_V05_DATA.json) · KB-f1e24b4334b3f74d · KB-CARD-louis-9eea2b78e378
+- [비상용 배터리](02_characters/louis/LOUIS_V05_DATA.json) · KB-0ce42db717d63e31 · KB-CARD-louis-0cb68ae97352
+- [정령 방호](02_characters/louis/LOUIS_V05_DATA.json) · KB-0d6c9fc971422163 · KB-CARD-louis-d1325e4753fc
+- [보조 연산](02_characters/louis/LOUIS_V05_DATA.json) · KB-7e5d88f592d30003 · KB-CARD-louis-fe9770bd20d7
+- [번개 송곳니](02_characters/louis/LOUIS_V05_DATA.json) · KB-7d132bf530400d3d · KB-CARD-louis-f716750eef7a
+- [교차 전격](02_characters/louis/LOUIS_V05_DATA.json) · KB-93cb575e59668e89 · KB-CARD-louis-8c6c1f5ca712
+- [연쇄 번개](02_characters/louis/LOUIS_V05_DATA.json) · KB-cf4ce0c9f1a0ecd6 · KB-CARD-louis-a7bc30f7350d
+- [스파크 폭발](02_characters/louis/LOUIS_V05_DATA.json) · KB-2dd7a46a2e80a5d3 · KB-CARD-louis-d1b41202bc67
+- [전력 공급](02_characters/louis/LOUIS_V05_DATA.json) · KB-eb0f9b8b8d998d54 · KB-CARD-louis-c43348ba1293
+- [잔류 전력](02_characters/louis/LOUIS_V05_DATA.json) · KB-3986207985df6259 · KB-CARD-louis-8bab7d369f5b
+- [완전 동기화](02_characters/louis/LOUIS_V05_DATA.json) · KB-8c32f576557bba70 · KB-CARD-louis-a509891a4160
+- [모든 톱니바퀴는 맞물린다!](02_characters/louis/LOUIS_V05_DATA.json) · KB-405c410252499cee · KB-CARD-louis-72a9f1e1389e
+- [볼트, 마음껏 뛰어놀아!](02_characters/louis/LOUIS_V05_DATA.json) · KB-1994c40200006ea6 · KB-CARD-louis-0d3e9845616d
+- [MANIFEST_SHA256.tsv](02_characters/louis/MANIFEST_SHA256.tsv) · KB-a4a2e68e02252a3f
+- [START_HERE.md](02_characters/louis/START_HERE.md) · KB-e54b72735fb4a712
+- [APPROVAL_AND_OPEN_ITEMS.md](02_characters/risha/APPROVAL_AND_OPEN_ITEMS.md) · KB-7ac79c8fdf6667c5
+- [MANIFEST_SHA256.tsv](02_characters/risha/MANIFEST_SHA256.tsv) · KB-9045be8b5f19a03e
+- [RISHA_V08_APPROVED.md](02_characters/risha/RISHA_V08_APPROVED.md) · KB-dc400020fe10b9d8
+- [RISHA_V08_DATA.json](02_characters/risha/RISHA_V08_DATA.json) · KB-516f3c053fbee8a5
+- [장검 공격](02_characters/risha/RISHA_V08_DATA.json) · KB-7da37e5d7ec3496f · KB-CARD-risha-45554631c24b
+- [결속 방패](02_characters/risha/RISHA_V08_DATA.json) · KB-b0c37b9585b493c7 · KB-CARD-risha-5e342261e096
+- [회복의 일격](02_characters/risha/RISHA_V08_DATA.json) · KB-f3cdfd785073a0fa · KB-CARD-risha-6e4e2586925e
+- [흔들리지 않는 자세](02_characters/risha/RISHA_V08_DATA.json) · KB-8a2ec81d72460c39 · KB-CARD-risha-58fc2dfea529
+- [전열 압박](02_characters/risha/RISHA_V08_DATA.json) · KB-26cbdc0d2861d782 · KB-CARD-risha-6e3b52310c9a
+- [도발](02_characters/risha/RISHA_V08_DATA.json) · KB-6bbd74456d662543 · KB-CARD-risha-73bf6c1628dc
+- [굳건한 의지](02_characters/risha/RISHA_V08_DATA.json) · KB-032cef842d1e4d47 · KB-CARD-risha-8de3e325adaa
+- [동료의 방패](02_characters/risha/RISHA_V08_DATA.json) · KB-7a3ba445e1c0d89e · KB-CARD-risha-56c420c39d79
+- [생명력 활성화](02_characters/risha/RISHA_V08_DATA.json) · KB-76f42fc84e1ab4a9 · KB-CARD-risha-fe6f9f84caaa
+- [무리한 돌격](02_characters/risha/RISHA_V08_DATA.json) · KB-84124d393978c3af · KB-CARD-risha-a86804b10f23
+- [신경 가속](02_characters/risha/RISHA_V08_DATA.json) · KB-7e0f12b55e84dfcf · KB-CARD-risha-b4792ac83fed
+- [기회 포착](02_characters/risha/RISHA_V08_DATA.json) · KB-f37eebc527b7d553 · KB-CARD-risha-b913e979c571
+- [무지개 방패 투척](02_characters/risha/RISHA_V08_DATA.json) · KB-781fc7d0c7124765 · KB-CARD-risha-a475aaed542e
+- [방패 회수](02_characters/risha/RISHA_V08_DATA.json) · KB-14e8f08493efa79a · KB-CARD-risha-303369aad753
+- [방패 강타](02_characters/risha/RISHA_V08_DATA.json) · KB-372ce5466cef94fb · KB-CARD-risha-0452a2b381e9
+- [대신 맞겠습니다](02_characters/risha/RISHA_V08_DATA.json) · KB-049b2e4ca4630cb6 · KB-CARD-risha-cd2b09bd2b74
+- [몸을 던져서라도](02_characters/risha/RISHA_V08_DATA.json) · KB-aff4caac4064fdab · KB-CARD-risha-9ff7e446cdda
+- [사력을 다해](02_characters/risha/RISHA_V08_DATA.json) · KB-38cfa6ef41fe9e4a · KB-CARD-risha-3951b9a81f23
+- [강한 육체](02_characters/risha/RISHA_V08_DATA.json) · KB-26259a6b5e05f80e · KB-CARD-risha-da1cda6c7af7
+- [고통을 딛고](02_characters/risha/RISHA_V08_DATA.json) · KB-42f4ad499dcff46c · KB-CARD-risha-3deeb98ac53e
+- [응급 회복](02_characters/risha/RISHA_V08_DATA.json) · KB-a476c9938fcec9b0 · KB-CARD-risha-7c751df07fb2
+- [자가 치유 촉진](02_characters/risha/RISHA_V08_DATA.json) · KB-656c3e231581a9fd · KB-CARD-risha-214384b66d7a
+- [이를 악물고](02_characters/risha/RISHA_V08_DATA.json) · KB-1d7f9257640f99b1 · KB-CARD-risha-c9b4fe454d7e
+- [재생 촉진](02_characters/risha/RISHA_V08_DATA.json) · KB-5a2ed02b1263a5cd · KB-CARD-risha-4a012b993071
+- [아직 쓰러지지 않아요](02_characters/risha/RISHA_V08_DATA.json) · KB-318f573b572d72cf · KB-CARD-risha-ebb4caca4dd9
+- [흔들림 없는 전진](02_characters/risha/RISHA_V08_DATA.json) · KB-11701aa5290a5232 · KB-CARD-risha-0209e0cdbfd6
+- [이제 괜찮아요](02_characters/risha/RISHA_V08_DATA.json) · KB-c90f0ac017415c2d · KB-CARD-risha-eb8e0fb12ab6
+- [물러서지 않겠어요](02_characters/risha/RISHA_V08_DATA.json) · KB-ceb3a7cbdbc3e95d · KB-CARD-risha-7f54e38a19c7
+- [한계를 넘어서](02_characters/risha/RISHA_V08_DATA.json) · KB-79d977b28c3b722a · KB-CARD-risha-1d6500bd8540
+- [과생명](02_characters/risha/RISHA_V08_DATA.json) · KB-605679eb51ca7e47 · KB-CARD-risha-2677f9126127
+- [지켜야 할 것들](02_characters/risha/RISHA_V08_DATA.json) · KB-d29f72de67216430 · KB-CARD-risha-1e3431de7eb6
+- [신경 임플란트](02_characters/risha/RISHA_V08_DATA.json) · KB-669982260d65327d · KB-CARD-risha-339a2b59be95
+- [다시 일어서는 힘](02_characters/risha/RISHA_V08_DATA.json) · KB-cd724697884d6696 · KB-CARD-risha-ec63e0f709ab
+- [다시 일어서겠습니다](02_characters/risha/RISHA_V08_DATA.json) · KB-74cdab521d738e45 · KB-CARD-risha-93039bb0c31f
+- [불굴의 연격](02_characters/risha/RISHA_V08_DATA.json) · KB-efa880c1ac208658 · KB-CARD-risha-41c2575b646a
+- [START_HERE.md](02_characters/risha/START_HERE.md) · KB-f68e4811d92b4b86
+- [APPROVAL_AND_OPEN_ITEMS.md](02_characters/rubelia/APPROVAL_AND_OPEN_ITEMS.md) · KB-3048be5f6e0cbc06
+- [MANIFEST_SHA256.tsv](02_characters/rubelia/MANIFEST_SHA256.tsv) · KB-c94d32781e232638
+- [RUBELIA_V04_APPROVED.md](02_characters/rubelia/RUBELIA_V04_APPROVED.md) · KB-019c39323cc0618b
+- [RUBELIA_V04_DATA.json](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-4e91210e7595eca9
+- [장검 공격](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-fa9845fbe8383026 · KB-CARD-rubelia-45554631c24b
+- [원형 방패](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-8077fe28f6b4646b · KB-CARD-rubelia-df6bbad3f4f6
+- [치유의 물](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-7e5775596cd9850e · KB-CARD-rubelia-82cc644c4036
+- [고요한 샘물](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-bb7792e41b315794 · KB-CARD-rubelia-a4bf23dc9b21
+- [생명의 샘](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-9e814273a027a353 · KB-CARD-rubelia-be45c371c22e
+- [정화의 샘](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-2dc77f1333beb5bf · KB-CARD-rubelia-bfde4095f4b6
+- [생명을 품은 물결](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-8c716e985bd628c1 · KB-CARD-rubelia-6c0677f85b20
+- [대지의 수호](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-5f73f008de4ce5c2 · KB-CARD-rubelia-0f32e91cf83b
+- [가시 돋친 암석](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-4cf9d990d9a03d6b · KB-CARD-rubelia-a24edb6b2a5a
+- [대지의 축복](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-16caa023496c8698 · KB-CARD-rubelia-ab2e4ae3f32c
+- [굳건한 수호](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-0927093dfdbd2980 · KB-CARD-rubelia-60f245a638e6
+- [대지의 반격](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-686eee526db58b5d · KB-CARD-rubelia-113d8031128f
+- [속박 주술](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-3cbc4b8bd634f064 · KB-CARD-rubelia-2b66ccef7e80
+- [균열 주술](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-773e3597196d0ea2 · KB-CARD-rubelia-6b6094acea07
+- [억제 주술](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-d98c9f2d8e603abc · KB-CARD-rubelia-d8d224e8caaa
+- [반전 파동](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-baf66bf874bb4caf · KB-CARD-rubelia-5b9a61275420
+- [해체 주술](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-cf593007c8311f6d · KB-CARD-rubelia-dff550b8a022
+- [침묵의 장막](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-3d59fc0bf537fc23 · KB-CARD-rubelia-de95c265bfc9
+- [강제 속박](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-9aa90559396ed781 · KB-CARD-rubelia-af5275698173
+- [정신 집중](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-26d6907978b2cdb1 · KB-CARD-rubelia-b519cb21dc07
+- [검과 주술](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-3142099188d16f3d · KB-CARD-rubelia-9781d3b061e6
+- [주술의 잔향](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-000e919d55e4fb6c · KB-CARD-rubelia-3e5f416d2c12
+- [잔향의 방벽](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-18001342a01fd1ca · KB-CARD-rubelia-e2981955e265
+- [신비술의 이해](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-e32af13b5206fb88 · KB-CARD-rubelia-9782a977782c
+- [깊은 유대](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-7ecdc035ed9f9451 · KB-CARD-rubelia-51aab481b5ea
+- [서로를 지켜주는 마음](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-9e8b1398f0467378 · KB-CARD-rubelia-d9bd1bba2889
+- [소중한 동반자들](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-21d0fd8bf387b193 · KB-CARD-rubelia-6ce44c92abdc
+- [순환하는 물](02_characters/rubelia/RUBELIA_V04_DATA.json) · KB-7e761bae0a694efb · KB-CARD-rubelia-c34b9dfd13e9
+- [START_HERE.md](02_characters/rubelia/START_HERE.md) · KB-bb38ae697c47160d
+- [AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md](02_characters/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md) · KB-a27d9fa8dba39ac9
+- [APPROVAL_AND_OPEN_ITEMS.md](02_characters/sirius/APPROVAL_AND_OPEN_ITEMS.md) · KB-1daba905874ebcc7
+- [MANIFEST_SHA256.tsv](02_characters/sirius/MANIFEST_SHA256.tsv) · KB-701408d2259bef31
+- [SIRIUS_V05_APPROVED.md](02_characters/sirius/SIRIUS_V05_APPROVED.md) · KB-82b1b8317b638ee1
+- [SIRIUS_V05_DATA.json](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-97509d6206c23bbc
+- [근접 격투술](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-4bb3082329ea8081 · KB-CARD-sirius-9624dbe7fce1
+- [중갑 방어](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-2748409528884f73 · KB-CARD-sirius-8d97fd0d3b46
+- [기체 오버클럭](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-ae896eb0dcf99865 · KB-CARD-sirius-692246337507
+- [긴급 방호 체계](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-a81bfce50187ac69 · KB-CARD-sirius-5b705f1e3e5d
+- [무리한 투자](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-725236ab40c2f876 · KB-CARD-sirius-3ef8f570997e
+- [외상 거래](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-a0c01d7ec053a28a · KB-CARD-sirius-3c5fa467f6fd
+- [고위험 고수익](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-f2ae515cc8f731a6 · KB-CARD-sirius-3c06f1d87b6b
+- [한도 초과](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-62cc0fd6e849406a · KB-CARD-sirius-e18d0864f478
+- [오류 수정](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-5832f096e262cabc · KB-CARD-sirius-32063306401a
+- [손실 처리](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-f96e92fe7e85ec52 · KB-CARD-sirius-0072e1cd0086
+- [부실채권 정리](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-e5e4ddac55066f5a · KB-CARD-sirius-46dd8bc848fc
+- [채무불이행](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-3ba5eedfa2f158a4 · KB-CARD-sirius-fe5939b966e3
+- [손실의 전가](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-2955521e355d32b4 · KB-CARD-sirius-7d26b2e2ba4a
+- [자동 오류 검출](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-6e2f54d856069c79 · KB-CARD-sirius-3225376b984a
+- [손실의 자산화](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-ca92be3793b74ddb · KB-CARD-sirius-df42979562fd
+- [채권 설정](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-d737232f0a637313 · KB-CARD-sirius-aff1d3876d9a
+- [독촉장](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-ee3415c593d0cd5a · KB-CARD-sirius-3677e404e10a
+- [강압적 협상](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-83276e7993ebd96a · KB-CARD-sirius-66ffcee0d040
+- [미쳤습니까, 휴먼?](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-585617fa733c8038 · KB-CARD-sirius-89f313fb71de
+- [담보 압류](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-313be973b8b55889 · KB-CARD-sirius-ac16f4d3b974
+- [정당한 물리적 추심](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-6a04e0f5e722b286 · KB-CARD-sirius-8b6627af0f5c
+- [강제 집행](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-3a49093ad30bc211 · KB-CARD-sirius-32b028a9e6e4
+- [채무자 명단](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-6b8cae96b39155cf · KB-CARD-sirius-e7b67156c37b
+- [미수금 회수](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-33875da3190954d7 · KB-CARD-sirius-792c827a2336
+- [시리우스 론](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-eee894bab500b492 · KB-CARD-sirius-9f6d12a18fed
+- [채무 재조정](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-9ecfa8e1d07144f6 · KB-CARD-sirius-30f5ccf405fa
+- [협상 결렬](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-4936cbcff3edb2a6 · KB-CARD-sirius-3e50b84054a2
+- [전력 강타](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-6f7bd7de20af8bda · KB-CARD-sirius-980d00e96f50
+- [준비 운동](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-9cd7eeefeb19b2f0 · KB-CARD-sirius-e1e479ae2f88
+- [기계의 육체](02_characters/sirius/SIRIUS_V05_DATA.json) · KB-9fb1a3e8d3d1e355 · KB-CARD-sirius-68fbde52013b
+- [START_HERE.md](02_characters/sirius/START_HERE.md) · KB-5ee08ad601eb0f37
+- [APPROVAL_HISTORY.md](02_characters/approved_operator/APPROVAL_HISTORY.md) · KB-f8ffff74ee6eba8b
+- [BASELINE_OPERATOR_DESIGN_START.md](02_characters/approved_operator/BASELINE_OPERATOR_DESIGN_START.md) · KB-5fb5c0b22316c8bb
+- [CHARACTER_VOICE_APPROVED.md](02_characters/approved_operator/CHARACTER_VOICE_APPROVED.md) · KB-d0298b136d93ac55
+- [EXPRESSION_SCHEMA_EXAMPLE_PROPOSED.json](02_characters/approved_operator/EXPRESSION_SCHEMA_EXAMPLE_PROPOSED.json) · KB-e2a8116300c08b09
+- [OPERATOR_ABILITIES_APPROVED.md](02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md) · KB-127bf7a6d9406a4b
+- [OPERATOR_COMMON_APPROVED.md](02_characters/approved_operator/OPERATOR_COMMON_APPROVED.md) · KB-21259b8bcb40851a
+- [OPERATOR_DIALOGUE_APPROVED.json](02_characters/approved_operator/OPERATOR_DIALOGUE_APPROVED.json) · KB-e679557013ad2e1b
+- [OPERATOR_DIALOGUE_APPROVED.md](02_characters/approved_operator/OPERATOR_DIALOGUE_APPROVED.md) · KB-0834f2ad9827ffe5
+- [PORTRAIT_EXPRESSION_PROPOSAL.md](02_characters/approved_operator/PORTRAIT_EXPRESSION_PROPOSAL.md) · KB-363ed1822825f9d9
+- [SHA256SUMS.json](02_characters/approved_operator/SHA256SUMS.json) · KB-7e8f5cd9b6271651
+- [START_HERE.md](02_characters/approved_operator/START_HERE.md) · KB-acfae502ba031d32
+- [VALIDATION.md](02_characters/approved_operator/VALIDATION.md) · KB-c4339f25ae6dbe72
+- [baekha.json](02_characters/approved_operator/characters/baekha.json) · KB-312e31f295640ff6
+- [baekha.tsv](02_characters/approved_operator/characters/baekha.tsv) · KB-7e70c951e3ad1160
+- [borden.json](02_characters/approved_operator/characters/borden.json) · KB-1334664a18f16c91
+- [borden.tsv](02_characters/approved_operator/characters/borden.tsv) · KB-870f9f4e59a18964
+- [louis.json](02_characters/approved_operator/characters/louis.json) · KB-50ef068c34d30477
+- [louis.tsv](02_characters/approved_operator/characters/louis.tsv) · KB-070dd6b798c66a65
+- [risha.json](02_characters/approved_operator/characters/risha.json) · KB-b4fa2b8f66ba7d06
+- [risha.tsv](02_characters/approved_operator/characters/risha.tsv) · KB-3bed97b51815f9dc
+- [rubelia.json](02_characters/approved_operator/characters/rubelia.json) · KB-6d5c9b51788ae5a5
+- [rubelia.tsv](02_characters/approved_operator/characters/rubelia.tsv) · KB-0cc83219b0aa3a98
+- [sirius.json](02_characters/approved_operator/characters/sirius.json) · KB-602c003dc2897e02
+- [sirius.tsv](02_characters/approved_operator/characters/sirius.tsv) · KB-3d0addae22a6cbd6
+- [루이 인물 성경 발췌](02_characters/louis/PROFILE.md) · KB-3d998aa3041f6b10
+- [루이 자료실](02_characters/louis/README.md) · KB-97a76f343b872f03
+- [루벨리아 인물 성경 발췌](02_characters/rubelia/PROFILE.md) · KB-0763d53990b6385f
+- [루벨리아 자료실](02_characters/rubelia/README.md) · KB-2b4b027456c078ca
+- [보든 인물 성경 발췌](02_characters/borden/PROFILE.md) · KB-49e5801be92aed5b
+- [보든 자료실](02_characters/borden/README.md) · KB-68148e497bb73e93
+- [시리우스 인물 성경 발췌](02_characters/sirius/PROFILE.md) · KB-b2546ac15cf7777f
+- [시리우스 자료실](02_characters/sirius/README.md) · KB-4425fc7f2527b5d1
+- [리샤 인물 성경 발췌](02_characters/risha/PROFILE.md) · KB-bde67ace760bf921
+- [리샤 자료실](02_characters/risha/README.md) · KB-46bbd85352d82826
+- [백하 인물 성경 발췌](02_characters/baekha/PROFILE.md) · KB-d13ab8a07a402f0a
+- [백하 자료실](02_characters/baekha/README.md) · KB-cc6a1aaac111295f
+
+## 03_systems
+
+[상세 메타데이터](10_asset_index/catalog/03_systems.md) · 67개
+
+- [AKASHA_MASTER_SYSTEM.md](03_systems/AKASHA_MASTER_SYSTEM.md) · KB-4e0da46658f5c933
+- [OPERATOR_DESIGN_START.md](03_systems/OPERATOR_DESIGN_START.md) · KB-593e9559301b7ecd
+- [00_README.md](03_systems/original/00_README.md) · KB-406273ff5d531715
+- [01_SYSTEM_SPEC.md](03_systems/original/01_SYSTEM_SPEC.md) · KB-c94ae9b472d76a64
+- [02_CODEX_IMPLEMENTATION.md](03_systems/original/02_CODEX_IMPLEMENTATION.md) · KB-f4f1ce1a3b7a38a0
+- [03_AUDIT_AND_OPEN_ITEMS.md](03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md) · KB-8a2dde6d29d31640
+- [AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(1).md](03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25%281%29.md) · KB-82918f3e8bedd7c9
+- [AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(2).md](03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25%282%29.md) · KB-f0fa22d385c91119
+- [AKASHA_BALANCE_EVS.md](03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md) · KB-be16c9bafc984f40
+- [AKASHA_BATTLE_NEXT_SPEC.md](03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md) · KB-51cfc2008c3ed9d5
+- [AKASHA_CARD_INPUT_02B.md](03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md) · KB-cd009ca1106a9cc4
+- [AKASHA_CHARACTER_DESIGN.md](03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md) · KB-35aeddc8bd5490ed
+- [AKASHA_COMBAT_RULEBOOK.md](03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md) · KB-163a7723f8d43c63
+- [AKASHA_DESIGN_PRINCIPLES.md](03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md) · KB-d8c4f90608543a17
+- [AKASHA_RELIC_DESIGN_v0.1.md](03_systems/original/stage02_docs/AKASHA_RELIC_DESIGN_v0.1.md) · KB-b55ffb1b1c20f393
+- [AKASHA_RELIC_INPUT_02B.md](03_systems/original/stage02_docs/AKASHA_RELIC_INPUT_02B.md) · KB-0b6f44b7bbd5d54d
+- [CHARACTERS.md](03_systems/original/stage02_docs/CHARACTERS.md) · KB-fd7c09546ff39fd5
+- [DESIGN.md](03_systems/original/stage02_docs/DESIGN.md) · KB-2b23870540f63f42
+- [EXPANSION.md](03_systems/original/stage02_docs/EXPANSION.md) · KB-dea21dfacb23ff04
+- [REVISION-0.2.md](03_systems/original/stage02_docs/REVISION-0.2.md) · KB-2c1eecf821e5c464
+- [REVISION-0.3.1.md](03_systems/original/stage02_docs/REVISION-0.3.1.md) · KB-4157c9f1cd4b7afd
+- [REVISION-0.3.md](03_systems/original/stage02_docs/REVISION-0.3.md) · KB-1e181b58f2741ea6
+- [REVISION-0.4.md](03_systems/original/stage02_docs/REVISION-0.4.md) · KB-1d422ce2cf10cda7
+- [REVISION-0.5.1.md](03_systems/original/stage02_docs/REVISION-0.5.1.md) · KB-86686705574c9858
+- [REVISION-0.5.md](03_systems/original/stage02_docs/REVISION-0.5.md) · KB-dae0abaf93f07286
+- [REVISION-0.6.1.md](03_systems/original/stage02_docs/REVISION-0.6.1.md) · KB-a2da7a7120fcd1b2
+- [REVISION-0.6.2.md](03_systems/original/stage02_docs/REVISION-0.6.2.md) · KB-a5b2d012c67e3087
+- [REVISION-0.6.3.md](03_systems/original/stage02_docs/REVISION-0.6.3.md) · KB-44a6700b944921be
+- [REVISION-0.6.4.md](03_systems/original/stage02_docs/REVISION-0.6.4.md) · KB-48246b07fc174deb
+- [REVISION-0.6.5.md](03_systems/original/stage02_docs/REVISION-0.6.5.md) · KB-23f833c4ad092849
+- [REVISION-0.6.6.md](03_systems/original/stage02_docs/REVISION-0.6.6.md) · KB-d7ecfbf5b7825844
+- [REVISION-0.6.7.md](03_systems/original/stage02_docs/REVISION-0.6.7.md) · KB-ba8add1f95359bb9
+- [REVISION-0.6.8.md](03_systems/original/stage02_docs/REVISION-0.6.8.md) · KB-e65646101ef7a71e
+- [REVISION-0.6.md](03_systems/original/stage02_docs/REVISION-0.6.md) · KB-b1d99e74e76b28f9
+- [VALIDATION.md](03_systems/original/stage02_docs/VALIDATION.md) · KB-de796ac96eab29c1
+- [SCRIPT_REQUESTS.md](03_systems/original/stage02_docs/adventure/SCRIPT_REQUESTS.md) · KB-4c73099dd78c888a
+- [STAGE01_SAVE_SPEC.md](03_systems/original/stage02_docs/adventure/STAGE01_SAVE_SPEC.md) · KB-b21bec100c4fab20
+- [STAGE02_DECISIONS.md](03_systems/original/stage02_docs/adventure/STAGE02_DECISIONS.md) · KB-22f9e2872c87f575
+- [STAGE02_SAVE_SPEC.md](03_systems/original/stage02_docs/adventure/STAGE02_SAVE_SPEC.md) · KB-5eb330a65de0800f
+- [AKASHA_BATTLE_BALANCE_TEST_PLAN_v1.0.md](03_systems/original/stage02_docs/enemies-v1.0/AKASHA_BATTLE_BALANCE_TEST_PLAN_v1.0.md) · KB-ffaf3716246dfaf3
+- [AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md](03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md) · KB-24d0b501c087d6cb
+- [AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md](03_systems/original/stage02_docs/enemies-v1.0/AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md) · KB-68981d068b720ac4
+- [README.md](03_systems/original/stage02_docs/enemies-v1.0/README.md) · KB-8dcc9c5bba67c91e
+- [CANON.md](03_systems/original/stage02_docs/story/CANON.md) · KB-748f5bfb61fca0be
+- [CHARACTERS.md](03_systems/original/stage02_docs/story/CHARACTERS.md) · KB-0b74c857f08a96af
+- [CONTENT_REQUEST.md](03_systems/original/stage02_docs/story/CONTENT_REQUEST.md) · KB-1ba9549f595ba8f1
+- [CONTENT_SPEC.md](03_systems/original/stage02_docs/story/CONTENT_SPEC.md) · KB-0375b44066d7ad49
+- [DECISIONS_NEEDED.md](03_systems/original/stage02_docs/story/DECISIONS_NEEDED.md) · KB-0d3c0c85963941a8
+- [IMPLEMENTATION_REPORT.md](03_systems/original/stage02_docs/story/IMPLEMENTATION_REPORT.md) · KB-abf3099a7904799e
+- [LEGACY_INVENTORY.md](03_systems/original/stage02_docs/story/LEGACY_INVENTORY.md) · KB-e393022a72a7b78f
+- [RELEASE-0.7.0.md](03_systems/original/stage02_docs/story/RELEASE-0.7.0.md) · KB-6e0d9c8c7304f946
+- [RELEASE-0.7.1.md](03_systems/original/stage02_docs/story/RELEASE-0.7.1.md) · KB-112422f346c00931
+- [RELEASE-0.7.2.md](03_systems/original/stage02_docs/story/RELEASE-0.7.2.md) · KB-6023d30c563c7594
+- [STORY_ARCS.md](03_systems/original/stage02_docs/story/STORY_ARCS.md) · KB-33e64c2b4d8df980
+- [WIKI_REVIEW.md](03_systems/original/stage02_docs/story/WIKI_REVIEW.md) · KB-de04a6ccc53bac8d
+- [akasha_prologue_v1_2_CHANGELOG.md](03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_CHANGELOG.md) · KB-e0270f9bc1554626
+- [akasha_prologue_v1_2_CHARACTERS.md](03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_CHARACTERS.md) · KB-ce6334e153cabef6
+- [akasha_prologue_v1_2_HANDOFF.md](03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_HANDOFF.md) · KB-b1329a41260f775a
+- [akasha_prologue_v1_2_REVIEW.md](03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_REVIEW.md) · KB-cbe0d9d95d6b327a
+- [AKASHA_RELIC_DESIGN_v0.1.md](03_systems/original/stage02_docs/AKASHA_RELIC_DESIGN_v0.1.md) · KB-ec48c8da8a54228a
+- [00_README.md](03_systems/original/00_README.md) · KB-91bca61dd3c96995
+- [01_SYSTEM_SPEC.md](03_systems/original/01_SYSTEM_SPEC.md) · KB-5b484799023abfec
+- [02_CODEX_IMPLEMENTATION.md](03_systems/original/02_CODEX_IMPLEMENTATION.md) · KB-7d00db12f991ecd9
+- [03_AUDIT_AND_OPEN_ITEMS.md](03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md) · KB-9bbad937e27bc9ec
+- [AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25.md](03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25%282%29.md) · KB-7ceaaade76ba08b7
+- [SCRIPT_REQUESTS.md](03_systems/original/stage02_docs/adventure/SCRIPT_REQUESTS.md) · KB-55cfd4dc62531da4
+- [STAGE02_SAVE_SPEC.md](03_systems/original/stage02_docs/adventure/STAGE02_SAVE_SPEC.md) · KB-2fd0f377ab68b4e5
+
+## 04_cards
+
+[상세 메타데이터](10_asset_index/catalog/04_cards.md) · 131개
+
+- [AKASHA_COMMON_CARD_DESIGN_v0.1.md](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-bda742901e691769
+- [연속 타격](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-94dca22af7a310e4 · common_combo_strike
+- [강타](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-7b3c9e1b14fbb92f · common_heavy_strike
+- [정밀 사격](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-b1e2a5e7db313c39 · common_precision_shot
+- [열상](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-50dbedf54005e973 · common_laceration
+- [견제 사격](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-046f4e2cd8709bf5 · common_suppressive_shot
+- [급소 공격](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-97801d07065bddb8 · common_vital_strike
+- [방어 태세](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-460fc1ba3db98ec0 · common_defensive_stance
+- [긴급 엄폐](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-7c5dc69b0d2c3f31 · common_emergency_cover
+- [엄호](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-870222a2ab5a048a · common_cover_ally
+- [집중](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-19f7511b89709c2d · common_focus
+- [전술 분석](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-f22be2b3b9195e47 · common_tactical_analysis
+- [심호흡](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-1638aec03b380739 · common_deep_breath
+- [전투 각성](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-dc771d1976bdee25 · common_combat_awakening
+- [방어 집중](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-83cf5c95e378e6a1 · common_guard_focus
+- [응급처치](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-9acd3aa7fd97732c · common_first_aid
+- [잔여 전력](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-2afb298f40f3727f · common_remaining_force
+- [임기응변](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-7cdbcb122195d676 · common_improvise
+- [난도질](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-74b56dc1274c786f · common_flurry
+- [상처 벌리기](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-468bb993beeca4bf · common_open_wound
+- [무장 해제](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-da2fb92e8ceee2d5 · common_disarm
+- [전투 훈련](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-d2d331e64eb0779e · common_combat_training
+- [방어 훈련](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-c373949fe7632255 · common_guard_training
+- [전술 재편](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-05d2dd3ab74c9650 · common_tactical_reform
+- [정신 집중](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-c0cddb8669adf3c2 · common_mental_focus
+- [해독제](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-0083459efa5e6420 · common_antidote
+- [의료 키트](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-fac59fcb61e6774b · common_medkit
+- [회복 촉진제](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-3338f5ff1581cf9f · common_regen_booster
+- [방어 장비](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-7409cb08e7155818 · common_defensive_gear
+- [전술 교본](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-0ca3657c3da15457 · common_tactics_manual
+- [되감기](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-02a8a6faea154623 · common_rewind
+- [최후의 수단](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-d78d6efd9843bcf7 · common_last_resort
+- [과잉 행동](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-3c6a173ac488285f · common_overaction
+- [후불제](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-e8da494a22c3aa78 · common_deferred_payment
+- [비장의 수](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-7ddaa59dfce0729d · common_trump_card
+- [재순환](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-0cf98b76b2b599f8 · common_recycle
+- [적응](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-56af863279adcb5c · common_adaptation
+- [한계 초월](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-69d2db0880920122 · common_transcendence
+- [전투 본능](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-0fc314d85ce5e6b1 · common_combat_instinct
+- [불굴의 의지](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-0114d26cb7c6e264 · common_indomitable_will
+- [준비된 전술](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-0ae5fc662d5059f6 · common_prepared_tactics
+- [AKASHA_EMBER_DESIGN_v0.1.md](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-764f0b10108b82c1
+- [블레이즈 샷](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-af3398ec5c16b861 · ember_blaze_shot
+- [히트 베일](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-acf0fcbeb802ee9c · ember_heat_veil
+- [이그니션](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-5ff4dc4756b16d9b · ember_ignition
+- [플레어 버스트](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-7f8b491e2a4f3db4 · ember_flare_burst
+- [스파크](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-8da7877fb486642b · ember_spark
+- [블레이징 엣지](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-4f393f5a99a5cf1b · ember_blazing_edge
+- [플레임 실드](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-c197afba432b237d · ember_flame_shield
+- [히트 사이클](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-e20103c8eb716add · ember_heat_cycle
+- [리이그니션](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-78c85ba7323c398d · ember_reignition
+- [애쉬 필드](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-874bae4b98746e81 · ember_ash_field
+- [인페르노](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-2974051d4b79d388 · ember_inferno
+- [애프터번](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-3352b37e31aed918 · ember_afterburn
+- [백드래프트](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-0fdf4a32a7efd7a8 · ember_backdraft
+- [체인 이럽션](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-994562470c19e027 · ember_chain_eruption
+- [피닉스 플레임](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-8d9b081959c9db01 · ember_phoenix_flame
+- [와일드파이어](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-878a465b5f20d3ab · ember_wildfire
+- [플래시포인트](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-199856df5448ea42 · ember_flashpoint
+- [오버히트](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-73db408c38874032 · ember_overheat
+- [이터널 플레임](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-3833d26649342ff6 · ember_eternal_flame
+- [AKASHA_GRAVITY_DESIGN_v0.1.md](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-6040c661477d2413
+- [그래비티 샷](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-c0080a51854fa962 · gravity_shot
+- [그래비티 가드](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-4cc3482167f049aa · gravity_guard
+- [그래비티 바인드](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-f933cec32e616646 · gravity_bind
+- [크러시 임팩트](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-610a2b3096989c56 · gravity_crush_impact
+- [제로 포인트](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-71e79616f62163d7 · gravity_zero_point
+- [그래비티 실드](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-552f22acf6b8aa3b · gravity_shield
+- [오비탈 슬링](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-65105fd364fee736 · gravity_orbital_sling
+- [헤비 프레셔](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-b3cf76ef5c61bf08 · gravity_heavy_pressure
+- [오비탈 웨이브](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-b2aab1fca6bf8e70 · gravity_orbital_wave
+- [중압](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-f415e0c31ec96e8f · gravity_pressure
+- [인력](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-fd421844fed083f3 · gravity_attraction
+- [중력 왜곡](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-e87fe8e9cc2ee464 · gravity_distortion
+- [그래비티 앵커](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-35fd4ab1839f4525 · gravity_anchor
+- [싱귤러 필드](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-4939034797a378a4 · gravity_singular_field
+- [이벤트 호라이즌](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-ba0257418f54eab5 · gravity_event_horizon
+- [오비탈 월](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-44926a9d16ce1495 · gravity_orbital_wall
+- [페이즈 시프트](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-af8bcecb69d3a149 · gravity_phase_shift
+- [싱귤러 코어](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-03bdcd431f88f352 · gravity_singular_core
+- [제로 그래비티](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-2bf20e63879c749e · gravity_zero_gravity
+- [AKASHA_PRISM_DESIGN_v0.2.md](04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md) · KB-72529205ddc9992c
+- [AKASHA_PRISM_DESIGN_v0.3.md](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2255d19c54a607b2
+- [프리즘 슬래시](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-153f3c531523c5dd · prism_slash
+- [라이트 실드](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-ee855812e89b7674 · prism_light_shield
+- [미라주 베일](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-fbec2daac64d6abb · prism_mirage_veil
+- [프리즘 버스트](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-e007f60c7c9a5215 · prism_relay
+- [리플렉트 엣지](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-c05667d7e494b346 · prism_edge
+- [크리스탈 월](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-faa3124c486c851c · bulwark
+- [레이디언트 커버](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-db766ba66b8beaf6 · prism_reserve
+- [글리머](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-494205c5ecaa7075 · prism_layer
+- [플래시 배리어](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-500edc5cafd2a184 · prism_flash_barrier
+- [프리즘 임팩트](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-6857163c7c54860a · shieldcast
+- [판타즘](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-9b54e8ad420e2306 · prism_phantasm
+- [스펙트럼 돔](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-e8590420da7557a8 · prism_bulwark
+- [루미너스 리커버리](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-38e98ae732528a0c · prism_guard
+- [레이저 리플렉션](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2734e53f71acce76 · prism_facet
+- [프리즘 코어](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-390db060661105d8 · prism_core
+- [이터널 프리즘](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-1d5d45b9a37fc122 · prism_reflect
+- [희귀](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-6d83f29c6de7b426 · prism_mirror_armor
+- [희귀](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-43126e1674c00762 · prism_hologram_decoy
+- [특별](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2ff0ce7ce4efe624 · prism_absolute_prism
+- [AKASHA_STRENGTH_DESIGN_v0.2.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md) · KB-93be9283b28d43c8
+- [AKASHA_STRENGTH_DESIGN_v0.3.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-1b8c46dfae7517bc
+- [임팩트 너클](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-8a4548a78c04099e · strength_strike
+- [아이언 가드](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-e1bd8618f133fc41 · strength_guard
+- [리미트 브레이커](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-649cef736a03889c · strength_drive
+- [파워 펌프](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-c161889c232b2ec5 · strength_pump
+- [래피드 크래시](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-01261f7e84c1cef0 · strength_flurry
+- [카운터 임팩트](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-86e3f19c0f5914c6 · strength_counter
+- [블리츠 러시](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-a4dc9954753143e9 · strength_rush
+- [그라운드 제로](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-e0c5a898eab980ea · strength_fault
+- [아머 브레이커](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-7cbedaefb3cf9c52 · strength_crack
+- [포스 차징](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-0a4574b74d13700a · strength_brace
+- [기가 브레이크](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-f7b992d131c99fcd · strength_finish
+- [풀 스로틀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-15e2700067ba8313 · strength_full_throttle
+- [머슬 포트리스](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2878529af17fec5d · strength_muscle_fortress
+- [오버드라이브](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-df19f08d61180b9a · strength_limit
+- [일반](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-0e1430d267142316 · strength_combat_booster
+- [희귀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2b9054e1081eb970 · strength_hyper_muscle
+- [희귀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-274f845acb0d1803 · strength_accelerator
+- [희귀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2264a482e1f567e3 · strength_max_out
+- [특별](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-d8ec72b4debceb75 · strength_breakthrough
+- [카드 찾기](04_cards/README.md) · KB-315f730d7641f10a
+- [AKASHA_COMMON_CARD_DESIGN_v0.1.md](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-921289fd1b0d9990
+- [AKASHA_STRENGTH_DESIGN_v0.2.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md) · KB-d5e275e93e2dd731
+- [AKASHA_PRISM_DESIGN_v0.2.md](04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md) · KB-5900fe23712ff340
+- [AKASHA_PRISM_DESIGN_v0.3.md](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-fac67f45313124ae
+- [AKASHA_STRENGTH_DESIGN_v0.3.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-338bdf1ae9612940
+- [AKASHA_EMBER_DESIGN_v0.1.md](04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md) · KB-02088143cedd1277
+- [AKASHA_GRAVITY_DESIGN_v0.1.md](04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md) · KB-7dc7c9b377b0b0bb
+
+## 05_scenarios
+
+[상세 메타데이터](10_asset_index/catalog/05_scenarios.md) · 36개
+
+- [QUEST_SCRIPTS.md](05_scenarios/approved/QUEST_SCRIPTS.md) · KB-76c5d2e758af2ad7
+- [REGISTRAR_SCRIPTS.md](05_scenarios/approved/REGISTRAR_SCRIPTS.md) · KB-87b7900fed63ab44
+- [SHIP_SCRIPTS.md](05_scenarios/approved/SHIP_SCRIPTS.md) · KB-3e8374d11c074051
+- [COUNTS.json](05_scenarios/approved/operator_expressions/COUNTS.json) · KB-3e3d576c1d7a4d84
+- [EXPRESSION_ASSIGNMENTS.json](05_scenarios/approved/operator_expressions/EXPRESSION_ASSIGNMENTS.json) · KB-aabab1b2a1500c08
+- [OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json](05_scenarios/approved/operator_expressions/OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json) · KB-a0cbeccd121b2ab5
+- [OPERATOR_EXPRESSION_REVIEW.md](05_scenarios/approved/operator_expressions/OPERATOR_EXPRESSION_REVIEW.md) · KB-1e9e10dfeedefcc8
+- [PORTRAIT_REGISTRY.json](05_scenarios/approved/operator_expressions/PORTRAIT_REGISTRY.json) · KB-c607f91bd390ece1
+- [SHA256SUMS.json](05_scenarios/approved/operator_expressions/SHA256SUMS.json) · KB-41865136cdfb6e96
+- [SOURCE_SHA256.json](05_scenarios/approved/operator_expressions/SOURCE_SHA256.json) · KB-189257935ded7ef3
+- [START_HERE.md](05_scenarios/approved/operator_expressions/START_HERE.md) · KB-11265b8f934726cd
+- [VALIDATION.md](05_scenarios/approved/operator_expressions/VALIDATION.md) · KB-fb443024fef65a0b
+- [baekha.json](05_scenarios/approved/operator_expressions/characters/baekha.json) · KB-b1f15533c84c5933
+- [baekha.tsv](05_scenarios/approved/operator_expressions/characters/baekha.tsv) · KB-9d10e71816340d02
+- [borden.json](05_scenarios/approved/operator_expressions/characters/borden.json) · KB-a618811486b6442a
+- [borden.tsv](05_scenarios/approved/operator_expressions/characters/borden.tsv) · KB-f14b996a79351f4d
+- [louis.json](05_scenarios/approved/operator_expressions/characters/louis.json) · KB-fa73d40a026c2016
+- [louis.tsv](05_scenarios/approved/operator_expressions/characters/louis.tsv) · KB-62a205f251b9f43d
+- [risha.json](05_scenarios/approved/operator_expressions/characters/risha.json) · KB-589824c58f53bc5b
+- [risha.tsv](05_scenarios/approved/operator_expressions/characters/risha.tsv) · KB-25c15e789c63cf63
+- [rubelia.json](05_scenarios/approved/operator_expressions/characters/rubelia.json) · KB-a5b4828c7962c39d
+- [rubelia.tsv](05_scenarios/approved/operator_expressions/characters/rubelia.tsv) · KB-62c63def15424223
+- [sirius.json](05_scenarios/approved/operator_expressions/characters/sirius.json) · KB-79ecc660bb6ec6f2
+- [sirius.tsv](05_scenarios/approved/operator_expressions/characters/sirius.tsv) · KB-bd7e0eb31a76b205
+- [CHECKS.md](05_scenarios/approved/prologue_original/CHECKS.md) · KB-a7206b9b27755b86
+- [README.md](05_scenarios/approved/prologue_original/README.md) · KB-bc49377f3620cbf2
+- [STAGE03_CODEX.md](05_scenarios/approved/prologue_original/STAGE03_CODEX.md) · KB-a667bd309354e7fe
+- [STAGE03_DECISION_PROPOSALS.md](05_scenarios/approved/prologue_original/STAGE03_DECISION_PROPOSALS.md) · KB-7178705ae252d428
+- [bindings.json](05_scenarios/approved/prologue_original/bindings.json) · KB-b50c10aa33131b54
+- [manifest.json](05_scenarios/approved/prologue_original/manifest.json) · KB-535471259cc6a718
+- [prologue.approved.json](05_scenarios/approved/prologue_original/prologue.approved.json) · KB-08919855f6efcf99
+- [prologue.readable.md](05_scenarios/approved/prologue_original/prologue.readable.md) · KB-ea6dfdf33a8267bc
+- [speakers.json](05_scenarios/approved/prologue_original/speakers.json) · KB-3b2f3465a994fb1b
+- [monitor-v1.1.json](05_scenarios/approved/monitor_v1.1/monitor-v1.1.json) · KB-623f8d9d3032f10a
+- [PLANET_SCRIPTS_APPROVED.md](05_scenarios/approved/monitor_v1.2/PLANET_SCRIPTS_APPROVED.md) · KB-4a910b13749fcceb
+- [monitor-v1.2.json](05_scenarios/approved/monitor_v1.2/monitor-v1.2.json) · KB-a50d0d0a58e691b6
+
+## 06_art_ui
+
+[상세 메타데이터](10_asset_index/catalog/06_art_ui.md) · 5개
+
+- [ASSET_MANIFEST.json](06_art_ui/ASSET_MANIFEST.json) · KB-bbdb137d429b481e
+- [PORTRAIT_REGISTRY_V12.json](06_art_ui/PORTRAIT_REGISTRY_V12.json) · KB-e0ee3e4e70f6f953
+- [BRAND_SPEC.md](06_art_ui/branding/BRAND_SPEC.md) · KB-44e7ac8931866e71
+- [THEME_TOKENS.proposed.json](06_art_ui/branding/THEME_TOKENS.proposed.json) · KB-ed215245b59d3e33
+- [FAR_LIGHT_MONITOR_V11_SPEC.md](06_art_ui/branding/FAR_LIGHT_MONITOR_V11_SPEC.md) · KB-d0f302de06a5aff3
+
+## 07_approvals
+
+[상세 메타데이터](10_asset_index/catalog/07_approvals.md) · 40개
+
+- [REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt](07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
+- [APPROVAL_LOG.md](07_approvals/APPROVAL_LOG.md) · KB-a20e71b33c85778b
+- [APPROVAL_OVERLAY_V12.json](07_approvals/APPROVAL_OVERLAY_V12.json) · KB-da75c37c08780d41
+- [BACKUP_VALIDATION.md](07_approvals/BACKUP_VALIDATION.md) · KB-dca1717044e0ff12
+- [CODEX_SYNC_LOG.md](07_approvals/CODEX_SYNC_LOG.md) · KB-5630f13dbeedd68d
+- [CONTENT_REGISTRY.md](07_approvals/CONTENT_REGISTRY.md) · KB-12f5a08486239f26
+- [CURRENT_STATUS_V11.md](07_approvals/CURRENT_STATUS_V11.md) · KB-062919e115a2b32e
+- [CURRENT_STATUS_V12.md](07_approvals/CURRENT_STATUS_V12.md) · KB-149e02572b90f965
+- [OPEN_ITEMS.md](07_approvals/OPEN_ITEMS.md) · KB-911d934578a037b0
+- [SCRIPT_TRACKER.md](07_approvals/SCRIPT_TRACKER.md) · KB-95497ccdcfdb4954
+- [SOURCE_REGISTRY.json](07_approvals/SOURCE_REGISTRY.json) · KB-73de8319bbb02080
+- [SOURCE_REGISTRY_V12.json](07_approvals/SOURCE_REGISTRY_V12.json) · KB-fd2c03abc0ead05b
+- [VALIDATION_V12.md](07_approvals/VALIDATION_V12.md) · KB-ddd2ef645de742a1
+- [APPROVAL_LOG.md](07_approvals/history/v1.0/00_management/APPROVAL_LOG.md) · KB-eb5f61dcb4699b08
+- [BACKUP_VALIDATION.md](07_approvals/history/v1.0/00_management/BACKUP_VALIDATION.md) · KB-35b98bbc5cb03147
+- [CODEX_SYNC_LOG.md](07_approvals/history/v1.0/00_management/CODEX_SYNC_LOG.md) · KB-4d996c09f7380d3c
+- [CONTENT_REGISTRY.md](07_approvals/history/v1.0/00_management/CONTENT_REGISTRY.md) · KB-1fb37e13a1503b56
+- [OPEN_ITEMS.md](07_approvals/history/v1.0/00_management/OPEN_ITEMS.md) · KB-8415c3c048f748b3
+- [COMBAT_DESIGN.md](07_approvals/history/v1.0/04_characters/COMBAT_DESIGN.md) · KB-1bf6804fc8e47e6d
+- [MANIFEST_SHA256.tsv](07_approvals/history/v1.0/MANIFEST_SHA256.tsv) · KB-1416cdbbde26809b
+- [START_HERE.md](07_approvals/history/v1.0/START_HERE.md) · KB-1e718fb132563594
+- [MANIFEST_SHA256.tsv](07_approvals/history/v1.1/MANIFEST_SHA256.tsv) · KB-f7f51b089b341b66
+- [START_HERE.md](07_approvals/history/v1.1/START_HERE.md) · KB-8769a2425e2c9533
+- [MANIFEST_SHA256.tsv](07_approvals/history/v1.2/MANIFEST_SHA256.tsv) · KB-dbd8bc5fae49fa5e
+- [START_HERE.md](07_approvals/history/v1.2/START_HERE.md) · KB-f868f51d89281541
+- [APPROVAL_LOG_V13.md](07_approvals/APPROVAL_LOG_V13.md) · KB-3d7bb5a70a168d1c
+- [APPROVAL_OVERLAY_V13.json](07_approvals/APPROVAL_OVERLAY_V13.json) · KB-37248aec712d77cd
+- [CURRENT_STATUS_V13.md](07_approvals/CURRENT_STATUS_V13.md) · KB-5b5767d41157acad
+- [HANDOFF_V13.md](07_approvals/HANDOFF_V13.md) · KB-bce309d10304c611
+- [PHASE_D_ENTRY.md](07_approvals/PHASE_D_ENTRY.md) · KB-b7a5abf9729a070a
+- [RETURN_VERIFICATION_V13.json](07_approvals/RETURN_VERIFICATION_V13.json) · KB-932dc1e55c477bb1
+- [VALIDATION_V13.md](07_approvals/VALIDATION_V13.md) · KB-aa4354f9644c9d66
+- [START_HERE.md](07_approvals/history/v1.3/START_HERE.md) · KB-615bf1e58193bba9
+- [MANIFEST_SHA256.tsv](07_approvals/history/v1.3/MANIFEST_SHA256.tsv) · KB-bc8d0a8e1d60d317
+- [REBOOT_03_1_DIRECTIVE.md](07_approvals/approved_directives/REBOOT_03_1_DIRECTIVE.md) · KB-48c6f328863a4e01
+- [REBOOT_03_2_DIRECTIVE.md](07_approvals/approved_directives/REBOOT_03_2_DIRECTIVE.md) · KB-707b40722bfd8fcc
+- [CURRENT_STATUS_V14.md](07_approvals/CURRENT_STATUS_V14.md) · KB-7465da39f8a75373
+- [PHASE_D_4A_INITIAL_REVIEW.md](07_approvals/PHASE_D_4A_INITIAL_REVIEW.md) · KB-f1fc68c5da72c17d
+- [APPROVAL_OVERLAY_V14.json](07_approvals/APPROVAL_OVERLAY_V14.json) · KB-8081969a6fdc437d
+- [RETURN_VERIFICATION_V14.json](07_approvals/RETURN_VERIFICATION_V14.json) · KB-4e473925de03eb68
+
+## 08_roadmap
+
+[상세 메타데이터](10_asset_index/catalog/08_roadmap.md) · 2개
+
+- [HANDOFF_V15_REBOOT_04_C.md.txt](08_roadmap/HANDOFF_V15_REBOOT_04_C.md) · KB-7d16064ff4ab16cb
+- [새 ChatGPT 채팅용 재개 지시서](08_roadmap/RESUME.md) · KB-8fa0d2129129d681
+
+## 09_development
+
+[상세 메타데이터](10_asset_index/catalog/09_development.md) · 90개
+
+- [AKASHA_CHECKPOINT_v1.3_REBUILD.py](09_development/rebuild/AKASHA_CHECKPOINT_v1.3_REBUILD.py) · KB-772996f890afe2e0
+- [AKASHA_CHECKPOINT_v1.4_REBUILD.py](09_development/rebuild/AKASHA_CHECKPOINT_v1.4_REBUILD.py) · KB-680234be07dabcb5
+- [CREW_MEETING_AND_DIALOGUE.md](09_development/drafts/CREW_MEETING_AND_DIALOGUE.md) · KB-f122a8b5bd5d7e67
+- [CODEX_CONTENT_DELTA.md](09_development/CODEX_CONTENT_DELTA.md) · KB-4d4d28ffbdbf69ee
+- [AKASHA_REBOOT_00_BROWSER_LOG.txt](09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt) · KB-0d1bba2d3dd6d9be
+- [AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md](09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md) · KB-2cfbe41100e524b9
+- [AKASHA_REBOOT_00_SCRIPT_REQUESTS.md](09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md) · KB-d2d8766cfd26597a
+- [AKASHA_REBOOT_00_TEST_LOG.txt](09_development/original/AKASHA_REBOOT_00_TEST_LOG.txt) · KB-524c4506f32dc051
+- [AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md](09_development/original/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md) · KB-e7d6ff5ab00c4693
+- [AKASHA_REBOOT_01_SHA256.json](09_development/original/AKASHA_REBOOT_01_SHA256.json) · KB-2ec82ae1539f837b
+- [AKASHA_REBOOT_02_AUTOMATIC.txt](09_development/original/AKASHA_REBOOT_02_AUTOMATIC.txt) · KB-7dd6b4d250051b3e
+- [AKASHA_REBOOT_02_BROWSER.txt](09_development/original/AKASHA_REBOOT_02_BROWSER.txt) · KB-cd9e1a95392f3a70
+- [AKASHA_REBOOT_02_FACILITIES.csv](09_development/original/AKASHA_REBOOT_02_FACILITIES.csv) · KB-1795dfed5472b324
+- [AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md](09_development/original/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md) · KB-2fc829f04f7b9353
+- [AKASHA_REBOOT_02_LEGACY_TESTS.txt](09_development/original/AKASHA_REBOOT_02_LEGACY_TESTS.txt) · KB-db63bb5861e56078
+- [AKASHA_REBOOT_02_SHA256.json](09_development/original/AKASHA_REBOOT_02_SHA256.json) · KB-12795ee6837164f8
+- [SCRIPT_REQUESTS(1).md](09_development/original/SCRIPT_REQUESTS%281%29.md) · KB-f350bd1066fbceef
+- [SCRIPT_REQUESTS.md](09_development/original/SCRIPT_REQUESTS.md) · KB-cfec3c92062f6632
+- [STAGE02_SAVE_SPEC.md](09_development/original/STAGE02_SAVE_SPEC.md) · KB-7188e5fc3c673d03
+- [CODEX_ACCEPTANCE_TEST_SPEC.md](09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md) · KB-fe910252f5435c65
+- [CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md](09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md) · KB-4d43593c376ea40c
+- [CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md](09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md) · KB-efc63943bd6043ad
+- [AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md](09_development/returns/reboot03_1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md) · KB-8e9dcaf17963a8b6
+- [FAR_LIGHT_MONITOR_V11_BROWSER.txt](09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_BROWSER.txt) · KB-b0f3af4ad26d65b7
+- [FAR_LIGHT_MONITOR_V11_INTEGRITY.json](09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json) · KB-1f983d80ead57364
+- [FAR_LIGHT_MONITOR_V11_REGRESSION.txt](09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt) · KB-31e86763be232750
+- [AKASHA_REBOOT_03_AUTOMATIC.txt](09_development/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt) · KB-7c72c4e1e7d1cfb4
+- [AKASHA_REBOOT_03_BROWSER.txt](09_development/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt) · KB-38d114578f7b642b
+- [AKASHA_REBOOT_03_INTEGRITY.json](09_development/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json) · KB-bc3e297295a6d0a5
+- [AKASHA_REBOOT_03_LEGACY_TESTS.txt](09_development/returns/reboot03/AKASHA_REBOOT_03_LEGACY_TESTS.txt) · KB-4e8387382ea90879
+- [FAR_LIGHT_03_SAVE_REGISTERED.json](09_development/returns/reboot03/FAR_LIGHT_03_SAVE_REGISTERED.json) · KB-1c5378a93faed544
+- [STAGE03_OPEN_ITEMS.md](09_development/returns/reboot03/STAGE03_OPEN_ITEMS.md) · KB-7c2e070c7409c7b1
+- [STAGE03_SAVE_SPEC.md](09_development/returns/reboot03/STAGE03_SAVE_SPEC.md) · KB-024981fd90dbc433
+- [STAGE03_SCRIPT_REQUESTS.md](09_development/returns/reboot03/STAGE03_SCRIPT_REQUESTS.md) · KB-386fbb6e1b6ab055
+- [FAR_LIGHT_TITLE_V10_BROWSER.txt](09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_BROWSER.txt) · KB-b996b7e7fa502ffe
+- [FAR_LIGHT_TITLE_V10_INTEGRITY.json](09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_INTEGRITY.json) · KB-c80d6f1cddaa9f4f
+- [AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md](09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md) · KB-fd24cedcf0866c55
+- [FAR_LIGHT_MONITOR_V12_BROWSER.txt](09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt) · KB-0f4eac44face184b
+- [FAR_LIGHT_MONITOR_V12_REGRESSION.txt](09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_REGRESSION.txt) · KB-6affdeef056915b2
+- [FAR_LIGHT_MONITOR_V12_INTEGRITY.json](09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_INTEGRITY.json) · KB-b5fef236d99aa268
+- [START_HERE.md](09_development/checkpoint/START_HERE.md) · KB-dc949a6c7e09185f
+- [MANIFEST_SHA256.tsv](09_development/checkpoint/MANIFEST_SHA256.tsv) · KB-33a2206f6fed2998
+- [AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md](09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md) · KB-9a52f2569a8a681c
+- [AKASHA_UPKEEP_CONTENT_REVIEW.md](09_development/history/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md) · KB-4f038c10763c1c3b
+- [AKASHA_CODEX_02B_COMMON_CARD_IMPLEMENTATION_REQUEST.md](09_development/history/26.11.24/10/AKASHA_CODEX_02B_COMMON_CARD_IMPLEMENTATION_REQUEST.md) · KB-7d69659188e7713d
+- [AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md](09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md) · KB-7f7d8a11f8800164
+- [akasha_prologue_v1_3_APPROVED.json](09_development/history/26.11.24/2/akasha_prologue_v1_3_APPROVED.json) · KB-e320d4013e5605b4
+- [AKASHA_BATTLE_NEXT_SPEC.md](09_development/history/26.11.24/3/AKASHA_BATTLE_NEXT_SPEC.md) · KB-d3e3c48e521b77c4
+- [AKASHA_CARD_INPUT_02B.md](09_development/history/26.11.24/3/AKASHA_CARD_INPUT_02B.md) · KB-f8acb5adc20a2aec
+- [AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md](09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md) · KB-b58b47af1dc507c0
+- [AKASHA_BATTLE_NEXT_SPEC.md](09_development/history/26.11.24/4/AKASHA_BATTLE_NEXT_SPEC.md) · KB-cdc026aca1f22dd5
+- [AKASHA_CARD_INPUT_02B.md](09_development/history/26.11.24/4/AKASHA_CARD_INPUT_02B.md) · KB-fa7877c5520fa94b
+- [AKASHA_CODEX_02B_COMMON_RULES_REPORT.md](09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md) · KB-19155e35ab1c1b7e
+- [AKASHA_CODEX_02B_STRENGTH_IMPLEMENTATION_REQUEST.md](09_development/history/26.11.24/5/AKASHA_CODEX_02B_STRENGTH_IMPLEMENTATION_REQUEST.md) · KB-dee25bc00d3ba0bb
+- [AKASHA_CODEX_02B_PRISM_IMPLEMENTATION_REQUEST.md](09_development/history/26.11.24/6/AKASHA_CODEX_02B_PRISM_IMPLEMENTATION_REQUEST.md) · KB-dea4310c0bab6eaa
+- [AKASHA_CODEX_02B_GROWTH_EXPANSION_REQUEST.md](09_development/history/26.11.24/7/AKASHA_CODEX_02B_GROWTH_EXPANSION_REQUEST.md) · KB-0ef44e2819849915
+- [AKASHA_CODEX_02B_EMBER_IMPLEMENTATION_REQUEST.md](09_development/history/26.11.24/8/AKASHA_CODEX_02B_EMBER_IMPLEMENTATION_REQUEST.md) · KB-cedd13b733264c30
+- [AKASHA_CODEX_02B_GRAVITY_IMPLEMENTATION_REQUEST.md](09_development/history/26.11.24/9/AKASHA_CODEX_02B_GRAVITY_IMPLEMENTATION_REQUEST.md) · KB-5dfa0ad8ad23da10
+- [AKASHA_CODEX_02B_RELIC_IMPLEMENTATION_REQUEST.md](09_development/history/26.11.25/1/AKASHA_CODEX_02B_RELIC_IMPLEMENTATION_REQUEST.md) · KB-3bdd4620beee3586
+- [AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md](09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md) · KB-94da909a15a7b3f5
+- [BALANCE_REPORT.md](09_development/history/26.11.25/2/BALANCE_REPORT.md) · KB-de8a49718de52a8c
+- [AKASHA_REBOOT_03_AUTOMATIC.txt](09_development/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt) · KB-5cc26a29e6f79b00
+- [AKASHA_REBOOT_03_BROWSER.txt](09_development/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt) · KB-ba13ead823588701
+- [AKASHA_REBOOT_03_INTEGRITY.json](09_development/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json) · KB-308fd14eaa750b4d
+- [AKASHA_REBOOT_03_LEGACY_TESTS.txt](09_development/returns/reboot03/AKASHA_REBOOT_03_LEGACY_TESTS.txt) · KB-7a326f9ba4dcb3ed
+- [AKASHA_v0.8.10_BALANCE_REPORT.md](09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md) · KB-c063250414068c2e
+- [FAR_LIGHT_03_SAVE_REGISTERED.json](09_development/returns/reboot03/FAR_LIGHT_03_SAVE_REGISTERED.json) · KB-a0f7fb50f212a782
+- [STAGE03_OPEN_ITEMS.md](09_development/returns/reboot03/STAGE03_OPEN_ITEMS.md) · KB-87d22983492801ad
+- [STAGE03_SAVE_SPEC.md](09_development/returns/reboot03/STAGE03_SAVE_SPEC.md) · KB-cc0b7b6bda5f03bf
+- [STAGE03_SCRIPT_REQUESTS.md](09_development/returns/reboot03/STAGE03_SCRIPT_REQUESTS.md) · KB-63f92787d3aef562
+- [FAR_LIGHT_TITLE_V10_BROWSER.txt](09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_BROWSER.txt) · KB-2bf6d30cee9e438d
+- [FAR_LIGHT_TITLE_V10_INTEGRITY.json](09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_INTEGRITY.json) · KB-ee1e367d03b09140
+- [AKASHA_REBOOT_00_BROWSER_LOG.txt](09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt) · KB-4afc194659a97ad0
+- [AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md](09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md) · KB-d129c67e574d4558
+- [AKASHA_REBOOT_00_SCRIPT_REQUESTS.md](09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md) · KB-890354719f1e5e7a
+- [AKASHA_REBOOT_00_TEST_LOG.txt](09_development/original/AKASHA_REBOOT_00_TEST_LOG.txt) · KB-e4ce11d1d5984a54
+- [AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md](09_development/original/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md) · KB-cdf9768135788be7
+- [AKASHA_REBOOT_01_SHA256.json](09_development/original/AKASHA_REBOOT_01_SHA256.json) · KB-e3db774581dc8ae1
+- [SCRIPT_REQUESTS.md](09_development/original/SCRIPT_REQUESTS.md) · KB-3f66beb97532f7d3
+- [AKASHA_REBOOT_02_AUTOMATIC.txt](09_development/original/AKASHA_REBOOT_02_AUTOMATIC.txt) · KB-9ae15b0ab68917b6
+- [AKASHA_REBOOT_02_BROWSER.txt](09_development/original/AKASHA_REBOOT_02_BROWSER.txt) · KB-06e92796a7523036
+- [AKASHA_REBOOT_02_FACILITIES.csv](09_development/original/AKASHA_REBOOT_02_FACILITIES.csv) · KB-53ef556ce2a0640f
+- [AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md](09_development/original/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md) · KB-7f435a331fc0552b
+- [AKASHA_REBOOT_02_LEGACY_TESTS.txt](09_development/original/AKASHA_REBOOT_02_LEGACY_TESTS.txt) · KB-0d31017532e52894
+- [AKASHA_REBOOT_02_SHA256.json](09_development/original/AKASHA_REBOOT_02_SHA256.json) · KB-608b6839f0565710
+- [AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md](09_development/returns/reboot03_1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md) · KB-7287a2ece1658ade
+- [FAR_LIGHT_MONITOR_V11_BROWSER.txt](09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_BROWSER.txt) · KB-d36a6439af576bec
+- [FAR_LIGHT_MONITOR_V11_INTEGRITY.json](09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json) · KB-1375e78dc1d012e7
+- [FAR_LIGHT_MONITOR_V11_REGRESSION.txt](09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt) · KB-a0f1a4490520556c
+- [지식베이스 구축·검수 보고서](09_development/BUILD_REPORT.md) · KB-a18bc3b70954ca57
+
+## 10_asset_index
+
+[상세 메타데이터](10_asset_index/catalog/10_asset_index.md) · 168개
+
+- [AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md](10_asset_index/ASSETS.json) · KB-ce716510489c20cf
+- [AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip](10_asset_index/ASSETS.json) · KB-78aad6a3dc3fd2e2
+- [FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif](10_asset_index/ASSETS.json) · KB-0462d4ed40c06362
+- [FAR_LIGHT_MONITOR_V12_BROWSER.txt](10_asset_index/ASSETS.json) · KB-eb621e6f8b3fd2d5
+- [FAR_LIGHT_MONITOR_V12_INTEGRITY.json](10_asset_index/ASSETS.json) · KB-bfd7bededf568ff0
+- [FAR_LIGHT_MONITOR_V12_REGRESSION.txt](10_asset_index/ASSETS.json) · KB-69342113af47d0b9
+- [FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-42acdfeb67572195
+- [FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-444436c6596ae31b
+- [AKASHA_MASTER_CHECKPOINT_v1.0.zip](10_asset_index/ASSETS.json) · KB-b347eb71806c1ea0
+- [루벨리아, 장막을 쓴 반룡 귀족 warrior.png](10_asset_index/ASSETS.json) · KB-da4b0e316c9d48b8
+- [보든 이튼스의 MRGA 방송 장비 초상.png](10_asset_index/ASSETS.json) · KB-a64282162a651f08
+- [붉은 머리의 방패 기사 리샤.png](10_asset_index/ASSETS.json) · KB-454098077d9beda5
+- [비밀스러운 미소의 여우 전술가.png](10_asset_index/ASSETS.json) · KB-10e70eb5085bcb3b
+- [시리우스_ 황금빛 사색의 안드로이드.png](10_asset_index/ASSETS.json) · KB-1948fb29ed7939cb
+- [장난스러운 마도공학자 루이와 볼트.png](10_asset_index/ASSETS.json) · KB-f6c672408cd79305
+- [AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-3fcad600af3d10d7
+- [AKASHA_BORDEN_V03_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-2880e8e5ac35bf6e
+- [AKASHA_LOUIS_V05_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-128ba67d8c85245a
+- [AKASHA_RISHA_V08_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-a91db67297087c82
+- [AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-74b086af17b52f0b
+- [AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-d6d1c5e8b34f90c6
+- [AKASHA_MASTER_CHECKPOINT_v1.1.zip](10_asset_index/ASSETS.json) · KB-9f6e5e0c456cede6
+- [AKASHA_OPERATOR_APPROVED_V1.0.zip](10_asset_index/ASSETS.json) · KB-197f4346e330258f
+- [AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-6bf87d4399aba867
+- [AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-444aefa9d10faf60
+- [AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-3e7731f9735d32bc
+- [AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-7dc43c9ecf4322c4
+- [AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-e1b261dad7bcff73
+- [AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-610561baf9bec564
+- [AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip](10_asset_index/ASSETS.json) · KB-cbd977398a54dd2a
+- [AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip](10_asset_index/ASSETS.json) · KB-e919eb11de8ad6a7
+- [AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip](10_asset_index/ASSETS.json) · KB-0f300af9895d98e2
+- [AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip](10_asset_index/ASSETS.json) · KB-ad7f45f8a1ba34f7
+- [Akasa+Universe+Wiki-20261119091940(2).xml](10_asset_index/ASSETS.json) · KB-9e12d86099e605d5
+- [귀 황국.pdf](10_asset_index/ASSETS.json) · KB-9a58ffc54cb868c2
+- [난쟁이.pdf](10_asset_index/ASSETS.json) · KB-6086ca4c22965694
+- [리빌.pdf](10_asset_index/ASSETS.json) · KB-6e809de280c43efd
+- [미먼.pdf](10_asset_index/ASSETS.json) · KB-c83e86853bd5fe2f
+- [반전세계.pdf](10_asset_index/ASSETS.json) · KB-cb2542cf76f99bdd
+- [수인.pdf](10_asset_index/ASSETS.json) · KB-fbda903afdcdb9f2
+- [스툴루손.pdf](10_asset_index/ASSETS.json) · KB-086a6f286a40175f
+- [엘프.pdf](10_asset_index/ASSETS.json) · KB-38f72aea9ff57925
+- [용인.pdf](10_asset_index/ASSETS.json) · KB-c31559d49ad5b267
+- [인간.pdf](10_asset_index/ASSETS.json) · KB-5a1bed3a9b0298fb
+- [티탄.pdf](10_asset_index/ASSETS.json) · KB-0fa3890febf2482f
+- [evs.cjs](10_asset_index/ASSETS.json) · KB-b0a3a923a48a5034
+- [aaron.png](10_asset_index/ASSETS.json) · KB-1d56ca3c1d9197b3
+- [linea.png](10_asset_index/ASSETS.json) · KB-eec6e2a0785c64a9
+- [reference_triptych.png](10_asset_index/ASSETS.json) · KB-e58b43628c54841e
+- [xiaoyan.png](10_asset_index/ASSETS.json) · KB-942c6793007b8a91
+- [CHARACTER_BIBLE.md](10_asset_index/ASSETS.json) · KB-915391c8276355ab
+- [original_TRPG_sheet.pdf](10_asset_index/ASSETS.json) · KB-eb9da8fa66a268d7
+- [portrait.png](10_asset_index/ASSETS.json) · KB-36f21d98a18dda7e
+- [original_TRPG_sheet.pdf](10_asset_index/ASSETS.json) · KB-0afce0bc3ece69b3
+- [portrait.png](10_asset_index/ASSETS.json) · KB-a8f5c490616f8d48
+- [LOUIS_V05_APPROVED.md](10_asset_index/ASSETS.json) · KB-233cf8765b3c2b69
+- [original_TRPG_sheet.pdf](10_asset_index/ASSETS.json) · KB-1e72ff6ef712b83c
+- [portrait.png](10_asset_index/ASSETS.json) · KB-60a353cacd5cca30
+- [original_TRPG_sheet.pdf](10_asset_index/ASSETS.json) · KB-f6c37911e3072ebc
+- [portrait.png](10_asset_index/ASSETS.json) · KB-078579f18b2ef99d
+- [original_TRPG_sheet.pdf](10_asset_index/ASSETS.json) · KB-1be75768d89faf71
+- [portrait.png](10_asset_index/ASSETS.json) · KB-0cfdefa18370ddd7
+- [original_TRPG_sheet.pdf](10_asset_index/ASSETS.json) · KB-1d20cfeda080c565
+- [portrait.png](10_asset_index/ASSETS.json) · KB-550c77714a0aff87
+- [루벨리아.pdf](10_asset_index/ASSETS.json) · KB-c5fe55410bf7c3d3
+- [루이.pdf](10_asset_index/ASSETS.json) · KB-9bb71d7b7b52d366
+- [리샤 티리어드.pdf](10_asset_index/ASSETS.json) · KB-598d01d81495853a
+- [백하.pdf](10_asset_index/ASSETS.json) · KB-32b7b041c382ae27
+- [보든 이튼스.pdf](10_asset_index/ASSETS.json) · KB-30c918d70fa0a01e
+- [시리우스.pdf](10_asset_index/ASSETS.json) · KB-e6ed5451cd79f751
+- [aaron.png](10_asset_index/ASSETS.json) · KB-395d9813f1238eb7
+- [baekha.png](10_asset_index/ASSETS.json) · KB-d067766cbcb0da05
+- [borden.png](10_asset_index/ASSETS.json) · KB-dcba33c2bf2c1b4d
+- [far_light_art_bible.png](10_asset_index/ASSETS.json) · KB-890d0a3374737911
+- [linea.png](10_asset_index/ASSETS.json) · KB-dcc3a56ac0484e52
+- [louis.png](10_asset_index/ASSETS.json) · KB-d7d81d375288f694
+- [risha.png](10_asset_index/ASSETS.json) · KB-1b9b41867cc610c2
+- [rubelia.png](10_asset_index/ASSETS.json) · KB-344452eca7e432f9
+- [sirius.png](10_asset_index/ASSETS.json) · KB-55e91e894c9d7421
+- [xiaoyan.png](10_asset_index/ASSETS.json) · KB-2f9854d79c49f3fb
+- [FAR_LIGHT_TITLE_APPROVED_CONCEPT.png](10_asset_index/ASSETS.json) · KB-3b14ec18bda482d3
+- [AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-fd5f7a12eba24e63
+- [AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-07cd728846f6ed01
+- [AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-c5a5ea42bc0a75c0
+- [AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-5f3ecdd665243e24
+- [AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-d3e8d9c4230307f6
+- [AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip](10_asset_index/ASSETS.json) · KB-55ccf91fc78672c0
+- [루벨리아.jpg](10_asset_index/ASSETS.json) · KB-86e0d4adc09e7ede
+- [루이.png](10_asset_index/ASSETS.json) · KB-54314805599cce3c
+- [리샤.png](10_asset_index/ASSETS.json) · KB-3cd433bb01da3de7
+- [백하.jpg](10_asset_index/ASSETS.json) · KB-f4e02b2e8f4d7b58
+- [보든.jpg](10_asset_index/ASSETS.json) · KB-bdf79e1c873c8188
+- [시리우스.jpg](10_asset_index/ASSETS.json) · KB-64312f35bfba2672
+- [AKASHA_REBOOT_00_AUDIT_REPORT.md](10_asset_index/ASSETS.json) · KB-7de353e4172165af
+- [AKASHA_REBOOT_00_BASELINE_BACKUP.zip](10_asset_index/ASSETS.json) · KB-80599c282d1fc2cb
+- [AKASHA_REBOOT_00_INTEGRITY.json](10_asset_index/ASSETS.json) · KB-c4ac73ec2dda207f
+- [AKASHA_REBOOT_01_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-9fb3f303e6028702
+- [AKASHA_REBOOT_01_SOURCE.zip](10_asset_index/ASSETS.json) · KB-ae0499b40c14cb89
+- [AKASHA_REBOOT_02_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-5839338046a82db0
+- [AKASHA_REBOOT_02_SOURCE.zip](10_asset_index/ASSETS.json) · KB-89771ae0fecb5079
+- [AKASHA_ENEMIES_v1.0_CODEX_PACKAGE(1).zip](10_asset_index/ASSETS.json) · KB-a568270517e04d8b
+- [AKASHA_PROJECT_Reboot_v1.0_Codex_Package.zip](10_asset_index/ASSETS.json) · KB-cc341989c2a0442b
+- [AKASHA_Reboot_Prologue_Stage03_Package_v1.zip](10_asset_index/ASSETS.json) · KB-a7c956d5a341d224
+- [AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-714c1cc3e3f98cfd
+- [AKASHA_BORDEN_V03_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-366bb7cb2f328250
+- [AKASHA_LOUIS_V05_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-6b606171f232e421
+- [AKASHA_RISHA_V08_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-730c955a7db34ff3
+- [AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-5f66ee3cd71cfb2a
+- [AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip](10_asset_index/ASSETS.json) · KB-30d0dbc929d4170e
+- [AKASHA_OPERATOR_APPROVED_V1.0.zip](10_asset_index/ASSETS.json) · KB-ff551217ebb40267
+- [AKASHA_OPERATOR_EXPRESSION_ASSIGNMENT_V1.0.zip](10_asset_index/ASSETS.json) · KB-634ec2cd4016eefb
+- [AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip](10_asset_index/ASSETS.json) · KB-3f1bc2782289c4aa
+- [FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif](10_asset_index/ASSETS.json) · KB-47fc23f7ada62eb8
+- [FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-498506131b60576a
+- [FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-e842bcaf922e196c
+- [AKASHA_REBOOT_03_SOURCE.zip](10_asset_index/ASSETS.json) · KB-70f62c9db2f8f942
+- [AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md](10_asset_index/ASSETS.json) · KB-dcd97fda16b0ec86
+- [FAR_LIGHT_03_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-f61bd70214a6a207
+- [FAR_LIGHT_REBOOT_03_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-199beda86946a0e1
+- [02-desktop-reference.png](10_asset_index/ASSETS.json) · KB-c0533548a6251abd
+- [04-portrait-touch.png](10_asset_index/ASSETS.json) · KB-41c2b7834fefa554
+- [AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md](10_asset_index/ASSETS.json) · KB-69eeae043dabd0f0
+- [AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip](10_asset_index/ASSETS.json) · KB-c711d9b8bbfe3c81
+- [FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-c457da14caeabe9d
+- [FAR_LIGHT_TITLE_UI_HANDOFF_v1.0.zip](10_asset_index/ASSETS.json) · KB-11e67fb50d59e071
+- [FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-0a41689b7e69b6f5
+- [AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip](10_asset_index/ASSETS.json) · KB-d41a51d7073d9b6b
+- [FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif](10_asset_index/ASSETS.json) · KB-328d7bc5f828c904
+- [FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-2e573ec4822b10d5
+- [AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md](10_asset_index/ASSETS.json) · KB-10de7113ba963080
+- [FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-c2ecc7558a286083
+- [AKASHA_v0.7.5.html](10_asset_index/ASSETS.json) · KB-1ba3ec2bbab6836c
+- [AKASHA_v0.7.5_source.zip](10_asset_index/ASSETS.json) · KB-d3e2687cb9b8427c
+- [AKASHA_v0.7.6.html](10_asset_index/ASSETS.json) · KB-4d7e7a5b9f6199fe
+- [AKASHA_v0.7.6_source.zip](10_asset_index/ASSETS.json) · KB-34d579831055590e
+- [AKASHA_v0.8.0.html](10_asset_index/ASSETS.json) · KB-f20b8fa3ca25b43a
+- [AKASHA_v0.8.0_source.zip](10_asset_index/ASSETS.json) · KB-b4c685ef65e3e960
+- [AKASHA_CODEX_00_AUDIT_REQUEST.md](10_asset_index/ASSETS.json) · KB-60bc0595307d1cb9
+- [AKASHA_v0.8.1.html](10_asset_index/ASSETS.json) · KB-51ba7acde679fa51
+- [AKASHA_v0.8.9.html](10_asset_index/ASSETS.json) · KB-195232dae740ab57
+- [AKASHA_v0.8.9_BALANCE_RESULTS.zip](10_asset_index/ASSETS.json) · KB-768f251ac1c9ff7a
+- [AKASHA_v0.8.9_source.zip](10_asset_index/ASSETS.json) · KB-98c53fe1979c5792
+- [AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip](10_asset_index/ASSETS.json) · KB-e74d1c42fd8e158f
+- [AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md](10_asset_index/ASSETS.json) · KB-9f6746e249debd05
+- [AKASHA_v0.8.10.html](10_asset_index/ASSETS.json) · KB-76932e61be191bde
+- [AKASHA_v0.8.10_EXPERIMENTS.zip](10_asset_index/ASSETS.json) · KB-9347688b0925ceff
+- [AKASHA_v0.8.10_source.zip](10_asset_index/ASSETS.json) · KB-68f3f7ccfa7105a1
+- [FAR_LIGHT_03_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-27e2b40666dac938
+- [FAR_LIGHT_REBOOT_03_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-c83173c3cc33da3b
+- [02-desktop-reference.png](10_asset_index/ASSETS.json) · KB-4928c7e5c321d95c
+- [04-portrait-touch.png](10_asset_index/ASSETS.json) · KB-18802f4187f72dfd
+- [AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md](10_asset_index/ASSETS.json) · KB-53646d8df02234aa
+- [AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip](10_asset_index/ASSETS.json) · KB-63b4c70e14b296b8
+- [FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-8645bbcb5fcdd9b8
+- [FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-a04e29bfd9eb21f0
+- [AKASHA_REBOOT_00_AUDIT_REPORT.md](10_asset_index/ASSETS.json) · KB-d9a383296218386a
+- [AKASHA_REBOOT_00_BASELINE_BACKUP.zip](10_asset_index/ASSETS.json) · KB-577cc83f26a91af0
+- [AKASHA_REBOOT_00_INTEGRITY.json](10_asset_index/ASSETS.json) · KB-ebb6ba6d11ccc2d3
+- [AKASHA_REBOOT_01_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-ed2093325959bbe8
+- [AKASHA_REBOOT_01_SOURCE.zip](10_asset_index/ASSETS.json) · KB-0113509726c38fed
+- [AKASHA_REBOOT_02_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-fae213fe8fcd9014
+- [AKASHA_REBOOT_02_SOURCE.zip](10_asset_index/ASSETS.json) · KB-5188c79b4e41bde0
+- [AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip](10_asset_index/ASSETS.json) · KB-1d092fb8aa10550c
+- [FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif](10_asset_index/ASSETS.json) · KB-ee05ec9aa1d90ac9
+- [FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip](10_asset_index/ASSETS.json) · KB-3e16fcf76b72e49a
+- [FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-f155537652f9fedd
+- [AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md](10_asset_index/ASSETS.json) · KB-a976f89b5c27dde7
+- [AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip](10_asset_index/ASSETS.json) · KB-caedb4c0d24c03fb

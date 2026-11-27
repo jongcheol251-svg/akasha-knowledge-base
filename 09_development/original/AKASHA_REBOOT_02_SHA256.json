@@ -1,0 +1,37 @@
+{
+  "outputs": {
+    "AKASHA_REBOOT_02_DEVELOPMENT.html": "166901f324adf17008afe1aa9a80c61cc0f6d4c88b7d280e327aac0fc419bf98",
+    "AKASHA_REBOOT_02_SOURCE.zip": "9504fa7f978b5f02dd4050ba68a9f01b7e9719046f7ccee51ee71f53840ecbf8"
+  },
+  "original_archives_unchanged": {
+    "AKASHA_REBOOT_01_DEVELOPMENT.html": "0d274976360aef4faaea971d6d50d00c6b05c116921f780d76649dbb3993338b",
+    "AKASHA_REBOOT_01_SOURCE.zip": "a6ac3f77149b267d858c23cab62827ced0f6abd8a3a970a1d01fcb074ea52e31",
+    "AKASHA_REBOOT_00_BASELINE_BACKUP.zip": "da7ead89649e10b6c28c467afdecf9a4821eb79e466da5302c566b09e5135df3"
+  },
+  "legacy_members_unchanged": 159,
+  "source_members": 178,
+  "rebuilt_html_byte_identical": true,
+  "rebuilt_source_members_byte_identical": true,
+  "changed_vs_stage01": [
+    "adventure-development.html",
+    "dist/adventure.css",
+    "dist/adventure.html",
+    "dist/js/adventure-app.js",
+    "dist/js/adventure-save.js",
+    "dist/js/adventure-state.js",
+    "docs/adventure/SCRIPT_REQUESTS.md",
+    "scripts/package-adventure.py",
+    "tests/adventure-stage01-browser.cjs",
+    "tests/adventure-stage01.test.cjs"
+  ],
+  "new_vs_stage01": [
+    "dist/js/adventure-crew.js",
+    "dist/js/adventure-facilities.js",
+    "dist/js/adventure-ship.js",
+    "docs/adventure/STAGE02_DECISIONS.md",
+    "docs/adventure/STAGE02_SAVE_SPEC.md",
+    "scripts/adventure-stage02-matrix.cjs",
+    "tests/adventure-stage02.test.cjs"
+  ],
+  "removed_vs_stage01": []
+}

@@ -1,0 +1,373 @@
+{
+  "format": "design-backup-not-runtime",
+  "designVersion": "0.5",
+  "status": "approved_design_not_implemented",
+  "character": "루이 윌리엄 드 바이스",
+  "baseHP": 50,
+  "energy": 3,
+  "draw": 5,
+  "handLimit": 10,
+  "frontCost": 2,
+  "operatorCost": 2,
+  "operatorAbilityStatus": "pending",
+  "mechanic": {
+    "initialMode": "inactive (before passive)",
+    "modes": [
+      "지원",
+      "전투"
+    ],
+    "chargeStacks": false,
+    "activation": "충전 effect only; choose mode without additional cost; active mode may change",
+    "endOfTurn": "clear unless explicitly maintained; automatic attacks before clear",
+    "linkSelfCharges": false,
+    "genericLinkActivationLimit": null,
+    "bothModes": "enabled by 모든 톱니바퀴는 맞물린다!",
+    "boltOwner": "루이",
+    "separateActor": false
+  },
+  "cards": [
+    {
+      "name": "번개의 창",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 3,
+      "base": {
+        "cost": 1,
+        "text": "피해 6. 지원: 피해 +3. 전투: 볼트가 피해 3."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "피해 8. 지원: 피해 +4. 전투: 볼트가 피해 4."
+      }
+    },
+    {
+      "name": "이능 방패",
+      "rarity": "일반",
+      "type": "스킬",
+      "starterCopies": 3,
+      "base": {
+        "cost": 1,
+        "text": "방어도 5. 충전."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "방어도 7. 충전."
+      }
+    },
+    {
+      "name": "마력 유도",
+      "rarity": "일반",
+      "type": "스킬",
+      "starterCopies": 1,
+      "base": {
+        "cost": 1,
+        "text": "방어도 2. 드로우 1. 충전."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "방어도 4. 드로우 1. 충전."
+      }
+    },
+    {
+      "name": "볼트, 부탁해!",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 1,
+      "base": {
+        "cost": 1,
+        "text": "볼트가 피해 6. 전투: 피해 +5."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "볼트가 피해 8. 전투: 피해 +6."
+      }
+    },
+    {
+      "name": "스크류드라이버",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 2,
+        "text": "피해 16. 지원: 피해 +5."
+      },
+      "upgraded": {
+        "cost": 2,
+        "text": "피해 20. 지원: 피해 +7."
+      }
+    },
+    {
+      "name": "마법 미사일",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "피해 6. 지원: 드로우 1."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "피해 8. 지원: 드로우 1."
+      }
+    },
+    {
+      "name": "전격 돌진",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "볼트가 피해 8. 전투: 피해 +3."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "볼트가 피해 10. 전투: 피해 +4."
+      }
+    },
+    {
+      "name": "전광석화",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "볼트가 피해 3×2. 전투: 타격 +1."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "볼트가 피해 4×2. 전투: 타격 +1."
+      }
+    },
+    {
+      "name": "보호의 팔찌",
+      "rarity": "일반",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "아군에게 방어도 6. 충전."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "아군에게 방어도 8. 충전."
+      }
+    },
+    {
+      "name": "고속 충전",
+      "rarity": "일반",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "드로우 2. 충전."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "드로우 3. 충전."
+      }
+    },
+    {
+      "name": "마공학적 해체",
+      "rarity": "일반",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "피해 8. 처치 시 충전."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "피해 10. 처치 시 충전."
+      }
+    },
+    {
+      "name": "비상용 배터리",
+      "rarity": "희귀",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 0,
+        "text": "드로우 1. 충전. 소멸."
+      },
+      "upgraded": {
+        "cost": 0,
+        "text": "드로우 2. 충전. 소멸."
+      }
+    },
+    {
+      "name": "정령 방호",
+      "rarity": "희귀",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "방어도 6. 지원: 방어도 +4."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "방어도 8. 지원: 방어도 +5."
+      }
+    },
+    {
+      "name": "보조 연산",
+      "rarity": "희귀",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "드로우 2. 지원: 순발력 1 획득. 소멸."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "드로우 3. 지원: 순발력 1 획득. 소멸."
+      }
+    },
+    {
+      "name": "번개 송곳니",
+      "rarity": "희귀",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "볼트가 피해 5. 전투: 취약 1."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "볼트가 피해 7. 전투: 취약 2."
+      }
+    },
+    {
+      "name": "교차 전격",
+      "rarity": "희귀",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "피해 7. 지원: 피해 +3. 전투: 볼트가 피해 4."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "피해 9. 지원: 피해 +4. 전투: 볼트가 피해 5."
+      }
+    },
+    {
+      "name": "연쇄 번개",
+      "rarity": "희귀",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 2,
+        "text": "볼트가 모든 적에게 피해 7. 전투: 각 피해 +3."
+      },
+      "upgraded": {
+        "cost": 2,
+        "text": "볼트가 모든 적에게 피해 9. 전투: 각 피해 +4."
+      }
+    },
+    {
+      "name": "스파크 폭발",
+      "rarity": "희귀",
+      "type": "공격",
+      "starterCopies": 0,
+      "base": {
+        "cost": 2,
+        "text": "모든 적에게 피해 8. 충전."
+      },
+      "upgraded": {
+        "cost": 2,
+        "text": "모든 적에게 피해 10. 충전."
+      }
+    },
+    {
+      "name": "전력 공급",
+      "rarity": "희귀",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "다른 아군에게 순발력 1 부여. 지원: 대상 드로우 1."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "다른 아군에게 순발력 1 부여. 지원: 대상 드로우 2."
+      }
+    },
+    {
+      "name": "잔류 전력",
+      "rarity": "희귀",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 1,
+        "text": "방어도 6. 이번 턴 충전 유지."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "방어도 8. 이번 턴 충전 유지."
+      }
+    },
+    {
+      "name": "완전 동기화",
+      "rarity": "특별",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 2,
+        "text": "충전. 전투 동안 턴 시작 시 충전. 소멸."
+      },
+      "upgraded": {
+        "cost": 1,
+        "text": "충전. 전투 동안 턴 시작 시 충전. 소멸."
+      }
+    },
+    {
+      "name": "모든 톱니바퀴는 맞물린다!",
+      "rarity": "특별",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 2,
+        "text": "전투 동안 충전 시 두 모드 활성화. 충전. 소멸."
+      },
+      "upgraded": {
+        "cost": 2,
+        "text": "전투 동안 충전 시 두 모드 활성화. 충전. 소멸. 지참."
+      }
+    },
+    {
+      "name": "볼트, 마음껏 뛰어놀아!",
+      "rarity": "특별",
+      "type": "스킬",
+      "starterCopies": 0,
+      "base": {
+        "cost": 2,
+        "text": "전투 동안 턴 종료 시, 전투: 볼트가 무작위 적에게 피해 6. 소멸."
+      },
+      "upgraded": {
+        "cost": 2,
+        "text": "전투 동안 턴 종료 시, 전투: 볼트가 무작위 적에게 피해 8. 소멸."
+      }
+    }
+  ],
+  "passives": [
+    {
+      "name": "천재 마공학자",
+      "text": "전투 시작 시 충전."
+    },
+    {
+      "name": "효율적인 마력 운용",
+      "text": "충전 상태에서 방어도 획득량 +1."
+    },
+    {
+      "name": "장난꾸러기 볼트",
+      "text": "전투 모드에서 볼트의 공격 타격당 피해 +1."
+    },
+    {
+      "name": "완벽한 호흡",
+      "text": "대기 상태에서 충전 시 드로우 1."
+    }
+  ],
+  "passiveSlots": 1,
+  "defaultPassiveCandidate": "천재 마공학자",
+  "source": "approved chat design v0.5, manually transcribed; previous checkpoint unchanged"
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "upload": "AKASHA_MASTER_CHECKPOINT_v1.0(1).zip",
+    "sha256": "4d4ecb25c7938414d5ccce3e80e8ed2fda4ee47032d29ef2f010ff3f0f6f519e",
+    "bytes": 66585246,
+    "manifest_entries": 154,
+    "archive": "원본 파일 내용 전체 보존; 변경 전 버전은 00_management/history/v1.0/ 아래",
+    "original_zip_embedded": false
+  },
+  {
+    "upload": "AKASHA_LOUIS_V05_APPROVED_BACKUP(1).zip",
+    "sha256": "18611516c99383c13fc41472628a3d8cc41bff92797efbfbb5990bd862477930",
+    "bytes": 4653374,
+    "manifest_entries": 6,
+    "archive": "07_previous_packages/companions/AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+    "extracted_prefix": "04_characters/approved_frontline/louis/",
+    "pdf_match": "04_characters/original/루이.pdf",
+    "portrait_match": "05_assets/approved/louis.png"
+  },
+  {
+    "upload": "AKASHA_RUBELIA_V04_APPROVED_BACKUP(1).zip",
+    "sha256": "608ffe98eabf8abff3847400b8fe28f42a0080b4b98af5696959fe71868bb682",
+    "bytes": 2993533,
+    "manifest_entries": 6,
+    "archive": "07_previous_packages/companions/AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+    "extracted_prefix": "04_characters/approved_frontline/rubelia/",
+    "pdf_match": "04_characters/original/루벨리아.pdf",
+    "portrait_match": "05_assets/approved/rubelia.png"
+  },
+  {
+    "upload": "AKASHA_BORDEN_V03_APPROVED_BACKUP(1).zip",
+    "sha256": "edcbc8196ebde1211d4dafda457464fc59daddaefd36afe972ae9777aa9d095a",
+    "bytes": 2891256,
+    "manifest_entries": 6,
+    "archive": "07_previous_packages/companions/AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+    "extracted_prefix": "04_characters/approved_frontline/borden/",
+    "pdf_match": "04_characters/original/보든 이튼스.pdf",
+    "portrait_match": "05_assets/approved/borden.png"
+  },
+  {
+    "upload": "AKASHA_SIRIUS_V05_APPROVED_BACKUP(1).zip",
+    "sha256": "f18ed26934c0f0a70b4b754acb95b5ab3712fe398da193003fed1e4ada51cd96",
+    "bytes": 1984228,
+    "manifest_entries": 6,
+    "archive": "07_previous_packages/companions/AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+    "extracted_prefix": "04_characters/approved_frontline/sirius/",
+    "pdf_match": "04_characters/original/시리우스.pdf",
+    "portrait_match": "05_assets/approved/sirius.png"
+  },
+  {
+    "upload": "AKASHA_RISHA_V08_APPROVED_BACKUP(1).zip",
+    "sha256": "6adbed594550c5f6d12e1572f1f0f10aad97528de5056dab387bb3879289f7e6",
+    "bytes": 3343072,
+    "manifest_entries": 6,
+    "archive": "07_previous_packages/companions/AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+    "extracted_prefix": "04_characters/approved_frontline/risha/",
+    "pdf_match": "04_characters/original/리샤 티리어드.pdf",
+    "portrait_match": "05_assets/approved/risha.png"
+  },
+  {
+    "upload": "AKASHA_BAEKHA_V03_APPROVED_BACKUP(1).zip",
+    "sha256": "28d199f22f1f9467e722e8867e8e1be86ff79bdeb42cc43dd34660053a2887fe",
+    "bytes": 2953717,
+    "manifest_entries": 6,
+    "archive": "07_previous_packages/companions/AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+    "extracted_prefix": "04_characters/approved_frontline/baekha/",
+    "pdf_match": "04_characters/original/백하.pdf",
+    "portrait_match": "05_assets/approved/baekha.png"
+  },
+  {
+    "upload": "AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md",
+    "sha256": "512326c31f66dc92b7cd106dd9fc22d25e368d099108031e28e21692b6400f94",
+    "bytes": 1272,
+    "archive": "04_characters/approved_frontline/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md",
+    "source": "현재 세션에 보존된 별도 추가 승인 기록; 이번 7개 업로드와 구분"
+  }
+]

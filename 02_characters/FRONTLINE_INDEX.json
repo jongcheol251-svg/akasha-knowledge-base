@@ -1,0 +1,268 @@
+{
+  "format": "design-index-not-runtime",
+  "version": "1.1",
+  "status": "approved_frontline_only",
+  "totals": {
+    "cards": 169,
+    "variants": 338,
+    "passives": 24,
+    "starter_count": 50,
+    "generated": 2
+  },
+  "rarities": {
+    "일반": 78,
+    "희귀": 62,
+    "특별": 29
+  },
+  "types": {
+    "공격": 60,
+    "스킬": 109
+  },
+  "characters": [
+    {
+      "id": "louis",
+      "character": "루이 윌리엄 드 바이스",
+      "version": "0.5",
+      "status": "approved_design_not_implemented",
+      "mechanic": "볼트 충전",
+      "hp": 50,
+      "front_cost": 2,
+      "operator_cost_in_uploaded_design": 2,
+      "operator_ability_status": "pending",
+      "cards": 23,
+      "rarities": {
+        "일반": 11,
+        "희귀": 9,
+        "특별": 3
+      },
+      "types": {
+        "공격": 11,
+        "스킬": 12
+      },
+      "variants": 46,
+      "passives": 4,
+      "default_passive": "천재 마공학자",
+      "starter_deck": {
+        "번개의 창": 3,
+        "이능 방패": 3,
+        "마력 유도": 1,
+        "볼트, 부탁해!": 1
+      },
+      "starter_count": 8,
+      "generated_cards": [],
+      "design": "04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
+      "data": "04_characters/approved_frontline/louis/LOUIS_V05_DATA.json",
+      "open_items": "04_characters/approved_frontline/louis/APPROVAL_AND_OPEN_ITEMS.md",
+      "source_archive": "07_previous_packages/companions/AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+      "original_pdf": "04_characters/original/루이.pdf",
+      "portrait": "05_assets/approved/louis.png"
+    },
+    {
+      "id": "rubelia",
+      "character": "루벨리아",
+      "version": "0.4",
+      "status": "approved_design_not_implemented",
+      "mechanic": "정령 명령",
+      "hp": 55,
+      "front_cost": 3,
+      "operator_cost_in_uploaded_design": null,
+      "operator_ability_status": "pending",
+      "cards": 27,
+      "rarities": {
+        "일반": 12,
+        "희귀": 10,
+        "특별": 5
+      },
+      "types": {
+        "공격": 4,
+        "스킬": 23
+      },
+      "variants": 54,
+      "passives": 4,
+      "default_passive": "정령과의 교감",
+      "starter_deck": {
+        "장검 공격": 3,
+        "원형 방패": 2,
+        "대지의 수호": 1,
+        "치유의 물": 1,
+        "속박 주술": 1
+      },
+      "starter_count": 8,
+      "generated_cards": [
+        "순환하는 물"
+      ],
+      "design": "04_characters/approved_frontline/rubelia/RUBELIA_V04_APPROVED.md",
+      "data": "04_characters/approved_frontline/rubelia/RUBELIA_V04_DATA.json",
+      "open_items": "04_characters/approved_frontline/rubelia/APPROVAL_AND_OPEN_ITEMS.md",
+      "source_archive": "07_previous_packages/companions/AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+      "original_pdf": "04_characters/original/루벨리아.pdf",
+      "portrait": "05_assets/approved/rubelia.png"
+    },
+    {
+      "id": "borden",
+      "character": "보든 이튼스",
+      "version": "0.3",
+      "status": "approved_design_not_implemented",
+      "mechanic": "운빨 판정",
+      "hp": 50,
+      "front_cost": 2,
+      "operator_cost_in_uploaded_design": null,
+      "operator_ability_status": "pending",
+      "cards": 21,
+      "rarities": {
+        "일반": 11,
+        "희귀": 6,
+        "특별": 4
+      },
+      "types": {
+        "공격": 5,
+        "스킬": 16
+      },
+      "variants": 42,
+      "passives": 4,
+      "default_passive": "운도 실력입니다",
+      "starter_deck": {
+        "기관권총": 3,
+        "중형 방패": 3,
+        "정확한 사격": 1,
+        "특종 확보": 1
+      },
+      "starter_count": 8,
+      "generated_cards": [],
+      "design": "04_characters/approved_frontline/borden/BORDEN_V03_APPROVED.md",
+      "data": "04_characters/approved_frontline/borden/BORDEN_V03_DATA.json",
+      "open_items": "04_characters/approved_frontline/borden/APPROVAL_AND_OPEN_ITEMS.md",
+      "source_archive": "07_previous_packages/companions/AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+      "original_pdf": "04_characters/original/보든 이튼스.pdf",
+      "portrait": "05_assets/approved/borden.png"
+    },
+    {
+      "id": "sirius",
+      "character": "시리우스",
+      "version": "0.5",
+      "status": "approved_design_not_implemented",
+      "mechanic": "교란·화상",
+      "hp": 65,
+      "front_cost": 2,
+      "operator_cost_in_uploaded_design": null,
+      "operator_ability_status": "pending",
+      "cards": 30,
+      "rarities": {
+        "일반": 13,
+        "희귀": 12,
+        "특별": 5
+      },
+      "types": {
+        "공격": 12,
+        "스킬": 18
+      },
+      "variants": 60,
+      "passives": 4,
+      "default_passive": "위험 감수",
+      "starter_deck": {
+        "근접 격투술": 2,
+        "중갑 방어": 2,
+        "기체 오버클럭": 1,
+        "긴급 방호 체계": 1,
+        "오류 수정": 1,
+        "손실 처리": 1
+      },
+      "starter_count": 8,
+      "generated_cards": [],
+      "design": "04_characters/approved_frontline/sirius/SIRIUS_V05_APPROVED.md",
+      "data": "04_characters/approved_frontline/sirius/SIRIUS_V05_DATA.json",
+      "open_items": "04_characters/approved_frontline/sirius/APPROVAL_AND_OPEN_ITEMS.md",
+      "source_archive": "07_previous_packages/companions/AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+      "original_pdf": "04_characters/original/시리우스.pdf",
+      "portrait": "05_assets/approved/sirius.png"
+    },
+    {
+      "id": "risha",
+      "character": "리샤 티리어드",
+      "version": "0.8",
+      "status": "approved_design_not_implemented",
+      "mechanic": "끈기·실제 HP 회복량",
+      "hp": 70,
+      "front_cost": 3,
+      "operator_cost_in_uploaded_design": 2,
+      "operator_ability_status": "pending",
+      "cards": 35,
+      "rarities": {
+        "일반": 15,
+        "희귀": 14,
+        "특별": 6
+      },
+      "types": {
+        "공격": 15,
+        "스킬": 20
+      },
+      "variants": 70,
+      "passives": 4,
+      "default_passive": "불굴의 끈기",
+      "starter_deck": {
+        "장검 공격": 3,
+        "결속 방패": 3,
+        "회복의 일격": 1,
+        "생명력 활성화": 1,
+        "도발": 1
+      },
+      "starter_count": 9,
+      "generated_cards": [],
+      "design": "04_characters/approved_frontline/risha/RISHA_V08_APPROVED.md",
+      "data": "04_characters/approved_frontline/risha/RISHA_V08_DATA.json",
+      "open_items": "04_characters/approved_frontline/risha/APPROVAL_AND_OPEN_ITEMS.md",
+      "source_archive": "07_previous_packages/companions/AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+      "original_pdf": "04_characters/original/리샤 티리어드.pdf",
+      "portrait": "05_assets/approved/risha.png"
+    },
+    {
+      "id": "baekha",
+      "character": "백하(白河)",
+      "version": "0.3",
+      "status": "approved_design_not_implemented",
+      "mechanic": "소드캐리어·청명검",
+      "hp": 55,
+      "front_cost": 3,
+      "operator_cost_in_uploaded_design": 2,
+      "operator_ability_status": "pending",
+      "cards": 33,
+      "rarities": {
+        "일반": 16,
+        "희귀": 11,
+        "특별": 6
+      },
+      "types": {
+        "공격": 13,
+        "스킬": 20
+      },
+      "variants": 66,
+      "passives": 4,
+      "default_passive": "숙련된 어검술",
+      "starter_deck": {
+        "장검 공격": 3,
+        "검술 방어": 3,
+        "어검 전개": 1,
+        "어검 연격": 1,
+        "어검방진": 1
+      },
+      "starter_count": 9,
+      "generated_cards": [
+        "참(斬)"
+      ],
+      "design": "04_characters/approved_frontline/baekha/BAEKHA_V03_APPROVED.md",
+      "data": "04_characters/approved_frontline/baekha/BAEKHA_V03_DATA.json",
+      "open_items": "04_characters/approved_frontline/baekha/APPROVAL_AND_OPEN_ITEMS.md",
+      "source_archive": "07_previous_packages/companions/AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+      "original_pdf": "04_characters/original/백하.pdf",
+      "portrait": "05_assets/approved/baekha.png"
+    }
+  ],
+  "duplicate_display_names": {
+    "장검 공격": [
+      "rubelia",
+      "risha",
+      "baekha"
+    ]
+  },
+  "sirius_addendum": "04_characters/approved_frontline/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md"
+}

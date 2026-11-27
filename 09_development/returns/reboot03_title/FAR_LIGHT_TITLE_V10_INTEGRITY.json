@@ -1,0 +1,49 @@
+{
+  "checkpoint_sha256": "55a6a842ffa425d42e29157b9c89626b64b5df45be459cd3b8cfa9db34d15d27",
+  "images": {
+    "title_background.png": {
+      "sha256": "25b00bb8e1697a14472c8ac54873aa507e058d62c2ae0c5a542b210ee2c3b260",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "archive_matches": true,
+      "embedded_matches": true
+    },
+    "title_logo.png": {
+      "sha256": "930e3331439382d6c906f5984d885b961a6c88d1c1325ac898a7c91308124807",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGBA",
+      "archive_matches": true,
+      "embedded_matches": true,
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 1022613
+    }
+  },
+  "source_members": 204,
+  "unchanged_previous_members": 196,
+  "changed": [
+    "far-light-stage03/FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "far-light-stage03/dist/far-light.css",
+    "far-light-stage03/dist/js/far-app.js",
+    "far-light-stage03/scripts/far-light-build.py",
+    "far-light-stage03/tests/far-stage03-browser.cjs"
+  ],
+  "added": [
+    "far-light-stage03/dist/far-light/title/title_background.png",
+    "far-light-stage03/dist/far-light/title/title_logo.png",
+    "far-light-stage03/tests/far-title-browser.cjs"
+  ],
+  "outputs": {
+    "AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip": "dfbb3bade42e50d8b53a841cf19b39031da629a7337c6867ec837c11752536c3",
+    "FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html": "a7fa21ba30922ddf6f9b5d297331b76b0bebda87fbb1cc787747f3d6d970c18b",
+    "FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip": "0bff15176e6c7db2231ef843931f760a764bd7135e2ec79cf55b653ad66401a3"
+  }
+}

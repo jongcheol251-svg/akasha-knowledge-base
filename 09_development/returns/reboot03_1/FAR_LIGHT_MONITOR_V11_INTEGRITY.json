@@ -1,0 +1,108 @@
+{
+  "inputs_sha256": {
+    "AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip": "55a6a842ffa425d42e29157b9c89626b64b5df45be459cd3b8cfa9db34d15d27",
+    "FAR_LIGHT_TITLE_UI_HANDOFF_v1.0.zip": "ab05466f2c99c7b6663505cfb2ad3e11cf86f83cbe3874e2a0a390e4737aa4a9",
+    "AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip": "dfbb3bade42e50d8b53a841cf19b39031da629a7337c6867ec837c11752536c3",
+    "FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html": "a7fa21ba30922ddf6f9b5d297331b76b0bebda87fbb1cc787747f3d6d970c18b",
+    "AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md": "f2eaa58b1134b2d3f6b9bd9f21c86013b9e9b3f743a9ed459fa92ea844876732",
+    "FAR_LIGHT_TITLE_V10_INTEGRITY.json": "3fa9934333772adf8102a5cbf0301140da1d50f9763fb410ba71f605ebbbbdec",
+    "FAR_LIGHT_TITLE_V10_BROWSER.txt": "26a935ad08d493934c51ac7428967a42ce4d98aa70ca207f41494be175eeee17",
+    "FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip": "0bff15176e6c7db2231ef843931f760a764bd7135e2ec79cf55b653ad66401a3"
+  },
+  "source": {
+    "before": 204,
+    "after": 208,
+    "unchanged": 196,
+    "changed": {
+      "dist/far-light.css": {
+        "before": "227a7d7b542ceafbea213b01308f51732f759186a725691e9c8162febe739eca",
+        "after": "3067de0f74d2e1a8316d9282f70f9f2041e2a7b5a5e1e5322189e813f5504871"
+      },
+      "dist/far-light.html": {
+        "before": "c0c8d8135164ac9892d535d20d640d8060aaab0b02d90e5cb3c8c7db1bf13563",
+        "after": "7ba3f3b05d3deb467a91e2d41800c9c043d84c9e14a25f5b7baef8f082751b99"
+      },
+      "dist/js/far-app.js": {
+        "before": "da8fec7f1190f071c069018480b35cf3cd710c91f4e954ccf62b9e90b143b3ae",
+        "after": "414107e4e653a68d34f3cb6d5ad5023d42b3e69eae4cd86aec0dde53d0d4a174"
+      },
+      "dist/js/far-content.js": {
+        "before": "80cbbbafa92585372c79d23f381ac6d959b67ca23a4a201760cc29b1a6ee5938",
+        "after": "c5b472c32685fda5dd53537c3fa0164aaa788e2465b88dcaa55b50a9dd54ed50"
+      },
+      "dist/js/far-story.js": {
+        "before": "db1f368d02480d6698afb61f2db9a0573861c2ebeaa8240762195f4ff0b37755",
+        "after": "b1cf08e1cbea67c898a7e11973374bf0d8be1446b9ae973e511b6d84283d3efc"
+      },
+      "scripts/far-light-build.py": {
+        "before": "79aaba700ebad036be7616676ddaee2a0095014a71111b22e602091f938fd41e",
+        "after": "c99c7fb3922ec2d616788d0ff1d0b80fc07169854c01825feae60fc2c299debe"
+      },
+      "tests/far-stage03-browser.cjs": {
+        "before": "817aba2869e00c28452fb871e4d18c04cb154ff8b67b035052a70f2e091ced21",
+        "after": "0dc8a4817accef094f7a662b3b2ae0983c7ac8d0cc026e11fe8fec205c5beb64"
+      },
+      "tests/far-title-browser.cjs": {
+        "before": "1dca63db02f4e7d0b7a9dfdbc4b5d9f7811cb5cdf34d888ca16e9edfe0eaa2e7",
+        "after": "006028f3d2a39915cd5e502efa9d80d4f47e0600982bc04d91b889d397f70a85"
+      }
+    },
+    "added": {
+      "FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html": "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679",
+      "dist/far-light/monitor-v1.1.json": "4018c68876e11af22ff8d0e479930c9c74df41366ff2d1a1c70d3a7b6e2cbd50",
+      "tests/far-monitor-browser.cjs": "ffcd8bcb91aa0cce83fc4280fd9ffc61c3e3fd3ad259474d986c50b42a2f195e",
+      "tests/far-monitor.test.cjs": "adb209ad148b9059f713db4d78083d7809e2586a99ff8651110daba9de3e5219"
+    },
+    "removed": [],
+    "preserved_approved_and_master_members": {
+      "dist/far-light/bindings.json": "b113ec5b8d674e861afea3550d00ed47036b706c2978221f036646ceea8ef967",
+      "dist/far-light/manifest.json": "357689e30c242eea69138c501c55079ac1f7a8cd055a1e106962ca535a43ce34",
+      "dist/far-light/portraits/aaron.png": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+      "dist/far-light/portraits/linea.png": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+      "dist/far-light/portraits/xiaoyan.png": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+      "dist/far-light/prologue.approved.json": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+      "dist/far-light/QUEST_SCRIPTS.md": "8eb0b07d4d40c7e6f896e8ec979e8214b54062a9f14225baa47c4bbdd5837b10",
+      "dist/far-light/REGISTRAR_SCRIPTS.md": "314b1f1abc1537672e520fd01f54626ed7d3f6be52788d67efd43e27179a97e9",
+      "dist/far-light/SHIP_SCRIPTS.md": "a79c6476baa559fd7c45690f6c1c0be92eea9008bdc5b60c9360c9456d73560a",
+      "dist/far-light/speakers.json": "9d6d733b4a0e7e58c4dfdd8b6bfcdfed781c083da3586b86a7eef3c2fb28ab5e",
+      "dist/far-light/title/title_background.png": "25b00bb8e1697a14472c8ac54873aa507e058d62c2ae0c5a542b210ee2c3b260",
+      "dist/far-light/title/title_logo.png": "930e3331439382d6c906f5984d885b961a6c88d1c1325ac898a7c91308124807",
+      "story/approved/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "story/approved/akasha_prologue_v1_3_APPROVED.json": "37564ebf70497c5330b8c32dad98a2a3922adf0e233d6d69236a1e169276785c",
+      "story/archive/akasha_prologue_v1_2_USER_EDITS_DRAFT.json": "46b1caba3aa3907848f9a8d05f90ecf28631a0db1399f9774d9289189c31c640",
+      "story/characters.json": "197970adac732d71e7781c5c1aca48edc1c5d92cfb210a7ac990aa38674b8628",
+      "story/drafts/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "story/locations/manifest.json": "ea1fdc00af99484d07c28567c092dbb5f97e8e24b3cbfdcdf4781e0d670fe9ae",
+      "story/locations/registration-v1.json": "33301a96b35ecd06f6439ea2ae1786f3ad78c2c36906cefd3f732457e2c062d7",
+      "story/manifest.json": "c3370e08511cd180492febfd520e42b38a2b753ff63c880df3611e2a9c23a24e",
+      "story/prologue-ui.json": "67767fc51cf14c879a258397ed10a47b6cfc371f3b7d146ae8be0e4a64068393",
+      "story/samples/pipeline.json": "eb46f87d5d0130c7cfe542c35a4be6ba74d67ba65629c18f912e361450c5d10c",
+      "story/world.json": "aab89187e25348efb8f4fc4b4e345162922a2c64caddc85c9c257e5565d22100"
+    }
+  },
+  "title": {
+    "assets_identical_in_handoff_web_offline": {
+      "title_background.png": "25b00bb8e1697a14472c8ac54873aa507e058d62c2ae0c5a542b210ee2c3b260",
+      "title_logo.png": "930e3331439382d6c906f5984d885b961a6c88d1c1325ac898a7c91308124807"
+    },
+    "edge_reference_pixel_match": true
+  },
+  "rendering": {
+    "approved_manuscript_sha256": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+    "monitor_overlay_sha256": "4018c68876e11af22ff8d0e479930c9c74df41366ff2d1a1c70d3a7b6e2cbd50"
+  },
+  "animation": {
+    "captured_frame_count": 154,
+    "capture_elapsed_ms": 23058,
+    "gif_frames": 154,
+    "gif_duration_ms": 23070
+  },
+  "outputs_sha256": {
+    "AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132",
+    "FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html": "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679",
+    "FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip": "8a274da5ec7832ee35fa724ef246e7e8e0e56b5991ff001d719a4b85214885e4",
+    "FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif": "72e068c3e402bc6ba4fa318952e4ba7f67c36e9b14e383ac18fe8e1446a3a5d4",
+    "FAR_LIGHT_MONITOR_V11_BROWSER.txt": "172c7261a2fb2f70da11debcdb50f6b50e3843b0aae2e51f8e9da9e3f50ae36c",
+    "FAR_LIGHT_MONITOR_V11_REGRESSION.txt": "62b93a9e3cf80b49d6ff8f14563069490ffb0bfaeb33788e7a531d26a5aa1592"
+  }
+}

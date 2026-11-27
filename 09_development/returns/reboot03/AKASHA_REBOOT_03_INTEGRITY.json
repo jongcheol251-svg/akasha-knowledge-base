@@ -1,0 +1,52 @@
+{
+  "input": {
+    "manifest": 280,
+    "source": "9504fa7f978b5f02dd4050ba68a9f01b7e9719046f7ccee51ee71f53840ecbf8",
+    "workspace_differences": []
+  },
+  "master_sha256": "55a6a842ffa425d42e29157b9c89626b64b5df45be459cd3b8cfa9db34d15d27",
+  "source_files": 201,
+  "stage02_preserved": 178,
+  "legacy_preserved": 159,
+  "added": [
+    "FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "dist/far-light.css",
+    "dist/far-light.html",
+    "dist/far-light/QUEST_SCRIPTS.md",
+    "dist/far-light/REGISTRAR_SCRIPTS.md",
+    "dist/far-light/SHIP_SCRIPTS.md",
+    "dist/far-light/bindings.json",
+    "dist/far-light/manifest.json",
+    "dist/far-light/portraits/aaron.png",
+    "dist/far-light/portraits/linea.png",
+    "dist/far-light/portraits/xiaoyan.png",
+    "dist/far-light/prologue.approved.json",
+    "dist/far-light/speakers.json",
+    "dist/js/far-app.js",
+    "dist/js/far-content.js",
+    "dist/js/far-explore.js",
+    "dist/js/far-story.js",
+    "docs/adventure/STAGE03_OPEN_ITEMS.md",
+    "docs/adventure/STAGE03_SAVE_SPEC.md",
+    "docs/adventure/STAGE03_SCRIPT_REQUESTS.md",
+    "scripts/far-light-build.py",
+    "tests/far-stage03-browser.cjs",
+    "tests/far-stage03.test.cjs"
+  ],
+  "outputs": {
+    "AKASHA_REBOOT_03_SOURCE.zip": "adc9f58e665d5ff88a3a6f682ae0f570b826410231455eab91bc51f024c5a55f",
+    "FAR_LIGHT_REBOOT_03_DEVELOPMENT.html": "cb812a64c86d0d0ffc7c42432c48438536e99c4b4d314283d45b08d46e179517",
+    "FAR_LIGHT_03_SCREENSHOTS.zip": "1baeab486c3084e3fe9d8138b8f441f19f6d8d48f7c0ed1b048bf33c15af80ce",
+    "AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md": "0f756a59b329143a3f2c1d6b5395be6224af97ff66640d9dc993bf95819bf866",
+    "AKASHA_REBOOT_03_AUTOMATIC.txt": "e9bb76ee3c723527c25ec0ae576cb496c0769ff672b33c7a904a0e092a0c0f92",
+    "AKASHA_REBOOT_03_BROWSER.txt": "2fb90c2e2a7d620cf8384345401fa3b8ebe6f57389c872952c1dc7dcfae1be74",
+    "AKASHA_REBOOT_03_LEGACY_TESTS.txt": "5fbbcaedafff409363c3474433c16c3e663f8bc048020985cb71f9498c1f8405",
+    "FAR_LIGHT_03_SAVE_PRE_REGISTRATION.json": "63405dd4c0a8133bd98c9b41f6ab5581f6fada76622d5c04502610b5937890a9",
+    "FAR_LIGHT_03_SAVE_REGISTERED.json": "c11c69a344e64edec2e405ef10a2190b431388e8277745b8e7846b3a1249e75d",
+    "FAR_LIGHT_03_DEV_MAP_SAMPLE.json": "2ec32094abaf05ff7ce081f6702529f4464c05f5a9c7802251ef2b230155fe3e"
+  },
+  "approved_manuscript": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+  "approved_title_reference": "cf78bc27b091a9fbe4d5d6b0754039c78e0f61c25c3f5f4f9b61c645165de053",
+  "rebuilt_html_identical": true,
+  "rebuilt_source_entries_identical": true
+}

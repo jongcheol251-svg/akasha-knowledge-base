@@ -1,0 +1,50 @@
+id	speakerId	trigger	expression	text
+LOU-01-A	louis	exploration_start	curious	아, 아. 잘 들리나요? 이쪽은 준비 끝! 자, 이번엔 어떤 발견이 우리를 기다리고 있을까요?
+LOU-01-B	louis	exploration_start	happy	좋아, 통신 상태도 양호하고…… 볼트, 거기 건드리면 안 돼! 아무튼, 다들 잘 부탁해요!
+LOU-01-C	louis	exploration_start	happy	이번에는 제가 여기서 도울 차례네요. 현장에서 궁금한 게 생기면 언제든 말해 줘요!
+LOU-02-A	louis	rest_discovered	happy	오, 앞에 잠깐 쉬어갈 만한 곳이 있네요! 이럴 때 장비도 점검해 두면 좋죠.
+LOU-02-B	louis	rest_discovered	neutral	아무리 좋은 기계라도 정비는 필요한 법이죠. 사람이라면 더 말할 것도 없고요! 조금 쉬어가는 건 어때요?
+LOU-02-C	louis	rest_discovered	happy	저기서 쉴 수 있을 것 같은데요? 홍차랑 쿠키까지 있으면 더할 나위 없겠지만요!
+LOU-03-A	louis	enemy_discovered	neutral	오, 저쪽에 적이 있네요. 어떤 녀석인지 잘 살펴보고 움직이죠.
+LOU-03-B	louis	enemy_discovered	concerned	적 발견! 먼저 상대의 움직임을 파악하는 게 좋겠어요. 필요하면 저도 도울게요!
+LOU-03-C	louis	enemy_discovered	curious	저 녀석과 싸울 건가요? 좋아요, 이쪽에서도 자세히 살펴볼게요.
+LOU-04-A	louis	elite_discovered	curious	오호, 저 녀석은 확실히 다른 적들과는 달라 보이네요. 꽤 흥미로운 상대인데요!
+LOU-04-B	louis	elite_discovered	curious	상당히 강한 녀석 같은데요? 충분히 준비하고 상대한다면 좋은 경험이 될지도 모르겠네요.
+LOU-04-C	louis	elite_discovered	concerned	음…… 저런 녀석은 얕봤다간 큰코다치겠는데. 굳이 지금 상대할 필요는 없으니 신중하게 결정하죠.
+LOU-05-A	louis	boss_discovered	concerned	저 녀석이 이곳의 가장 큰 난관인가 보네요. 다들 준비는 됐나요?
+LOU-05-B	louis	boss_discovered	neutral	이제 중요한 순간이네요. 서두르지 말고 지금 가진 수단부터 확인해 보죠. 분명 방법이 있을 거예요.
+LOU-06-A	louis	gather_discovered	curious	오! 저쪽에 쓸 만한 재료가 있을 것 같은데요? 조금 챙겨 오는 건 어때요?
+LOU-06-B	louis	gather_discovered	curious	연구에는 생각보다 많은 재료가 필요하거든요. 쓸 만한 건 일단 챙겨 두는 게 좋죠!
+LOU-06-C	louis	gather_discovered	curious	흔해 보이는 재료에서도 의외로 재미있는 성질을 발견할 수 있거든요. 저쪽도 한번 살펴봐 줘요!
+LOU-07-A	louis	shop_discovered	surprised	앗, 물건을 파는 곳인가 봐요! 필요한 게 있는지 한번 둘러보는 것도 좋겠네요.
+LOU-07-B	louis	shop_discovered	curious	혹시 거기에 AA 사이즈 배터리도 팔려나……? 아, 볼트가 아까부터 간식을 찾고 있거든요.
+LOU-08-A	louis	treasure_discovered	curious	잠깐, 저쪽에 뭔가 있지 않나요? 뭐가 들어 있을지 궁금한데요!
+LOU-08-B	louis	treasure_discovered	happy	혹시 선각자들의 물건이라면…… 아, 아직 확인도 안 했는데 너무 앞서갔네요. 하하!
+LOU-08-C	louis	treasure_discovered	curious	어떤 물건이든 그게 만들어진 이유가 있을 거예요. 발견하면 저한테도 꼭 보여 줘요!
+LOU-09-A	louis	hidden_triggered	surprised	우와! 이런 곳에 그런 게 숨어 있었다니! 이야, 정말 운이 좋았네요!
+LOU-09-B	louis	hidden_triggered	happy	하하, 역시 모험은 계획대로만 흘러가지 않아서 재미있다니까요!
+LOU-09-C	louis	hidden_triggered	surprised	어라? 이런 건 예상하지 못했는데…… 잠깐, 어떤 상황인지부터 확인해 보죠.
+LOU-10-A	louis	ally_low_hp	concerned	잠깐, 그 상처…… 지금은 더 나아가는 것보다 치료할 방법을 찾는 게 먼저예요.
+LOU-10-B	louis	ally_low_hp	concerned	무리하지 마요. 탐사는 다음에도 할 수 있지만, 다친 몸은 그렇게 간단히 되돌릴 수 있는 게 아니니까요.
+LOU-10-C	louis	ally_low_hp	concerned	……괜찮다고만 하지 말고 제대로 상태를 확인해 줘요. 부탁할게요.
+LOU-11-A	louis	ally_ko	concerned	정신 차려요……! 제 목소리 들리나요? 다들, 쓰러진 동료의 상태부터 확인해 주세요!
+LOU-11-B	louis	ally_ko	sad	……이대로 계속 싸우는 건 위험해요. 다른 것보다 모두 무사히 돌아올 방법부터 생각하죠.
+LOU-12-A	louis	support_exhausted	neutral	아, 준비해 둔 전투 지원은 이걸로 전부 사용했네요. 그래도 통신은 계속 연결해 둘게요!
+LOU-12-B	louis	support_exhausted	concerned	이런, 당장 더 해줄 수 있는 지원은 없겠는데…… 미안하지만 이제 조금 더 신중하게 움직여 줘요.
+LOU-13-A	louis	boss_defeated	happy	해냈다! 하하, 역시 서로 힘을 합치면 못 해낼 일이 없다니까요!
+LOU-13-B	louis	boss_defeated	curious	훌륭했어요! 방금 전투 기록은 나중에 다시 한번 살펴봐야겠는데요?
+LOU-13-C	louis	boss_defeated	happy	모든 톱니바퀴는 맞물리는 법이야! 다들 정말 고생했어요!
+LOU-14-A	louis	next_floor	curious	더 안쪽으로 들어가는군요. 과연 이번에는 무엇을 발견할 수 있을까요?
+LOU-14-B	louis	next_floor	happy	좋아요, 새로운 구역이네요! 지금까지와는 다른 환경일 수도 있으니 주변을 잘 살펴봐 줘요.
+LOU-14-C	louis	next_floor	happy	통신은 아직 잘 연결돼 있어요. 저랑 볼트도 계속 함께할 테니 걱정 마요!
+LOU-15-A	louis	return	happy	고생 많았어요! 나머지는 돌아와서 이야기하죠. 볼트도 다들 기다리고 있거든요.
+LOU-15-B	louis	return	curious	오늘 발견한 것들은 돌아오면 같이 살펴보죠! 아, 물론 쉬고 난 다음에요.
+LOU-15-C	louis	return	happy	모험을 마치고 함께 돌아올 수 있다는 건 참 좋은 일이에요. 조심해서 와요!
+LOU-SP-01	louis	assigned	happy	이번엔 제가 먼빛에 남는 거예요? 좋아요! 현장 지원이라면 저한테 맡겨 줘요!
+LOU-SP-02	louis	support_used	curious	좋아, 지금이야! 제가 알려주는 순서대로 움직여 봐요!
+LOU-SP-03	louis	support_used	curious	아하, 이제 알겠어! 거기서 한 번 더 움직일 수 있을 거예요!
+LOU-SP-04	louis	support_used	happy	모든 톱니바퀴는 맞물리는 법이야! 자, 이어서 가죠!
+LOU-SP-05	louis	cooldown	neutral	잠깐만요! 아직 다음 지원을 준비하고 있어요.
+LOU-SP-06	louis	no_charges	concerned	미안해요. 이번 탐사를 위해 준비해 둔 지원은 전부 사용했어요.
+LOU-SP-07	louis	failed_return	sad	……괜찮아요. 지금은 모두 돌아오는 것만 생각하죠. 다시 시작할 수 있으니까요.
+LOU-SP-08	louis	failed_return	concerned	실패했다고 해서 끝난 건 아니에요. 그러니까 제발, 모두 무사히 돌아와 줘요.

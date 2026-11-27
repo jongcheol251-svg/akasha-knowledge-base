@@ -1,0 +1,24 @@
+{
+  "base": "v1.2",
+  "project": "AKASHA PROJECT / 먼빛의 항로 — FAR LIGHT",
+  "status_date_kst": "2026-11-27",
+  "precedence": "only explicit v1.3 changes supersede v1.2; v1.2 approved content stays intact",
+  "continuity_rule": "approved highest work management rule",
+  "reboot03_1": {
+    "design_and_scripts": "APPROVED",
+    "implementation": "RETURNED_V11",
+    "director_play_report": "NO_ERROR_REPORTED",
+    "source_sha256": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132"
+  },
+  "reboot03_2": {
+    "typography_and_planet_scripts": "APPROVED",
+    "implementation": "NOT_RECEIVED",
+    "approved_script": "03_content/approved/monitor_v1.2/PLANET_SCRIPTS_APPROVED.md"
+  },
+  "phase_d": {
+    "planning": "NEXT",
+    "implementation": "PENDING_BASELINE_AND_EXPLICIT_APPROVAL"
+  },
+  "release": "NOT_APPROVED",
+  "open_items": "preserve previous except explicit approvals"
+}

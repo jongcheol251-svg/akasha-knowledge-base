@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "approved": [
+    {
+      "id": "reboot-prologue",
+      "file": "prologue.approved.json",
+      "status": "approved",
+      "sha256": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+      "approval": {
+        "by": "user",
+        "version": "0.1",
+        "reference": "이번 원고도 새로운 NPC도 모두 승인한다."
+      }
+    }
+  ],
+  "supportingFiles": {
+    "CHECKS.md": "a9cb96e0173f145a05c53bfb731b6053f83a4886e47e26ee11b6be296b137ba9",
+    "README.md": "6a83df27753b40f5f498928b27c6f989e580acb49c28200dffb7b0a54cc6357a",
+    "STAGE03_CODEX.md": "d5bba748af418e697b188f14fc0f81b72fe78952057ee3a84863c7b2852b8b18",
+    "STAGE03_DECISION_PROPOSALS.md": "156af2a1d58bc5010f8a7641f4ad226eb41aaca3912aa6f5e97b774f2960f73f",
+    "bindings.json": "b113ec5b8d674e861afea3550d00ed47036b706c2978221f036646ceea8ef967",
+    "portraits/aaron.png": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+    "portraits/linea.png": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+    "portraits/reference_triptych.png": "fbfacf0b7cb76662bcdf9b69e0ded369c6e9aa28e08e8da984c76355c5f5f58c",
+    "portraits/xiaoyan.png": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+    "prologue.approved.json": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+    "prologue.readable.md": "6d894d07d1b2a2dbe75260ec214d3473e5b94511ea8dd1e4cc0ead28a390a347",
+    "speakers.json": "9d6d733b4a0e7e58c4dfdd8b6bfcdfed781c083da3586b86a7eef3c2fb28ab5e"
+  },
+  "notes": "bindings 및 경계 규칙은 기술 제안; 원고의 승인 상태와 별개."
+}

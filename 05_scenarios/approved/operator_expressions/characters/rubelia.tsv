@@ -1,0 +1,50 @@
+id	speakerId	trigger	expression	text
+RUB-01-A	rubelia	exploration_start	gentle_smile	제 목소리가 잘 들리시나요? 이곳에서 여러분의 탐사를 살펴보고 있을게요. 부디 조심해서 다녀오세요.
+RUB-01-B	rubelia	exploration_start	gentle_smile	준비는 모두 마치셨나요? 오늘도 좋은 여정이 되었으면 좋겠네요.
+RUB-01-C	rubelia	exploration_start	gentle_smile	오닉스, 오늘도 잘 부탁하마. 여러분도 도움이 필요하다면 언제든 말씀해 주세요.
+RUB-02-A	rubelia	rest_discovered	concerned	앞쪽에 잠시 쉬어갈 만한 곳이 있네요. 무리하지 마시고 몸을 돌보는 건 어떨까요?
+RUB-02-B	rubelia	rest_discovered	neutral	앞으로의 여정도 생각해야 하니까요. 쉴 수 있을 때 충분히 쉬어 두는 편이 좋겠어요.
+RUB-02-C	rubelia	rest_discovered	gentle_smile	잠시 마음을 가라앉히고 주변을 돌아보는 것도 좋겠지요. 마침 적당한 장소가 있는 모양이에요.
+RUB-03-A	rubelia	enemy_discovered	neutral	앞쪽에 적이 있는 것 같아요. 상대의 움직임을 주의 깊게 살펴주세요.
+RUB-03-B	rubelia	enemy_discovered	neutral	적을 발견했네요. 싸우기로 결정하셨다면 주저하지 않는 것이 좋겠어요.
+RUB-03-C	rubelia	enemy_discovered	concerned	경계를 늦추지 말아 주세요. 익숙한 상대라고 해서 언제나 안전한 것은 아니니까요.
+RUB-04-A	rubelia	elite_discovered	concerned	상당히 강한 적이 있는 모양이에요. 꼭 상대해야 하는 것이 아니라면 다른 길도 살펴보세요.
+RUB-04-B	rubelia	elite_discovered	neutral	만만한 상대는 아닌 것 같네요. 하지만 충분히 준비하셨다면 피해야만 할 이유도 없겠지요.
+RUB-04-C	rubelia	elite_discovered	gentle_smile	어떤 선택을 하시든 존중할게요. 다만 위험을 감수해야 할 이유가 있는지는 먼저 생각해 보셨으면 해요.
+RUB-05-A	rubelia	boss_discovered	concerned	저곳이 이번 여정의 중요한 고비가 되겠네요. 모두 준비되셨는지 확인해 주세요.
+RUB-05-B	rubelia	boss_discovered	neutral	쉽지 않은 싸움이 되겠지만, 위협을 마주해야 할 때도 있는 법이지요. 제가 할 수 있는 일은 최선을 다해 도울게요.
+RUB-06-A	rubelia	gather_discovered	neutral	저쪽에 채집할 만한 것이 있네요. 앞으로의 여정에 도움이 될지도 모르겠어요.
+RUB-06-B	rubelia	gather_discovered	neutral	가까이에서 살펴보면 생각보다 쓸모 있는 것들을 발견할 때가 있지요. 저곳도 한번 살펴보시겠어요?
+RUB-06-C	rubelia	gather_discovered	neutral	필요한 만큼 챙겨 두는 건 어떨까요? 미리 준비해 두어 나쁠 것은 없으니까요.
+RUB-07-A	rubelia	shop_discovered	neutral	물건을 구할 수 있는 곳이 있네요. 필요한 것이 있다면 이 기회에 마련해 두세요.
+RUB-07-B	rubelia	shop_discovered	neutral	모험을 하다 보면 미처 준비하지 못한 것들이 생기곤 하지요. 잠시 들러보는 것도 좋겠어요.
+RUB-08-A	rubelia	treasure_discovered	concerned	저쪽에 무언가 있는 것 같아요. 오래된 물건이라면 다루실 때 조심해 주세요.
+RUB-08-B	rubelia	treasure_discovered	gentle_smile	아버지도 저런 발견을 하실 때면 기뻐하셨지요. 무엇인지 조금 궁금해지네요.
+RUB-08-C	rubelia	treasure_discovered	neutral	귀중한 물건일수록 그것을 어떻게 사용하는지가 중요하겠지요. 먼저 무엇인지 확인해 보세요.
+RUB-09-A	rubelia	hidden_triggered	surprised	어머, 뜻밖의 발견이네요. 이런 행운은 언제나 반가운 법이지요.
+RUB-09-B	rubelia	hidden_triggered	happy	좋은 일이 생겼네요. 가끔은 이렇게 예상하지 못한 기쁨도 찾아오는 모양이에요.
+RUB-09-C	rubelia	hidden_triggered	concerned	예상하지 못한 일이 생긴 것 같네요. 섣불리 판단하지 말고 먼저 상황을 살펴보도록 해요.
+RUB-10-A	rubelia	ally_low_hp	concerned	상처가 깊어 보여요. 지금은 더 나아가는 것보다 몸을 돌보는 편이 좋겠어요.
+RUB-10-B	rubelia	ally_low_hp	concerned	모든 일을 오늘 안에 해내야 하는 것은 아니에요. 부디 무리하지 말아 주세요.
+RUB-10-C	rubelia	ally_low_hp	concerned	견딜 수 있다는 것과 견뎌야 한다는 것은 다른 이야기예요. 쉴 곳을 찾아보도록 하죠.
+RUB-11-A	rubelia	ally_ko	concerned	쓰러지신 분의 상태부터 확인해 주세요. 아직 할 수 있는 일이 있을 거예요.
+RUB-11-B	rubelia	ally_ko	concerned	지금은 목표보다 동료의 안전이 먼저예요. 더 위험한 상황에 놓이지 않도록 조심해 주세요.
+RUB-12-A	rubelia	support_exhausted	neutral	준비해 둔 지원은 모두 사용했네요. 제가 직접 도울 수 있는 일은 줄었지만, 계속 여러분을 지켜보고 있을게요.
+RUB-12-B	rubelia	support_exhausted	concerned	당분간 더 지원해 드리기는 어려울 것 같아요. 남은 여정에서는 조금 더 신중하게 움직여 주세요.
+RUB-13-A	rubelia	boss_defeated	happy	해내셨군요. 정말 고생 많으셨어요. 모두의 노력이 좋은 결실을 맺었네요.
+RUB-13-B	rubelia	boss_defeated	gentle_smile	다행이에요. 어려운 싸움이었지만 끝까지 서로를 믿고 싸우셨군요.
+RUB-13-C	rubelia	boss_defeated	happy	오늘의 결과는 여러분이 스스로 만들어 내신 것이겠지요. 축하드려요.
+RUB-14-A	rubelia	next_floor	concerned	더 깊은 곳으로 들어가시는군요. 새로운 환경에서는 이전과 다른 위험을 마주할 수도 있으니 조심하세요.
+RUB-14-B	rubelia	next_floor	concerned	지금까지 잘해 오셨지만, 앞으로도 같은 방법이 통하리라는 보장은 없겠지요. 주변을 잘 살펴주세요.
+RUB-14-C	rubelia	next_floor	neutral	통신은 잘 연결되어 있어요. 아직 여정이 남아 있으니 서두르지 말고 나아가도록 해요.
+RUB-15-A	rubelia	return	gentle_smile	고생 많으셨어요. 무사히 돌아오신다는 것만으로도 충분히 기쁜 일이네요.
+RUB-15-B	rubelia	return	gentle_smile	오늘 발견한 것들에 관한 이야기는 돌아오신 뒤에 들려주세요. 우선은 편히 쉬셨으면 좋겠어요.
+RUB-15-C	rubelia	return	gentle_smile	이번 여정에서 얻은 것들이 앞으로의 선택에 도움이 되었으면 좋겠네요. 조심해서 돌아오세요.
+RUB-SP-01	rubelia	assigned	gentle_smile	이번에는 제가 이곳에서 여러분을 돕는 역할이군요. 알겠어요. 맡겨주신 일을 소홀히 하지 않을게요.
+RUB-SP-02	rubelia	support_used	neutral	오닉스, 저분을 도와주렴. 아직 싸움을 이어갈 수 있도록 말이야.
+RUB-SP-03	rubelia	support_used	gentle_smile	조금이나마 도움이 되었으면 좋겠어요. 너무 무리하지는 말아 주세요.
+RUB-SP-04	rubelia	support_used	concerned	오닉스, 부탁하마. 상처 입으신 분께 힘을 나누어 드리거라.
+RUB-SP-05	rubelia	cooldown	neutral	조금만 기다려 주시겠어요? 아직 다시 도와드릴 준비가 되지 않았어요.
+RUB-SP-06	rubelia	no_charges	sad	죄송해요. 이번 여정에서 준비해 둔 지원은 모두 사용했어요.
+RUB-SP-07	rubelia	failed_return	gentle_smile	이번 결과가 여러분의 모든 것을 결정하는 것은 아니에요. 지금은 무사히 돌아오시는 것만 생각하세요.
+RUB-SP-08	rubelia	failed_return	gentle_smile	물러나는 것도 스스로 내릴 수 있는 선택이에요. 부디 자신을 탓하지 말고 돌아오세요.

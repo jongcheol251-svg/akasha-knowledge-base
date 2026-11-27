@@ -1,0 +1,431 @@
+{
+  "status": "approved_design_assets_not_runtime",
+  "characters": {
+    "louis": {
+      "approval": "approved",
+      "defaultExpression": "neutral",
+      "signatureExpression": "curious",
+      "archive": "05_assets/portrait_packages/AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+      "expressions": {
+        "neutral": {
+          "member": "portraits/neutral.png",
+          "sha256": "e449cacc0a485379a1bc56324c28dc76e08d1f7495dc788b820b78c85c8689b4",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "happy": {
+          "member": "portraits/happy.png",
+          "sha256": "7748aeb8930a92469f29cf9ff6ae6ecf48d9972f3e7b94faa460dee156c2d24c",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "angry": {
+          "member": "portraits/angry.png",
+          "sha256": "f1b22d6a0c69b2dec49124516cdd9b50ce9f53bf123817ac1ad7f2b747940fc7",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "sad": {
+          "member": "portraits/sad.png",
+          "sha256": "1b8e3952dd1eb3813ed95d44711c04591c6fe53e592b640df78805804b920fe4",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "concerned": {
+          "member": "portraits/concerned.png",
+          "sha256": "147de0da0b832ffa62dcbc2efc470629b7ae7d71ae0680fae459f8044f52782d",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "surprised": {
+          "member": "portraits/surprised.png",
+          "sha256": "f7a9cd0f51a731bbb5e2f167dc678418c66cd0cce8960f943dbbe74f8ff5f13c",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "curious": {
+          "member": "portraits/curious.png",
+          "sha256": "d09f9c586ff280a5ddeee3106d0f5c3660d8b02e4798a615006c7fabcef5bdd4",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        }
+      }
+    },
+    "rubelia": {
+      "approval": "approved",
+      "defaultExpression": "neutral",
+      "signatureExpression": "gentle_smile",
+      "archive": "05_assets/portrait_packages/AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+      "expressions": {
+        "neutral": {
+          "member": "portraits/neutral.png",
+          "sha256": "2883ee79ed3f3055bb2be7f439e99e88f34f07f6be22b96ef9709a5f87353aa4",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "happy": {
+          "member": "portraits/happy.png",
+          "sha256": "7651e1abf93a85485e8026cd8be736e50c307b361e89ba453598faffa42f92ca",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "angry": {
+          "member": "portraits/angry.png",
+          "sha256": "2aa8d24297b7da205089861eef055f19ca1c1c2567e0334a3926dacea0ac803a",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "sad": {
+          "member": "portraits/sad.png",
+          "sha256": "6d716291ce10e3365e65c66c19c73f0cd405132d9a75aee8ea6b571a130915aa",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "concerned": {
+          "member": "portraits/concerned.png",
+          "sha256": "ec13907ff7e4a530840304cb7d7a510430e9554ee0f2652a8c5fbb0104efd97b",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "surprised": {
+          "member": "portraits/surprised.png",
+          "sha256": "d1f0c5d2852c694e8a0c6360d8b1d2101d82647a4a887faa6364ebc888fda4bd",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "gentle_smile": {
+          "member": "portraits/gentle_smile.png",
+          "sha256": "70573235d9e6fea5c56eece723928222898eb0061d072310ab33e5d528bca03c",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        }
+      }
+    },
+    "borden": {
+      "approval": "approved",
+      "defaultExpression": "neutral",
+      "signatureExpression": "broadcast_grin",
+      "archive": "05_assets/portrait_packages/AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+      "expressions": {
+        "neutral": {
+          "member": "portraits/neutral.png",
+          "sha256": "3890cf22d4a3ee327799286d3b4e9c86435f48ea3a178352dc5b5d9e30820ac4",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "happy": {
+          "member": "portraits/happy.png",
+          "sha256": "e48c9b603815641b7db0ce5cd42fc059895c83885fdce36431be4e2c949e9f47",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "angry": {
+          "member": "portraits/angry.png",
+          "sha256": "911d6d31969f5bf1fe076de894bcb3838cf13aa70b722a6b21c0fd5d283133ec",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "sad": {
+          "member": "portraits/sad.png",
+          "sha256": "df814d7affda6ed4b52faa65343c12ec596c657ce2e1a9bf50cf97869a3598b6",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "concerned": {
+          "member": "portraits/concerned.png",
+          "sha256": "037ed185d9015a15617f11a5d8c7874b9517983a8e0332976edaf2ec936738e9",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "surprised": {
+          "member": "portraits/surprised.png",
+          "sha256": "01be7af88056e8c4a4132d6980a5a2f5998f71367ef99d8b4d22eb067c3d0bf1",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "broadcast_grin": {
+          "member": "portraits/broadcast_grin.png",
+          "sha256": "caf51b18c064c29c8916a654fd653e9acfbe81cfa026cf6d927fa7deba9a3c26",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        }
+      }
+    },
+    "sirius": {
+      "approval": "approved",
+      "defaultExpression": "neutral",
+      "signatureExpression": "sales_pitch",
+      "archive": "05_assets/portrait_packages/AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+      "expressions": {
+        "neutral": {
+          "member": "portraits/neutral.png",
+          "sha256": "3e8bbfc9873fc3bf5a7388f33dfdb34f598a5bb202afd6ef5e55c0c2838108ae",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "happy": {
+          "member": "portraits/happy.png",
+          "sha256": "9c84eb7336778d30f5068d348e6f29aedf206e495860e17d02f5e938dc30ae50",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "angry": {
+          "member": "portraits/angry.png",
+          "sha256": "112364ebf1971da6b5e1089825450640ef38431a901cfd077fb0505c1a99f47f",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "sad": {
+          "member": "portraits/sad.png",
+          "sha256": "b81f3f63a94741b6dd3bff0a51047b767acb6021823bd5418dd211020d5fbbf1",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "concerned": {
+          "member": "portraits/concerned.png",
+          "sha256": "7194613d3de2624235f4f80bed9da01aa467a331a088df7536f2d11dcba5b5bd",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "surprised": {
+          "member": "portraits/surprised.png",
+          "sha256": "5152ad4cf44720a59c27f884cb59bbe1d35933559d62fe74587c898d44fa483e",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "sales_pitch": {
+          "member": "portraits/sales_pitch.png",
+          "sha256": "41b5bbfb2bbcb60ff5ee7203996f42f1ed67e8ee1f844579132ca7d0eb87d5f7",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        }
+      }
+    },
+    "risha": {
+      "approval": "approved",
+      "defaultExpression": "neutral",
+      "signatureExpression": "determined",
+      "archive": "05_assets/portrait_packages/AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+      "expressions": {
+        "neutral": {
+          "member": "portraits/neutral.png",
+          "sha256": "a22b56d2a89a08d2c2cf22a99bdd1546d2c9c67c20d0d797d32158019d068c08",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "happy": {
+          "member": "portraits/happy.png",
+          "sha256": "e2c6dd388c6e993a2c35ab939c494cc554351ff6a3dbaead23f6fb537c13de9b",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "angry": {
+          "member": "portraits/angry.png",
+          "sha256": "3909967eb5ea7a2192ced2d1c4684c7ba5dd06043c806afd5cb7a39df39000e1",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "sad": {
+          "member": "portraits/sad.png",
+          "sha256": "20d3e00f9196c79e7f1fe1f41228a486b951d40ff66c7fe1e96798ea96a0d726",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "concerned": {
+          "member": "portraits/concerned.png",
+          "sha256": "0d2cf4ab30e5576024e3d4cb8aad75433a745d45ec755634e8061cc209d9e5b0",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "surprised": {
+          "member": "portraits/surprised.png",
+          "sha256": "bf196a249c8c74522362ca94de499050e223f700d2ee27c6051e857e15bddd78",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        },
+        "determined": {
+          "member": "portraits/determined.png",
+          "sha256": "6acd04a0529a18b641118666071c33865426e86fa4aa20a72f5ab50ed3a1b450",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGB"
+        }
+      }
+    },
+    "baekha": {
+      "approval": "approved",
+      "defaultExpression": "neutral",
+      "signatureExpression": "sly_smile",
+      "archive": "05_assets/portrait_packages/AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+      "expressions": {
+        "neutral": {
+          "member": "portraits/neutral.png",
+          "sha256": "11b44746bf08bc86b81719bf3f95ab02ace0fe9a8fe8287fb6489704ca4edfde",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "happy": {
+          "member": "portraits/happy.png",
+          "sha256": "0f266e63c4062d6440ec672e478126d6e7f0f444dc550de52468e63f87ab58af",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "angry": {
+          "member": "portraits/angry.png",
+          "sha256": "40a30e6311bad90c6c06b00d4864bcb4a1cbc9dd0d4ccb7c3e89d6f9169f2d5b",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "sad": {
+          "member": "portraits/sad.png",
+          "sha256": "e3104ecc6e3cdd8b08dffda2b34170e41daf2cfb1dd0f20b1f9b8d184cafd50f",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "concerned": {
+          "member": "portraits/concerned.png",
+          "sha256": "827b8ad08abaf15cdd36908a9a19b993d9c5aeadfffc8b1abcc52ad60187eec6",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "surprised": {
+          "member": "portraits/surprised.png",
+          "sha256": "fcc652ca030672465becb601d8ea2420b8e059fc6b34156f4968f1e3d075f2da",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        },
+        "sly_smile": {
+          "member": "portraits/sly_smile.png",
+          "sha256": "c22f1c8878c7a34dda91f440a4f8811b3e5797a972c46d955d966698763de53c",
+          "pixels": [
+            1254,
+            1254
+          ],
+          "mode": "RGBA"
+        }
+      }
+    }
+  }
+}

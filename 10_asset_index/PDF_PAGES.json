@@ -1,0 +1,210 @@
+{
+  "01_canon/original/귀 황국.pdf": {
+    "pages": 9,
+    "images_by_page": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/난쟁이.pdf": {
+    "pages": 4,
+    "images_by_page": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/리빌.pdf": {
+    "pages": 12,
+    "images_by_page": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/미먼.pdf": {
+    "pages": 3,
+    "images_by_page": [
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/반전세계.pdf": {
+    "pages": 6,
+    "images_by_page": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/수인.pdf": {
+    "pages": 4,
+    "images_by_page": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/스툴루손.pdf": {
+    "pages": 10,
+    "images_by_page": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/엘프.pdf": {
+    "pages": 6,
+    "images_by_page": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/용인.pdf": {
+    "pages": 5,
+    "images_by_page": [
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/인간.pdf": {
+    "pages": 4,
+    "images_by_page": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "01_canon/original/티탄.pdf": {
+    "pages": 6,
+    "images_by_page": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "empty_pages": []
+  },
+  "04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf": {
+    "pages": 8,
+    "images_by_page": [
+      6,
+      9,
+      4,
+      8,
+      2,
+      1,
+      2,
+      0
+    ],
+    "empty_pages": []
+  },
+  "04_characters/approved_frontline/borden/original_TRPG_sheet.pdf": {
+    "pages": 5,
+    "images_by_page": [
+      7,
+      7,
+      6,
+      2,
+      1
+    ],
+    "empty_pages": []
+  },
+  "04_characters/approved_frontline/louis/original_TRPG_sheet.pdf": {
+    "pages": 6,
+    "images_by_page": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "04_characters/approved_frontline/risha/original_TRPG_sheet.pdf": {
+    "pages": 6,
+    "images_by_page": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf": {
+    "pages": 7,
+    "images_by_page": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  },
+  "04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf": {
+    "pages": 5,
+    "images_by_page": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "empty_pages": []
+  }
+}

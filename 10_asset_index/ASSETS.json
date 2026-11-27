@@ -1,0 +1,1640 @@
+[
+  {
+    "location": "인수인계/26.11.26/3/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md",
+    "filename": "AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md",
+    "bytes": 11802,
+    "sha256": "5f3c896be0cdf0d7680ecb723375fa392072309b0cd33640eede372cca0b76b1",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip",
+    "filename": "AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip",
+    "bytes": 30828178,
+    "sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif",
+    "filename": "FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif",
+    "bytes": 11758193,
+    "sha256": "c37e48e0e22b3fcc9fc4913a3302842dbc2ac58655f70eed601c84e940e6e46b",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_BROWSER.txt",
+    "filename": "FAR_LIGHT_MONITOR_V12_BROWSER.txt",
+    "bytes": 57933,
+    "sha256": "3610976cb700abf4b5915ed70fcffef685928b75ea4e16f36643b95b634d25fd",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_INTEGRITY.json",
+    "filename": "FAR_LIGHT_MONITOR_V12_INTEGRITY.json",
+    "bytes": 6637,
+    "sha256": "06a954c5fe58488673b03a23d4b6157963d5711366f04ae2d4a7ea623b061f98",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_REGRESSION.txt",
+    "filename": "FAR_LIGHT_MONITOR_V12_REGRESSION.txt",
+    "bytes": 42861,
+    "sha256": "0600a990bb7d6cbdb5b1ebcd100933ccfeec93b21cce20ed0bcf9ba2cb2cd467",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip",
+    "bytes": 59018301,
+    "sha256": "93026ca0455a0680b9c836f7761f2fe95754e3dc5f083c53a4d4e25f5f747dcd",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html",
+    "bytes": 10790141,
+    "sha256": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/AKASHA_MASTER_CHECKPOINT_v1.0.zip",
+    "filename": "AKASHA_MASTER_CHECKPOINT_v1.0.zip",
+    "bytes": 66585246,
+    "sha256": "4d4ecb25c7938414d5ccce3e80e8ed2fda4ee47032d29ef2f010ff3f0f6f519e",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/이미지/루벨리아, 장막을 쓴 반룡 귀족 warrior.png",
+    "filename": "루벨리아, 장막을 쓴 반룡 귀족 warrior.png",
+    "bytes": 2528471,
+    "sha256": "23623b9a27728173160753c18907aa3b80039d7b9ea6b3f7517a32b5eaf7a3f8",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/이미지/보든 이튼스의 MRGA 방송 장비 초상.png",
+    "filename": "보든 이튼스의 MRGA 방송 장비 초상.png",
+    "bytes": 2046142,
+    "sha256": "6e9a0a3e1d5508dacab0a041d8177a607ae3e538345583a388940dd8bf313063",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/이미지/붉은 머리의 방패 기사 리샤.png",
+    "filename": "붉은 머리의 방패 기사 리샤.png",
+    "bytes": 1893181,
+    "sha256": "27222ff29fb4fa57e55d364fd65dafe968609e2fb1ea71d9cc93697560abd062",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/이미지/비밀스러운 미소의 여우 전술가.png",
+    "filename": "비밀스러운 미소의 여우 전술가.png",
+    "bytes": 1933012,
+    "sha256": "d2d1326e219346009b23f558f875b11e4b07609fcd3aa59ef3073610e20c87da",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/이미지/시리우스_ 황금빛 사색의 안드로이드.png",
+    "filename": "시리우스_ 황금빛 사색의 안드로이드.png",
+    "bytes": 1725889,
+    "sha256": "ef9f5da84c1f480beba7b64ae5635ff5a6e478c6e63d385633bc2e56d3ad0cec",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/이미지/장난스러운 마도공학자 루이와 볼트.png",
+    "filename": "장난스러운 마도공학자 루이와 볼트.png",
+    "bytes": 2453536,
+    "sha256": "62efe073d3abfca65aca961510c4a33be89a12bb4373acee3c51110880ad9213",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+    "bytes": 2953717,
+    "sha256": "28d199f22f1f9467e722e8867e8e1be86ff79bdeb42cc43dd34660053a2887fe",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+    "bytes": 2891256,
+    "sha256": "edcbc8196ebde1211d4dafda457464fc59daddaefd36afe972ae9777aa9d095a",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+    "bytes": 4653374,
+    "sha256": "18611516c99383c13fc41472628a3d8cc41bff92797efbfbb5990bd862477930",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+    "bytes": 3343072,
+    "sha256": "6adbed594550c5f6d12e1572f1f0f10aad97528de5056dab387bb3879289f7e6",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+    "bytes": 2993533,
+    "sha256": "608ffe98eabf8abff3847400b8fe28f42a0080b4b98af5696959fe71868bb682",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+    "bytes": 1984228,
+    "sha256": "f18ed26934c0f0a70b4b754acb95b5ab3712fe398da193003fed1e4ada51cd96",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/AKASHA_MASTER_CHECKPOINT_v1.1.zip",
+    "filename": "AKASHA_MASTER_CHECKPOINT_v1.1.zip",
+    "bytes": 104143908,
+    "sha256": "eea2d956df51b093dfce9b69a48fd19e4382d1e2649726c44dfee22b11724a73",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "filename": "AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "bytes": 78650,
+    "sha256": "ee4ad977033133546972a2aa15976651b866623bb1a45a67ee3c423720473639",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/포트레잇/AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 21017022,
+    "sha256": "732090545797110c84a03fa5bb39d78c97bd178df734bc27c424d69be314a8b2",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/포트레잇/AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 15863053,
+    "sha256": "0d1a4f1dd532464d22e69eb00af6933fc6b7bbabe977aa0d11f3e14e128d144c",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/포트레잇/AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 19456729,
+    "sha256": "f64b5dd5ede8488a030c1411368fdf17cf981e5f90397bb968e88b6720e6a3b8",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/포트레잇/AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 17619674,
+    "sha256": "db1270efc0ff81d70b52960900ea8ceffeb15ba2e26404918a2756599ec5a208",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/포트레잇/AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 19009155,
+    "sha256": "5da70ed606ed4ac0b021363c217929f6f1b07460f044d23d8131024afab10292",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.1/포트레잇/AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 12508578,
+    "sha256": "596153ff66f9a9b59ef3f46e9c484027b8490bd84bc1e9180b631fe0ff17ced7",
+    "handling": "선행 보관본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_REBUILD.py",
+    "filename": "AKASHA_CHECKPOINT_v1.3_REBUILD.py",
+    "bytes": 2406,
+    "sha256": "c76161b9e4499e3336b61ec6ab94f4a52e6c6b12172b22c49e7403d48d249e1a",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip",
+    "filename": "AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip",
+    "bytes": 43615619,
+    "sha256": "a36f1166ececf704a369e02daf3d848c1abe16400e0798f60aaddde54ee13e0b",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip",
+    "filename": "AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip",
+    "bytes": 58349357,
+    "sha256": "04a177d0a27cd18ca7dd82574d4414a3e43c9511fc92a181ce2f996301e54f3e",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_REBUILD.py",
+    "filename": "AKASHA_CHECKPOINT_v1.4_REBUILD.py",
+    "bytes": 3047,
+    "sha256": "5e68c96339475c7e958ea55ed27ba2b6d03c5b90cec4d805ad481d1dfc703de4",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip",
+    "filename": "AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip",
+    "bytes": 39198529,
+    "sha256": "05b450e9ef3d35cd8ddcc012045f019dad3180dd1e24711827586f889ae86d17",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip",
+    "filename": "AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip",
+    "bytes": 233746168,
+    "sha256": "55a6a842ffa425d42e29157b9c89626b64b5df45be459cd3b8cfa9db34d15d27",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
+    "filename": "HANDOFF_V15_REBOOT_04_C.md.txt",
+    "bytes": 11115,
+    "sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt",
+    "filename": "REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt",
+    "bytes": 24893,
+    "sha256": "ca57e4a88d51ee7dde12dcccb8100ef908f980267f95c46ea0db08c1ca3f5554",
+    "handling": "제공 원본"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/Akasa+Universe+Wiki-20261119091940(2).xml",
+    "filename": "Akasa+Universe+Wiki-20261119091940(2).xml",
+    "bytes": 1453064,
+    "sha256": "6b22a9dad8c6af93ca1d65ff3914ab22b6bd42f5f1ea3b7a28eb2b5c4b2fdf5f",
+    "handling": "편집자 계정 메타데이터 포함 · 원본 XML은 체크포인트에 보존"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/귀 황국.pdf",
+    "filename": "귀 황국.pdf",
+    "bytes": 1414811,
+    "sha256": "04b9195c3468ae6633fd581eabe2e43aad1c2b76185dda1abe2c7bff4750f366",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/난쟁이.pdf",
+    "filename": "난쟁이.pdf",
+    "bytes": 528854,
+    "sha256": "40d756dc8814241d04e12e82d590d64b56ab3e6fbb56b44a80f10f6b5914952b",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/리빌.pdf",
+    "filename": "리빌.pdf",
+    "bytes": 2808192,
+    "sha256": "465534a701bff148b8acb35dc357fbc6d381c946e8b516f0219c0eabee8dcd3a",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/미먼.pdf",
+    "filename": "미먼.pdf",
+    "bytes": 384217,
+    "sha256": "9f20c6d4b16735e2348a17c99f446064cdfd36ee40f03e7707c4dcbde96f1969",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/반전세계.pdf",
+    "filename": "반전세계.pdf",
+    "bytes": 738360,
+    "sha256": "066e9de3c9aca360dc279505966aa0e97c21b3fba92b66751be87b3fbb568020",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/수인.pdf",
+    "filename": "수인.pdf",
+    "bytes": 521449,
+    "sha256": "fefd0df4a30f94e97e24797635c61d1bc5a57a1ad53fef4f2a94f6df6ac20e56",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/스툴루손.pdf",
+    "filename": "스툴루손.pdf",
+    "bytes": 1252388,
+    "sha256": "398b09580c2fed3738042a18ef9e7284520435dab182fb06fb0f02c5498c24f4",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/엘프.pdf",
+    "filename": "엘프.pdf",
+    "bytes": 1438852,
+    "sha256": "07fdf369243345caff5064e7d83180022d6002fa34ca40becdbfd071e703f479",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/용인.pdf",
+    "filename": "용인.pdf",
+    "bytes": 1862297,
+    "sha256": "51c6dcfeaf8eab5dc2ae27fdd3de011531eafbd26dfb900a315711c21e2a315b",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/인간.pdf",
+    "filename": "인간.pdf",
+    "bytes": 488962,
+    "sha256": "3fc650418d2532ce1ebeec0858b9ea1563f1c0ede4602ca157e9051be4e1cb99",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/01_canon/original/티탄.pdf",
+    "filename": "티탄.pdf",
+    "bytes": 1908417,
+    "sha256": "463a1b2a6ddc48ef6f4aadf5c9be2158399b7b7b5701e23ee649fb1f413b3f8a",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/evs.cjs",
+    "filename": "evs.cjs",
+    "bytes": 843,
+    "sha256": "ab2a9aef2ad387024c57a438173e3a987c5e162345cd72c9ca43d32d4900f193",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/aaron.png",
+    "filename": "aaron.png",
+    "bytes": 669867,
+    "sha256": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/linea.png",
+    "filename": "linea.png",
+    "bytes": 753523,
+    "sha256": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/reference_triptych.png",
+    "filename": "reference_triptych.png",
+    "bytes": 2147983,
+    "sha256": "fbfacf0b7cb76662bcdf9b69e0ded369c6e9aa28e08e8da984c76355c5f5f58c",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/xiaoyan.png",
+    "filename": "xiaoyan.png",
+    "bytes": 719705,
+    "sha256": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
+    "filename": "original_TRPG_sheet.pdf",
+    "bytes": 2892438,
+    "sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/portrait.png",
+    "filename": "portrait.png",
+    "bytes": 1933012,
+    "sha256": "d2d1326e219346009b23f558f875b11e4b07609fcd3aa59ef3073610e20c87da",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf",
+    "filename": "original_TRPG_sheet.pdf",
+    "bytes": 2086770,
+    "sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/portrait.png",
+    "filename": "portrait.png",
+    "bytes": 2046142,
+    "sha256": "6e9a0a3e1d5508dacab0a041d8177a607ae3e538345583a388940dd8bf313063",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf",
+    "filename": "original_TRPG_sheet.pdf",
+    "bytes": 3255072,
+    "sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/portrait.png",
+    "filename": "portrait.png",
+    "bytes": 2453536,
+    "sha256": "62efe073d3abfca65aca961510c4a33be89a12bb4373acee3c51110880ad9213",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf",
+    "filename": "original_TRPG_sheet.pdf",
+    "bytes": 2475415,
+    "sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/portrait.png",
+    "filename": "portrait.png",
+    "bytes": 1893181,
+    "sha256": "27222ff29fb4fa57e55d364fd65dafe968609e2fb1ea71d9cc93697560abd062",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf",
+    "filename": "original_TRPG_sheet.pdf",
+    "bytes": 1578873,
+    "sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/portrait.png",
+    "filename": "portrait.png",
+    "bytes": 2528471,
+    "sha256": "23623b9a27728173160753c18907aa3b80039d7b9ea6b3f7517a32b5eaf7a3f8",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf",
+    "filename": "original_TRPG_sheet.pdf",
+    "bytes": 1226484,
+    "sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/portrait.png",
+    "filename": "portrait.png",
+    "bytes": 1725889,
+    "sha256": "ef9f5da84c1f480beba7b64ae5635ff5a6e478c6e63d385633bc2e56d3ad0cec",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/루벨리아.pdf",
+    "filename": "루벨리아.pdf",
+    "bytes": 1578873,
+    "sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/루이.pdf",
+    "filename": "루이.pdf",
+    "bytes": 3255072,
+    "sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/리샤 티리어드.pdf",
+    "filename": "리샤 티리어드.pdf",
+    "bytes": 2475415,
+    "sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/백하.pdf",
+    "filename": "백하.pdf",
+    "bytes": 2892438,
+    "sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/보든 이튼스.pdf",
+    "filename": "보든 이튼스.pdf",
+    "bytes": 2086770,
+    "sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/시리우스.pdf",
+    "filename": "시리우스.pdf",
+    "bytes": 1226484,
+    "sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/aaron.png",
+    "filename": "aaron.png",
+    "bytes": 669867,
+    "sha256": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/baekha.png",
+    "filename": "baekha.png",
+    "bytes": 1933012,
+    "sha256": "d2d1326e219346009b23f558f875b11e4b07609fcd3aa59ef3073610e20c87da",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/borden.png",
+    "filename": "borden.png",
+    "bytes": 2046142,
+    "sha256": "6e9a0a3e1d5508dacab0a041d8177a607ae3e538345583a388940dd8bf313063",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/far_light_art_bible.png",
+    "filename": "far_light_art_bible.png",
+    "bytes": 2983595,
+    "sha256": "8efc56d42c77460325212d29641754a1cda18e193d6c38eb36f98642ff9413ff",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/linea.png",
+    "filename": "linea.png",
+    "bytes": 753523,
+    "sha256": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/louis.png",
+    "filename": "louis.png",
+    "bytes": 2453536,
+    "sha256": "62efe073d3abfca65aca961510c4a33be89a12bb4373acee3c51110880ad9213",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/risha.png",
+    "filename": "risha.png",
+    "bytes": 1893181,
+    "sha256": "27222ff29fb4fa57e55d364fd65dafe968609e2fb1ea71d9cc93697560abd062",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/rubelia.png",
+    "filename": "rubelia.png",
+    "bytes": 2528471,
+    "sha256": "23623b9a27728173160753c18907aa3b80039d7b9ea6b3f7517a32b5eaf7a3f8",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/sirius.png",
+    "filename": "sirius.png",
+    "bytes": 1725889,
+    "sha256": "ef9f5da84c1f480beba7b64ae5635ff5a6e478c6e63d385633bc2e56d3ad0cec",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/xiaoyan.png",
+    "filename": "xiaoyan.png",
+    "bytes": 719705,
+    "sha256": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/branding/FAR_LIGHT_TITLE_APPROVED_CONCEPT.png",
+    "filename": "FAR_LIGHT_TITLE_APPROVED_CONCEPT.png",
+    "bytes": 2498204,
+    "sha256": "cf78bc27b091a9fbe4d5d6b0754039c78e0f61c25c3f5f4f9b61c645165de053",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 21017022,
+    "sha256": "732090545797110c84a03fa5bb39d78c97bd178df734bc27c424d69be314a8b2",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 15863053,
+    "sha256": "0d1a4f1dd532464d22e69eb00af6933fc6b7bbabe977aa0d11f3e14e128d144c",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 19456729,
+    "sha256": "f64b5dd5ede8488a030c1411368fdf17cf981e5f90397bb968e88b6720e6a3b8",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 17619674,
+    "sha256": "db1270efc0ff81d70b52960900ea8ceffeb15ba2e26404918a2756599ec5a208",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 19009155,
+    "sha256": "5da70ed606ed4ac0b021363c217929f6f1b07460f044d23d8131024afab10292",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "filename": "AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "bytes": 12508578,
+    "sha256": "596153ff66f9a9b59ef3f46e9c484027b8490bd84bc1e9180b631fe0ff17ced7",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/reference/루벨리아.jpg",
+    "filename": "루벨리아.jpg",
+    "bytes": 103433,
+    "sha256": "3dff0317b394ce58e92ef09cca17afaea63cc26acf4bc0b048de0c9ed1e92158",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/reference/루이.png",
+    "filename": "루이.png",
+    "bytes": 1893029,
+    "sha256": "8d99f2f7371eb9073b3d9c8d7dc314f99fce4460301822b1d6676aa613d7e536",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/reference/리샤.png",
+    "filename": "리샤.png",
+    "bytes": 1118147,
+    "sha256": "c00944b3265c0f4663bb66d9a9aa6b6299480b562eb8791b8046b58ae3713d73",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/reference/백하.jpg",
+    "filename": "백하.jpg",
+    "bytes": 173195,
+    "sha256": "25c064d6d2dd2398155ceddb265475ed4f23bd5b64e39ab8370121d5d32257b1",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/reference/보든.jpg",
+    "filename": "보든.jpg",
+    "bytes": 194838,
+    "sha256": "37f52ed63e5203dc3e15dd37df1bed273b96ba2812e0e39feabf5ba1ee84e710",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/reference/시리우스.jpg",
+    "filename": "시리우스.jpg",
+    "bytes": 22886,
+    "sha256": "e9810278550538c91d7a7e14c96ec36af4a93a5c67eeb9246d6d1f315ad23280",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_AUDIT_REPORT.md",
+    "filename": "AKASHA_REBOOT_00_AUDIT_REPORT.md",
+    "bytes": 11895,
+    "sha256": "65ed282ac4e051ab4ab22c5f64bf5a2d19a2af6fca87b0543bbde276d1fe3195",
+    "handling": "개인 식별정보·자격증명 패턴 검토 보류"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_BASELINE_BACKUP.zip",
+    "filename": "AKASHA_REBOOT_00_BASELINE_BACKUP.zip",
+    "bytes": 16231997,
+    "sha256": "da7ead89649e10b6c28c467afdecf9a4821eb79e466da5302c566b09e5135df3",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_INTEGRITY.json",
+    "filename": "AKASHA_REBOOT_00_INTEGRITY.json",
+    "bytes": 18061,
+    "sha256": "7896e808bd3b0860cde76a067cd40240767bace9c9a5985692222875daffc166",
+    "handling": "개인 식별정보·자격증명 패턴 검토 보류"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_01_DEVELOPMENT.html",
+    "filename": "AKASHA_REBOOT_01_DEVELOPMENT.html",
+    "bytes": 23255,
+    "sha256": "0d274976360aef4faaea971d6d50d00c6b05c116921f780d76649dbb3993338b",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_01_SOURCE.zip",
+    "filename": "AKASHA_REBOOT_01_SOURCE.zip",
+    "bytes": 3187868,
+    "sha256": "a6ac3f77149b267d858c23cab62827ced0f6abd8a3a970a1d01fcb074ea52e31",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_DEVELOPMENT.html",
+    "filename": "AKASHA_REBOOT_02_DEVELOPMENT.html",
+    "bytes": 249077,
+    "sha256": "166901f324adf17008afe1aa9a80c61cc0f6d4c88b7d280e327aac0fc419bf98",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_SOURCE.zip",
+    "filename": "AKASHA_REBOOT_02_SOURCE.zip",
+    "bytes": 3271199,
+    "sha256": "9504fa7f978b5f02dd4050ba68a9f01b7e9719046f7ccee51ee71f53840ecbf8",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/AKASHA_ENEMIES_v1.0_CODEX_PACKAGE(1).zip",
+    "filename": "AKASHA_ENEMIES_v1.0_CODEX_PACKAGE(1).zip",
+    "bytes": 31766,
+    "sha256": "33eaa8622118e8c8e19a21738200a7ac51acae10e9d2e2a446ef7ba49b909e04",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/AKASHA_PROJECT_Reboot_v1.0_Codex_Package.zip",
+    "filename": "AKASHA_PROJECT_Reboot_v1.0_Codex_Package.zip",
+    "bytes": 29800,
+    "sha256": "a2ae9b6a57d7d1802ab99a49b783bbf20537df9615f96533802d280c6f8bbab0",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/AKASHA_Reboot_Prologue_Stage03_Package_v1.zip",
+    "filename": "AKASHA_Reboot_Prologue_Stage03_Package_v1.zip",
+    "bytes": 4318009,
+    "sha256": "48a7489c4ce00dfc4c28978fcec60045397f4f7af4b85faa9791f2630bf2bf10",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+    "bytes": 2953717,
+    "sha256": "28d199f22f1f9467e722e8867e8e1be86ff79bdeb42cc43dd34660053a2887fe",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+    "bytes": 2891256,
+    "sha256": "edcbc8196ebde1211d4dafda457464fc59daddaefd36afe972ae9777aa9d095a",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+    "bytes": 4653374,
+    "sha256": "18611516c99383c13fc41472628a3d8cc41bff92797efbfbb5990bd862477930",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+    "bytes": 3343072,
+    "sha256": "6adbed594550c5f6d12e1572f1f0f10aad97528de5056dab387bb3879289f7e6",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+    "bytes": 2993533,
+    "sha256": "608ffe98eabf8abff3847400b8fe28f42a0080b4b98af5696959fe71868bb682",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+    "filename": "AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+    "bytes": 1984228,
+    "sha256": "f18ed26934c0f0a70b4b754acb95b5ab3712fe398da193003fed1e4ada51cd96",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/operators/AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "filename": "AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "bytes": 78650,
+    "sha256": "ee4ad977033133546972a2aa15976651b866623bb1a45a67ee3c423720473639",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/operators/AKASHA_OPERATOR_EXPRESSION_ASSIGNMENT_V1.0.zip",
+    "filename": "AKASHA_OPERATOR_EXPRESSION_ASSIGNMENT_V1.0.zip",
+    "bytes": 78708,
+    "sha256": "f8404a21f3edb39b9cf8e87c462ad57578207b0840a8cd674c3305aa54287a45",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "filename": "AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "bytes": 20759801,
+    "sha256": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif",
+    "filename": "FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif",
+    "bytes": 303831,
+    "sha256": "f64dfe1d82726671c56f4781ea66efc37a43c50aec24fc9cd48f4c7f112f1be3",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip",
+    "bytes": 16508173,
+    "sha256": "8a274da5ec7832ee35fa724ef246e7e8e0e56b5991ff001d719a4b85214885e4",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html",
+    "bytes": 8029195,
+    "sha256": "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_SOURCE.zip",
+    "filename": "AKASHA_REBOOT_03_SOURCE.zip",
+    "bytes": 7723604,
+    "sha256": "adc9f58e665d5ff88a3a6f682ae0f570b826410231455eab91bc51f024c5a55f",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md",
+    "bytes": 7911,
+    "sha256": "0f756a59b329143a3f2c1d6b5395be6224af97ff66640d9dc993bf95819bf866",
+    "handling": "개인 식별정보·자격증명 패턴 검토 보류"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/FAR_LIGHT_03_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_03_SCREENSHOTS.zip",
+    "bytes": 526005,
+    "sha256": "1baeab486c3084e3fe9d8138b8f441f19f6d8d48f7c0ed1b048bf33c15af80ce",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "bytes": 3160271,
+    "sha256": "cb812a64c86d0d0ffc7c42432c48438536e99c4b4d314283d45b08d46e179517",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/02-desktop-reference.png",
+    "filename": "02-desktop-reference.png",
+    "bytes": 3630548,
+    "sha256": "df0d3aff1bb38491b7af76ae8a7f43796c318a54ea56b01a5fc60a13fd0e1dc7",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/04-portrait-touch.png",
+    "filename": "04-portrait-touch.png",
+    "bytes": 197128,
+    "sha256": "b67d42c7995e4ad501bee510cd28dd6501b1bdeb54d3c24dcf01cc67dc3a4b83",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md",
+    "filename": "AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md",
+    "bytes": 12810,
+    "sha256": "f2eaa58b1134b2d3f6b9bd9f21c86013b9e9b3f743a9ed459fa92ea844876732",
+    "handling": "개인 식별정보·자격증명 패턴 검토 보류"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip",
+    "filename": "AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip",
+    "bytes": 14873805,
+    "sha256": "dfbb3bade42e50d8b53a841cf19b39031da629a7337c6867ec837c11752536c3",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html",
+    "bytes": 7994428,
+    "sha256": "a7fa21ba30922ddf6f9b5d297331b76b0bebda87fbb1cc787747f3d6d970c18b",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_TITLE_UI_HANDOFF_v1.0.zip",
+    "filename": "FAR_LIGHT_TITLE_UI_HANDOFF_v1.0.zip",
+    "bytes": 12314735,
+    "sha256": "ab05466f2c99c7b6663505cfb2ad3e11cf86f83cbe3874e2a0a390e4737aa4a9",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip",
+    "bytes": 10777520,
+    "sha256": "0bff15176e6c7db2231ef843931f760a764bd7135e2ec79cf55b653ad66401a3",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip",
+    "filename": "AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip",
+    "bytes": 30828178,
+    "sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif",
+    "filename": "FAR_LIGHT_MONITOR_V12_ANIMATION_PREVIEW.gif",
+    "bytes": 171495,
+    "sha256": "ebb9bf27764f25f676c53950b894bcc6c9968e8e2292488459b63aa162114edf",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html",
+    "bytes": 10790141,
+    "sha256": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/00_management/approved_directives/AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md",
+    "filename": "AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md",
+    "bytes": 9456,
+    "sha256": "792b8156620f32d3c0da3e86250738c9c48a316ec29fd8cd601eac686065380c",
+    "handling": "개인 식별정보·자격증명 패턴 검토 보류"
+  },
+  {
+    "location": "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_MONITOR_V12_SCREENSHOTS.zip",
+    "bytes": 59018301,
+    "sha256": "93026ca0455a0680b9c836f7761f2fe95754e3dc5f083c53a4d4e25f5f747dcd",
+    "handling": "바이너리·실행물 외부 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/CHARACTER_BIBLE.md",
+    "filename": "CHARACTER_BIBLE.md",
+    "bytes": 8392,
+    "sha256": "aa25a19d56b0d5bc372ff93877cc2e942aa5ba16d4d06b43cca9c1265a87c008",
+    "handling": "참가자 식별정보 포함 · 원본 보관"
+  },
+  {
+    "location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
+    "filename": "LOUIS_V05_APPROVED.md",
+    "bytes": 7338,
+    "sha256": "ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701",
+    "handling": "참가자 식별정보 포함 · 원본 보관"
+  },
+  {
+    "location": "인수인계/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "bytes": 8442,
+    "sha256": "eb7bfc7370596493ebe45593b0de2db795b3fe291c8e19f1cf44d340dcf70671",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md",
+    "filename": "AKASHA_UPKEEP_CONTENT_REVIEW.md",
+    "bytes": 22320,
+    "sha256": "4345c86aafccaa790372f74dc8a400e97aa9cf3bce98245ef67a774f7443798a",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/1/AKASHA_v0.7.5.html",
+    "filename": "AKASHA_v0.7.5.html",
+    "bytes": 1400447,
+    "sha256": "5bfd20de4a3f3a759550ecd94ce5329ac9425d9ce404dcee2d372e50b9822097",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/1/AKASHA_v0.7.5_source.zip",
+    "filename": "AKASHA_v0.7.5_source.zip",
+    "bytes": 1826051,
+    "sha256": "cd4406ab26881c5817f1bac1788082ab1763f2db7bb8e6c344a791ecdec189fa",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/10/AKASHA_CODEX_02B_COMMON_CARD_IMPLEMENTATION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_COMMON_CARD_IMPLEMENTATION_REQUEST.md",
+    "bytes": 18778,
+    "sha256": "778bdd1848c325d441883fb5bd562059d043ecfd409477cfd8062d4883c9d39a",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/10/AKASHA_COMMON_CARD_DESIGN_v0.1.md",
+    "filename": "AKASHA_COMMON_CARD_DESIGN_v0.1.md",
+    "bytes": 20123,
+    "sha256": "e9cbe5d97dbc370eb7deeecabf7c610cc3c9567fee8876cbc9d23c1b0f343ac8",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "bytes": 12561,
+    "sha256": "1df660fae64afc4645cd864af79cba4e5a939f3c7d280425fd17a08fd0c6e304",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/2/akasha_prologue_v1_3_APPROVED.json",
+    "filename": "akasha_prologue_v1_3_APPROVED.json",
+    "bytes": 35484,
+    "sha256": "37564ebf70497c5330b8c32dad98a2a3922adf0e233d6d69236a1e169276785c",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/2/AKASHA_v0.7.6.html",
+    "filename": "AKASHA_v0.7.6.html",
+    "bytes": 1390181,
+    "sha256": "d0ef6899c58d9d19e088c08a21b625ff93eebfe64b621a21f6e147cbd1e4cf7f",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/2/AKASHA_v0.7.6_source.zip",
+    "filename": "AKASHA_v0.7.6_source.zip",
+    "bytes": 1831361,
+    "sha256": "23ce657865dfdfdb7de33b82448facf9e1739da17658ca10c317147db453080e",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/3/AKASHA_BATTLE_NEXT_SPEC.md",
+    "filename": "AKASHA_BATTLE_NEXT_SPEC.md",
+    "bytes": 9069,
+    "sha256": "1191aa526f508d29227bab100ff25f13e434f9086e9d85ecabf66df732a4479c",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/3/AKASHA_CARD_INPUT_02B.md",
+    "filename": "AKASHA_CARD_INPUT_02B.md",
+    "bytes": 4127,
+    "sha256": "7c9d6dc185e1b224dbfb6a364bf6f7ee93fe52342f234fb26163761825cde89b",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "bytes": 7452,
+    "sha256": "2100daabc64cd022e12971d74cd80bc3da765d206a5935b75383180d1f505a8d",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/3/AKASHA_v0.8.0.html",
+    "filename": "AKASHA_v0.8.0.html",
+    "bytes": 1431939,
+    "sha256": "483ba2ab4d312f2a5b30686d3489f9a08442beff3f0dc13ac00ea3742e5c6b20",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/3/AKASHA_v0.8.0_source.zip",
+    "filename": "AKASHA_v0.8.0_source.zip",
+    "bytes": 1866061,
+    "sha256": "3042b6b3e5dfe8d913c7c936a989e03fdefd7ad4fdbfcbf15f8dda29f2050bd1",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/4/AKASHA_BATTLE_NEXT_SPEC.md",
+    "filename": "AKASHA_BATTLE_NEXT_SPEC.md",
+    "bytes": 16767,
+    "sha256": "8d7dca8026ac96ccedbdffcd134e36107f4a755b8c3b07d9f1f91e8d892732ff",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/4/AKASHA_CARD_INPUT_02B.md",
+    "filename": "AKASHA_CARD_INPUT_02B.md",
+    "bytes": 5796,
+    "sha256": "4b6cd836f8a92b54d5f95c5fc0178df534e58641cc8b9abe246eaa41de6ee9af",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/4/AKASHA_CODEX_00_AUDIT_REQUEST.md",
+    "filename": "AKASHA_CODEX_00_AUDIT_REQUEST.md",
+    "bytes": 1906062,
+    "sha256": "460017a16c34c432677bbcc75d74fb4f15b7e3877863a0712112cd78b7e861cc",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "filename": "AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "bytes": 8613,
+    "sha256": "617023bf45fda03d7861aa066a31f9d9f74d5569668ea354cc65f8d2baa32871",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/4/AKASHA_v0.8.1.html",
+    "filename": "AKASHA_v0.8.1.html",
+    "bytes": 1456922,
+    "sha256": "d0289a387e541b4c84960925a48cf0e4caf4f2870cefa602c996d1fc87769be6",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/5/AKASHA_CODEX_02B_STRENGTH_IMPLEMENTATION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_STRENGTH_IMPLEMENTATION_REQUEST.md",
+    "bytes": 13654,
+    "sha256": "9bac0ea4a8db3ffdf31587f054c4bcdcdb2d064340b86b068b15cac381bf72ae",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/5/AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "filename": "AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "bytes": 13821,
+    "sha256": "33546191c884c7a5b85606c2e9c2ef62c63af657906bcd95a967ba1f31750574",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/6/AKASHA_CODEX_02B_PRISM_IMPLEMENTATION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_PRISM_IMPLEMENTATION_REQUEST.md",
+    "bytes": 17994,
+    "sha256": "fae6d114b4195d39ad3944bd292637ab2512ce3ae9f980e339398462bb0dd3c4",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/6/AKASHA_PRISM_DESIGN_v0.2.md",
+    "filename": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "bytes": 20142,
+    "sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/7/AKASHA_CODEX_02B_GROWTH_EXPANSION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_GROWTH_EXPANSION_REQUEST.md",
+    "bytes": 12555,
+    "sha256": "efed73e16f76d1fda3b1bbd862b7dad75178256787eea22cd6750db6535a3be1",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/7/AKASHA_PRISM_DESIGN_v0.3.md",
+    "filename": "AKASHA_PRISM_DESIGN_v0.3.md",
+    "bytes": 23989,
+    "sha256": "7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/7/AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "filename": "AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "bytes": 19233,
+    "sha256": "b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/8/AKASHA_CODEX_02B_EMBER_IMPLEMENTATION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_EMBER_IMPLEMENTATION_REQUEST.md",
+    "bytes": 16788,
+    "sha256": "9eee47bf5648d8191b5e1071079ab2553b216c9d61559820e9b536cfa7f0edbc",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/8/AKASHA_EMBER_DESIGN_v0.1.md",
+    "filename": "AKASHA_EMBER_DESIGN_v0.1.md",
+    "bytes": 20593,
+    "sha256": "879b2234cc1a6a74a71dd523b02e71b8dec7340c7ce0684cf07e7ba7f3fa3082",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/9/AKASHA_CODEX_02B_GRAVITY_IMPLEMENTATION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_GRAVITY_IMPLEMENTATION_REQUEST.md",
+    "bytes": 19048,
+    "sha256": "5a4f4735506f09f3ac9263649152f1a73b0a53502a86e2c64c4d0eb673190e9e",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.24/9/AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "filename": "AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "bytes": 19718,
+    "sha256": "1704edcea07d75cac150740a21438ba0dd065022b9b7cef78912609e37bd2839",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/1/AKASHA_CODEX_02B_RELIC_IMPLEMENTATION_REQUEST.md",
+    "filename": "AKASHA_CODEX_02B_RELIC_IMPLEMENTATION_REQUEST.md",
+    "bytes": 20124,
+    "sha256": "ad24214374e490fe1c617ae0079166e714cf68d4e01bf1657032414e309037fd",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/1/AKASHA_RELIC_DESIGN_v0.1.md",
+    "filename": "AKASHA_RELIC_DESIGN_v0.1.md",
+    "bytes": 25770,
+    "sha256": "c86e4513191d35dd7e9f1157051f064e5359917dafe0d241c7b58227d7ee0432",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "bytes": 7716,
+    "sha256": "d8407a52ce7ba7c7ac0ab93b1dd960c4c7b1c6c1052f6d808abd3152d422e3e2",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/2/AKASHA_v0.8.9.html",
+    "filename": "AKASHA_v0.8.9.html",
+    "bytes": 1715050,
+    "sha256": "f8c4cc00b97e646421068e26e7fcd7831e97546c82716f5812fd57d3b78d182f",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/2/AKASHA_v0.8.9_BALANCE_RESULTS.zip",
+    "filename": "AKASHA_v0.8.9_BALANCE_RESULTS.zip",
+    "bytes": 3498504,
+    "sha256": "3d66bef0acba6633f8701febad20a124285a17c36ec903aa841a5a81b589c067",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/2/AKASHA_v0.8.9_source.zip",
+    "filename": "AKASHA_v0.8.9_source.zip",
+    "bytes": 2240504,
+    "sha256": "29e77e5c494e8e1f5502d4f732d468751d71fb9dcbe052fe93abf70abfda4180",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/2/BALANCE_REPORT.md",
+    "filename": "BALANCE_REPORT.md",
+    "bytes": 5724,
+    "sha256": "5104640633f64dbca6d5289a2acdaf6a9e98b45fff42dd5e76ee43c2db77286a",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip",
+    "filename": "AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip",
+    "bytes": 7723604,
+    "sha256": "adc9f58e665d5ff88a3a6f682ae0f570b826410231455eab91bc51f024c5a55f",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_REBOOT_03_AUTOMATIC.txt",
+    "filename": "AKASHA_REBOOT_03_AUTOMATIC.txt",
+    "bytes": 1150,
+    "sha256": "e9bb76ee3c723527c25ec0ae576cb496c0769ff672b33c7a904a0e092a0c0f92",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_REBOOT_03_BROWSER.txt",
+    "filename": "AKASHA_REBOOT_03_BROWSER.txt",
+    "bytes": 384,
+    "sha256": "2fb90c2e2a7d620cf8384345401fa3b8ebe6f57389c872952c1dc7dcfae1be74",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md",
+    "bytes": 7911,
+    "sha256": "0f756a59b329143a3f2c1d6b5395be6224af97ff66640d9dc993bf95819bf866",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_REBOOT_03_INTEGRITY.json",
+    "filename": "AKASHA_REBOOT_03_INTEGRITY.json",
+    "bytes": 2618,
+    "sha256": "348634f2efeaf13d8f8fd7f05d837cf57d3767bf210a7c28b2a120e8d92e9aed",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_REBOOT_03_LEGACY_TESTS.txt",
+    "filename": "AKASHA_REBOOT_03_LEGACY_TESTS.txt",
+    "bytes": 40780,
+    "sha256": "5fbbcaedafff409363c3474433c16c3e663f8bc048020985cb71f9498c1f8405",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_v0.8.10.html",
+    "filename": "AKASHA_v0.8.10.html",
+    "bytes": 1717894,
+    "sha256": "6564f5618acbe987fc06305219f9baf9f973a545082e5609c6a0db64ee29403f",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md",
+    "filename": "AKASHA_v0.8.10_BALANCE_REPORT.md",
+    "bytes": 10776,
+    "sha256": "25b538304af0ebd0b61242abf7be537cae2af65d90787094fa6672b6cdbcb4d4",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_v0.8.10_EXPERIMENTS.zip",
+    "filename": "AKASHA_v0.8.10_EXPERIMENTS.zip",
+    "bytes": 1597602,
+    "sha256": "2ecd1ac5d92a83be0f5f2e92492803d54d6dd0a39e4d5976148ca3836cdd5ab6",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/AKASHA_v0.8.10_source.zip",
+    "filename": "AKASHA_v0.8.10_source.zip",
+    "bytes": 2249962,
+    "sha256": "91e128c9fbef55c0346eb3382d5001e2d859ab670260b23c196f992b861c2f02",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/FAR_LIGHT_03_SAVE_REGISTERED.json",
+    "filename": "FAR_LIGHT_03_SAVE_REGISTERED.json",
+    "bytes": 3835,
+    "sha256": "c11c69a344e64edec2e405ef10a2190b431388e8277745b8e7846b3a1249e75d",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/FAR_LIGHT_03_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_03_SCREENSHOTS.zip",
+    "bytes": 526005,
+    "sha256": "1baeab486c3084e3fe9d8138b8f441f19f6d8d48f7c0ed1b048bf33c15af80ce",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "bytes": 3160271,
+    "sha256": "cb812a64c86d0d0ffc7c42432c48438536e99c4b4d314283d45b08d46e179517",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/STAGE03_OPEN_ITEMS.md",
+    "filename": "STAGE03_OPEN_ITEMS.md",
+    "bytes": 2195,
+    "sha256": "28060f3fb50d23f8ff9ba8299fb03731def983ecd985d0d6a2eea9102938bc70",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/STAGE03_SAVE_SPEC.md",
+    "filename": "STAGE03_SAVE_SPEC.md",
+    "bytes": 2255,
+    "sha256": "816266a6ee8d3fa0e7ec582aac35631cf18a5cf5ffde96af27b02f3d1d4f39bc",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/3/STAGE03_SCRIPT_REQUESTS.md",
+    "filename": "STAGE03_SCRIPT_REQUESTS.md",
+    "bytes": 1701,
+    "sha256": "afda67ea1a9e40993007573e09f174ef93dc4d9f8c2eec1888329978c18bd530",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/00_README.md",
+    "filename": "00_README.md",
+    "bytes": 1859,
+    "sha256": "c112f849df863c78ee8b9f9e399223cfd9e8f6570aa245a1d959b288bc60060d",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/01_SYSTEM_SPEC.md",
+    "filename": "01_SYSTEM_SPEC.md",
+    "bytes": 40715,
+    "sha256": "e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/02-desktop-reference.png",
+    "filename": "02-desktop-reference.png",
+    "bytes": 2687717,
+    "sha256": "489f08bf514ef94958f12b4bbffd9e712a612900d2c9ca0fb12ca39c1ca46cec",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/02_CODEX_IMPLEMENTATION.md",
+    "filename": "02_CODEX_IMPLEMENTATION.md",
+    "bytes": 10721,
+    "sha256": "676e8258257745e5ca98e171f6db3612b5615b016c7cde62d05adb0c9acdfbc7",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/03_AUDIT_AND_OPEN_ITEMS.md",
+    "filename": "03_AUDIT_AND_OPEN_ITEMS.md",
+    "bytes": 16061,
+    "sha256": "9ee8a309e62a07a48d3a076b1087d05028c8b7b2cf32953d1e5c09e2eb3bdfa4",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/04-portrait-touch.png",
+    "filename": "04-portrait-touch.png",
+    "bytes": 197128,
+    "sha256": "b67d42c7995e4ad501bee510cd28dd6501b1bdeb54d3c24dcf01cc67dc3a4b83",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md",
+    "filename": "AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md",
+    "bytes": 12810,
+    "sha256": "f2eaa58b1134b2d3f6b9bd9f21c86013b9e9b3f743a9ed459fa92ea844876732",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip",
+    "filename": "AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip",
+    "bytes": 14873805,
+    "sha256": "dfbb3bade42e50d8b53a841cf19b39031da629a7337c6867ec837c11752536c3",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html",
+    "bytes": 7994428,
+    "sha256": "a7fa21ba30922ddf6f9b5d297331b76b0bebda87fbb1cc787747f3d6d970c18b",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/FAR_LIGHT_TITLE_V10_BROWSER.txt",
+    "filename": "FAR_LIGHT_TITLE_V10_BROWSER.txt",
+    "bytes": 815,
+    "sha256": "26a935ad08d493934c51ac7428967a42ce4d98aa70ca207f41494be175eeee17",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/FAR_LIGHT_TITLE_V10_INTEGRITY.json",
+    "filename": "FAR_LIGHT_TITLE_V10_INTEGRITY.json",
+    "bytes": 1674,
+    "sha256": "3fa9934333772adf8102a5cbf0301140da1d50f9763fb410ba71f605ebbbbdec",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/4/FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip",
+    "bytes": 10777520,
+    "sha256": "0bff15176e6c7db2231ef843931f760a764bd7135e2ec79cf55b653ad66401a3",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_AUDIT_REPORT.md",
+    "filename": "AKASHA_REBOOT_00_AUDIT_REPORT.md",
+    "bytes": 11895,
+    "sha256": "65ed282ac4e051ab4ab22c5f64bf5a2d19a2af6fca87b0543bbde276d1fe3195",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_BASELINE_BACKUP.zip",
+    "filename": "AKASHA_REBOOT_00_BASELINE_BACKUP.zip",
+    "bytes": 16231997,
+    "sha256": "da7ead89649e10b6c28c467afdecf9a4821eb79e466da5302c566b09e5135df3",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_BROWSER_LOG.txt",
+    "filename": "AKASHA_REBOOT_00_BROWSER_LOG.txt",
+    "bytes": 276,
+    "sha256": "c9906d7dce2c7c3e0d70c91bd6ac76b82a35f5b0f8d64345d3f29227ad9f326f",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md",
+    "filename": "AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md",
+    "bytes": 9187,
+    "sha256": "ee95bbacd03f94846c0e8afbc5ec58def93a15603a28f5083e49051a11f25dcd",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_INTEGRITY.json",
+    "filename": "AKASHA_REBOOT_00_INTEGRITY.json",
+    "bytes": 18061,
+    "sha256": "7896e808bd3b0860cde76a067cd40240767bace9c9a5985692222875daffc166",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md",
+    "filename": "AKASHA_REBOOT_00_SCRIPT_REQUESTS.md",
+    "bytes": 12784,
+    "sha256": "f1feb4258bb57dd49c238390c147ae6f4e2836a1b091d3336f0237e2c3e9cd19",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/5/AKASHA_REBOOT_00_TEST_LOG.txt",
+    "filename": "AKASHA_REBOOT_00_TEST_LOG.txt",
+    "bytes": 38099,
+    "sha256": "1c518654f6cc851e4bf1c2cd8b80dd0ef2e61d35e449e3e69450e336dd092b58",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/6/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25.md",
+    "filename": "AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25.md",
+    "bytes": 4773,
+    "sha256": "3ae8244368d21bac161d4401dc018d13591cf0db5cb9db40d29f05bafed9f947",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/6/AKASHA_REBOOT_01_DEVELOPMENT.html",
+    "filename": "AKASHA_REBOOT_01_DEVELOPMENT.html",
+    "bytes": 23255,
+    "sha256": "0d274976360aef4faaea971d6d50d00c6b05c116921f780d76649dbb3993338b",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/6/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md",
+    "bytes": 5811,
+    "sha256": "5f2f5a558ac5e0b56074abbb29a0d7a43a126b7533abc0c3eea6259085f038dd",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/6/AKASHA_REBOOT_01_SHA256.json",
+    "filename": "AKASHA_REBOOT_01_SHA256.json",
+    "bytes": 876,
+    "sha256": "1d90f74bd41fd2d787c6b121f80ae648a87d6fbb091eac4d4f2332d27f5c8b20",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/6/AKASHA_REBOOT_01_SOURCE.zip",
+    "filename": "AKASHA_REBOOT_01_SOURCE.zip",
+    "bytes": 3187868,
+    "sha256": "a6ac3f77149b267d858c23cab62827ced0f6abd8a3a970a1d01fcb074ea52e31",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/6/SCRIPT_REQUESTS.md",
+    "filename": "SCRIPT_REQUESTS.md",
+    "bytes": 14078,
+    "sha256": "1d42b35cf507f84237f750e52e7d359235acfc52045ce69f1664daa0823ae85d",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_AUTOMATIC.txt",
+    "filename": "AKASHA_REBOOT_02_AUTOMATIC.txt",
+    "bytes": 2341,
+    "sha256": "e64979b8f697f5ecfc49b3dddc4f27fa91b3ded8c7cbfee1fbe55b7459c40f8b",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_BROWSER.txt",
+    "filename": "AKASHA_REBOOT_02_BROWSER.txt",
+    "bytes": 342,
+    "sha256": "9b1b5acbafc15ff376dc7b8413ff078c35c91c32e0779f71cbffe28975db09dd",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_DEVELOPMENT.html",
+    "filename": "AKASHA_REBOOT_02_DEVELOPMENT.html",
+    "bytes": 249077,
+    "sha256": "166901f324adf17008afe1aa9a80c61cc0f6d4c88b7d280e327aac0fc419bf98",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_FACILITIES.csv",
+    "filename": "AKASHA_REBOOT_02_FACILITIES.csv",
+    "bytes": 11813,
+    "sha256": "19d37e217ad2a4342ac7a2b593147520531b24a3d73ed6041f6d28f3ecf9fbe1",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md",
+    "filename": "AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md",
+    "bytes": 7623,
+    "sha256": "577a3ee48c2494f94b0b3101bff7e9b5e6659df9c1011f3c302469d18c312231",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_LEGACY_TESTS.txt",
+    "filename": "AKASHA_REBOOT_02_LEGACY_TESTS.txt",
+    "bytes": 38061,
+    "sha256": "ad40460900b17bdce309b98e541235127e54b2a7c5ce246eb4b0d536d53a4f75",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_SHA256.json",
+    "filename": "AKASHA_REBOOT_02_SHA256.json",
+    "bytes": 1487,
+    "sha256": "5285e9f1e4a6d18910253b540615e6fc9a20602d6dbd9f9eacf6fa27977d1af2",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/AKASHA_REBOOT_02_SOURCE.zip",
+    "filename": "AKASHA_REBOOT_02_SOURCE.zip",
+    "bytes": 3271199,
+    "sha256": "9504fa7f978b5f02dd4050ba68a9f01b7e9719046f7ccee51ee71f53840ecbf8",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/SCRIPT_REQUESTS.md",
+    "filename": "SCRIPT_REQUESTS.md",
+    "bytes": 14374,
+    "sha256": "2bc73a8454e4742d93adf594e30df9ba040f7d51d8280ea97f09498307103381",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.25/7/STAGE02_SAVE_SPEC.md",
+    "filename": "STAGE02_SAVE_SPEC.md",
+    "bytes": 5159,
+    "sha256": "16cfadaa6fb844c8df1f9231466498972547056b060a4de583a8e1739d63740e",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md",
+    "filename": "AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md",
+    "bytes": 9142,
+    "sha256": "bacd0100ebdd2f7519a22a6c236881d1fb2e474fc1f68767a7ea750d5e11d1ff",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "filename": "AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "bytes": 20759801,
+    "sha256": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif",
+    "filename": "FAR_LIGHT_MONITOR_V11_ANIMATION_PREVIEW.gif",
+    "bytes": 20566028,
+    "sha256": "72e068c3e402bc6ba4fa318952e4ba7f67c36e9b14e383ac18fe8e1446a3a5d4",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_BROWSER.txt",
+    "filename": "FAR_LIGHT_MONITOR_V11_BROWSER.txt",
+    "bytes": 1858,
+    "sha256": "172c7261a2fb2f70da11debcdb50f6b50e3843b0aae2e51f8e9da9e3f50ae36c",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json",
+    "filename": "FAR_LIGHT_MONITOR_V11_INTEGRITY.json",
+    "bytes": 7300,
+    "sha256": "863f3409840ede3ffe00d0ad480684f5a2a93c34c126c7a82400a3722d21862b",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt",
+    "filename": "FAR_LIGHT_MONITOR_V11_REGRESSION.txt",
+    "bytes": 41896,
+    "sha256": "62b93a9e3cf80b49d6ff8f14563069490ffb0bfaeb33788e7a531d26a5aa1592",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip",
+    "filename": "FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip",
+    "bytes": 16508173,
+    "sha256": "8a274da5ec7832ee35fa724ef246e7e8e0e56b5991ff001d719a4b85214885e4",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/1/FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html",
+    "filename": "FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html",
+    "bytes": 8029195,
+    "sha256": "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/2/AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md",
+    "filename": "AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md",
+    "bytes": 9456,
+    "sha256": "792b8156620f32d3c0da3e86250738c9c48a316ec29fd8cd601eac686065380c",
+    "handling": "선행 전달 자료"
+  },
+  {
+    "location": "인수인계/26.11.26/2/AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "filename": "AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "bytes": 20759801,
+    "sha256": "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132",
+    "handling": "선행 전달 자료"
+  }
+]

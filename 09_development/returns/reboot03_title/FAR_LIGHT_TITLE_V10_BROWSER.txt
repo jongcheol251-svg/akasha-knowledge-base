@@ -1,0 +1,7 @@
+TITLE-02 geometry @1672x941 {"title-scene":[0,0,1671.984375,940.984375],"title-logo":[384.546875,-14.109375,919.578125,689.671875],"title-menu":[1253.984375,536.359375,326.03125,282.515625],"title-button":[1253.984375,536.359375,326.03125,59.34375]}
+TITLE-03/04/07 desktop: actions, invalid save, primary/danger, Tab/arrows, schema2 and numbered slot passed; console errors 0
+TITLE-05 03-small-window {"width":680,"height":500} scale=1 touch=false passed
+TITLE-05 04-portrait-touch {"width":390,"height":844} scale=1 touch=true passed
+TITLE-05 05-enlarged-effective-viewport {"width":836,"height":470} scale=2 touch=false passed
+TITLE-05 06-narrow-enlarged-effective-viewport {"width":320,"height":480} scale=2 touch=true passed
+TITLE-06 offline: both images decoded; remote requests=0; new adventure starts

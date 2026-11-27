@@ -1,0 +1,400 @@
+{
+  "5f3c896be0cdf0d7680ecb723375fa392072309b0cd33640eede372cca0b76b1": [
+    "인수인계/26.11.26/3/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md"
+  ],
+  "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32": [
+    "인수인계/26.11.26/3/AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip"
+  ],
+  "3610976cb700abf4b5915ed70fcffef685928b75ea4e16f36643b95b634d25fd": [
+    "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_BROWSER.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt"
+  ],
+  "06a954c5fe58488673b03a23d4b6157963d5711366f04ae2d4a7ea623b061f98": [
+    "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_INTEGRITY.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_INTEGRITY.json"
+  ],
+  "0600a990bb7d6cbdb5b1ebcd100933ccfeec93b21cce20ed0bcf9ba2cb2cd467": [
+    "인수인계/26.11.26/3/FAR_LIGHT_MONITOR_V12_REGRESSION.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_REGRESSION.txt"
+  ],
+  "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27": [
+    "인수인계/26.11.26/3/FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/06_codex/returns/reboot03_2/FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html"
+  ],
+  "23623b9a27728173160753c18907aa3b80039d7b9ea6b3f7517a32b5eaf7a3f8": [
+    "인수인계/핵심/1.0 기준/이미지/루벨리아, 장막을 쓴 반룡 귀족 warrior.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/portrait.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/rubelia.png"
+  ],
+  "6e9a0a3e1d5508dacab0a041d8177a607ae3e538345583a388940dd8bf313063": [
+    "인수인계/핵심/1.0 기준/이미지/보든 이튼스의 MRGA 방송 장비 초상.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/portrait.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/borden.png"
+  ],
+  "27222ff29fb4fa57e55d364fd65dafe968609e2fb1ea71d9cc93697560abd062": [
+    "인수인계/핵심/1.0 기준/이미지/붉은 머리의 방패 기사 리샤.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/portrait.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/risha.png"
+  ],
+  "d2d1326e219346009b23f558f875b11e4b07609fcd3aa59ef3073610e20c87da": [
+    "인수인계/핵심/1.0 기준/이미지/비밀스러운 미소의 여우 전술가.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/portrait.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/baekha.png"
+  ],
+  "ef9f5da84c1f480beba7b64ae5635ff5a6e478c6e63d385633bc2e56d3ad0cec": [
+    "인수인계/핵심/1.0 기준/이미지/시리우스_ 황금빛 사색의 안드로이드.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/portrait.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/sirius.png"
+  ],
+  "62efe073d3abfca65aca961510c4a33be89a12bb4373acee3c51110880ad9213": [
+    "인수인계/핵심/1.0 기준/이미지/장난스러운 마도공학자 루이와 볼트.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/portrait.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/louis.png"
+  ],
+  "28d199f22f1f9467e722e8867e8e1be86ff79bdeb42cc43dd34660053a2887fe": [
+    "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_BAEKHA_V03_APPROVED_BACKUP.zip"
+  ],
+  "edcbc8196ebde1211d4dafda457464fc59daddaefd36afe972ae9777aa9d095a": [
+    "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_BORDEN_V03_APPROVED_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_BORDEN_V03_APPROVED_BACKUP.zip"
+  ],
+  "18611516c99383c13fc41472628a3d8cc41bff92797efbfbb5990bd862477930": [
+    "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_LOUIS_V05_APPROVED_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_LOUIS_V05_APPROVED_BACKUP.zip"
+  ],
+  "6adbed594550c5f6d12e1572f1f0f10aad97528de5056dab387bb3879289f7e6": [
+    "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_RISHA_V08_APPROVED_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_RISHA_V08_APPROVED_BACKUP.zip"
+  ],
+  "608ffe98eabf8abff3847400b8fe28f42a0080b4b98af5696959fe71868bb682": [
+    "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_RUBELIA_V04_APPROVED_BACKUP.zip"
+  ],
+  "f18ed26934c0f0a70b4b754acb95b5ab3712fe398da193003fed1e4ada51cd96": [
+    "인수인계/핵심/1.0 기준/초기 6인 카드 초안/AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/companions/AKASHA_SIRIUS_V05_APPROVED_BACKUP.zip"
+  ],
+  "ee4ad977033133546972a2aa15976651b866623bb1a45a67ee3c423720473639": [
+    "인수인계/핵심/1.1/AKASHA_OPERATOR_APPROVED_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/07_previous_packages/operators/AKASHA_OPERATOR_APPROVED_V1.0.zip"
+  ],
+  "732090545797110c84a03fa5bb39d78c97bd178df734bc27c424d69be314a8b2": [
+    "인수인계/핵심/1.1/포트레잇/AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_BAEKHA_PORTRAIT_EXPRESSIONS_V1.0.zip"
+  ],
+  "0d1a4f1dd532464d22e69eb00af6933fc6b7bbabe977aa0d11f3e14e128d144c": [
+    "인수인계/핵심/1.1/포트레잇/AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_BORDEN_PORTRAIT_EXPRESSIONS_V1.0.zip"
+  ],
+  "f64b5dd5ede8488a030c1411368fdf17cf981e5f90397bb968e88b6720e6a3b8": [
+    "인수인계/핵심/1.1/포트레잇/AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_LOUIS_PORTRAIT_EXPRESSIONS_V1.0.zip"
+  ],
+  "db1270efc0ff81d70b52960900ea8ceffeb15ba2e26404918a2756599ec5a208": [
+    "인수인계/핵심/1.1/포트레잇/AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_RISHA_PORTRAIT_EXPRESSIONS_V1.0.zip"
+  ],
+  "5da70ed606ed4ac0b021363c217929f6f1b07460f044d23d8131024afab10292": [
+    "인수인계/핵심/1.1/포트레잇/AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_RUBELIA_PORTRAIT_EXPRESSIONS_V1.0.zip"
+  ],
+  "596153ff66f9a9b59ef3f46e9c484027b8490bd84bc1e9180b631fe0ff17ced7": [
+    "인수인계/핵심/1.1/포트레잇/AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/portrait_packages/AKASHA_SIRIUS_PORTRAIT_EXPRESSIONS_V1.0.zip"
+  ],
+  "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/aaron.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/aaron.png"
+  ],
+  "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/linea.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/linea.png"
+  ],
+  "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/03_content/approved/prologue_original/portraits/xiaoyan.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/05_assets/approved/xiaoyan.png"
+  ],
+  "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/백하.pdf"
+  ],
+  "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/보든 이튼스.pdf"
+  ],
+  "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/루이.pdf"
+  ],
+  "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/리샤 티리어드.pdf"
+  ],
+  "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/루벨리아.pdf"
+  ],
+  "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/original/시리우스.pdf"
+  ],
+  "65ed282ac4e051ab4ab22c5f64bf5a2d19a2af6fca87b0543bbde276d1fe3195": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_AUDIT_REPORT.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_AUDIT_REPORT.md"
+  ],
+  "da7ead89649e10b6c28c467afdecf9a4821eb79e466da5302c566b09e5135df3": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_BASELINE_BACKUP.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_BASELINE_BACKUP.zip"
+  ],
+  "7896e808bd3b0860cde76a067cd40240767bace9c9a5985692222875daffc166": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_INTEGRITY.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_INTEGRITY.json"
+  ],
+  "0d274976360aef4faaea971d6d50d00c6b05c116921f780d76649dbb3993338b": [
+    "인수인계/26.11.25/6/AKASHA_REBOOT_01_DEVELOPMENT.html",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_01_DEVELOPMENT.html"
+  ],
+  "a6ac3f77149b267d858c23cab62827ced0f6abd8a3a970a1d01fcb074ea52e31": [
+    "인수인계/26.11.25/6/AKASHA_REBOOT_01_SOURCE.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_01_SOURCE.zip"
+  ],
+  "166901f324adf17008afe1aa9a80c61cc0f6d4c88b7d280e327aac0fc419bf98": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_DEVELOPMENT.html",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_DEVELOPMENT.html"
+  ],
+  "9504fa7f978b5f02dd4050ba68a9f01b7e9719046f7ccee51ee71f53840ecbf8": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_SOURCE.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_SOURCE.zip"
+  ],
+  "3795c785591ae3ab71958954d57b024ee5ebb92b697d3127e0aadec44835b132": [
+    "인수인계/26.11.26/1/AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "인수인계/26.11.26/2/AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip"
+  ],
+  "8a274da5ec7832ee35fa724ef246e7e8e0e56b5991ff001d719a4b85214885e4": [
+    "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_SCREENSHOTS.zip"
+  ],
+  "df4378925a7e46e23e1c8c81cbf6c2046ebe78fd022a14e97e37a2af0aa7b679": [
+    "인수인계/26.11.26/1/FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html"
+  ],
+  "adc9f58e665d5ff88a3a6f682ae0f570b826410231455eab91bc51f024c5a55f": [
+    "인수인계/26.11.25/3/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_SOURCE.zip"
+  ],
+  "0f756a59b329143a3f2c1d6b5395be6224af97ff66640d9dc993bf95819bf866": [
+    "인수인계/26.11.25/3/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT.md"
+  ],
+  "1baeab486c3084e3fe9d8138b8f441f19f6d8d48f7c0ed1b048bf33c15af80ce": [
+    "인수인계/26.11.25/3/FAR_LIGHT_03_SCREENSHOTS.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/FAR_LIGHT_03_SCREENSHOTS.zip"
+  ],
+  "cb812a64c86d0d0ffc7c42432c48438536e99c4b4d314283d45b08d46e179517": [
+    "인수인계/26.11.25/3/FAR_LIGHT_REBOOT_03_DEVELOPMENT.html",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/FAR_LIGHT_REBOOT_03_DEVELOPMENT.html"
+  ],
+  "b67d42c7995e4ad501bee510cd28dd6501b1bdeb54d3c24dcf01cc67dc3a4b83": [
+    "인수인계/26.11.25/4/04-portrait-touch.png",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/04-portrait-touch.png"
+  ],
+  "f2eaa58b1134b2d3f6b9bd9f21c86013b9e9b3f743a9ed459fa92ea844876732": [
+    "인수인계/26.11.25/4/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/AKASHA_REBOOT_03_IMPLEMENTATION_REPORT_TITLE_V10.md"
+  ],
+  "dfbb3bade42e50d8b53a841cf19b39031da629a7337c6867ec837c11752536c3": [
+    "인수인계/26.11.25/4/AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/AKASHA_REBOOT_03_SOURCE_TITLE_V10.zip"
+  ],
+  "a7fa21ba30922ddf6f9b5d297331b76b0bebda87fbb1cc787747f3d6d970c18b": [
+    "인수인계/26.11.25/4/FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_REBOOT_03_TITLE_V10_DEVELOPMENT.html"
+  ],
+  "0bff15176e6c7db2231ef843931f760a764bd7135e2ec79cf55b653ad66401a3": [
+    "인수인계/26.11.25/4/FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_TITLE_V10_SCREENSHOTS.zip"
+  ],
+  "792b8156620f32d3c0da3e86250738c9c48a316ec29fd8cd601eac686065380c": [
+    "인수인계/26.11.26/2/AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.4_UPDATE_CORE.zip!/00_management/approved_directives/AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md"
+  ],
+  "e9cbe5d97dbc370eb7deeecabf7c610cc3c9567fee8876cbc9d23c1b0f343ac8": [
+    "인수인계/26.11.24/10/AKASHA_COMMON_CARD_DESIGN_v0.1.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_COMMON_CARD_DESIGN_v0.1.md"
+  ],
+  "33546191c884c7a5b85606c2e9c2ef62c63af657906bcd95a967ba1f31750574": [
+    "인수인계/26.11.24/5/AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.2.md"
+  ],
+  "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894": [
+    "인수인계/26.11.24/6/AKASHA_PRISM_DESIGN_v0.2.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md"
+  ],
+  "7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1": [
+    "인수인계/26.11.24/7/AKASHA_PRISM_DESIGN_v0.3.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.3.md"
+  ],
+  "b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904": [
+    "인수인계/26.11.24/7/AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md"
+  ],
+  "879b2234cc1a6a74a71dd523b02e71b8dec7340c7ce0684cf07e7ba7f3fa3082": [
+    "인수인계/26.11.24/8/AKASHA_EMBER_DESIGN_v0.1.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_EMBER_DESIGN_v0.1.md"
+  ],
+  "1704edcea07d75cac150740a21438ba0dd065022b9b7cef78912609e37bd2839": [
+    "인수인계/26.11.24/9/AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_GRAVITY_DESIGN_v0.1.md"
+  ],
+  "c86e4513191d35dd7e9f1157051f064e5359917dafe0d241c7b58227d7ee0432": [
+    "인수인계/26.11.25/1/AKASHA_RELIC_DESIGN_v0.1.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_RELIC_DESIGN_v0.1.md"
+  ],
+  "e9bb76ee3c723527c25ec0ae576cb496c0769ff672b33c7a904a0e092a0c0f92": [
+    "인수인계/26.11.25/3/AKASHA_REBOOT_03_AUTOMATIC.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt"
+  ],
+  "2fb90c2e2a7d620cf8384345401fa3b8ebe6f57389c872952c1dc7dcfae1be74": [
+    "인수인계/26.11.25/3/AKASHA_REBOOT_03_BROWSER.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt"
+  ],
+  "348634f2efeaf13d8f8fd7f05d837cf57d3767bf210a7c28b2a120e8d92e9aed": [
+    "인수인계/26.11.25/3/AKASHA_REBOOT_03_INTEGRITY.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json"
+  ],
+  "5fbbcaedafff409363c3474433c16c3e663f8bc048020985cb71f9498c1f8405": [
+    "인수인계/26.11.25/3/AKASHA_REBOOT_03_LEGACY_TESTS.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/AKASHA_REBOOT_03_LEGACY_TESTS.txt"
+  ],
+  "c11c69a344e64edec2e405ef10a2190b431388e8277745b8e7846b3a1249e75d": [
+    "인수인계/26.11.25/3/FAR_LIGHT_03_SAVE_REGISTERED.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/FAR_LIGHT_03_SAVE_REGISTERED.json"
+  ],
+  "28060f3fb50d23f8ff9ba8299fb03731def983ecd985d0d6a2eea9102938bc70": [
+    "인수인계/26.11.25/3/STAGE03_OPEN_ITEMS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/STAGE03_OPEN_ITEMS.md"
+  ],
+  "816266a6ee8d3fa0e7ec582aac35631cf18a5cf5ffde96af27b02f3d1d4f39bc": [
+    "인수인계/26.11.25/3/STAGE03_SAVE_SPEC.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/STAGE03_SAVE_SPEC.md"
+  ],
+  "afda67ea1a9e40993007573e09f174ef93dc4d9f8c2eec1888329978c18bd530": [
+    "인수인계/26.11.25/3/STAGE03_SCRIPT_REQUESTS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03/STAGE03_SCRIPT_REQUESTS.md"
+  ],
+  "c112f849df863c78ee8b9f9e399223cfd9e8f6570aa245a1d959b288bc60060d": [
+    "인수인계/26.11.25/4/00_README.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/00_README.md"
+  ],
+  "e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b": [
+    "인수인계/26.11.25/4/01_SYSTEM_SPEC.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/01_SYSTEM_SPEC.md"
+  ],
+  "676e8258257745e5ca98e171f6db3612b5615b016c7cde62d05adb0c9acdfbc7": [
+    "인수인계/26.11.25/4/02_CODEX_IMPLEMENTATION.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/02_CODEX_IMPLEMENTATION.md"
+  ],
+  "9ee8a309e62a07a48d3a076b1087d05028c8b7b2cf32953d1e5c09e2eb3bdfa4": [
+    "인수인계/26.11.25/4/03_AUDIT_AND_OPEN_ITEMS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/03_AUDIT_AND_OPEN_ITEMS.md"
+  ],
+  "26a935ad08d493934c51ac7428967a42ce4d98aa70ca207f41494be175eeee17": [
+    "인수인계/26.11.25/4/FAR_LIGHT_TITLE_V10_BROWSER.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_TITLE_V10_BROWSER.txt"
+  ],
+  "3fa9934333772adf8102a5cbf0301140da1d50f9763fb410ba71f605ebbbbdec": [
+    "인수인계/26.11.25/4/FAR_LIGHT_TITLE_V10_INTEGRITY.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_HISTORY.zip!/06_codex/returns/reboot03_title/FAR_LIGHT_TITLE_V10_INTEGRITY.json"
+  ],
+  "c9906d7dce2c7c3e0d70c91bd6ac76b82a35f5b0f8d64345d3f29227ad9f326f": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_BROWSER_LOG.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_BROWSER_LOG.txt"
+  ],
+  "ee95bbacd03f94846c0e8afbc5ec58def93a15603a28f5083e49051a11f25dcd": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md"
+  ],
+  "f1feb4258bb57dd49c238390c147ae6f4e2836a1b091d3336f0237e2c3e9cd19": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md"
+  ],
+  "1c518654f6cc851e4bf1c2cd8b80dd0ef2e61d35e449e3e69450e336dd092b58": [
+    "인수인계/26.11.25/5/AKASHA_REBOOT_00_TEST_LOG.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_00_TEST_LOG.txt"
+  ],
+  "3ae8244368d21bac161d4401dc018d13591cf0db5cb9db40d29f05bafed9f947": [
+    "인수인계/26.11.25/6/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(2).md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/adventure/STAGE01_SAVE_SPEC.md"
+  ],
+  "5f2f5a558ac5e0b56074abbb29a0d7a43a126b7533abc0c3eea6259085f038dd": [
+    "인수인계/26.11.25/6/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md"
+  ],
+  "1d90f74bd41fd2d787c6b121f80ae648a87d6fbb091eac4d4f2332d27f5c8b20": [
+    "인수인계/26.11.25/6/AKASHA_REBOOT_01_SHA256.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_01_SHA256.json"
+  ],
+  "1d42b35cf507f84237f750e52e7d359235acfc52045ce69f1664daa0823ae85d": [
+    "인수인계/26.11.25/6/SCRIPT_REQUESTS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/SCRIPT_REQUESTS.md"
+  ],
+  "e64979b8f697f5ecfc49b3dddc4f27fa91b3ded8c7cbfee1fbe55b7459c40f8b": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_AUTOMATIC.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_AUTOMATIC.txt"
+  ],
+  "9b1b5acbafc15ff376dc7b8413ff078c35c91c32e0779f71cbffe28975db09dd": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_BROWSER.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_BROWSER.txt"
+  ],
+  "19d37e217ad2a4342ac7a2b593147520531b24a3d73ed6041f6d28f3ecf9fbe1": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_FACILITIES.csv",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_FACILITIES.csv"
+  ],
+  "577a3ee48c2494f94b0b3101bff7e9b5e6659df9c1011f3c302469d18c312231": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md"
+  ],
+  "ad40460900b17bdce309b98e541235127e54b2a7c5ce246eb4b0d536d53a4f75": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_LEGACY_TESTS.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_LEGACY_TESTS.txt"
+  ],
+  "5285e9f1e4a6d18910253b540615e6fc9a20602d6dbd9f9eacf6fa27977d1af2": [
+    "인수인계/26.11.25/7/AKASHA_REBOOT_02_SHA256.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/AKASHA_REBOOT_02_SHA256.json"
+  ],
+  "2bc73a8454e4742d93adf594e30df9ba040f7d51d8280ea97f09498307103381": [
+    "인수인계/26.11.25/7/SCRIPT_REQUESTS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/adventure/SCRIPT_REQUESTS.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/SCRIPT_REQUESTS(1).md"
+  ],
+  "16cfadaa6fb844c8df1f9231466498972547056b060a4de583a8e1739d63740e": [
+    "인수인계/26.11.25/7/STAGE02_SAVE_SPEC.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/adventure/STAGE02_SAVE_SPEC.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/06_codex/original/STAGE02_SAVE_SPEC.md"
+  ],
+  "bacd0100ebdd2f7519a22a6c236881d1fb2e474fc1f68767a7ea750d5e11d1ff": [
+    "인수인계/26.11.26/1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md"
+  ],
+  "172c7261a2fb2f70da11debcdb50f6b50e3843b0aae2e51f8e9da9e3f50ae36c": [
+    "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_BROWSER.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_BROWSER.txt"
+  ],
+  "863f3409840ede3ffe00d0ad480684f5a2a93c34c126c7a82400a3722d21862b": [
+    "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json"
+  ],
+  "62b93a9e3cf80b49d6ff8f14563069490ffb0bfaeb33788e7a531d26a5aa1592": [
+    "인수인계/26.11.26/1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_CHECKPOINT_v1.3_UPDATE_CORE.zip!/06_codex/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt"
+  ],
+  "45bdc53f9783afe454ce35ed435b6d96288582b15a859aa9141b3160b9614b3f": [
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/OPERATOR_DESIGN_START.md",
+    "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_operator/BASELINE_OPERATOR_DESIGN_START.md"
+  ]
+}

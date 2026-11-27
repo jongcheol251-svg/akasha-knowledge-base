@@ -1,0 +1,403 @@
+{
+  "characterId": "borden",
+  "name": "보든 이튼스",
+  "approvedVersion": "v0.1 + 교체 승인",
+  "operatorCost": 1,
+  "lines": [
+    {
+      "id": "BOR-01-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "exploration_start",
+      "text": "자, 모험가 여러분! 베테랑 해결사 미스터 보입니다! 오늘도 미지의 세계를 낱낱이 파헤쳐 보도록 하겠습니다!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-01-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "exploration_start",
+      "text": "통신 상태 양호! 오늘은 제가 여러분의 든든한 후방을 책임지겠습니다. 모험가 집안 출신의 실력을 보여드리죠!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-01-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "exploration_start",
+      "text": "좋습니다, 오늘도 방송에 쓸 만한 이야기를 잔뜩 만들어 봅시다! 물론 안전이 제일입니다. 그건 잊으시면 안 돼요.",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-02-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "rest_discovered",
+      "text": "잠깐! 앞에 휴식을 취할 만한 장소가 보입니다. 베테랑은 쉴 때 쉴 줄도 알아야 하는 법이죠!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-02-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "rest_discovered",
+      "text": "저희 아버지도 항상 하시던 말씀이 있습니다. 모험에서 가장 중요한 건 무사히 집에 돌아오는 거라고요. 잠시 쉬어가시죠!",
+      "expression": "neutral"
+    },
+    {
+      "id": "BOR-02-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "rest_discovered",
+      "text": "자, 여기서 잠시 쉬어가는 것도 좋겠습니다. 방송에도 중간 광고 시간이 있는데 모험이라고 없을 이유가 있겠습니까?",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-03-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "enemy_discovered",
+      "text": "자, 전방에 적이 보입니다! 이런 상황일수록 침착함을 유지하는 게 중요하죠. 제가 호신술 방송에서도 여러 번 강조했습니다.",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-03-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "enemy_discovered",
+      "text": "저 녀석, 우리를 발견했습니까? 먼저 공격할지 지나갈지 잘 판단하십쇼. 괜히 싸움을 늘릴 필요는 없으니까요!",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-03-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "enemy_discovered",
+      "text": "적이 나타났군요! 여러분, 방심하지 마세요. 겉보기에 별것 아닌 상대가 더 골치 아플 때도 있는 법입니다.",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-04-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "elite_discovered",
+      "text": "오오! 거물급입니다, 거물급! 저 정도 상대라면 방송 제목 하나는 제대로 뽑을 수 있겠는데요?",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-04-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "elite_discovered",
+      "text": "이거 보십쇼! 저 녀석은 확실히 다른 적들과 뭔가 다릅니다. 자, 뭐가 그렇게 특별한지 직접 확인해 보시겠습니까?",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-04-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "elite_discovered",
+      "text": "흠…… 저 정도면 제법 위험하겠는데. 여러분, 베테랑은 이길 수 있는 싸움을 고르는 사람입니다. 돌아가는 것도 전략이에요!",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-05-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "boss_discovered",
+      "text": "드디어 등장했습니다! 오늘 탐사의 주인공이군요! 아, 물론 진짜 주인공은 여러분입니다. 준비되셨습니까?",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-05-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "boss_discovered",
+      "text": "오우…… 저건 좀 크네요. 자, 여러분! 무작정 들어가지 마시고 가진 수단부터 하나씩 점검해 보십쇼.",
+      "expression": "surprised"
+    },
+    {
+      "id": "BOR-06-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "gather_discovered",
+      "text": "오, 저쪽에 돈이 될 만한 것들이 보입니다! 티끌 모아 태산이라고 했죠. 그냥 지나치기엔 아깝지 않습니까?",
+      "expression": "happy"
+    },
+    {
+      "id": "BOR-06-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "gather_discovered",
+      "text": "여러분, 모험가의 수입은 꼭 거창한 보물에서만 나오는 게 아닙니다. 저런 것도 하나하나 챙겨 두셔야 해요!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-06-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "gather_discovered",
+      "text": "저게 얼마짜리인지 아시는 분 계십니까? 음, 일단 챙겨 오시면 누군가는 알아보겠죠!",
+      "expression": "neutral"
+    },
+    {
+      "id": "BOR-07-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "shop_discovered",
+      "text": "상점이 발견됐습니다! 여러분, 거래하실 때는 반드시 물건과 가격을 꼼꼼히 확인하십쇼. 제가 이 분야에서 뼈아픈 경험이 있거든요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-07-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "shop_discovered",
+      "text": "좋습니다, 필요한 물건을 구할 기회군요! 그런데 판매자가 무슨 투자 제안 같은 걸 하거든 절대로 바로 계약하지 마세요.",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-08-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "treasure_discovered",
+      "text": "오오오! 여러분, 저거 보이십니까? 저런 걸 발견하려고 우리가 이 고생을 하는 것 아니겠습니까!",
+      "expression": "happy"
+    },
+    {
+      "id": "BOR-08-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "treasure_discovered",
+      "text": "이렇게 외진 곳에 귀중한 물건을 숨겨놓는다…… 흠, 혹시 광명회의 비밀 자금 아닙니까? 아, 아직 확실한 건 아닙니다만!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-08-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "treasure_discovered",
+      "text": "이거 잘하면 엄청난 특종이 되겠는데요? 열어보실 때 어떤 물건인지 저도 잘 볼 수 있게 해 주십쇼!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-09-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "hidden_triggered",
+      "text": "이것 보십쇼! 남들이 지나치는 곳에서도 기회를 발견하는 것! 바로 이게 베테랑의 감각입니다!",
+      "condition": "positive",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-09-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "hidden_triggered",
+      "text": "이야! 제가 운 하나는 끝내준다고 했죠? 아, 물론 직접 발견하신 건 여러분이지만 말입니다!",
+      "condition": "positive",
+      "expression": "happy"
+    },
+    {
+      "id": "BOR-09-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "hidden_triggered",
+      "text": "잠깐, 이게 대체 어디서 튀어나온 겁니까? 여러분, 이거 보통 일이 아닐 수도 있습니다. 일단 상황부터 확인해 보죠.",
+      "condition": "challenge_or_unresolved",
+      "expression": "surprised"
+    },
+    {
+      "id": "BOR-10-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "ally_low_hp",
+      "text": "어어, 잠깐만요! 상처가 너무 심한 것 아닙니까? 이 정도면 일단 쉬어가는 게 좋겠습니다.",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-10-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "ally_low_hp",
+      "text": "여러분, 목숨을 걸 만한 특종이라는 건 없습니다. 일단 살아 있어야 세상에 이야기도 알릴 것 아닙니까!",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-10-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "ally_low_hp",
+      "text": "아니, 이거 제가 생각했던 것보다 심각한데…… 더 싸우지 마시고 치료할 곳부터 찾아보십쇼.",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-11-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "ally_ko",
+      "text": "어, 어어?! 괜찮으십니까? 제 말 들리세요? 여러분, 쓰러진 분부터 좀 살펴봐 주세요!",
+      "expression": "surprised"
+    },
+    {
+      "id": "BOR-11-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "ally_ko",
+      "text": "이건 더 무리하면 안 되겠습니다. 방송이고 특종이고 다 필요 없으니까 일단 돌아올 방법부터 찾아보십쇼.",
+      "expression": "concerned"
+    },
+    {
+      "id": "BOR-12-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "support_exhausted",
+      "text": "이런, 제가 준비해 둔 전술 지원은 이걸로 끝입니다. 하지만 여러분! 미스터 보의 해설은 아직 끝나지 않았습니다!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-12-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "support_exhausted",
+      "text": "벌써 다 썼다고……? 아, 여러분! 이제 추가 지원은 어려우니 남은 전투에서는 조금 더 신중하게 움직이십쇼.",
+      "expression": "surprised"
+    },
+    {
+      "id": "BOR-13-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "boss_defeated",
+      "text": "여러분! 해냈습니다! 보셨습니까, 이 압도적인 실력! 이건 반드시 세상에 알려야 합니다!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-13-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "boss_defeated",
+      "text": "크으, 바로 이겁니다! 제가 여러분을 처음 봤을 때부터 보통 사람들이 아니라고 생각했다니까요!",
+      "expression": "happy"
+    },
+    {
+      "id": "BOR-13-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "boss_defeated",
+      "text": "좋았습니다! 오늘 방송 제목은…… '충격! 정체불명의 강적을 쓰러뜨린 모험가들!' 음, 너무 평범한가?",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-14-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "next_floor",
+      "text": "자, 여러분! 더욱 깊은 곳으로 들어가고 있습니다. 과연 이곳에는 어떤 비밀이 숨겨져 있을까요?",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-14-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "next_floor",
+      "text": "이런 깊은 곳이라면 비밀 조직이 활동하기에 딱 좋겠는데요? 여러분, 혹시 광명회의 흔적이 있으면 반드시 기록해 두십쇼!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-14-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "next_floor",
+      "text": "통신 양호! 아직 미스터 보의 지원 방송은 계속됩니다. 여러분도 지금부터 더욱 조심하셔야 합니다!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-15-A",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "return",
+      "text": "자, 오늘의 모험은 여기까지! 모두 고생 많으셨습니다. 돌아오시면 오늘의 활약상을 제대로 정리해 보도록 하죠!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-15-B",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "return",
+      "text": "이 정도 이야기면 구독자가 확 늘겠는데요? 하하! 아무튼 여러분, 정말 고생하셨습니다!",
+      "expression": "happy"
+    },
+    {
+      "id": "BOR-15-C",
+      "speakerId": "borden",
+      "group": "briefing",
+      "trigger": "return",
+      "text": "모험의 마무리는 무사 귀환입니다. 이건 저도 어릴 때부터 귀에 못이 박히도록 들은 말이거든요. 조심해서 돌아오십쇼!",
+      "expression": "neutral"
+    },
+    {
+      "id": "BOR-SP-01",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "assigned",
+      "text": "오퍼레이터라! 좋습니다. 제가 원래 현장을 해설하고 정보를 전달하는 데에는 전문가거든요. 믿고 맡겨 주십쇼!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-SP-02",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "support_used",
+      "text": "여러분! 저 녀석의 약점이 보이십니까? 제가 알려드리는 곳을 집중적으로 공격하십쇼!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-SP-03",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "support_used",
+      "text": "지금입니다! 저 녀석의 움직임을 잘 보세요! 공격할 기회가 왔습니다!",
+      "expression": "neutral"
+    },
+    {
+      "id": "BOR-SP-04",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "support_used",
+      "text": "자, 집중 조명 들어갑니다! 저 녀석이 얼마나 대단한지 어디 한번 낱낱이 파헤쳐 봅시다!",
+      "expression": "broadcast_grin"
+    },
+    {
+      "id": "BOR-SP-05",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "cooldown",
+      "text": "잠깐만요, 여러분! 아무리 베테랑이라도 정보를 정리할 시간은 필요한 법입니다!",
+      "expression": "neutral"
+    },
+    {
+      "id": "BOR-SP-06",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "no_charges",
+      "text": "아이고, 준비한 지원은 전부 써버렸습니다. 이 이상은 저도 어떻게 해드리기가 좀…….",
+      "expression": "sad"
+    },
+    {
+      "id": "BOR-SP-07",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "failed_return",
+      "text": "아니, 이게 이렇게 된다고……? 여러분, 일단 돌아오세요! 다시 도전하면 되는 겁니다. 지금은 그게 중요하지 않아요!",
+      "expression": "surprised"
+    },
+    {
+      "id": "BOR-SP-08",
+      "speakerId": "borden",
+      "group": "additional",
+      "trigger": "failed_return",
+      "text": "저도 한 번에 가진 걸 몽땅 날려본 사람이라 잘 압니다. 그래도 살아 있으면 다시 시작할 수 있어요. 그러니까 돌아오십쇼.",
+      "expression": "sad"
+    }
+  ]
+}
