@@ -2744,7 +2744,7 @@
 - 검색 · 루이 자료실 · 관련 루이
 - 출처 · KB 편집/02_characters/louis/README.md 
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · a30ce2f325c2d0d2276cf382b77e3a86f8dcc732102fd799fefcb7028b2300bd
+- 파생 SHA-256 · d42f26976b715f3082c4410bdb0a0ee1947f047044587771ff5481910ea55e5b
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-3d998aa3041f6b10, KB-1e72ff6ef712b83c, KB-c28d791c1ecec54e, KB-4f8b2c4e4e584add, KB-127bf7a6d9406a4b, KB-fa73d40a026c2016, KB-e0ee3e4e70f6f953, KB-0e6721e15cc1b4d5
 
@@ -2768,7 +2768,7 @@
 - 검색 · 루벨리아 자료실 · 관련 루벨리아
 - 출처 · KB 편집/02_characters/rubelia/README.md 
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · 43a59cb15eb5e01d55074f9aaaeb6dd0b75b67798b60a9a73b1644558c59c233
+- 파생 SHA-256 · c2b0fd20f6bb4c2640a62060c2b64cf01e5a652df1fbfa1e5eab981f603b0924
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-0763d53990b6385f, KB-1be75768d89faf71, KB-4e91210e7595eca9, KB-3048be5f6e0cbc06, KB-127bf7a6d9406a4b, KB-a5b4828c7962c39d, KB-e0ee3e4e70f6f953, KB-0e6721e15cc1b4d5
 
@@ -2792,7 +2792,7 @@
 - 검색 · 보든 자료실 · 관련 보든
 - 출처 · KB 편집/02_characters/borden/README.md 
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · 5acc1c807bfa2edda3308918c71c13c35323ca797d705ea5ec85e458be45ab39
+- 파생 SHA-256 · a4e1f08b2062f33ef0976880ec3133b56aefc2be56d92653aae9a4d94b39dff8
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-49e5801be92aed5b, KB-0afce0bc3ece69b3, KB-1cbab3b054a6d6aa, KB-cd6fd81572100872, KB-127bf7a6d9406a4b, KB-a618811486b6442a, KB-e0ee3e4e70f6f953, KB-0e6721e15cc1b4d5
 
@@ -2816,7 +2816,7 @@
 - 검색 · 시리우스 자료실 · 관련 시리우스
 - 출처 · KB 편집/02_characters/sirius/README.md 
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · 2497e77b9a6cbe37330c7119452ff899b8282bffd1f5111550b7f7aea363d735
+- 파생 SHA-256 · 2529af521cf716d13bc1b8cc74091f5d2ab4a176c6cee47ff421c91ef2f92a10
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-b2546ac15cf7777f, KB-1d20cfeda080c565, KB-97509d6206c23bbc, KB-1daba905874ebcc7, KB-127bf7a6d9406a4b, KB-79ecc660bb6ec6f2, KB-e0ee3e4e70f6f953, KB-0e6721e15cc1b4d5
 
@@ -2840,7 +2840,7 @@
 - 검색 · 리샤 자료실 · 관련 리샤
 - 출처 · KB 편집/02_characters/risha/README.md 
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · 2d399574e41596fb24d9c72124cf893604ade925dfa16a0e4baf0eec3cc0b795
+- 파생 SHA-256 · faa6fb40ac3dc0fe50d0e08198b74569d92580b8028f0885c406a4e15f496a0b
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-bde67ace760bf921, KB-f6c37911e3072ebc, KB-516f3c053fbee8a5, KB-7ac79c8fdf6667c5, KB-127bf7a6d9406a4b, KB-589824c58f53bc5b, KB-e0ee3e4e70f6f953, KB-0e6721e15cc1b4d5
 
@@ -2864,7 +2864,7 @@
 - 검색 · 백하 자료실 · 관련 백하
 - 출처 · KB 편집/02_characters/baekha/README.md 
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · e73aed881e8903fca11bfc9bb1b44585cf0660e9496272c49b155d57e8f7b6c2
+- 파생 SHA-256 · e6d3692c9e310b9d25c441459edc8ca691989f50088452ac2b119e976f91cad9
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-d13ab8a07a402f0a, KB-eb9da8fa66a268d7, KB-2ade312b08bc8149, KB-cb04e98a468309e8, KB-127bf7a6d9406a4b, KB-b1f15533c84c5933, KB-e0ee3e4e70f6f953, KB-0e6721e15cc1b4d5
 

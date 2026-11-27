@@ -6,7 +6,9 @@
 - [승인 및 미결 기록](APPROVAL_AND_OPEN_ITEMS.md) · KB-3048be5f6e0cbc06
 - [후열 발동·상시 능력](../approved_operator/OPERATOR_ABILITIES_APPROVED.md) · KB-127bf7a6d9406a4b
 - [통신 대사와 표정 지정](../../05_scenarios/approved/operator_expressions/characters/rubelia.json) · KB-a5b4828c7962c39d
-- [초상화 파일·해시 매핑](../../06_art_ui/PORTRAIT_REGISTRY_V12.json) · KB-e0ee3e4e70f6f953
+- [현행 초상화 파일·해시 매핑](../../06_art_ui/PORTRAIT_REGISTRY_CURRENT.json) · KB-PORTRAITS-CURRENT
+- [angry](../../06_art_ui/portraits/rubelia/angry.png) · [concerned](../../06_art_ui/portraits/rubelia/concerned.png) · [gentle_smile](../../06_art_ui/portraits/rubelia/gentle_smile.png) · [happy](../../06_art_ui/portraits/rubelia/happy.png) · [neutral](../../06_art_ui/portraits/rubelia/neutral.png) · [sad](../../06_art_ui/portraits/rubelia/sad.png) · [surprised](../../06_art_ui/portraits/rubelia/surprised.png)
+- [이전 초상화 매핑](../../06_art_ui/PORTRAIT_REGISTRY_V12.json) · KB-e0ee3e4e70f6f953
 - [최신 UI 승인 §06](../../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 
 ## 카드명으로 찾기

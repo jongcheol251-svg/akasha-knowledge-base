@@ -9,7 +9,7 @@
 - [공통 전투](03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md)
 - [오퍼레이터](02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md)
 - [승인 원고](10_asset_index/catalog/05_scenarios.md)
-- [UI·미술](10_asset_index/catalog/06_art_ui.md)
+- [UI·미술](10_asset_index/catalog/06_art_ui.md) · [현행 동료 초상화](06_art_ui/PORTRAIT_REGISTRY_CURRENT.json)
 - [최신 4-B 승인](07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md)
 - [대체 관계](07_approvals/CLAUSE_HISTORY.json)
 - [미결](07_approvals/PHASE_D_4A_INITIAL_REVIEW.md)

@@ -6,7 +6,9 @@
 - [승인 및 미결 기록](APPROVAL_AND_OPEN_ITEMS.md) · KB-1daba905874ebcc7
 - [후열 발동·상시 능력](../approved_operator/OPERATOR_ABILITIES_APPROVED.md) · KB-127bf7a6d9406a4b
 - [통신 대사와 표정 지정](../../05_scenarios/approved/operator_expressions/characters/sirius.json) · KB-79ecc660bb6ec6f2
-- [초상화 파일·해시 매핑](../../06_art_ui/PORTRAIT_REGISTRY_V12.json) · KB-e0ee3e4e70f6f953
+- [현행 초상화 파일·해시 매핑](../../06_art_ui/PORTRAIT_REGISTRY_CURRENT.json) · KB-PORTRAITS-CURRENT
+- [angry](../../06_art_ui/portraits/sirius/angry.png) · [concerned](../../06_art_ui/portraits/sirius/concerned.png) · [happy](../../06_art_ui/portraits/sirius/happy.png) · [neutral](../../06_art_ui/portraits/sirius/neutral.png) · [sad](../../06_art_ui/portraits/sirius/sad.png) · [sales_pitch](../../06_art_ui/portraits/sirius/sales_pitch.png) · [surprised](../../06_art_ui/portraits/sirius/surprised.png)
+- [이전 초상화 매핑](../../06_art_ui/PORTRAIT_REGISTRY_V12.json) · KB-e0ee3e4e70f6f953
 - [최신 UI 승인 §06](../../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 
 ## 카드명으로 찾기

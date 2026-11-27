@@ -1431,3 +1431,8 @@
 - [빠른 찾기](QUICK_INDEX.md) · KB11-227fb07313903f8a
 - [작업별 선택 열람](08_roadmap/TASK_CONTEXT_GUIDE.md) · KB11-c69c1fcfac745310
 - [KB v1.1 구축·검수 보고서](09_development/KB_V11_BUILD_REPORT.md) · KB11-3f0023133de9368b
+
+## 현행 동료 초상화
+
+- [현행 동료 초상화 레지스트리](06_art_ui/PORTRAIT_REGISTRY_CURRENT.json) · KB-PORTRAITS-CURRENT
+- [표정별 PNG 목록과 SHA-256](10_asset_index/catalog/06_art_ui.md#현행-동료-초상화)
