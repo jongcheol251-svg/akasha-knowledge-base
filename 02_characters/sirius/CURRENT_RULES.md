@@ -6,7 +6,7 @@
 
  리빌 군사용 인공지능, 수석개발자 해리 박사가 자유로운 삶 위해 탈출, 새 소체 제공, 추격자에게 사망.
 
-[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB-1d20cfeda080c565 / [원작](PROFILE.md) · KB-b2546ac15cf7777f
+[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB11-7246039824204083 / [원작](PROFILE.md) · KB-b2546ac15cf7777f
 
 ## 현재 게임의 승인 설정 · CURRENT
 

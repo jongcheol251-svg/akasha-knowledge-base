@@ -96,9 +96,9 @@
 - [레이저 리플렉션](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_facet · L79
 - [프리즘 코어](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_core · L80
 - [이터널 프리즘](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_reflect · L81
-- [희귀](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_mirror_armor · L167
-- [희귀](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_hologram_decoy · L168
-- [특별](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_absolute_prism · L169
+- [미러 아머](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_mirror_armor · L167
+- [홀로그램 디코이](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_hologram_decoy · L168
+- [앱솔루트 프리즘](design/AKASHA_PRISM_DESIGN_v0.3.md) · prism · prism_absolute_prism · L169
 - [임팩트 너클](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_strike · L64
 - [아이언 가드](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_guard · L65
 - [리미트 브레이커](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_drive · L66
@@ -113,11 +113,11 @@
 - [풀 스로틀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_full_throttle · L75
 - [머슬 포트리스](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_muscle_fortress · L76
 - [오버드라이브](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_limit · L77
-- [일반](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_combat_booster · L140
-- [희귀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_hyper_muscle · L141
-- [희귀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_accelerator · L142
-- [희귀](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_max_out · L143
-- [특별](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_breakthrough · L144
+- [컴뱃 부스터](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_combat_booster · L140
+- [하이퍼 머슬](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_hyper_muscle · L141
+- [액셀러레이터](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_accelerator · L142
+- [맥스 아웃](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_max_out · L143
+- [브레이크스루](design/AKASHA_STRENGTH_DESIGN_v0.3.md) · strength · strength_breakthrough · L144
 - [장검 공격](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-45554631c24b · /cards/0
 - [검술 방어](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-10ce9622c8bb · /cards/1
 - [어검 전개](../02_characters/baekha/BAEKHA_V03_DATA.json) · 백하 · KB-CARD-baekha-42286b477ea5 · /cards/2

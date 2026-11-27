@@ -6,7 +6,7 @@
 
  바이스 가문 셋째, 아틀라스 공과대학 마법공학 연구, 형 알로이스, 누나 크리스티나, 보일 출신 용인 세실리아 할머니.
 
-[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB-1e72ff6ef712b83c / [원작](PROFILE.md) · KB-3d998aa3041f6b10
+[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB11-2150dcccf8317298 / [원작](PROFILE.md) · KB-3d998aa3041f6b10
 
 ## 현재 게임의 승인 설정 · CURRENT
 
@@ -18,7 +18,7 @@
 
 충전 카드의 효과로 전투 또는 지원 모드를 활성화한다. 동시 활성은 해당 카드 조건을 따른다.
 
-[전열 설계](LOUIS_V05_APPROVED_REDACTED.md) · KB-233cf8765b3c2b69 / [카드·패시브·기믹](LOUIS_V05_DATA.json) · KB-c28d791c1ecec54e / [승인 이력](APPROVAL_AND_OPEN_ITEMS.md) · KB-4f8b2c4e4e584add
+[전열 설계](LOUIS_V05_APPROVED_REDACTED.md) · KB11-0c4eba0cdfe65cb9 / [카드·패시브·기믹](LOUIS_V05_DATA.json) · KB-c28d791c1ecec54e / [승인 이력](APPROVAL_AND_OPEN_ITEMS.md) · KB-4f8b2c4e4e584add
 
 ## 후열 규칙 · CURRENT
 
@@ -36,7 +36,7 @@
 
 충전량, 자체 충전, 일반 발동 횟수 제한을 폐기했다.
 
-[충전 설계 이전안](APPROVAL_AND_OPEN_ITEMS.md) · KB-4f8b2c4e4e584add / [v0.5 공통 키워드 및 기믹](LOUIS_V05_APPROVED_REDACTED.md) · KB-233cf8765b3c2b69
+[충전 설계 이전안](APPROVAL_AND_OPEN_ITEMS.md) · KB-4f8b2c4e4e584add / [v0.5 공통 키워드 및 기믹](LOUIS_V05_APPROVED_REDACTED.md) · KB11-0c4eba0cdfe65cb9
 
 ## 미결 사항 · UNRESOLVED
 

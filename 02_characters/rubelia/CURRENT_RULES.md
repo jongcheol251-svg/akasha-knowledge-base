@@ -6,7 +6,7 @@
 
  오숀 출신, 피오나(인간 신비술사 어머니, 능력 봉인), 루드비히(용인 유물인양업자 아버지), 아난타(늙은 엘프 드루이드).
 
-[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB-1be75768d89faf71 / [원작](PROFILE.md) · KB-0763d53990b6385f
+[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB11-d78569e4ee078afe / [원작](PROFILE.md) · KB-0763d53990b6385f
 
 ## 현재 게임의 승인 설정 · CURRENT
 

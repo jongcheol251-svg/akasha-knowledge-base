@@ -484,14 +484,10 @@
 
 [07_approvals/CLAUSE_HISTORY.json](../../07_approvals/CLAUSE_HISTORY.json) · KB11-23c01b8071e30890
 
-- category · 07_approvals
-- keywords · ['동료별 조항 대체 관계', 'v1.1']
-- related · []
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt
-- source_sha256 · ca57e4a88d51ee7dde12dcccb8100ef908f980267f95c46ea0db08c1ca3f5554
-- derived_sha256 · 2b702185c729d0754ae27cecc7ab95eda88b33158168d71bb0160143b93f2382
-- currency · 현행 열람본
-- supplements · ['KB-0e6721e15cc1b4d5', 'KB-4f8b2c4e4e584add', 'KB-3048be5f6e0cbc06', 'KB-cd6fd81572100872', 'KB-1daba905874ebcc7', 'KB-7ac79c8fdf6667c5', 'KB-cb04e98a468309e8']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 07_approvals / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 동료별 조항 대체 관계, v1.1 · 관련 —
+- 출처 · 인수인계/핵심/1.3 체크포인트/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt
+- 원본 SHA-256 · ca57e4a88d51ee7dde12dcccb8100ef908f980267f95c46ea0db08c1ca3f5554
+- 파생 SHA-256 · 2b702185c729d0754ae27cecc7ab95eda88b33158168d71bb0160143b93f2382
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-0e6721e15cc1b4d5, KB-4f8b2c4e4e584add, KB-3048be5f6e0cbc06, KB-cd6fd81572100872, KB-1daba905874ebcc7, KB-7ac79c8fdf6667c5, KB-cb04e98a468309e8

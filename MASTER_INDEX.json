@@ -16969,11 +16969,11 @@
   },
   {
     "id": "KB-6d83f29c6de7b426",
-    "title": "희귀",
+    "title": "미러 아머",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md",
     "keywords": [
-      "희귀",
+      "미러 아머",
       "prism_mirror_armor",
       "prism",
       "카드",
@@ -16998,11 +16998,11 @@
   },
   {
     "id": "KB-43126e1674c00762",
-    "title": "희귀",
+    "title": "홀로그램 디코이",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md",
     "keywords": [
-      "희귀",
+      "홀로그램 디코이",
       "prism_hologram_decoy",
       "prism",
       "카드",
@@ -17027,11 +17027,11 @@
   },
   {
     "id": "KB-2ff0ce7ce4efe624",
-    "title": "특별",
+    "title": "앱솔루트 프리즘",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md",
     "keywords": [
-      "특별",
+      "앱솔루트 프리즘",
       "prism_absolute_prism",
       "prism",
       "카드",
@@ -17541,11 +17541,11 @@
   },
   {
     "id": "KB-0e1430d267142316",
-    "title": "일반",
+    "title": "컴뱃 부스터",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md",
     "keywords": [
-      "일반",
+      "컴뱃 부스터",
       "strength_combat_booster",
       "strength",
       "카드",
@@ -17570,11 +17570,11 @@
   },
   {
     "id": "KB-2b9054e1081eb970",
-    "title": "희귀",
+    "title": "하이퍼 머슬",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md",
     "keywords": [
-      "희귀",
+      "하이퍼 머슬",
       "strength_hyper_muscle",
       "strength",
       "카드",
@@ -17599,11 +17599,11 @@
   },
   {
     "id": "KB-274f845acb0d1803",
-    "title": "희귀",
+    "title": "액셀러레이터",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md",
     "keywords": [
-      "희귀",
+      "액셀러레이터",
       "strength_accelerator",
       "strength",
       "카드",
@@ -17628,11 +17628,11 @@
   },
   {
     "id": "KB-2264a482e1f567e3",
-    "title": "희귀",
+    "title": "맥스 아웃",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md",
     "keywords": [
-      "희귀",
+      "맥스 아웃",
       "strength_max_out",
       "strength",
       "카드",
@@ -17657,11 +17657,11 @@
   },
   {
     "id": "KB-d8ec72b4debceb75",
-    "title": "특별",
+    "title": "브레이크스루",
     "category": "04_cards",
     "path": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md",
     "keywords": [
-      "특별",
+      "브레이크스루",
       "strength_breakthrough",
       "strength",
       "카드",
@@ -28823,7 +28823,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/04_cards/README.md",
     "source_sha256": null,
-    "derived_sha256": "087565ca94ef74f7519ed8f27d385de2f358f6eb48a2970d60301011360cc42c",
+    "derived_sha256": "8071b84cd8247d9463eed2518e6ed3df8a8dd5434367b68c004530d056e86015",
     "currency": "현행",
     "supplements": [],
     "player_disclosure": "공개 승인 확인 필요"
@@ -30811,7 +30811,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/README.md",
     "source_sha256": null,
-    "derived_sha256": "82fdd22977938884739560624b18eec46283a8b7ddd06ce9c8083837cdb99d7c",
+    "derived_sha256": "8093e1239dc48af18c57623219e0daec3fd3f40c95d836b44cbca46884d46ef4",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -30928,7 +30928,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
     "source_sha256": "ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701",
-    "derived_sha256": "6e1380bb483cdf9569e7a5638b07264a4b46a944be44f315d1c1410a16233861",
+    "derived_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
     "currency": "현행 열람본",
     "supplements": [
       "KB-233cf8765b3c2b69",
@@ -30955,7 +30955,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf",
     "source_sha256": "ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e",
-    "derived_sha256": "9e1605005edef60f662a4f7fa0749aa36dad4366b79f8db8c014ab5ce4e80952",
+    "derived_sha256": "ba95883a19a628b6752d0e9db5d26bd1c74fff9d228705fdfd3c240e7ae7f108",
     "currency": "현행 열람본",
     "supplements": [
       "KB-1e72ff6ef712b83c",
@@ -31031,7 +31031,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/RUBELIA_V04_APPROVED.md",
     "source_sha256": "97b71385090506fd79ee1243e005f6127e0452267ee7b4980263499930c02e1d",
-    "derived_sha256": "5ddd9fbb59e5bbefe8ddd26b16a58b6bfd152047b0c64756401d78e29cd13360",
+    "derived_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
     "currency": "현행 열람본",
     "supplements": [
       "KB-019c39323cc0618b",
@@ -31058,7 +31058,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf",
     "source_sha256": "d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd",
-    "derived_sha256": "730dbb44f20602c2b786bbb60df2719ec7d99691af5a01df4bb58259344cfdd3",
+    "derived_sha256": "d263d1f967f337d51bf41819eaa663afe41cdb49e5c230463df3c5fafb2e6c21",
     "currency": "현행 열람본",
     "supplements": [
       "KB-1be75768d89faf71",
@@ -31134,7 +31134,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/BORDEN_V03_APPROVED.md",
     "source_sha256": "6da41ad4073b20ef113bd017041d568ab3b49bab62f1012a30ca9903a9199764",
-    "derived_sha256": "69bedd99df23956dd476e1e42583f5a8e9202ed0f8e181deed406cb903263010",
+    "derived_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
     "currency": "현행 열람본",
     "supplements": [
       "KB-7c64c7a4ef131ab0",
@@ -31161,7 +31161,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf",
     "source_sha256": "da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc",
-    "derived_sha256": "f47b58cd9c69d156b6191da8755bc193b3285b2ca3db2c09efba138cbb6d0b35",
+    "derived_sha256": "95de492db01dbf823a2b623ccfb9259088f272bbc85a9ff355935afd488ad3e6",
     "currency": "현행 열람본",
     "supplements": [
       "KB-0afce0bc3ece69b3",
@@ -31237,7 +31237,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/SIRIUS_V05_APPROVED.md",
     "source_sha256": "612b61cae5732171ed6c6454838891891a8a25ebedec18fe4a1645a7a8c7bc83",
-    "derived_sha256": "0ec6845a05d96b0d7c504eb51a1e03367c28ae740767bf03a8b3d7b7fe50885f",
+    "derived_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
     "currency": "현행 열람본",
     "supplements": [
       "KB-82b1b8317b638ee1",
@@ -31265,7 +31265,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf",
     "source_sha256": "63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2",
-    "derived_sha256": "598c1a816de5033be7766374a9ff604312b85aa1147e05a7f7b6e07ecbf5438b",
+    "derived_sha256": "62945136c0b7cc90f5ab4ee2a19f824d9eb45ccf5fa9ac62f2f36657402eb620",
     "currency": "현행 열람본",
     "supplements": [
       "KB-1d20cfeda080c565",
@@ -31341,7 +31341,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/RISHA_V08_APPROVED.md",
     "source_sha256": "adb63c0e1c269014b658c43842066587b3fb854fcac9e0272f934b6d53bd4ce1",
-    "derived_sha256": "26aab3394b3b4950b4bb178b52881c6ff9dd4c7726f714b2f9a45f89c9b4fb73",
+    "derived_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
     "currency": "현행 열람본",
     "supplements": [
       "KB-dc400020fe10b9d8",
@@ -31368,7 +31368,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf",
     "source_sha256": "fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c",
-    "derived_sha256": "09ddc4eb9ecf45ea8f43bdbb3368070cde094bba86e9beb8c77d9b57577f37bd",
+    "derived_sha256": "c4fee61b48eb3f1b2e69c8ef86d4d3f3ffa7f83de2185724d9bf755e278423fb",
     "currency": "현행 열람본",
     "supplements": [
       "KB-f6c37911e3072ebc",
@@ -31418,7 +31418,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
     "source_sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
-    "derived_sha256": "ce4d58a40d9c9f429c715de69050963bb3df9292fa8906c6028beb77f73ed2d5",
+    "derived_sha256": "24d5ef61756c7511930770c6203e6e78dd88890e77bf9e9c5582ce7b85d7d416",
     "currency": "현행 열람본",
     "supplements": [
       "KB-eb9da8fa66a268d7",
@@ -31444,7 +31444,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/BAEKHA_V03_APPROVED.md",
     "source_sha256": "cd49885b5266a77f5153184bb4661bbb844a3c4f992bc51633cfdfed18e609d9",
-    "derived_sha256": "c0108c4f70b79975194e0d8dbfcd905cf25647553ed1e2015b19634ba34f4d7b",
+    "derived_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
     "currency": "현행 열람본",
     "supplements": [
       "KB-9123d2ea1f2e442f",
@@ -31471,7 +31471,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf",
     "source_sha256": "b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83",
-    "derived_sha256": "5979456929543c567e1d2a38388cb24a268cb2de33c586c68f8c9c681709df88",
+    "derived_sha256": "b4740c59c5f59dc5517cc7c626bc313a383d248f6485721bdf819e061710da80",
     "currency": "현행 열람본",
     "supplements": [
       "KB-eb9da8fa66a268d7",
@@ -31523,7 +31523,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "91b070d12122e25f0dda57fbe32641d00213114298c1c2bc0ea2464725e0ecde",
+    "derived_sha256": "9ae4868178ffda2ec61068f6a3dc47523d562dc91d3d52e5b6dc803bf14a17ac",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -31569,7 +31569,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "00c4788924152e7a229a0df79339bef8ae3dd824fd8608f3a41d4696fe555556",
+    "derived_sha256": "a3322e6080f878304afc151d34ae9468c1e8e376de118eefd40f741389f2d3c2",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -32614,5 +32614,39 @@
       "KB-e0ee3e4e70f6f953"
     ],
     "player_disclosure": "공개 승인 확인 필요"
+  },
+  {
+    "id": "KB-REVIEW-FOLLOWUP-20261127",
+    "title": "지식베이스 검토 후속 조치",
+    "category": "09_development",
+    "path": "09_development/KB_REVIEW_FOLLOWUP.md",
+    "keywords": [
+      "검토",
+      "이전 경로",
+      "표정 배정",
+      "오퍼레이터"
+    ],
+    "related": [
+      "루이",
+      "루벨리아",
+      "보든",
+      "시리우스",
+      "리샤",
+      "백하"
+    ],
+    "approval": "자료관리 안내",
+    "version": "2026-11-27",
+    "source": "KB 편집/09_development/KB_REVIEW_FOLLOWUP.md",
+    "source_sha256": null,
+    "derived_sha256": "0c1b1c8bbbc528549bd110f17c693299c2068690beae231ae99ff09245797ff1",
+    "currency": "현행",
+    "supplements": [
+      "KB-da75c37c08780d41",
+      "KB-127bf7a6d9406a4b",
+      "KB-0e6721e15cc1b4d5",
+      "KB-a49fdbae31f7ade3",
+      "KB-18d7a258d29187f6"
+    ],
+    "player_disclosure": "비공개 제작 자료"
   }
 ]

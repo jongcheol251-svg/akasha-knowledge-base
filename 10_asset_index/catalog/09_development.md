@@ -1084,14 +1084,22 @@
 
 [09_development/KB_V11_BUILD_REPORT.md](../../09_development/KB_V11_BUILD_REPORT.md) · KB11-3f0023133de9368b
 
-- category · 09_development
-- keywords · ['KB v1.1 구축·검수 보고서', 'v1.1']
-- related · []
-- approval · 자료관리 검수
-- version · KB v1.1
-- source · CURRENT_STATUS.md
-- source_sha256 · 151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87
-- derived_sha256 · 00c4788924152e7a229a0df79339bef8ae3dd824fd8608f3a41d4696fe555556
-- currency · 현행 열람본
-- supplements · ['KB-bc321b84b62e85d2', 'KB-0e6721e15cc1b4d5']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 09_development / KB v1.1 / 자료관리 검수 / 현행 열람본
+- 검색 · KB v1.1 구축·검수 보고서, v1.1 · 관련 —
+- 출처 · CURRENT_STATUS.md
+- 원본 SHA-256 · 151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87
+- 파생 SHA-256 · a3322e6080f878304afc151d34ae9468c1e8e376de118eefd40f741389f2d3c2
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-bc321b84b62e85d2, KB-0e6721e15cc1b4d5
+
+### 지식베이스 검토 후속 조치
+
+[09_development/KB_REVIEW_FOLLOWUP.md](../../09_development/KB_REVIEW_FOLLOWUP.md) · KB-REVIEW-FOLLOWUP-20261127
+
+- 분류 / 버전 / 상태 / 시점 · 09_development / 2026-11-27 / 자료관리 안내 / 현행
+- 검색 · 검토, 이전 경로, 표정 배정, 오퍼레이터 · 관련 루이, 루벨리아, 보든, 시리우스, 리샤, 백하
+- 출처 · KB 편집/09_development/KB_REVIEW_FOLLOWUP.md
+- 원본 SHA-256 · 해당 없음
+- 파생 SHA-256 · 0c1b1c8bbbc528549bd110f17c693299c2068690beae231ae99ff09245797ff1
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-da75c37c08780d41, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-a49fdbae31f7ade3, KB-18d7a258d29187f6

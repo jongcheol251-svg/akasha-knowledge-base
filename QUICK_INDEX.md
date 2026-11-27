@@ -7,14 +7,14 @@
 - [국가·행성·종족](10_asset_index/catalog/01_canon.md)
 - [카드·패시브](04_cards/README.md)
 - [공통 전투](03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md)
-- [오퍼레이터](02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md)
+- [오퍼레이터](02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md) · [표정 승인 근거](07_approvals/APPROVAL_OVERLAY_V12.json)
 - [승인 원고](10_asset_index/catalog/05_scenarios.md)
 - [UI·미술](10_asset_index/catalog/06_art_ui.md) · [현행 동료 초상화](06_art_ui/PORTRAIT_REGISTRY_CURRENT.json)
 - [최신 4-B 승인](07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md)
 - [대체 관계](07_approvals/CLAUSE_HISTORY.json)
 - [미결](07_approvals/PHASE_D_4A_INITIAL_REVIEW.md)
 - [원본 자산](10_asset_index/ASSETS.json)
-- [개발 반환·검수](09_development/KB_V11_BUILD_REPORT.md)
+- [v1.0 초기 구축](09_development/BUILD_REPORT.md) · [v1.1 접근성 검수](09_development/KB_V11_BUILD_REPORT.md) · [검토 후속 조치](09_development/KB_REVIEW_FOLLOWUP.md)
 
 ## 초기 동료
 
