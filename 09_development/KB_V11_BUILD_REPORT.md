@@ -75,7 +75,7 @@
 |---|---|---|
 | [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/baekha/BAEKHA_V03_APPROVED.md | [조회](../02_characters/baekha/BAEKHA_V03_APPROVED.md) · KB-9123d2ea1f2e442f |
 | [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/borden/BORDEN_V03_APPROVED.md | [조회](../02_characters/borden/BORDEN_V03_APPROVED.md) · KB-7c64c7a4ef131ab0 |
-| [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/louis/LOUIS_V05_APPROVED.md | [조회](../02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md) · KB-233cf8765b3c2b69 |
+| [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/louis/LOUIS_V05_APPROVED.md | [조회](../02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md) · KB11-0c4eba0cdfe65cb9 |
 | [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/risha/RISHA_V08_APPROVED.md | [조회](../02_characters/risha/RISHA_V08_APPROVED.md) · KB-dc400020fe10b9d8 |
 | [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/rubelia/RUBELIA_V04_APPROVED.md | [조회](../02_characters/rubelia/RUBELIA_V04_APPROVED.md) · KB-019c39323cc0618b |
 | [COMBAT_DESIGN.md](../02_characters/COMBAT_DESIGN.md) | approved_frontline/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md | [조회](../02_characters/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md) · KB-a27d9fa8dba39ac9 |

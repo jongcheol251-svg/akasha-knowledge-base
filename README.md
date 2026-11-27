@@ -9,7 +9,7 @@ FAR LIGHT / Official Knowledge Base. 총감독 검토용 비공개 프로젝트 
 | 위키·인물·승인 자료 검색 | [전체 문서 색인](MASTER_INDEX.md) · [기계 판독 색인](MASTER_INDEX.json) |
 | 카드명·소유자·ID | [카드 색인](04_cards/README.md) |
 | 원본 ZIP·이미지·개발 빌드 | [외부 자산 목록](10_asset_index/ASSETS.json) |
-| 원본 보존·조회 검증·미결 | [구축 보고서](09_development/BUILD_REPORT.md) |
+| 원본 보존·조회 검증·미결 | [v1.0 초기 구축](09_development/BUILD_REPORT.md) · [v1.1 접근성 검수](09_development/KB_V11_BUILD_REPORT.md) · [검토 후속 조치](09_development/KB_REVIEW_FOLLOWUP.md) |
 | 생성된 전체 파일 | [저장소 파일 목록](10_asset_index/FILES.txt) |
 
 GitHub에서 색인 분류를 연 뒤 브라우저 찾기로 제목·키워드를 검색한다. 로컬에서는 예를 들어 다음과 같이 찾는다.

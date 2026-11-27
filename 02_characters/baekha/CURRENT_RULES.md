@@ -6,7 +6,7 @@
 
  아키츠 소행성계 콜로니에서 고아, 호시미야 겐, 혼다 광성 제련, 부양석 분쟁으로 피난, 진악산장 작약(31대 맹주)에게 거둬짐.
 
-[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB-eb9da8fa66a268d7 / [원작](PROFILE.md) · KB-d13ab8a07a402f0a
+[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB11-1e3d023a3a7f6626 / [원작](PROFILE.md) · KB-d13ab8a07a402f0a
 
 ## 현재 게임의 승인 설정 · CURRENT
 

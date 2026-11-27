@@ -2872,414 +2872,310 @@
 
 [02_characters/CHARACTER_BIBLE_REDACTED.md](../../02_characters/CHARACTER_BIBLE_REDACTED.md) · KB11-d816653024b96875
 
-- category · 02_characters
-- keywords · ['CHARACTER_BIBLE_REDACTED', 'v1.1']
-- related · []
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/CHARACTER_BIBLE.md
-- source_sha256 · aa25a19d56b0d5bc372ff93877cc2e942aa5ba16d4d06b43cca9c1265a87c008
-- derived_sha256 · 90fc06ded231b93f2b47f49a8d78c010f55a01934b932882209c5255746d06a0
-- currency · 현행 열람본
-- supplements · ['KB-915391c8276355ab']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · CHARACTER_BIBLE_REDACTED, v1.1 · 관련 —
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/CHARACTER_BIBLE.md
+- 원본 SHA-256 · aa25a19d56b0d5bc372ff93877cc2e942aa5ba16d4d06b43cca9c1265a87c008
+- 파생 SHA-256 · 90fc06ded231b93f2b47f49a8d78c010f55a01934b932882209c5255746d06a0
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-915391c8276355ab
 
 ### LOUIS_V05_APPROVED_REDACTED
 
 [02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md](../../02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md) · KB11-0c4eba0cdfe65cb9
 
-- category · 02_characters
-- keywords · ['LOUIS_V05_APPROVED_REDACTED', 'v1.1']
-- related · ['루이']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md
-- source_sha256 · ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701
-- derived_sha256 · e2f8c20c9f8db092e60aa94276672035b4b5d357e3812d2383534c93de1b781e
-- currency · 현행 열람본
-- supplements · ['KB-233cf8765b3c2b69']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · LOUIS_V05_APPROVED_REDACTED, v1.1 · 관련 루이
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md
+- 원본 SHA-256 · ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701
+- 파생 SHA-256 · e2f8c20c9f8db092e60aa94276672035b4b5d357e3812d2383534c93de1b781e
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-233cf8765b3c2b69
 
 ### TRPG_SHEET_REDACTED
 
 [02_characters/louis/TRPG_SHEET_REDACTED.md](../../02_characters/louis/TRPG_SHEET_REDACTED.md) · KB11-2150dcccf8317298
 
-- category · 02_characters
-- keywords · ['TRPG_SHEET_REDACTED', 'v1.1']
-- related · ['루이']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf
-- source_sha256 · ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e
-- derived_sha256 · 48e4608760866c3741300c56ca454d5ff2bc8bff48506306f66ceb40bc5fc39c
-- currency · 현행 열람본
-- supplements · ['KB-1e72ff6ef712b83c']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · TRPG_SHEET_REDACTED, v1.1 · 관련 루이
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf
+- 원본 SHA-256 · ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e
+- 파생 SHA-256 · 48e4608760866c3741300c56ca454d5ff2bc8bff48506306f66ceb40bc5fc39c
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1e72ff6ef712b83c
 
 ### 루이 원작 서사 안내
 
 [02_characters/louis/LORE_FULL.md](../../02_characters/louis/LORE_FULL.md) · KB11-5cbdd96f77ae0cab
 
-- category · 02_characters
-- keywords · ['루이 원작 서사 안내', 'v1.1']
-- related · ['루이']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf
-- source_sha256 · ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e
-- derived_sha256 · b86857f88b026a35a89b3f388b3fb139eb60c6024b19ab1a2534b68e0a51ca27
-- currency · 현행 열람본
-- supplements · ['KB-1e72ff6ef712b83c', 'KB-915391c8276355ab', 'KB-d0298b136d93ac55', 'KB-3d998aa3041f6b10']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 루이 원작 서사 안내, v1.1 · 관련 루이
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf
+- 원본 SHA-256 · ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e
+- 파생 SHA-256 · b86857f88b026a35a89b3f388b3fb139eb60c6024b19ab1a2534b68e0a51ca27
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1e72ff6ef712b83c, KB-915391c8276355ab, KB-d0298b136d93ac55, KB-3d998aa3041f6b10
 
 ### 루이 현행 규칙
 
 [02_characters/louis/CURRENT_RULES.md](../../02_characters/louis/CURRENT_RULES.md) · KB11-80b9406bdf0ead4d
 
-- category · 02_characters
-- keywords · ['루이 현행 규칙', 'v1.1']
-- related · ['루이']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md
-- source_sha256 · ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701
-- derived_sha256 · 6e1380bb483cdf9569e7a5638b07264a4b46a944be44f315d1c1410a16233861
-- currency · 현행 열람본
-- supplements · ['KB-233cf8765b3c2b69', 'KB-4f8b2c4e4e584add', 'KB-127bf7a6d9406a4b', 'KB-0e6721e15cc1b4d5', 'KB-3d998aa3041f6b10']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 루이 현행 규칙, v1.1 · 관련 루이
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md
+- 원본 SHA-256 · ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701
+- 파생 SHA-256 · edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-233cf8765b3c2b69, KB-4f8b2c4e4e584add, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-3d998aa3041f6b10
 
 ### 루이 절별 출처
 
 [02_characters/louis/SOURCE_MAP.json](../../02_characters/louis/SOURCE_MAP.json) · KB11-3c351dea9c680593
 
-- category · 02_characters
-- keywords · ['루이 절별 출처', 'v1.1']
-- related · ['루이']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf
-- source_sha256 · ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e
-- derived_sha256 · 9e1605005edef60f662a4f7fa0749aa36dad4366b79f8db8c014ab5ce4e80952
-- currency · 현행 열람본
-- supplements · ['KB-1e72ff6ef712b83c', 'KB-915391c8276355ab', 'KB-4f8b2c4e4e584add', 'KB-0e6721e15cc1b4d5', 'KB-127bf7a6d9406a4b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 루이 절별 출처, v1.1 · 관련 루이
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/original_TRPG_sheet.pdf
+- 원본 SHA-256 · ddfc935cce782636dc9a11ca5ea49f86fe289d0694993648671b4f9e550e901e
+- 파생 SHA-256 · ba95883a19a628b6752d0e9db5d26bd1c74fff9d228705fdfd3c240e7ae7f108
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1e72ff6ef712b83c, KB-915391c8276355ab, KB-4f8b2c4e4e584add, KB-0e6721e15cc1b4d5, KB-127bf7a6d9406a4b
 
 ### TRPG_SHEET_REDACTED
 
 [02_characters/rubelia/TRPG_SHEET_REDACTED.md](../../02_characters/rubelia/TRPG_SHEET_REDACTED.md) · KB11-d78569e4ee078afe
 
-- category · 02_characters
-- keywords · ['TRPG_SHEET_REDACTED', 'v1.1']
-- related · ['루벨리아']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf
-- source_sha256 · d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd
-- derived_sha256 · a41d21b024edad920003c90586540d5988b676a4af908f46b6cfa18b04ff974f
-- currency · 현행 열람본
-- supplements · ['KB-1be75768d89faf71']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · TRPG_SHEET_REDACTED, v1.1 · 관련 루벨리아
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf
+- 원본 SHA-256 · d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd
+- 파생 SHA-256 · a41d21b024edad920003c90586540d5988b676a4af908f46b6cfa18b04ff974f
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1be75768d89faf71
 
 ### 루벨리아 원작 서사 안내
 
 [02_characters/rubelia/LORE_FULL.md](../../02_characters/rubelia/LORE_FULL.md) · KB11-c68a4b0205187ad5
 
-- category · 02_characters
-- keywords · ['루벨리아 원작 서사 안내', 'v1.1']
-- related · ['루벨리아']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf
-- source_sha256 · d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd
-- derived_sha256 · e3da1ba5e4a5d6c1fe65a75492f366a145ef12074b4157ad06611c4415848ada
-- currency · 현행 열람본
-- supplements · ['KB-1be75768d89faf71', 'KB-915391c8276355ab', 'KB-d0298b136d93ac55', 'KB-0763d53990b6385f']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 루벨리아 원작 서사 안내, v1.1 · 관련 루벨리아
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf
+- 원본 SHA-256 · d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd
+- 파생 SHA-256 · e3da1ba5e4a5d6c1fe65a75492f366a145ef12074b4157ad06611c4415848ada
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1be75768d89faf71, KB-915391c8276355ab, KB-d0298b136d93ac55, KB-0763d53990b6385f
 
 ### 루벨리아 현행 규칙
 
 [02_characters/rubelia/CURRENT_RULES.md](../../02_characters/rubelia/CURRENT_RULES.md) · KB11-43f3e800e0e93daf
 
-- category · 02_characters
-- keywords · ['루벨리아 현행 규칙', 'v1.1']
-- related · ['루벨리아']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/RUBELIA_V04_APPROVED.md
-- source_sha256 · 97b71385090506fd79ee1243e005f6127e0452267ee7b4980263499930c02e1d
-- derived_sha256 · 5ddd9fbb59e5bbefe8ddd26b16a58b6bfd152047b0c64756401d78e29cd13360
-- currency · 현행 열람본
-- supplements · ['KB-019c39323cc0618b', 'KB-3048be5f6e0cbc06', 'KB-127bf7a6d9406a4b', 'KB-0e6721e15cc1b4d5', 'KB-0763d53990b6385f']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 루벨리아 현행 규칙, v1.1 · 관련 루벨리아
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/RUBELIA_V04_APPROVED.md
+- 원본 SHA-256 · 97b71385090506fd79ee1243e005f6127e0452267ee7b4980263499930c02e1d
+- 파생 SHA-256 · c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-019c39323cc0618b, KB-3048be5f6e0cbc06, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-0763d53990b6385f
 
 ### 루벨리아 절별 출처
 
 [02_characters/rubelia/SOURCE_MAP.json](../../02_characters/rubelia/SOURCE_MAP.json) · KB11-9e9ee4cf2a6cf180
 
-- category · 02_characters
-- keywords · ['루벨리아 절별 출처', 'v1.1']
-- related · ['루벨리아']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf
-- source_sha256 · d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd
-- derived_sha256 · 730dbb44f20602c2b786bbb60df2719ec7d99691af5a01df4bb58259344cfdd3
-- currency · 현행 열람본
-- supplements · ['KB-1be75768d89faf71', 'KB-915391c8276355ab', 'KB-3048be5f6e0cbc06', 'KB-0e6721e15cc1b4d5', 'KB-127bf7a6d9406a4b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 루벨리아 절별 출처, v1.1 · 관련 루벨리아
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/original_TRPG_sheet.pdf
+- 원본 SHA-256 · d89bce1e653d0b624ce377e0f407f9115cac32ecf608f9bd60503def398c67bd
+- 파생 SHA-256 · d263d1f967f337d51bf41819eaa663afe41cdb49e5c230463df3c5fafb2e6c21
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1be75768d89faf71, KB-915391c8276355ab, KB-3048be5f6e0cbc06, KB-0e6721e15cc1b4d5, KB-127bf7a6d9406a4b
 
 ### TRPG_SHEET_REDACTED
 
 [02_characters/borden/TRPG_SHEET_REDACTED.md](../../02_characters/borden/TRPG_SHEET_REDACTED.md) · KB11-a0b349148af49a97
 
-- category · 02_characters
-- keywords · ['TRPG_SHEET_REDACTED', 'v1.1']
-- related · ['보든']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf
-- source_sha256 · da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc
-- derived_sha256 · 83cc1690aa951e57a29e55e02b36269d2f14f65ecaf96d20601e4b22e88b229d
-- currency · 현행 열람본
-- supplements · ['KB-0afce0bc3ece69b3']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · TRPG_SHEET_REDACTED, v1.1 · 관련 보든
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf
+- 원본 SHA-256 · da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc
+- 파생 SHA-256 · 83cc1690aa951e57a29e55e02b36269d2f14f65ecaf96d20601e4b22e88b229d
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-0afce0bc3ece69b3
 
 ### 보든 원작 서사 안내
 
 [02_characters/borden/LORE_FULL.md](../../02_characters/borden/LORE_FULL.md) · KB11-8054ac0f03d341ed
 
-- category · 02_characters
-- keywords · ['보든 원작 서사 안내', 'v1.1']
-- related · ['보든']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf
-- source_sha256 · da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc
-- derived_sha256 · 220feeca6ca6f65dd16b156eab0ef1caf6c3de37d5ceae74aac3c36018498f6d
-- currency · 현행 열람본
-- supplements · ['KB-0afce0bc3ece69b3', 'KB-915391c8276355ab', 'KB-d0298b136d93ac55', 'KB-49e5801be92aed5b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 보든 원작 서사 안내, v1.1 · 관련 보든
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf
+- 원본 SHA-256 · da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc
+- 파생 SHA-256 · 220feeca6ca6f65dd16b156eab0ef1caf6c3de37d5ceae74aac3c36018498f6d
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-0afce0bc3ece69b3, KB-915391c8276355ab, KB-d0298b136d93ac55, KB-49e5801be92aed5b
 
 ### 보든 현행 규칙
 
 [02_characters/borden/CURRENT_RULES.md](../../02_characters/borden/CURRENT_RULES.md) · KB11-82ffc87138cbc6a5
 
-- category · 02_characters
-- keywords · ['보든 현행 규칙', 'v1.1']
-- related · ['보든']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/BORDEN_V03_APPROVED.md
-- source_sha256 · 6da41ad4073b20ef113bd017041d568ab3b49bab62f1012a30ca9903a9199764
-- derived_sha256 · 69bedd99df23956dd476e1e42583f5a8e9202ed0f8e181deed406cb903263010
-- currency · 현행 열람본
-- supplements · ['KB-7c64c7a4ef131ab0', 'KB-cd6fd81572100872', 'KB-127bf7a6d9406a4b', 'KB-0e6721e15cc1b4d5', 'KB-49e5801be92aed5b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 보든 현행 규칙, v1.1 · 관련 보든
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/BORDEN_V03_APPROVED.md
+- 원본 SHA-256 · 6da41ad4073b20ef113bd017041d568ab3b49bab62f1012a30ca9903a9199764
+- 파생 SHA-256 · c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-7c64c7a4ef131ab0, KB-cd6fd81572100872, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-49e5801be92aed5b
 
 ### 보든 절별 출처
 
 [02_characters/borden/SOURCE_MAP.json](../../02_characters/borden/SOURCE_MAP.json) · KB11-3c40c6c4cb0dbc22
 
-- category · 02_characters
-- keywords · ['보든 절별 출처', 'v1.1']
-- related · ['보든']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf
-- source_sha256 · da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc
-- derived_sha256 · f47b58cd9c69d156b6191da8755bc193b3285b2ca3db2c09efba138cbb6d0b35
-- currency · 현행 열람본
-- supplements · ['KB-0afce0bc3ece69b3', 'KB-915391c8276355ab', 'KB-cd6fd81572100872', 'KB-0e6721e15cc1b4d5', 'KB-127bf7a6d9406a4b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 보든 절별 출처, v1.1 · 관련 보든
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/original_TRPG_sheet.pdf
+- 원본 SHA-256 · da061af5101a9b8ee10a40908963ee299e0d4dfafbd57b9b9522bdd846ae5fbc
+- 파생 SHA-256 · 95de492db01dbf823a2b623ccfb9259088f272bbc85a9ff355935afd488ad3e6
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-0afce0bc3ece69b3, KB-915391c8276355ab, KB-cd6fd81572100872, KB-0e6721e15cc1b4d5, KB-127bf7a6d9406a4b
 
 ### TRPG_SHEET_REDACTED
 
 [02_characters/sirius/TRPG_SHEET_REDACTED.md](../../02_characters/sirius/TRPG_SHEET_REDACTED.md) · KB11-7246039824204083
 
-- category · 02_characters
-- keywords · ['TRPG_SHEET_REDACTED', 'v1.1']
-- related · ['시리우스']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf
-- source_sha256 · 63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2
-- derived_sha256 · 358a6215cae6e8d2c84cf5f0adf24c0c83f6486c02c7838f8441fe3d0cf41f96
-- currency · 현행 열람본
-- supplements · ['KB-1d20cfeda080c565']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · TRPG_SHEET_REDACTED, v1.1 · 관련 시리우스
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf
+- 원본 SHA-256 · 63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2
+- 파생 SHA-256 · 358a6215cae6e8d2c84cf5f0adf24c0c83f6486c02c7838f8441fe3d0cf41f96
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1d20cfeda080c565
 
 ### 시리우스 원작 서사 안내
 
 [02_characters/sirius/LORE_FULL.md](../../02_characters/sirius/LORE_FULL.md) · KB11-cf797e00db04baa4
 
-- category · 02_characters
-- keywords · ['시리우스 원작 서사 안내', 'v1.1']
-- related · ['시리우스']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf
-- source_sha256 · 63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2
-- derived_sha256 · 9c83284c5462453e6890fc5acae3d5d4715297b097d69782f827110303fc1a15
-- currency · 현행 열람본
-- supplements · ['KB-1d20cfeda080c565', 'KB-915391c8276355ab', 'KB-d0298b136d93ac55', 'KB-b2546ac15cf7777f']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 시리우스 원작 서사 안내, v1.1 · 관련 시리우스
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf
+- 원본 SHA-256 · 63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2
+- 파생 SHA-256 · 9c83284c5462453e6890fc5acae3d5d4715297b097d69782f827110303fc1a15
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1d20cfeda080c565, KB-915391c8276355ab, KB-d0298b136d93ac55, KB-b2546ac15cf7777f
 
 ### 시리우스 현행 규칙
 
 [02_characters/sirius/CURRENT_RULES.md](../../02_characters/sirius/CURRENT_RULES.md) · KB11-4184d55c0b1f208c
 
-- category · 02_characters
-- keywords · ['시리우스 현행 규칙', 'v1.1']
-- related · ['시리우스']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/SIRIUS_V05_APPROVED.md
-- source_sha256 · 612b61cae5732171ed6c6454838891891a8a25ebedec18fe4a1645a7a8c7bc83
-- derived_sha256 · 0ec6845a05d96b0d7c504eb51a1e03367c28ae740767bf03a8b3d7b7fe50885f
-- currency · 현행 열람본
-- supplements · ['KB-82b1b8317b638ee1', 'KB-1daba905874ebcc7', 'KB-a27d9fa8dba39ac9', 'KB-127bf7a6d9406a4b', 'KB-0e6721e15cc1b4d5', 'KB-b2546ac15cf7777f']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 시리우스 현행 규칙, v1.1 · 관련 시리우스
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/SIRIUS_V05_APPROVED.md
+- 원본 SHA-256 · 612b61cae5732171ed6c6454838891891a8a25ebedec18fe4a1645a7a8c7bc83
+- 파생 SHA-256 · 6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-82b1b8317b638ee1, KB-1daba905874ebcc7, KB-a27d9fa8dba39ac9, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-b2546ac15cf7777f
 
 ### 시리우스 절별 출처
 
 [02_characters/sirius/SOURCE_MAP.json](../../02_characters/sirius/SOURCE_MAP.json) · KB11-2b1710f936c2c129
 
-- category · 02_characters
-- keywords · ['시리우스 절별 출처', 'v1.1']
-- related · ['시리우스']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf
-- source_sha256 · 63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2
-- derived_sha256 · 598c1a816de5033be7766374a9ff604312b85aa1147e05a7f7b6e07ecbf5438b
-- currency · 현행 열람본
-- supplements · ['KB-1d20cfeda080c565', 'KB-915391c8276355ab', 'KB-1daba905874ebcc7', 'KB-0e6721e15cc1b4d5', 'KB-127bf7a6d9406a4b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 시리우스 절별 출처, v1.1 · 관련 시리우스
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/original_TRPG_sheet.pdf
+- 원본 SHA-256 · 63b93dc5645981de08beb49954de792031526dec1c1715c3d1308dda2e7391c2
+- 파생 SHA-256 · 62945136c0b7cc90f5ab4ee2a19f824d9eb45ccf5fa9ac62f2f36657402eb620
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-1d20cfeda080c565, KB-915391c8276355ab, KB-1daba905874ebcc7, KB-0e6721e15cc1b4d5, KB-127bf7a6d9406a4b
 
 ### TRPG_SHEET_REDACTED
 
 [02_characters/risha/TRPG_SHEET_REDACTED.md](../../02_characters/risha/TRPG_SHEET_REDACTED.md) · KB11-3055d6872161e453
 
-- category · 02_characters
-- keywords · ['TRPG_SHEET_REDACTED', 'v1.1']
-- related · ['리샤']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf
-- source_sha256 · fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c
-- derived_sha256 · 056d06ec7d62f9cddaf5cd3c7056bed9fb01e2387567e872bc5a3a52006bafde
-- currency · 현행 열람본
-- supplements · ['KB-f6c37911e3072ebc']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · TRPG_SHEET_REDACTED, v1.1 · 관련 리샤
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf
+- 원본 SHA-256 · fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c
+- 파생 SHA-256 · 056d06ec7d62f9cddaf5cd3c7056bed9fb01e2387567e872bc5a3a52006bafde
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-f6c37911e3072ebc
 
 ### 리샤 원작 서사 안내
 
 [02_characters/risha/LORE_FULL.md](../../02_characters/risha/LORE_FULL.md) · KB11-c869b995a5ee2813
 
-- category · 02_characters
-- keywords · ['리샤 원작 서사 안내', 'v1.1']
-- related · ['리샤']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf
-- source_sha256 · fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c
-- derived_sha256 · cd78a901806580c7d3cff641da0458d30c76166137f94d4b6d59ce5bf5bff104
-- currency · 현행 열람본
-- supplements · ['KB-f6c37911e3072ebc', 'KB-915391c8276355ab', 'KB-d0298b136d93ac55', 'KB-bde67ace760bf921']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 리샤 원작 서사 안내, v1.1 · 관련 리샤
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf
+- 원본 SHA-256 · fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c
+- 파생 SHA-256 · cd78a901806580c7d3cff641da0458d30c76166137f94d4b6d59ce5bf5bff104
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-f6c37911e3072ebc, KB-915391c8276355ab, KB-d0298b136d93ac55, KB-bde67ace760bf921
 
 ### 리샤 현행 규칙
 
 [02_characters/risha/CURRENT_RULES.md](../../02_characters/risha/CURRENT_RULES.md) · KB11-290b4824254efe5f
 
-- category · 02_characters
-- keywords · ['리샤 현행 규칙', 'v1.1']
-- related · ['리샤']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/RISHA_V08_APPROVED.md
-- source_sha256 · adb63c0e1c269014b658c43842066587b3fb854fcac9e0272f934b6d53bd4ce1
-- derived_sha256 · 26aab3394b3b4950b4bb178b52881c6ff9dd4c7726f714b2f9a45f89c9b4fb73
-- currency · 현행 열람본
-- supplements · ['KB-dc400020fe10b9d8', 'KB-7ac79c8fdf6667c5', 'KB-127bf7a6d9406a4b', 'KB-0e6721e15cc1b4d5', 'KB-bde67ace760bf921']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 리샤 현행 규칙, v1.1 · 관련 리샤
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/RISHA_V08_APPROVED.md
+- 원본 SHA-256 · adb63c0e1c269014b658c43842066587b3fb854fcac9e0272f934b6d53bd4ce1
+- 파생 SHA-256 · 3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-dc400020fe10b9d8, KB-7ac79c8fdf6667c5, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-bde67ace760bf921
 
 ### 리샤 절별 출처
 
 [02_characters/risha/SOURCE_MAP.json](../../02_characters/risha/SOURCE_MAP.json) · KB11-2288d55c073da96a
 
-- category · 02_characters
-- keywords · ['리샤 절별 출처', 'v1.1']
-- related · ['리샤']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf
-- source_sha256 · fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c
-- derived_sha256 · 09ddc4eb9ecf45ea8f43bdbb3368070cde094bba86e9beb8c77d9b57577f37bd
-- currency · 현행 열람본
-- supplements · ['KB-f6c37911e3072ebc', 'KB-915391c8276355ab', 'KB-7ac79c8fdf6667c5', 'KB-0e6721e15cc1b4d5', 'KB-127bf7a6d9406a4b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 리샤 절별 출처, v1.1 · 관련 리샤
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/original_TRPG_sheet.pdf
+- 원본 SHA-256 · fd5065853602626e8b635af84efec17d55d1248add8e1f6f3f730d35c65eba6c
+- 파생 SHA-256 · c4fee61b48eb3f1b2e69c8ef86d4d3f3ffa7f83de2185724d9bf755e278423fb
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-f6c37911e3072ebc, KB-915391c8276355ab, KB-7ac79c8fdf6667c5, KB-0e6721e15cc1b4d5, KB-127bf7a6d9406a4b
 
 ### TRPG_SHEET_REDACTED
 
 [02_characters/baekha/TRPG_SHEET_REDACTED.md](../../02_characters/baekha/TRPG_SHEET_REDACTED.md) · KB11-1e3d023a3a7f6626
 
-- category · 02_characters
-- keywords · ['TRPG_SHEET_REDACTED', 'v1.1']
-- related · ['백하']
-- approval · 개인정보 제거 열람본
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf
-- source_sha256 · b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83
-- derived_sha256 · 393f545edcf3c6ee89ce716cac1356936c638dff002bdb3eb179cf5c13966919
-- currency · 현행 열람본
-- supplements · ['KB-eb9da8fa66a268d7']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 개인정보 제거 열람본 / 현행 열람본
+- 검색 · TRPG_SHEET_REDACTED, v1.1 · 관련 백하
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf
+- 원본 SHA-256 · b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83
+- 파생 SHA-256 · 393f545edcf3c6ee89ce716cac1356936c638dff002bdb3eb179cf5c13966919
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-eb9da8fa66a268d7
 
 ### 백하 원작 서사 안내
 
 [02_characters/baekha/LORE_FULL.md](../../02_characters/baekha/LORE_FULL.md) · KB11-b5bdd4a8f78cfd7e
 
-- category · 02_characters
-- keywords · ['백하 원작 서사 안내', 'v1.1']
-- related · ['백하']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf
-- source_sha256 · b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83
-- derived_sha256 · ce4d58a40d9c9f429c715de69050963bb3df9292fa8906c6028beb77f73ed2d5
-- currency · 현행 열람본
-- supplements · ['KB-eb9da8fa66a268d7', 'KB-915391c8276355ab', 'KB-d0298b136d93ac55', 'KB-d13ab8a07a402f0a']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 백하 원작 서사 안내, v1.1 · 관련 백하
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf
+- 원본 SHA-256 · b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83
+- 파생 SHA-256 · 24d5ef61756c7511930770c6203e6e78dd88890e77bf9e9c5582ce7b85d7d416
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-eb9da8fa66a268d7, KB-915391c8276355ab, KB-d0298b136d93ac55, KB-d13ab8a07a402f0a
 
 ### 백하 현행 규칙
 
 [02_characters/baekha/CURRENT_RULES.md](../../02_characters/baekha/CURRENT_RULES.md) · KB11-b67da62616c8bcd3
 
-- category · 02_characters
-- keywords · ['백하 현행 규칙', 'v1.1']
-- related · ['백하']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/BAEKHA_V03_APPROVED.md
-- source_sha256 · cd49885b5266a77f5153184bb4661bbb844a3c4f992bc51633cfdfed18e609d9
-- derived_sha256 · c0108c4f70b79975194e0d8dbfcd905cf25647553ed1e2015b19634ba34f4d7b
-- currency · 현행 열람본
-- supplements · ['KB-9123d2ea1f2e442f', 'KB-cb04e98a468309e8', 'KB-127bf7a6d9406a4b', 'KB-0e6721e15cc1b4d5', 'KB-d13ab8a07a402f0a']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 백하 현행 규칙, v1.1 · 관련 백하
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/BAEKHA_V03_APPROVED.md
+- 원본 SHA-256 · cd49885b5266a77f5153184bb4661bbb844a3c4f992bc51633cfdfed18e609d9
+- 파생 SHA-256 · 323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-9123d2ea1f2e442f, KB-cb04e98a468309e8, KB-127bf7a6d9406a4b, KB-0e6721e15cc1b4d5, KB-d13ab8a07a402f0a
 
 ### 백하 절별 출처
 
 [02_characters/baekha/SOURCE_MAP.json](../../02_characters/baekha/SOURCE_MAP.json) · KB11-a24fa2c8281cb431
 
-- category · 02_characters
-- keywords · ['백하 절별 출처', 'v1.1']
-- related · ['백하']
-- approval · 자료관리 안내
-- version · KB v1.1
-- source · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf
-- source_sha256 · b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83
-- derived_sha256 · 5979456929543c567e1d2a38388cb24a268cb2de33c586c68f8c9c681709df88
-- currency · 현행 열람본
-- supplements · ['KB-eb9da8fa66a268d7', 'KB-915391c8276355ab', 'KB-cb04e98a468309e8', 'KB-0e6721e15cc1b4d5', 'KB-127bf7a6d9406a4b']
-- player_disclosure · 비공개 제작 자료
+- 분류 / 버전 / 상태 / 시점 · 02_characters / KB v1.1 / 자료관리 안내 / 현행 열람본
+- 검색 · 백하 절별 출처, v1.1 · 관련 백하
+- 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/original_TRPG_sheet.pdf
+- 원본 SHA-256 · b4e7a655573233fd32763259e8259123e0e2f19f682ff64eedbd459286662d83
+- 파생 SHA-256 · b4740c59c5f59dc5517cc7c626bc313a383d248f6485721bdf819e061710da80
+- 공개 · 비공개 제작 자료
+- 보완 / 대체 · KB-eb9da8fa66a268d7, KB-915391c8276355ab, KB-cb04e98a468309e8, KB-0e6721e15cc1b4d5, KB-127bf7a6d9406a4b

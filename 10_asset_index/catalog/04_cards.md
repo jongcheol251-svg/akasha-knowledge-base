@@ -1188,36 +1188,36 @@
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-2255d19c54a607b2
 
-### 희귀
+### 미러 아머
 
 [04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md](../../04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-6d83f29c6de7b426
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 희귀, prism_mirror_armor, prism, 카드, 기본, 강화 · 관련 prism
+- 검색 · 미러 아머, prism_mirror_armor, prism, 카드, 기본, 강화 · 관련 prism
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.3.md L167
 - 원본 SHA-256 · 7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1
 - 파생 SHA-256 · 7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-2255d19c54a607b2
 
-### 희귀
+### 홀로그램 디코이
 
 [04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md](../../04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-43126e1674c00762
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 희귀, prism_hologram_decoy, prism, 카드, 기본, 강화 · 관련 prism
+- 검색 · 홀로그램 디코이, prism_hologram_decoy, prism, 카드, 기본, 강화 · 관련 prism
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.3.md L168
 - 원본 SHA-256 · 7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1
 - 파생 SHA-256 · 7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-2255d19c54a607b2
 
-### 특별
+### 앱솔루트 프리즘
 
 [04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md](../../04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2ff0ce7ce4efe624
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 특별, prism_absolute_prism, prism, 카드, 기본, 강화 · 관련 prism
+- 검색 · 앱솔루트 프리즘, prism_absolute_prism, prism, 카드, 기본, 강화 · 관련 prism
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.3.md L169
 - 원본 SHA-256 · 7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1
 - 파생 SHA-256 · 7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1
@@ -1416,60 +1416,60 @@
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-1b8c46dfae7517bc
 
-### 일반
+### 컴뱃 부스터
 
 [04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md](../../04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-0e1430d267142316
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 일반, strength_combat_booster, strength, 카드, 기본, 강화 · 관련 strength
+- 검색 · 컴뱃 부스터, strength_combat_booster, strength, 카드, 기본, 강화 · 관련 strength
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md L140
 - 원본 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 파생 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-1b8c46dfae7517bc
 
-### 희귀
+### 하이퍼 머슬
 
 [04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md](../../04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2b9054e1081eb970
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 희귀, strength_hyper_muscle, strength, 카드, 기본, 강화 · 관련 strength
+- 검색 · 하이퍼 머슬, strength_hyper_muscle, strength, 카드, 기본, 강화 · 관련 strength
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md L141
 - 원본 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 파생 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-1b8c46dfae7517bc
 
-### 희귀
+### 액셀러레이터
 
 [04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md](../../04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-274f845acb0d1803
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 희귀, strength_accelerator, strength, 카드, 기본, 강화 · 관련 strength
+- 검색 · 액셀러레이터, strength_accelerator, strength, 카드, 기본, 강화 · 관련 strength
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md L142
 - 원본 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 파생 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-1b8c46dfae7517bc
 
-### 희귀
+### 맥스 아웃
 
 [04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md](../../04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2264a482e1f567e3
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 희귀, strength_max_out, strength, 카드, 기본, 강화 · 관련 strength
+- 검색 · 맥스 아웃, strength_max_out, strength, 카드, 기본, 강화 · 관련 strength
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md L143
 - 원본 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 파생 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-1b8c46dfae7517bc
 
-### 특별
+### 브레이크스루
 
 [04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md](../../04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-d8ec72b4debceb75
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / v0.3 / 설계표 · ID 지위는 원문 참조 / 해당 범위 기준
-- 검색 · 특별, strength_breakthrough, strength, 카드, 기본, 강화 · 관련 strength
+- 검색 · 브레이크스루, strength_breakthrough, strength, 카드, 기본, 강화 · 관련 strength
 - 출처 · 인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md L144
 - 원본 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
 - 파생 SHA-256 · b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904
@@ -1482,11 +1482,11 @@
 
 - 분류 / 버전 / 상태 / 시점 · 04_cards / KB 1.0 / 자료관리 안내 / 현행
 - 검색 · 카드 찾기 · 관련 —
-- 출처 · KB 편집/04_cards/README.md 
+- 출처 · KB 편집/04_cards/README.md
 - 원본 SHA-256 · 해당 없음
-- 파생 SHA-256 · 087565ca94ef74f7519ed8f27d385de2f358f6eb48a2970d60301011360cc42c
+- 파생 SHA-256 · 8071b84cd8247d9463eed2518e6ed3df8a8dd5434367b68c004530d056e86015
 - 공개 · 공개 승인 확인 필요
-- 보완 / 대체 · 
+- 보완 / 대체 · —
 
 ### AKASHA_COMMON_CARD_DESIGN_v0.1.md
 

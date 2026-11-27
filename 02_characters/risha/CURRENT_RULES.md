@@ -6,7 +6,7 @@
 
  리빌 출생, 세계 재구성 이전 기억, 병약한 육체, 자가 치유 초능력 시술로 회복, 아버지 피안의 병과 경제난, 가족 부양 및 이전 동료 찾으려 모험가.
 
-[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB-f6c37911e3072ebc / [원작](PROFILE.md) · KB-bde67ace760bf921
+[원작 시트 전체](TRPG_SHEET_REDACTED.md) · KB11-3055d6872161e453 / [원작](PROFILE.md) · KB-bde67ace760bf921
 
 ## 현재 게임의 승인 설정 · CURRENT
 

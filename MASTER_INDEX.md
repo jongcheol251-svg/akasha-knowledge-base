@@ -580,8 +580,8 @@
 
 [상세 메타데이터](10_asset_index/catalog/02_characters.md) · 239개
 
-- [COMBAT_DESIGN.md](02_characters/COMBAT_DESIGN.md) · KB-a49fdbae31f7ade3
-- [FRONTLINE_INDEX.json](02_characters/FRONTLINE_INDEX.json) · KB-18d7a258d29187f6
+- [COMBAT_DESIGN.md](02_characters/COMBAT_DESIGN.md) · KB-a49fdbae31f7ade3 · [현행 조회 안내](09_development/KB_REVIEW_FOLLOWUP.md)
+- [FRONTLINE_INDEX.json](02_characters/FRONTLINE_INDEX.json) · KB-18d7a258d29187f6 · [현행 조회 안내](09_development/KB_REVIEW_FOLLOWUP.md)
 - [APPROVAL_AND_OPEN_ITEMS.md](02_characters/baekha/APPROVAL_AND_OPEN_ITEMS.md) · KB-cb04e98a468309e8
 - [BAEKHA_V03_APPROVED.md](02_characters/baekha/BAEKHA_V03_APPROVED.md) · KB-9123d2ea1f2e442f
 - [BAEKHA_V03_DATA.json](02_characters/baekha/BAEKHA_V03_DATA.json) · KB-2ade312b08bc8149
@@ -995,9 +995,9 @@
 - [레이저 리플렉션](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2734e53f71acce76 · prism_facet
 - [프리즘 코어](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-390db060661105d8 · prism_core
 - [이터널 프리즘](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-1d5d45b9a37fc122 · prism_reflect
-- [희귀](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-6d83f29c6de7b426 · prism_mirror_armor
-- [희귀](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-43126e1674c00762 · prism_hologram_decoy
-- [특별](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2ff0ce7ce4efe624 · prism_absolute_prism
+- [미러 아머](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-6d83f29c6de7b426 · prism_mirror_armor
+- [홀로그램 디코이](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-43126e1674c00762 · prism_hologram_decoy
+- [앱솔루트 프리즘](04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md) · KB-2ff0ce7ce4efe624 · prism_absolute_prism
 - [AKASHA_STRENGTH_DESIGN_v0.2.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md) · KB-93be9283b28d43c8
 - [AKASHA_STRENGTH_DESIGN_v0.3.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-1b8c46dfae7517bc
 - [임팩트 너클](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-8a4548a78c04099e · strength_strike
@@ -1014,11 +1014,11 @@
 - [풀 스로틀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-15e2700067ba8313 · strength_full_throttle
 - [머슬 포트리스](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2878529af17fec5d · strength_muscle_fortress
 - [오버드라이브](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-df19f08d61180b9a · strength_limit
-- [일반](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-0e1430d267142316 · strength_combat_booster
-- [희귀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2b9054e1081eb970 · strength_hyper_muscle
-- [희귀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-274f845acb0d1803 · strength_accelerator
-- [희귀](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2264a482e1f567e3 · strength_max_out
-- [특별](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-d8ec72b4debceb75 · strength_breakthrough
+- [컴뱃 부스터](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-0e1430d267142316 · strength_combat_booster
+- [하이퍼 머슬](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2b9054e1081eb970 · strength_hyper_muscle
+- [액셀러레이터](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-274f845acb0d1803 · strength_accelerator
+- [맥스 아웃](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-2264a482e1f567e3 · strength_max_out
+- [브레이크스루](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md) · KB-d8ec72b4debceb75 · strength_breakthrough
 - [카드 찾기](04_cards/README.md) · KB-315f730d7641f10a
 - [AKASHA_COMMON_CARD_DESIGN_v0.1.md](04_cards/design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · KB-921289fd1b0d9990
 - [AKASHA_STRENGTH_DESIGN_v0.2.md](04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md) · KB-d5e275e93e2dd731
@@ -1042,7 +1042,7 @@
 - [PORTRAIT_REGISTRY.json](05_scenarios/approved/operator_expressions/PORTRAIT_REGISTRY.json) · KB-c607f91bd390ece1
 - [SHA256SUMS.json](05_scenarios/approved/operator_expressions/SHA256SUMS.json) · KB-41865136cdfb6e96
 - [SOURCE_SHA256.json](05_scenarios/approved/operator_expressions/SOURCE_SHA256.json) · KB-189257935ded7ef3
-- [START_HERE.md](05_scenarios/approved/operator_expressions/START_HERE.md) · KB-11265b8f934726cd
+- [START_HERE.md](05_scenarios/approved/operator_expressions/START_HERE.md) · KB-11265b8f934726cd · [현행 조회 안내](09_development/KB_REVIEW_FOLLOWUP.md)
 - [VALIDATION.md](05_scenarios/approved/operator_expressions/VALIDATION.md) · KB-fb443024fef65a0b
 - [baekha.json](05_scenarios/approved/operator_expressions/characters/baekha.json) · KB-b1f15533c84c5933
 - [baekha.tsv](05_scenarios/approved/operator_expressions/characters/baekha.tsv) · KB-9d10e71816340d02
@@ -1091,7 +1091,7 @@
 - [CONTENT_REGISTRY.md](07_approvals/CONTENT_REGISTRY.md) · KB-12f5a08486239f26
 - [CURRENT_STATUS_V11.md](07_approvals/CURRENT_STATUS_V11.md) · KB-062919e115a2b32e
 - [CURRENT_STATUS_V12.md](07_approvals/CURRENT_STATUS_V12.md) · KB-149e02572b90f965
-- [OPEN_ITEMS.md](07_approvals/OPEN_ITEMS.md) · KB-911d934578a037b0
+- [OPEN_ITEMS.md](07_approvals/OPEN_ITEMS.md) · KB-911d934578a037b0 · [현행 조회 안내](09_development/KB_REVIEW_FOLLOWUP.md)
 - [SCRIPT_TRACKER.md](07_approvals/SCRIPT_TRACKER.md) · KB-95497ccdcfdb4954
 - [SOURCE_REGISTRY.json](07_approvals/SOURCE_REGISTRY.json) · KB-73de8319bbb02080
 - [SOURCE_REGISTRY_V12.json](07_approvals/SOURCE_REGISTRY_V12.json) · KB-fd2c03abc0ead05b
@@ -1436,3 +1436,50 @@
 
 - [현행 동료 초상화 레지스트리](06_art_ui/PORTRAIT_REGISTRY_CURRENT.json) · KB-PORTRAITS-CURRENT
 - [표정별 PNG 목록과 SHA-256](10_asset_index/catalog/06_art_ui.md#현행-동료-초상화)
+
+- [루이 angry 초상화](06_art_ui/portraits/louis/angry.png) · KB-PORTRAIT-louis-angry
+- [루이 concerned 초상화](06_art_ui/portraits/louis/concerned.png) · KB-PORTRAIT-louis-concerned
+- [루이 curious 초상화](06_art_ui/portraits/louis/curious.png) · KB-PORTRAIT-louis-curious
+- [루이 happy 초상화](06_art_ui/portraits/louis/happy.png) · KB-PORTRAIT-louis-happy
+- [루이 neutral 초상화](06_art_ui/portraits/louis/neutral.png) · KB-PORTRAIT-louis-neutral
+- [루이 sad 초상화](06_art_ui/portraits/louis/sad.png) · KB-PORTRAIT-louis-sad
+- [루이 surprised 초상화](06_art_ui/portraits/louis/surprised.png) · KB-PORTRAIT-louis-surprised
+- [루벨리아 angry 초상화](06_art_ui/portraits/rubelia/angry.png) · KB-PORTRAIT-rubelia-angry
+- [루벨리아 concerned 초상화](06_art_ui/portraits/rubelia/concerned.png) · KB-PORTRAIT-rubelia-concerned
+- [루벨리아 gentle_smile 초상화](06_art_ui/portraits/rubelia/gentle_smile.png) · KB-PORTRAIT-rubelia-gentle_smile
+- [루벨리아 happy 초상화](06_art_ui/portraits/rubelia/happy.png) · KB-PORTRAIT-rubelia-happy
+- [루벨리아 neutral 초상화](06_art_ui/portraits/rubelia/neutral.png) · KB-PORTRAIT-rubelia-neutral
+- [루벨리아 sad 초상화](06_art_ui/portraits/rubelia/sad.png) · KB-PORTRAIT-rubelia-sad
+- [루벨리아 surprised 초상화](06_art_ui/portraits/rubelia/surprised.png) · KB-PORTRAIT-rubelia-surprised
+- [보든 angry 초상화](06_art_ui/portraits/borden/angry.png) · KB-PORTRAIT-borden-angry
+- [보든 broadcast_grin 초상화](06_art_ui/portraits/borden/broadcast_grin.png) · KB-PORTRAIT-borden-broadcast_grin
+- [보든 concerned 초상화](06_art_ui/portraits/borden/concerned.png) · KB-PORTRAIT-borden-concerned
+- [보든 happy 초상화](06_art_ui/portraits/borden/happy.png) · KB-PORTRAIT-borden-happy
+- [보든 neutral 초상화](06_art_ui/portraits/borden/neutral.png) · KB-PORTRAIT-borden-neutral
+- [보든 sad 초상화](06_art_ui/portraits/borden/sad.png) · KB-PORTRAIT-borden-sad
+- [보든 surprised 초상화](06_art_ui/portraits/borden/surprised.png) · KB-PORTRAIT-borden-surprised
+- [시리우스 angry 초상화](06_art_ui/portraits/sirius/angry.png) · KB-PORTRAIT-sirius-angry
+- [시리우스 concerned 초상화](06_art_ui/portraits/sirius/concerned.png) · KB-PORTRAIT-sirius-concerned
+- [시리우스 happy 초상화](06_art_ui/portraits/sirius/happy.png) · KB-PORTRAIT-sirius-happy
+- [시리우스 neutral 초상화](06_art_ui/portraits/sirius/neutral.png) · KB-PORTRAIT-sirius-neutral
+- [시리우스 sad 초상화](06_art_ui/portraits/sirius/sad.png) · KB-PORTRAIT-sirius-sad
+- [시리우스 sales_pitch 초상화](06_art_ui/portraits/sirius/sales_pitch.png) · KB-PORTRAIT-sirius-sales_pitch
+- [시리우스 surprised 초상화](06_art_ui/portraits/sirius/surprised.png) · KB-PORTRAIT-sirius-surprised
+- [리샤 angry 초상화](06_art_ui/portraits/risha/angry.png) · KB-PORTRAIT-risha-angry
+- [리샤 concerned 초상화](06_art_ui/portraits/risha/concerned.png) · KB-PORTRAIT-risha-concerned
+- [리샤 determined 초상화](06_art_ui/portraits/risha/determined.png) · KB-PORTRAIT-risha-determined
+- [리샤 happy 초상화](06_art_ui/portraits/risha/happy.png) · KB-PORTRAIT-risha-happy
+- [리샤 neutral 초상화](06_art_ui/portraits/risha/neutral.png) · KB-PORTRAIT-risha-neutral
+- [리샤 sad 초상화](06_art_ui/portraits/risha/sad.png) · KB-PORTRAIT-risha-sad
+- [리샤 surprised 초상화](06_art_ui/portraits/risha/surprised.png) · KB-PORTRAIT-risha-surprised
+- [백하 angry 초상화](06_art_ui/portraits/baekha/angry.png) · KB-PORTRAIT-baekha-angry
+- [백하 concerned 초상화](06_art_ui/portraits/baekha/concerned.png) · KB-PORTRAIT-baekha-concerned
+- [백하 happy 초상화](06_art_ui/portraits/baekha/happy.png) · KB-PORTRAIT-baekha-happy
+- [백하 neutral 초상화](06_art_ui/portraits/baekha/neutral.png) · KB-PORTRAIT-baekha-neutral
+- [백하 sad 초상화](06_art_ui/portraits/baekha/sad.png) · KB-PORTRAIT-baekha-sad
+- [백하 sly_smile 초상화](06_art_ui/portraits/baekha/sly_smile.png) · KB-PORTRAIT-baekha-sly_smile
+- [백하 surprised 초상화](06_art_ui/portraits/baekha/surprised.png) · KB-PORTRAIT-baekha-surprised
+
+## 지식베이스 검토
+
+- [지식베이스 검토 후속 조치](09_development/KB_REVIEW_FOLLOWUP.md) · KB-REVIEW-FOLLOWUP-20261127
