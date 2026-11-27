@@ -6,3 +6,5 @@
 
 - [4-B 승인](../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 - [4-C 인수인계](HANDOFF_V15_REBOOT_04_C.md) · KB-7d16064ff4ab16cb
+
+[빠른 찾기](../QUICK_INDEX.md) · [작업별 선택 열람](TASK_CONTEXT_GUIDE.md)

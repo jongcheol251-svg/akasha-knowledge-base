@@ -1398,3 +1398,36 @@
 - [FAR_LIGHT_REBOOT_03_1_MONITOR_V11_DEVELOPMENT.html](10_asset_index/ASSETS.json) · KB-f155537652f9fedd
 - [AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md](10_asset_index/ASSETS.json) · KB-a976f89b5c27dde7
 - [AKASHA_REBOOT_03_1_SOURCE_MONITOR_V11.zip](10_asset_index/ASSETS.json) · KB-caedb4c0d24c03fb
+
+## v1.1 · 캐릭터 접근성 및 승인 이력
+
+- [CHARACTER_BIBLE_REDACTED](02_characters/CHARACTER_BIBLE_REDACTED.md) · KB11-d816653024b96875
+- [LOUIS_V05_APPROVED_REDACTED](02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md) · KB11-0c4eba0cdfe65cb9
+- [TRPG_SHEET_REDACTED](02_characters/louis/TRPG_SHEET_REDACTED.md) · KB11-2150dcccf8317298
+- [루이 원작 서사 안내](02_characters/louis/LORE_FULL.md) · KB11-5cbdd96f77ae0cab
+- [루이 현행 규칙](02_characters/louis/CURRENT_RULES.md) · KB11-80b9406bdf0ead4d
+- [루이 절별 출처](02_characters/louis/SOURCE_MAP.json) · KB11-3c351dea9c680593
+- [TRPG_SHEET_REDACTED](02_characters/rubelia/TRPG_SHEET_REDACTED.md) · KB11-d78569e4ee078afe
+- [루벨리아 원작 서사 안내](02_characters/rubelia/LORE_FULL.md) · KB11-c68a4b0205187ad5
+- [루벨리아 현행 규칙](02_characters/rubelia/CURRENT_RULES.md) · KB11-43f3e800e0e93daf
+- [루벨리아 절별 출처](02_characters/rubelia/SOURCE_MAP.json) · KB11-9e9ee4cf2a6cf180
+- [TRPG_SHEET_REDACTED](02_characters/borden/TRPG_SHEET_REDACTED.md) · KB11-a0b349148af49a97
+- [보든 원작 서사 안내](02_characters/borden/LORE_FULL.md) · KB11-8054ac0f03d341ed
+- [보든 현행 규칙](02_characters/borden/CURRENT_RULES.md) · KB11-82ffc87138cbc6a5
+- [보든 절별 출처](02_characters/borden/SOURCE_MAP.json) · KB11-3c40c6c4cb0dbc22
+- [TRPG_SHEET_REDACTED](02_characters/sirius/TRPG_SHEET_REDACTED.md) · KB11-7246039824204083
+- [시리우스 원작 서사 안내](02_characters/sirius/LORE_FULL.md) · KB11-cf797e00db04baa4
+- [시리우스 현행 규칙](02_characters/sirius/CURRENT_RULES.md) · KB11-4184d55c0b1f208c
+- [시리우스 절별 출처](02_characters/sirius/SOURCE_MAP.json) · KB11-2b1710f936c2c129
+- [TRPG_SHEET_REDACTED](02_characters/risha/TRPG_SHEET_REDACTED.md) · KB11-3055d6872161e453
+- [리샤 원작 서사 안내](02_characters/risha/LORE_FULL.md) · KB11-c869b995a5ee2813
+- [리샤 현행 규칙](02_characters/risha/CURRENT_RULES.md) · KB11-290b4824254efe5f
+- [리샤 절별 출처](02_characters/risha/SOURCE_MAP.json) · KB11-2288d55c073da96a
+- [TRPG_SHEET_REDACTED](02_characters/baekha/TRPG_SHEET_REDACTED.md) · KB11-1e3d023a3a7f6626
+- [백하 원작 서사 안내](02_characters/baekha/LORE_FULL.md) · KB11-b5bdd4a8f78cfd7e
+- [백하 현행 규칙](02_characters/baekha/CURRENT_RULES.md) · KB11-b67da62616c8bcd3
+- [백하 절별 출처](02_characters/baekha/SOURCE_MAP.json) · KB11-a24fa2c8281cb431
+- [동료별 조항 대체 관계](07_approvals/CLAUSE_HISTORY.json) · KB11-23c01b8071e30890
+- [빠른 찾기](QUICK_INDEX.md) · KB11-227fb07313903f8a
+- [작업별 선택 열람](08_roadmap/TASK_CONTEXT_GUIDE.md) · KB11-c69c1fcfac745310
+- [KB v1.1 구축·검수 보고서](09_development/KB_V11_BUILD_REPORT.md) · KB11-3f0023133de9368b

@@ -46,3 +46,7 @@
 - 다시 일어서는 힘 · KB-CARD-risha-ec63e0f709ab · /cards/32
 - 다시 일어서겠습니다 · KB-CARD-risha-93039bb0c31f · /cards/33
 - 불굴의 연격 · KB-CARD-risha-41c2575b646a · /cards/34
+
+## v1.1 선택 열람
+
+[현행 규칙](CURRENT_RULES.md) · [원작과 제안](LORE_FULL.md) · [시트 전문](TRPG_SHEET_REDACTED.md) · [절별 출처](SOURCE_MAP.json)

@@ -20,3 +20,5 @@ $index | Where-Object { $_.title -eq '번개의 창' -or $_.keywords -contains '
 ~~~
 
 자산 목록의 location은 Downloads를 기준으로 표시한다. !/ 뒤는 원본 압축 파일 내부의 경로다. 외부 보관물에는 Git 복제본이 없으므로 색인의 derived_sha256이 null이다. 편집 안내는 자체 원본 해시가 없고 연결한 근거 문서 ID를 갖는다. 인용할 때 원고와 원본 경로는 보존한다.
+
+[빠른 찾기](QUICK_INDEX.md) · [작업별 선택 열람](08_roadmap/TASK_CONTEXT_GUIDE.md)

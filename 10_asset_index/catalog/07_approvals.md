@@ -479,3 +479,19 @@
 - 파생 SHA-256 · 4548404030e2aa149f205f8e88efb1f0afaa25d9bb4e12ef7832b9043e8448fc
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · 
+
+### 동료별 조항 대체 관계
+
+[07_approvals/CLAUSE_HISTORY.json](../../07_approvals/CLAUSE_HISTORY.json) · KB11-23c01b8071e30890
+
+- category · 07_approvals
+- keywords · ['동료별 조항 대체 관계', 'v1.1']
+- related · []
+- approval · 자료관리 안내
+- version · KB v1.1
+- source · 인수인계/핵심/1.3 체크포인트/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt
+- source_sha256 · ca57e4a88d51ee7dde12dcccb8100ef908f980267f95c46ea0db08c1ca3f5554
+- derived_sha256 · 2b702185c729d0754ae27cecc7ab95eda88b33158168d71bb0160143b93f2382
+- currency · 현행 열람본
+- supplements · ['KB-0e6721e15cc1b4d5', 'KB-4f8b2c4e4e584add', 'KB-3048be5f6e0cbc06', 'KB-cd6fd81572100872', 'KB-1daba905874ebcc7', 'KB-7ac79c8fdf6667c5', 'KB-cb04e98a468309e8']
+- player_disclosure · 비공개 제작 자료

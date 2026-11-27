@@ -1079,3 +1079,19 @@
 - 파생 SHA-256 · 90ef193831d4712fed47c9b7c1e94f0472c9f0132845243f45e60bfaff8ac6e0
 - 공개 · 공개 승인 확인 필요
 - 보완 / 대체 · KB-0e6721e15cc1b4d5, KB-7d16064ff4ab16cb
+
+### KB v1.1 구축·검수 보고서
+
+[09_development/KB_V11_BUILD_REPORT.md](../../09_development/KB_V11_BUILD_REPORT.md) · KB11-3f0023133de9368b
+
+- category · 09_development
+- keywords · ['KB v1.1 구축·검수 보고서', 'v1.1']
+- related · []
+- approval · 자료관리 검수
+- version · KB v1.1
+- source · CURRENT_STATUS.md
+- source_sha256 · 151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87
+- derived_sha256 · 00c4788924152e7a229a0df79339bef8ae3dd824fd8608f3a41d4696fe555556
+- currency · 현행 열람본
+- supplements · ['KB-bc321b84b62e85d2', 'KB-0e6721e15cc1b4d5']
+- player_disclosure · 비공개 제작 자료
