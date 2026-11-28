@@ -28,7 +28,7 @@
 
 ## 최신 UI · CURRENT
 
-전용 UI는 끈기 총량만 표시한다.
+전용 UI는 끈기 총량만 표시한다. [04-D 리샤 상세 승인 v0.1](../../07_approvals/REBOOT_04_D_RISHA_COMBAT_UI_APPROVED_V01.md): 생체 반응 모니터, 총감독 제공 끈기.png 치비 아이콘, 회복 조건/소비 미리보기는 카드 상세, 지속 강화 별도 누적, 유인/보호 대상 표시. 실제 구현과 자산 바이너리 검증은 별도.
 
 [§06-5 리샤](../../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 
