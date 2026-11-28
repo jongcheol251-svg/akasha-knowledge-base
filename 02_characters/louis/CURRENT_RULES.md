@@ -28,7 +28,7 @@
 
 ## 최신 UI · CURRENT
 
-충전 비활성·전투·지원·동시 활성 네 상태.
+충전 비활성·전투·지원·동시 활성 네 상태. 04-D 상세 기획 v0.1 총감독 승인: BOLT CONTROL, 충전 발생 시 카드 분석 영역 모드 선택, 노란색 조건 강조, 지속 효과·패시브 표시, 볼트의 루이 귀속 공격 연출. 총감독 제공 전투모드.png/지원모드.png를 파일명 기준으로 매핑한다. 원본 SHA-256과 검수 계획은 [04-D 루이 상세 승인](../../07_approvals/REBOOT_04_D_LOUIS_COMBAT_UI_APPROVED_V01.md) 참조. 실제 구현 및 미결 판정 검증은 별도.
 
 [§06-1 루이](../../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 
