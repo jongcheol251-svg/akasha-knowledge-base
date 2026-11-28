@@ -28,7 +28,7 @@
 
 ## 최신 UI · CURRENT
 
-각 정령의 배치 대상과 적용 효과를 표시한다.
+각 정령의 배치 대상과 적용 효과를 표시한다. [04-D 루벨리아 상세 승인 v0.1](../../07_approvals/REBOOT_04_D_RUBELIA_COMBAT_UI_APPROVED_V01.md): 독립 코어, 아군 정령 표식, 공식 오닉스.png/페블스.png, 명령 취소/완료 구별, 소멸 및 변환 조건·지속 효과 상세 연동. 원본 파일 SHA-256은 승인 문서 참조. 실제 구현 및 바이너리 패키징 별도.
 
 [§06-2 루벨리아](../../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 
