@@ -3,16 +3,17 @@
 | 구분 | 확인된 기준 |
 |---|---|
 | 실제 구현 반환 | REBOOT 03.2 — FAR LIGHT MONITOR v1.2 |
-| 최신 기획 승인 | REBOOT 04-D 동료 6명 전열 상세 기획 v0.1 전원 승인; 04-C 전투·카드 UI v0.4 유지. 구현 완료가 아니다. |
-| 재개 위치 | 04-E 오퍼레이터 지원 및 통신 통합 기획; 병행 04-C 보정본 13종 시각 검토·최종 적용 승인 |
-| 카드 아트 제작 | Codex v1.2 보고: 고유 아트 299/299, 정적 매핑 584판본. 원본 규격 286/299, 보정 13/13 적합 보고, 적용 승인 대기. 실제 연결 NOT_RUN. |
+| 최신 기획 승인 | 04-C UI 및 보정본 최종 적용 승인, 04-D 동료 6명 전원 승인. 구현 완료가 아니다. |
+| 재개 위치 | REBOOT 04-E 오퍼레이터 지원 및 통신 통합 기획 |
+| 카드 아트 제작 | Codex v1.2 보고: 고유 아트 299/299, 정적 매핑 584판본. 원본 규격 286/299, 보정 13/13 적합 보고 및 총감독 적용 승인 완료. 실제 연결 NOT_RUN. |
 | 검토 주체 | 총감독. 4단계 구현과 정식 배포는 별도 승인 대상이다. |
 
 4-C에서 카드 정보와 시각 표현을 검토한다. 이어서 4-D 동료별 전투 기믹·카드 상세 검토, 4-E 오퍼레이터 능력·통신 통합, 4-F 미결 전투 규칙 확정, 4-G Codex 통합 구현 명세 작성 순서다. 단계 이동은 총감독의 결정에 따른다.
 
 공식 검수 축은 D01 공통 전투 엔진, D02 동료 전열, D03 후열 편성, D04 후열 능력 12종, D05 통신·표정, D06 EVS 및 밸런스다. 이 목록은 구현 결과표와 구별해 읽는다. 탐사 정산·성장·승급은 공식 5단계 명세를 조회한다.
 
-- [현재 인수인계 §5–8](08_roadmap/HANDOFF_V15_REBOOT_04_C.md) · KB-7d16064ff4ab16cb
+- [최신 인수인계 v1.6](08_roadmap/HANDOFF_V16_REBOOT_04_E.md) (04-E 재개)
+- [과거 인수인계 v1.5](08_roadmap/HANDOFF_V15_REBOOT_04_C.md) · KB-7d16064ff4ab16cb
 - [4-B 최신 승인 원문](07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 - [구현 반환 검증 기록](07_approvals/RETURN_VERIFICATION_V14.json) · KB-4e473925de03eb68
 
@@ -50,3 +51,6 @@
 총감독 [백하 전열 상세 기획 v0.1](07_approvals/REBOOT_04_D_BAEKHA_COMBAT_UI_APPROVED_V01.md) 승인. SWORD CONTROL 소드캐리어 3슬롯, 수납/전개/방어 배치, 참 고유 사용 누적, 어검방진 수량 선택, 조건 강조, 드로우 제한 및 지속 효과. 공식 청명검.png/소드캐리어.png 1024×1024 RGBA/알파/SHA-256 실물 확인 및 기록(바이너리 미업로드).
 
 04-D 동료 6/6명, 기본 카드169/169종(338판본), 선택 패시브24/24종 상세 기획 전원 승인. 기존 카드·엔진 미변경. 캐릭터별 승인 기록: [루이](07_approvals/REBOOT_04_D_LOUIS_COMBAT_UI_APPROVED_V01.md) · [리샤](07_approvals/REBOOT_04_D_RISHA_COMBAT_UI_APPROVED_V01.md) · [루벨리아](07_approvals/REBOOT_04_D_RUBELIA_COMBAT_UI_APPROVED_V01.md) · [보든](07_approvals/REBOOT_04_D_BORDEN_COMBAT_UI_APPROVED_V01.md) · [시리우스](07_approvals/REBOOT_04_D_SIRIUS_COMBAT_UI_APPROVED_V01.md) · [백하](07_approvals/REBOOT_04_D_BAEKHA_COMBAT_UI_APPROVED_V01.md). 고유 UI 아이콘 7종 지정(루이2/리샤1/루벨리아2/백하2); 보든·시리우스 기능형 심볼. 리샤 원본 해시 별도 확인 대기, 실제 자산 패키징 및 가독성 검수 미실행. 04-D는 전열 상세 기획 승인 범위에서 마감, FB-09 공통 피격/중상 판정·기술 미결·실행 검수는 후속 04-F/G 유지. 다음 04-E: 기존 후열 능력12종 및 통신294종·초상화42종, 독립 OPERATOR/상단 OPERATION, FB-05/06/08 통합 검토. 04-C 보정본13장 최종 적용 승인 별도 대기. 03.2 실행 기준 유지, 구현 승인 없음.
+
+## 2026-11-29 04-C 최종 승인 및 04-E 인수인계
+총감독 최신 직접 확인 “04-C에 대해서도 이미 승인을 마쳤어.” [카드 자산 최종 적용 승인](07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md)에 따라 04-C 승인 대기 해제. 위 과거 이력의 승인 대기 및 재개 위치는 최신 결정으로 대체. ART-04 원본 FAIL은 역사적 검사 결과로 유지, 보정 적용 승인 완료, 실제 연결 NOT_RUN. 04-D 6/6 승인 완료. [동료 UI 레퍼런스](06_art_ui/COMPANION_UI_REFERENCES_V01.md) 7종 원본 해시·규격 검증 완료(리샤 포함); PNG 바이너리 업로드 대기, 별도 원본 ZIP으로 전달. [인수인계 v1.6](08_roadmap/HANDOFF_V16_REBOOT_04_E.md)을 최우선 재개 기준으로 사용. 04-E → 04-F → 04-G → 총감독 승인 후 Codex 구현 → 05 → 06 유지. 구현/빌드/원본 카드 데이터 변경 없음.
