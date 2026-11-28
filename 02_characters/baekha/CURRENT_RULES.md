@@ -28,7 +28,7 @@
 
 ## 최신 UI · CURRENT
 
-청명검에는 이번 전투에서 사용한 참의 누적 개수를 표시한다.
+청명검에는 이번 전투에서 사용한 참의 누적 개수를 표시한다. [04-D 백하 상세 승인 v0.1](../../07_approvals/REBOOT_04_D_BAEKHA_COMBAT_UI_APPROVED_V01.md): 소드캐리어 3개 상태 슬롯, 참 고유 사용 누적, 어검방진 수량 선택, 드로우 제한, 조건부 효과 연동. 공식 청명검.png/소드캐리어.png 원본 규격 및 SHA-256은 승인 기록 참조. 실제 구현 및 바이너리 패키징 별도.
 
 [§06-6 백하](../../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 
