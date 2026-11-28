@@ -3,6 +3,7 @@
 현재 구현은 **03.2 MONITOR v1.2**, 기획 재개는 **04-C 카드 디자인**이다.
 
 - [진행 상태](CURRENT_STATUS.md)
+- [플레이 피드백 v1.0 및 04단계 편입](08_roadmap/PLAYTEST_FEEDBACK_V1_0.md)
 - [확정 세계관](01_canon/AKASHA_MASTER_CANON.md)
 - [국가·행성·종족](10_asset_index/catalog/01_canon.md)
 - [카드·패시브](04_cards/README.md)
