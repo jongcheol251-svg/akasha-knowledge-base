@@ -1,0 +1,4484 @@
+{
+  "audit": "REBOOT 04-C CARD ASSET AUDIT CLOSEOUT v1.2",
+  "cards": [
+    {
+      "owner": "공용",
+      "approved_name": "연속 타격",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:f3ca2a5696a727d1b9a437cf9f159b0e2c3ccdb64e531e0c08f8785a9e6645dc",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/연속 타격.png",
+      "sha256": "f3ca2a5696a727d1b9a437cf9f159b0e2c3ccdb64e531e0c08f8785a9e6645dc",
+      "original_sha256": "f3ca2a5696a727d1b9a437cf9f159b0e2c3ccdb64e531e0c08f8785a9e6645dc",
+      "bytes": 604705
+    },
+    {
+      "owner": "공용",
+      "approved_name": "강타",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:2c1ddb4e8db9bae7d5577126d2650154b325b86817bf726fdc01e42ee5e45435",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/강타.png",
+      "sha256": "02e02cdd488fbed8e45e433d866c083b14c83fd300f54960c011de71bf457fac",
+      "original_sha256": "2c1ddb4e8db9bae7d5577126d2650154b325b86817bf726fdc01e42ee5e45435",
+      "bytes": 464230
+    },
+    {
+      "owner": "공용",
+      "approved_name": "정밀 사격",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:e2d075fdd8edbe3b316207fa7f3a26ab02ad8347f388e2d6498150359e0712f2",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/정밀 사격.png",
+      "sha256": "e2d075fdd8edbe3b316207fa7f3a26ab02ad8347f388e2d6498150359e0712f2",
+      "original_sha256": "e2d075fdd8edbe3b316207fa7f3a26ab02ad8347f388e2d6498150359e0712f2",
+      "bytes": 642388
+    },
+    {
+      "owner": "공용",
+      "approved_name": "열상",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7e05ff9d9c61de560473e4123b86d547b067f3a3cd8c333b8e9171474a6c92e4",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/열상.png",
+      "sha256": "7e05ff9d9c61de560473e4123b86d547b067f3a3cd8c333b8e9171474a6c92e4",
+      "original_sha256": "7e05ff9d9c61de560473e4123b86d547b067f3a3cd8c333b8e9171474a6c92e4",
+      "bytes": 305527
+    },
+    {
+      "owner": "공용",
+      "approved_name": "견제 사격",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ca07b73d55b86383366be11c7b60b8eb4294d792eb7a90d3035584d4e206cd46",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/견제 사격.png",
+      "sha256": "ca07b73d55b86383366be11c7b60b8eb4294d792eb7a90d3035584d4e206cd46",
+      "original_sha256": "ca07b73d55b86383366be11c7b60b8eb4294d792eb7a90d3035584d4e206cd46",
+      "bytes": 603078
+    },
+    {
+      "owner": "공용",
+      "approved_name": "급소 공격",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ac901ea9e2e31aa981fa1d456e0fcd56a16c053db7053563e29a1ae0e1a6c686",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/급소 공격.png",
+      "sha256": "8f11fb4296ccffbf8b2c571aa74f37a2e6146900b1d0c38be91db0a63d4c11c6",
+      "original_sha256": "ac901ea9e2e31aa981fa1d456e0fcd56a16c053db7053563e29a1ae0e1a6c686",
+      "bytes": 310437
+    },
+    {
+      "owner": "공용",
+      "approved_name": "방어 태세",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:100e62e599305cbf55abe9acebadf1e776695c4de696b0bd2396950badcc803d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/방어 태세.png",
+      "sha256": "4f3a4e9c3607eaf0397bc4a2b226dc614e8278893c6f76341bc40e722b8a8016",
+      "original_sha256": "100e62e599305cbf55abe9acebadf1e776695c4de696b0bd2396950badcc803d",
+      "bytes": 510142
+    },
+    {
+      "owner": "공용",
+      "approved_name": "긴급 엄폐",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:451214c92046e2c2ff6ee3b06e2bc1c140ea88599f9954245f61db25840f5b0d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/긴급 엄폐.png",
+      "sha256": "451214c92046e2c2ff6ee3b06e2bc1c140ea88599f9954245f61db25840f5b0d",
+      "original_sha256": "451214c92046e2c2ff6ee3b06e2bc1c140ea88599f9954245f61db25840f5b0d",
+      "bytes": 694299
+    },
+    {
+      "owner": "공용",
+      "approved_name": "엄호",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:1dceff0f2edc725a66190f25da1be709fa96456a5606b346ed0e970288f02eac",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/엄호.png",
+      "sha256": "1dceff0f2edc725a66190f25da1be709fa96456a5606b346ed0e970288f02eac",
+      "original_sha256": "1dceff0f2edc725a66190f25da1be709fa96456a5606b346ed0e970288f02eac",
+      "bytes": 501143
+    },
+    {
+      "owner": "공용",
+      "approved_name": "집중",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:a03b64f95ac3b9d2d2dfcd32155cb3fb967a354c975244c3d47e7469d65e47e9",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/집중.png",
+      "sha256": "226d4156198b995b49d2b1b893fc2f420a6994077f55f72a3d439bb3bc7cd459",
+      "original_sha256": "a03b64f95ac3b9d2d2dfcd32155cb3fb967a354c975244c3d47e7469d65e47e9",
+      "bytes": 380263
+    },
+    {
+      "owner": "공용",
+      "approved_name": "전술 분석",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:1c148924f38ca2f206d2a0266c0e8da372b620e7e0776ad93c5e9b345b7aa2f1",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/전술 분석.png",
+      "sha256": "1c148924f38ca2f206d2a0266c0e8da372b620e7e0776ad93c5e9b345b7aa2f1",
+      "original_sha256": "1c148924f38ca2f206d2a0266c0e8da372b620e7e0776ad93c5e9b345b7aa2f1",
+      "bytes": 648001
+    },
+    {
+      "owner": "공용",
+      "approved_name": "심호흡",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5238c0e5b5769a269b2d74e0132a53a110bca20dd3f691d5c80c746f8f042fad",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/심호흡.png",
+      "sha256": "5238c0e5b5769a269b2d74e0132a53a110bca20dd3f691d5c80c746f8f042fad",
+      "original_sha256": "5238c0e5b5769a269b2d74e0132a53a110bca20dd3f691d5c80c746f8f042fad",
+      "bytes": 337035
+    },
+    {
+      "owner": "공용",
+      "approved_name": "전투 각성",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:654fd67ddb61eee4681a13b92153b0b6424134ea8a99fb4aeec57ecf74c1dff3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/전투 각성.png",
+      "sha256": "654fd67ddb61eee4681a13b92153b0b6424134ea8a99fb4aeec57ecf74c1dff3",
+      "original_sha256": "654fd67ddb61eee4681a13b92153b0b6424134ea8a99fb4aeec57ecf74c1dff3",
+      "bytes": 560315
+    },
+    {
+      "owner": "공용",
+      "approved_name": "방어 집중",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:e97939dc14e7343dd22af0e46b9362d7c7ce3fcf45099c20c646106a33f754e5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/방어 집중.png",
+      "sha256": "e97939dc14e7343dd22af0e46b9362d7c7ce3fcf45099c20c646106a33f754e5",
+      "original_sha256": "e97939dc14e7343dd22af0e46b9362d7c7ce3fcf45099c20c646106a33f754e5",
+      "bytes": 641865
+    },
+    {
+      "owner": "공용",
+      "approved_name": "응급처치",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:b89e4c3f753aa667774a47525dff3e4f6b4efd14f64e46ac20af187edc80df91",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/응급처치.png",
+      "sha256": "b89e4c3f753aa667774a47525dff3e4f6b4efd14f64e46ac20af187edc80df91",
+      "original_sha256": "b89e4c3f753aa667774a47525dff3e4f6b4efd14f64e46ac20af187edc80df91",
+      "bytes": 325620
+    },
+    {
+      "owner": "공용",
+      "approved_name": "잔여 전력",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:0fbf261b19da79e180b0e22ae41c656b70580841c645913804f591533a30ddad",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/잔여 전력.png",
+      "sha256": "0fbf261b19da79e180b0e22ae41c656b70580841c645913804f591533a30ddad",
+      "original_sha256": "0fbf261b19da79e180b0e22ae41c656b70580841c645913804f591533a30ddad",
+      "bytes": 752422
+    },
+    {
+      "owner": "공용",
+      "approved_name": "임기응변",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:05d8148721eadff53af50f6e6ff01b2029f8da03d868ce606644365299c7a6d3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/임기응변.png",
+      "sha256": "05d8148721eadff53af50f6e6ff01b2029f8da03d868ce606644365299c7a6d3",
+      "original_sha256": "05d8148721eadff53af50f6e6ff01b2029f8da03d868ce606644365299c7a6d3",
+      "bytes": 746860
+    },
+    {
+      "owner": "공용",
+      "approved_name": "난도질",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:6e27f13e95312a3776b6ca3d824551fee71802c9c46ee16c165e20d2514507f1",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/난도질.png",
+      "sha256": "6e27f13e95312a3776b6ca3d824551fee71802c9c46ee16c165e20d2514507f1",
+      "original_sha256": "6e27f13e95312a3776b6ca3d824551fee71802c9c46ee16c165e20d2514507f1",
+      "bytes": 614110
+    },
+    {
+      "owner": "공용",
+      "approved_name": "상처 벌리기",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:63e76162afe0cf51ea63edf9de20d2a5945e98fb5a291b36f57e8a9393ff4706",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/상처 벌리기.png",
+      "sha256": "63e76162afe0cf51ea63edf9de20d2a5945e98fb5a291b36f57e8a9393ff4706",
+      "original_sha256": "63e76162afe0cf51ea63edf9de20d2a5945e98fb5a291b36f57e8a9393ff4706",
+      "bytes": 568049
+    },
+    {
+      "owner": "공용",
+      "approved_name": "무장 해제",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:e5e00ac7c8a4cfcac56468dc147397bfe4b65f16419f1ecaa7e798fd19c709a0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/무장 해제.png",
+      "sha256": "e5e00ac7c8a4cfcac56468dc147397bfe4b65f16419f1ecaa7e798fd19c709a0",
+      "original_sha256": "e5e00ac7c8a4cfcac56468dc147397bfe4b65f16419f1ecaa7e798fd19c709a0",
+      "bytes": 515223
+    },
+    {
+      "owner": "공용",
+      "approved_name": "전투 훈련",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:59418f4e8137696b55a9e677a542183b1752fd79afaffe4d1298bcbcdda8321d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/전투 훈련.png",
+      "sha256": "59418f4e8137696b55a9e677a542183b1752fd79afaffe4d1298bcbcdda8321d",
+      "original_sha256": "59418f4e8137696b55a9e677a542183b1752fd79afaffe4d1298bcbcdda8321d",
+      "bytes": 541292
+    },
+    {
+      "owner": "공용",
+      "approved_name": "방어 훈련",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:c513da715a157ec2c472050d46661866983f9fbfedbe71993817506e036c7a27",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/방어 훈련.png",
+      "sha256": "c513da715a157ec2c472050d46661866983f9fbfedbe71993817506e036c7a27",
+      "original_sha256": "c513da715a157ec2c472050d46661866983f9fbfedbe71993817506e036c7a27",
+      "bytes": 483045
+    },
+    {
+      "owner": "공용",
+      "approved_name": "전술 재편",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:9c8627f1acd0314925b754480590d31d584be3025d479d377b55664f98e5d8f4",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/전술 재편.png",
+      "sha256": "9c8627f1acd0314925b754480590d31d584be3025d479d377b55664f98e5d8f4",
+      "original_sha256": "9c8627f1acd0314925b754480590d31d584be3025d479d377b55664f98e5d8f4",
+      "bytes": 683411
+    },
+    {
+      "owner": "공용",
+      "approved_name": "정신 집중",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:3706446bb428cf9ecd5eb9e8a22a7a5c0585bd98dec565f964fd763f6348be36",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/정신 집중.png",
+      "sha256": "3706446bb428cf9ecd5eb9e8a22a7a5c0585bd98dec565f964fd763f6348be36",
+      "original_sha256": "3706446bb428cf9ecd5eb9e8a22a7a5c0585bd98dec565f964fd763f6348be36",
+      "bytes": 483339
+    },
+    {
+      "owner": "공용",
+      "approved_name": "해독제",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:62d9d247e53bb3a21ed07e403ff5251fb86c8f1d9b0ac5918bef4d73ac1bd809",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/해독제.png",
+      "sha256": "62d9d247e53bb3a21ed07e403ff5251fb86c8f1d9b0ac5918bef4d73ac1bd809",
+      "original_sha256": "62d9d247e53bb3a21ed07e403ff5251fb86c8f1d9b0ac5918bef4d73ac1bd809",
+      "bytes": 637448
+    },
+    {
+      "owner": "공용",
+      "approved_name": "의료 키트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:d5de251685bbffbb2c82ae7a6a67421a829f3a7f971148d1177ca939900a1da1",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/의료 키트.png",
+      "sha256": "d5de251685bbffbb2c82ae7a6a67421a829f3a7f971148d1177ca939900a1da1",
+      "original_sha256": "d5de251685bbffbb2c82ae7a6a67421a829f3a7f971148d1177ca939900a1da1",
+      "bytes": 799904
+    },
+    {
+      "owner": "공용",
+      "approved_name": "회복 촉진제",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5afbbb8ccf944f3f86880d39eaac6c7fb05253e74d2ed495d06465de797a2c69",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/회복 촉진제.png",
+      "sha256": "5afbbb8ccf944f3f86880d39eaac6c7fb05253e74d2ed495d06465de797a2c69",
+      "original_sha256": "5afbbb8ccf944f3f86880d39eaac6c7fb05253e74d2ed495d06465de797a2c69",
+      "bytes": 668490
+    },
+    {
+      "owner": "공용",
+      "approved_name": "방어 장비",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ff491605dce3c6336749a09012795a1f1b5e59faba84e582ab2c59dffd4ee16f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/방어 장비.png",
+      "sha256": "ff491605dce3c6336749a09012795a1f1b5e59faba84e582ab2c59dffd4ee16f",
+      "original_sha256": "ff491605dce3c6336749a09012795a1f1b5e59faba84e582ab2c59dffd4ee16f",
+      "bytes": 725716
+    },
+    {
+      "owner": "공용",
+      "approved_name": "전술 교본",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:2214d3049f39de62e83aee5dc525f6770211ad869258849e01806310e339b5f0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/전술 교본.png",
+      "sha256": "2214d3049f39de62e83aee5dc525f6770211ad869258849e01806310e339b5f0",
+      "original_sha256": "2214d3049f39de62e83aee5dc525f6770211ad869258849e01806310e339b5f0",
+      "bytes": 694219
+    },
+    {
+      "owner": "공용",
+      "approved_name": "되감기",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:d5f9e58cc3a209a4d08a9ce684dfca27da377f3532d6e90397b282a37d6703b6",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/되감기.png",
+      "sha256": "a0377a34b576f8650c523846c6aa709894b8e8bd91cae1800f80e601d189d832",
+      "original_sha256": "d5f9e58cc3a209a4d08a9ce684dfca27da377f3532d6e90397b282a37d6703b6",
+      "bytes": 452976
+    },
+    {
+      "owner": "공용",
+      "approved_name": "최후의 수단",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:07ada8b095cde06769c8f1e4566631bf5b6f2d8d00cb33e834cb58c5a52c3fd3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/최후의 수단.png",
+      "sha256": "07ada8b095cde06769c8f1e4566631bf5b6f2d8d00cb33e834cb58c5a52c3fd3",
+      "original_sha256": "07ada8b095cde06769c8f1e4566631bf5b6f2d8d00cb33e834cb58c5a52c3fd3",
+      "bytes": 712023
+    },
+    {
+      "owner": "공용",
+      "approved_name": "과잉 행동",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:f8cf0c321217ef3d7a725ac0820327e4570cb96e0023950b8c43d31ffdc090d7",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/과잉 행동.png",
+      "sha256": "f8cf0c321217ef3d7a725ac0820327e4570cb96e0023950b8c43d31ffdc090d7",
+      "original_sha256": "f8cf0c321217ef3d7a725ac0820327e4570cb96e0023950b8c43d31ffdc090d7",
+      "bytes": 801149
+    },
+    {
+      "owner": "공용",
+      "approved_name": "후불제",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:a10725161d7bf2e9313ce9192ed386b57e8423cd691192e1c67bd0c26616a065",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/후불제.png",
+      "sha256": "a10725161d7bf2e9313ce9192ed386b57e8423cd691192e1c67bd0c26616a065",
+      "original_sha256": "a10725161d7bf2e9313ce9192ed386b57e8423cd691192e1c67bd0c26616a065",
+      "bytes": 417089
+    },
+    {
+      "owner": "공용",
+      "approved_name": "비장의 수",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:3e47b1b11e080419769949141caf024e8a9c48d3c033072e2801b5d25bedc2ec",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/비장의 수.png",
+      "sha256": "3e47b1b11e080419769949141caf024e8a9c48d3c033072e2801b5d25bedc2ec",
+      "original_sha256": "3e47b1b11e080419769949141caf024e8a9c48d3c033072e2801b5d25bedc2ec",
+      "bytes": 939557
+    },
+    {
+      "owner": "공용",
+      "approved_name": "재순환",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:1652ca9e5ffcb325bdf36f4c69cac7f371ddd74e013785ff38fe8a66d6ab7adf",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/재순환.png",
+      "sha256": "1652ca9e5ffcb325bdf36f4c69cac7f371ddd74e013785ff38fe8a66d6ab7adf",
+      "original_sha256": "1652ca9e5ffcb325bdf36f4c69cac7f371ddd74e013785ff38fe8a66d6ab7adf",
+      "bytes": 742810
+    },
+    {
+      "owner": "공용",
+      "approved_name": "적응",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:e67e3a9a4967ac1f27968b197fdc310e2ca0260374dcf8f8d0591d1907af2b8f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/적응.png",
+      "sha256": "e67e3a9a4967ac1f27968b197fdc310e2ca0260374dcf8f8d0591d1907af2b8f",
+      "original_sha256": "e67e3a9a4967ac1f27968b197fdc310e2ca0260374dcf8f8d0591d1907af2b8f",
+      "bytes": 510642
+    },
+    {
+      "owner": "공용",
+      "approved_name": "한계 초월",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:84d348c00b4964263d4dab93919257433c6c022253b62033a504e3e372a20782",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/한계 초월.png",
+      "sha256": "84d348c00b4964263d4dab93919257433c6c022253b62033a504e3e372a20782",
+      "original_sha256": "84d348c00b4964263d4dab93919257433c6c022253b62033a504e3e372a20782",
+      "bytes": 898379
+    },
+    {
+      "owner": "공용",
+      "approved_name": "전투 본능",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7f43a7c860981836e1f5b513fd0606f1c1af53b07e17a8a3927e87f4626ee251",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/전투 본능.png",
+      "sha256": "7f43a7c860981836e1f5b513fd0606f1c1af53b07e17a8a3927e87f4626ee251",
+      "original_sha256": "7f43a7c860981836e1f5b513fd0606f1c1af53b07e17a8a3927e87f4626ee251",
+      "bytes": 641004
+    },
+    {
+      "owner": "공용",
+      "approved_name": "불굴의 의지",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:85727c2c579474c1cab1366745b47782f509689fa4d154e8f67c842b03587c1a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/불굴의 의지.png",
+      "sha256": "85727c2c579474c1cab1366745b47782f509689fa4d154e8f67c842b03587c1a",
+      "original_sha256": "85727c2c579474c1cab1366745b47782f509689fa4d154e8f67c842b03587c1a",
+      "bytes": 517797
+    },
+    {
+      "owner": "공용",
+      "approved_name": "준비된 전술",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:2d09fe004f0a8fd25a1860abdb384a8dd3f1a6935ff96dd6a960c90955d582fb",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "common/준비된 전술.png",
+      "sha256": "2d09fe004f0a8fd25a1860abdb384a8dd3f1a6935ff96dd6a960c90955d582fb",
+      "original_sha256": "2d09fe004f0a8fd25a1860abdb384a8dd3f1a6935ff96dd6a960c90955d582fb",
+      "bytes": 772979
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "블레이즈 샷",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:b67fd862027a06a95422793eada95a3b47d4b24f83c3681b6ac354d09bf1fafa",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/블레이즈 샷.png",
+      "sha256": "b67fd862027a06a95422793eada95a3b47d4b24f83c3681b6ac354d09bf1fafa",
+      "original_sha256": "b67fd862027a06a95422793eada95a3b47d4b24f83c3681b6ac354d09bf1fafa",
+      "bytes": 292103
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "히트 베일",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5a342be4db8d7a45986e59d5b426e0ea001544f1cae55a2f5b791dc5e49b6792",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/히트 베일.png",
+      "sha256": "5a342be4db8d7a45986e59d5b426e0ea001544f1cae55a2f5b791dc5e49b6792",
+      "original_sha256": "5a342be4db8d7a45986e59d5b426e0ea001544f1cae55a2f5b791dc5e49b6792",
+      "bytes": 481283
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "이그니션",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:745af33422b143697d934a79a4ff8345ade047f7a4cff955334e8e4ecf1e70b0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/이그니션.png",
+      "sha256": "745af33422b143697d934a79a4ff8345ade047f7a4cff955334e8e4ecf1e70b0",
+      "original_sha256": "745af33422b143697d934a79a4ff8345ade047f7a4cff955334e8e4ecf1e70b0",
+      "bytes": 467948
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "플레어 버스트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5dd11a115e2411938312ebc25d083e3470f3317cc3c3e97bab7a50a82a7d2ec6",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/플레어 버스트.png",
+      "sha256": "5dd11a115e2411938312ebc25d083e3470f3317cc3c3e97bab7a50a82a7d2ec6",
+      "original_sha256": "5dd11a115e2411938312ebc25d083e3470f3317cc3c3e97bab7a50a82a7d2ec6",
+      "bytes": 531863
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "스파크",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ad6dd0fb95b80c244c7f7b5f13c5538dddbb049304205017aa8793021d27eba7",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/스파크.png",
+      "sha256": "ad6dd0fb95b80c244c7f7b5f13c5538dddbb049304205017aa8793021d27eba7",
+      "original_sha256": "ad6dd0fb95b80c244c7f7b5f13c5538dddbb049304205017aa8793021d27eba7",
+      "bytes": 456554
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "블레이징 엣지",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:9b748da9065c430234044d0a290fe208915c6641191e3a3d082cb1c22ec974de",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/블레이징 엣지.png",
+      "sha256": "9b748da9065c430234044d0a290fe208915c6641191e3a3d082cb1c22ec974de",
+      "original_sha256": "9b748da9065c430234044d0a290fe208915c6641191e3a3d082cb1c22ec974de",
+      "bytes": 398912
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "플레임 실드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:3ec2a8e9a4cb7163c241f410072a08da1334b5e441d0aff0a5b37bb1531e8863",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/플레임 실드.png",
+      "sha256": "3ec2a8e9a4cb7163c241f410072a08da1334b5e441d0aff0a5b37bb1531e8863",
+      "original_sha256": "3ec2a8e9a4cb7163c241f410072a08da1334b5e441d0aff0a5b37bb1531e8863",
+      "bytes": 851660
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "히트 사이클",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:a481f0faec4ba0e7e07db50b8070d83830c6e6348c00de1237e68bf1d968302d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/히트 사이클.png",
+      "sha256": "a481f0faec4ba0e7e07db50b8070d83830c6e6348c00de1237e68bf1d968302d",
+      "original_sha256": "a481f0faec4ba0e7e07db50b8070d83830c6e6348c00de1237e68bf1d968302d",
+      "bytes": 445318
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "리이그니션",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:d45ceab8bd1c3929161a8a430968748315151014c0fc389c2e9b1f4fc79cc560",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/리이그니션.png",
+      "sha256": "d45ceab8bd1c3929161a8a430968748315151014c0fc389c2e9b1f4fc79cc560",
+      "original_sha256": "d45ceab8bd1c3929161a8a430968748315151014c0fc389c2e9b1f4fc79cc560",
+      "bytes": 263889
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "애쉬 필드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:768d29ba500008de5c3cb8b4138b4323304d3719da55de7086cc9f0a5ae82d33",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/애쉬 필드.png",
+      "sha256": "768d29ba500008de5c3cb8b4138b4323304d3719da55de7086cc9f0a5ae82d33",
+      "original_sha256": "768d29ba500008de5c3cb8b4138b4323304d3719da55de7086cc9f0a5ae82d33",
+      "bytes": 1064865
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "인페르노",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:2a4065c5dda19d361bd89eb74ddc4a8d019480d0c24c69c1bd029872d9eb8734",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/인페르노.png",
+      "sha256": "2a4065c5dda19d361bd89eb74ddc4a8d019480d0c24c69c1bd029872d9eb8734",
+      "original_sha256": "2a4065c5dda19d361bd89eb74ddc4a8d019480d0c24c69c1bd029872d9eb8734",
+      "bytes": 999991
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "애프터번",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5d6b734c0638418a3312066e75d1f45f7a22474413101445f87190563650a837",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/애프터번.png",
+      "sha256": "5d6b734c0638418a3312066e75d1f45f7a22474413101445f87190563650a837",
+      "original_sha256": "5d6b734c0638418a3312066e75d1f45f7a22474413101445f87190563650a837",
+      "bytes": 478170
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "백드래프트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:56be284dff5a7ae2422b98855e20a05c0b94d87d3bd38af71a8b8c645baf9fa3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/백드래프트.png",
+      "sha256": "56be284dff5a7ae2422b98855e20a05c0b94d87d3bd38af71a8b8c645baf9fa3",
+      "original_sha256": "56be284dff5a7ae2422b98855e20a05c0b94d87d3bd38af71a8b8c645baf9fa3",
+      "bytes": 451099
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "체인 이럽션",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:8107825bc4f4157b11f34edb2a91a38213efb04bcb45a7006e061bed3725fd07",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/체인 이럽션.png",
+      "sha256": "8107825bc4f4157b11f34edb2a91a38213efb04bcb45a7006e061bed3725fd07",
+      "original_sha256": "8107825bc4f4157b11f34edb2a91a38213efb04bcb45a7006e061bed3725fd07",
+      "bytes": 403023
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "피닉스 플레임",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:3b989d6b1d2f500b2c5e9c221362e7206e40d3759e366c302bd32da7f0170dab",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/피닉스 플레임.png",
+      "sha256": "3b989d6b1d2f500b2c5e9c221362e7206e40d3759e366c302bd32da7f0170dab",
+      "original_sha256": "3b989d6b1d2f500b2c5e9c221362e7206e40d3759e366c302bd32da7f0170dab",
+      "bytes": 534942
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "와일드파이어",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:20818b2801067d8af838c9081d117903657059c632f1a82939ea864d54f0b09e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/와일드파이어.png",
+      "sha256": "20818b2801067d8af838c9081d117903657059c632f1a82939ea864d54f0b09e",
+      "original_sha256": "20818b2801067d8af838c9081d117903657059c632f1a82939ea864d54f0b09e",
+      "bytes": 645712
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "플래시포인트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7bad459b914037f6d1b1e3cfe45a6b65f9619376e9d7aef00984b86c3b3bcd73",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/플래시포인트.png",
+      "sha256": "7bad459b914037f6d1b1e3cfe45a6b65f9619376e9d7aef00984b86c3b3bcd73",
+      "original_sha256": "7bad459b914037f6d1b1e3cfe45a6b65f9619376e9d7aef00984b86c3b3bcd73",
+      "bytes": 455823
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "오버히트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:4e9cd5b3f12c71ebfd010cb0bc9cc56c17eaccc2b342f946c001f6285202552b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/오버히트.png",
+      "sha256": "4e9cd5b3f12c71ebfd010cb0bc9cc56c17eaccc2b342f946c001f6285202552b",
+      "original_sha256": "4e9cd5b3f12c71ebfd010cb0bc9cc56c17eaccc2b342f946c001f6285202552b",
+      "bytes": 441454
+    },
+    {
+      "owner": "주인공 화염",
+      "approved_name": "이터널 플레임",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:6ee06af6ec6355d5a4bc2f79fa3125251e1af1e4b2f252bca5e6d0dbc4fdca78",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "ember/이터널 플레임.png",
+      "sha256": "6ee06af6ec6355d5a4bc2f79fa3125251e1af1e4b2f252bca5e6d0dbc4fdca78",
+      "original_sha256": "6ee06af6ec6355d5a4bc2f79fa3125251e1af1e4b2f252bca5e6d0dbc4fdca78",
+      "bytes": 568285
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "그래비티 샷",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:786d8808714b78af31d5eb945affe92aa8826115eeedf6d25fcbd23331cbf386",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/그래비티 샷.png",
+      "sha256": "786d8808714b78af31d5eb945affe92aa8826115eeedf6d25fcbd23331cbf386",
+      "original_sha256": "786d8808714b78af31d5eb945affe92aa8826115eeedf6d25fcbd23331cbf386",
+      "bytes": 383453
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "그래비티 가드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:8f144407eb4f6a3bb7a58ae3f7c404b0d3c07dc49b67b3141d8383d064dca9cc",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/그래비티 가드.png",
+      "sha256": "8f144407eb4f6a3bb7a58ae3f7c404b0d3c07dc49b67b3141d8383d064dca9cc",
+      "original_sha256": "8f144407eb4f6a3bb7a58ae3f7c404b0d3c07dc49b67b3141d8383d064dca9cc",
+      "bytes": 642892
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "그래비티 바인드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:226429d7c1a0566f46039a1608b5a656ce29ad87c53a4a87236db7a53f7a9f2f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/그래비티 바인드.png",
+      "sha256": "226429d7c1a0566f46039a1608b5a656ce29ad87c53a4a87236db7a53f7a9f2f",
+      "original_sha256": "226429d7c1a0566f46039a1608b5a656ce29ad87c53a4a87236db7a53f7a9f2f",
+      "bytes": 570023
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "크러시 임팩트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:a84713efa753d2ffec64b1e1300f93d30140acc5caca65a4313e41bd95215467",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/크러시 임팩트.png",
+      "sha256": "a84713efa753d2ffec64b1e1300f93d30140acc5caca65a4313e41bd95215467",
+      "original_sha256": "a84713efa753d2ffec64b1e1300f93d30140acc5caca65a4313e41bd95215467",
+      "bytes": 667878
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "제로 포인트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:22e603d4edb155ba4278bbee12cc713a9bddfca42c54d9555586261ec5698967",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/제로 포인트.png",
+      "sha256": "22e603d4edb155ba4278bbee12cc713a9bddfca42c54d9555586261ec5698967",
+      "original_sha256": "22e603d4edb155ba4278bbee12cc713a9bddfca42c54d9555586261ec5698967",
+      "bytes": 324916
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "그래비티 실드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ec76bc512825f99fc48e82b3eaa1832f574e651554d4a15c2d0927830742fcf7",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/그래비티 실드.png",
+      "sha256": "ec76bc512825f99fc48e82b3eaa1832f574e651554d4a15c2d0927830742fcf7",
+      "original_sha256": "ec76bc512825f99fc48e82b3eaa1832f574e651554d4a15c2d0927830742fcf7",
+      "bytes": 661496
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "오비탈 슬링",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:32906521435c2ce39fce71c943e856670f558c29451cf308f57b08817a481f49",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/오비탈 슬링.png",
+      "sha256": "32906521435c2ce39fce71c943e856670f558c29451cf308f57b08817a481f49",
+      "original_sha256": "32906521435c2ce39fce71c943e856670f558c29451cf308f57b08817a481f49",
+      "bytes": 505346
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "헤비 프레셔",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ef4d72e451ed3ff2e802f030f602dc17ebc4ca2c87f03ad67f6d62650995eb7e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/헤비 프레셔.png",
+      "sha256": "ef4d72e451ed3ff2e802f030f602dc17ebc4ca2c87f03ad67f6d62650995eb7e",
+      "original_sha256": "ef4d72e451ed3ff2e802f030f602dc17ebc4ca2c87f03ad67f6d62650995eb7e",
+      "bytes": 572639
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "오비탈 웨이브",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5d3f4d2ea37005f64551ac0cb25f75d28398a860137e872b8cbd03287fc30d62",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/오비탈 웨이브.png",
+      "sha256": "5d3f4d2ea37005f64551ac0cb25f75d28398a860137e872b8cbd03287fc30d62",
+      "original_sha256": "5d3f4d2ea37005f64551ac0cb25f75d28398a860137e872b8cbd03287fc30d62",
+      "bytes": 666436
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "중압",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:981da6f8cc14d1d0b119d4aa0ee45b600b7a3c0fbce31bb76b6fbf5e1819796b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/중압.png",
+      "sha256": "981da6f8cc14d1d0b119d4aa0ee45b600b7a3c0fbce31bb76b6fbf5e1819796b",
+      "original_sha256": "981da6f8cc14d1d0b119d4aa0ee45b600b7a3c0fbce31bb76b6fbf5e1819796b",
+      "bytes": 503458
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "인력",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:9618bd9fd42d85252c230d98626349a397359123b2dea65c02a0412f43b67b0e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/인력.png",
+      "sha256": "9618bd9fd42d85252c230d98626349a397359123b2dea65c02a0412f43b67b0e",
+      "original_sha256": "9618bd9fd42d85252c230d98626349a397359123b2dea65c02a0412f43b67b0e",
+      "bytes": 574172
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "중력 왜곡",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:9603dc2f00259b366561259606dc72abb8e15d9531644cf1eabf1f3e7c398447",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/중력 왜곡.png",
+      "sha256": "9603dc2f00259b366561259606dc72abb8e15d9531644cf1eabf1f3e7c398447",
+      "original_sha256": "9603dc2f00259b366561259606dc72abb8e15d9531644cf1eabf1f3e7c398447",
+      "bytes": 707984
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "그래비티 앵커",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:c0bc8d040b3cb44879539c517d597de047b027e53b67e450ee0a161164a2e74a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/그래비티 앵커.png",
+      "sha256": "c0bc8d040b3cb44879539c517d597de047b027e53b67e450ee0a161164a2e74a",
+      "original_sha256": "c0bc8d040b3cb44879539c517d597de047b027e53b67e450ee0a161164a2e74a",
+      "bytes": 522500
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "싱귤러 필드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:46fa85a8d614504393ac00d7b668819a946584e95e716fa2f93e65834cbd637b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/싱귤러 필드.png",
+      "sha256": "46fa85a8d614504393ac00d7b668819a946584e95e716fa2f93e65834cbd637b",
+      "original_sha256": "46fa85a8d614504393ac00d7b668819a946584e95e716fa2f93e65834cbd637b",
+      "bytes": 779573
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "이벤트 호라이즌",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:8d22b89651063ec1b5eb7bf7dcc946e92a3fe812568615c4b24cb8f822fddc00",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/이벤트 호라이즌.png",
+      "sha256": "8d22b89651063ec1b5eb7bf7dcc946e92a3fe812568615c4b24cb8f822fddc00",
+      "original_sha256": "8d22b89651063ec1b5eb7bf7dcc946e92a3fe812568615c4b24cb8f822fddc00",
+      "bytes": 967671
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "오비탈 월",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:06677836bf671cb1ee19a41325238a39a7ce6c1d4596d66b3ae8dd286dfff8a5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/오비탈 월.png",
+      "sha256": "06677836bf671cb1ee19a41325238a39a7ce6c1d4596d66b3ae8dd286dfff8a5",
+      "original_sha256": "06677836bf671cb1ee19a41325238a39a7ce6c1d4596d66b3ae8dd286dfff8a5",
+      "bytes": 824797
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "페이즈 시프트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:fef4c990848cc9ff1182151d2138eab2fa65c5187bb25458cf9390e67b2b4313",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/페이즈 시프트.png",
+      "sha256": "fef4c990848cc9ff1182151d2138eab2fa65c5187bb25458cf9390e67b2b4313",
+      "original_sha256": "fef4c990848cc9ff1182151d2138eab2fa65c5187bb25458cf9390e67b2b4313",
+      "bytes": 347530
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "싱귤러 코어",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:df3c7e6029c940ff6256982bc2f2e25bcf738b629ec6f60b6c326875048034f5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/싱귤러 코어.png",
+      "sha256": "df3c7e6029c940ff6256982bc2f2e25bcf738b629ec6f60b6c326875048034f5",
+      "original_sha256": "df3c7e6029c940ff6256982bc2f2e25bcf738b629ec6f60b6c326875048034f5",
+      "bytes": 516201
+    },
+    {
+      "owner": "주인공 중력",
+      "approved_name": "제로 그래비티",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:8f05f273b96f52bf32d334fa7768595852943a1c93e8bfc19fb189b916a30796",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "gravity/제로 그래비티.png",
+      "sha256": "8f05f273b96f52bf32d334fa7768595852943a1c93e8bfc19fb189b916a30796",
+      "original_sha256": "8f05f273b96f52bf32d334fa7768595852943a1c93e8bfc19fb189b916a30796",
+      "bytes": 523822
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "프리즘 슬래시",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:0fc36bb0cb50d0843cc5f70bac66fdc65bd927204b0c7d76d4d02e3cbe1c53fb",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/프리즘 슬래시.png",
+      "sha256": "0fc36bb0cb50d0843cc5f70bac66fdc65bd927204b0c7d76d4d02e3cbe1c53fb",
+      "original_sha256": "0fc36bb0cb50d0843cc5f70bac66fdc65bd927204b0c7d76d4d02e3cbe1c53fb",
+      "bytes": 441322
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "라이트 실드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:70448803c1c683ec151302ef819938a0108c50dee8215cd74b9cb3077bd8ef58",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/라이트 실드.png",
+      "sha256": "70448803c1c683ec151302ef819938a0108c50dee8215cd74b9cb3077bd8ef58",
+      "original_sha256": "70448803c1c683ec151302ef819938a0108c50dee8215cd74b9cb3077bd8ef58",
+      "bytes": 507362
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "미라주 베일",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:deb9657b109b0b1940ad59522f745cc56844b14aeb65ea0e25cdc93fd483dd49",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/미라주 베일.png",
+      "sha256": "30ecd974526400684fed2c61a8fa05ac777331f2ac00353571c1efc5ad25848f",
+      "original_sha256": "deb9657b109b0b1940ad59522f745cc56844b14aeb65ea0e25cdc93fd483dd49",
+      "bytes": 969062
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "프리즘 버스트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:1de0fc60a8f1a7010f8c115d7aa20233cda37bf8f6d1d37ad6b96b3f71933f14",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/프리즘 버스트.png",
+      "sha256": "1de0fc60a8f1a7010f8c115d7aa20233cda37bf8f6d1d37ad6b96b3f71933f14",
+      "original_sha256": "1de0fc60a8f1a7010f8c115d7aa20233cda37bf8f6d1d37ad6b96b3f71933f14",
+      "bytes": 482222
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "리플렉트 엣지",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:a2bb6fbc96a00ba6ae6389fd1f4234d41e7676f7b9e06aefdad211ccddfc7902",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/리플렉트 엣지.png",
+      "sha256": "a2bb6fbc96a00ba6ae6389fd1f4234d41e7676f7b9e06aefdad211ccddfc7902",
+      "original_sha256": "a2bb6fbc96a00ba6ae6389fd1f4234d41e7676f7b9e06aefdad211ccddfc7902",
+      "bytes": 464900
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "크리스탈 월",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:daf83fbe661917f28e480635ba30e18e4377b3dadd78509defe4a414b8e7a23c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/크리스탈 월.png",
+      "sha256": "9670cd40f0815f46b86f169333f4c310f9d70ff5f8812c84938f592defa2d206",
+      "original_sha256": "daf83fbe661917f28e480635ba30e18e4377b3dadd78509defe4a414b8e7a23c",
+      "bytes": 567086
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "레이디언트 커버",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:d744d24473192f3b450f3eac141c65682ca296a46aa3477e1add11fa2179fceb",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/레이디언트 커버.png",
+      "sha256": "d744d24473192f3b450f3eac141c65682ca296a46aa3477e1add11fa2179fceb",
+      "original_sha256": "d744d24473192f3b450f3eac141c65682ca296a46aa3477e1add11fa2179fceb",
+      "bytes": 693594
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "글리머",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:4e8274d8ae91065939922ed0a96600cd3c23aef0900a0f46b6f048baa6c4a38c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/글리머.png",
+      "sha256": "4e8274d8ae91065939922ed0a96600cd3c23aef0900a0f46b6f048baa6c4a38c",
+      "original_sha256": "4e8274d8ae91065939922ed0a96600cd3c23aef0900a0f46b6f048baa6c4a38c",
+      "bytes": 402483
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "플래시 배리어",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:0ed29e9bdec9f497570b878bf416d038ee6c3b52c5bcb1dd4986ee174cbca067",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/플래시 배리어.png",
+      "sha256": "0ed29e9bdec9f497570b878bf416d038ee6c3b52c5bcb1dd4986ee174cbca067",
+      "original_sha256": "0ed29e9bdec9f497570b878bf416d038ee6c3b52c5bcb1dd4986ee174cbca067",
+      "bytes": 622079
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "프리즘 임팩트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:9e8b1e41e0e96be315a85a8bff6a360de0a1499a303231f7d8cee6cfdb878557",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/프리즘 임팩트.png",
+      "sha256": "9e8b1e41e0e96be315a85a8bff6a360de0a1499a303231f7d8cee6cfdb878557",
+      "original_sha256": "9e8b1e41e0e96be315a85a8bff6a360de0a1499a303231f7d8cee6cfdb878557",
+      "bytes": 796872
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "판타즘",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ef2a054723665deaddaee9a6950bf7630c8b85cb8c70f3c39cbecc8f700dc7fe",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/판타즘.png",
+      "sha256": "ef2a054723665deaddaee9a6950bf7630c8b85cb8c70f3c39cbecc8f700dc7fe",
+      "original_sha256": "ef2a054723665deaddaee9a6950bf7630c8b85cb8c70f3c39cbecc8f700dc7fe",
+      "bytes": 663288
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "스펙트럼 돔",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:289276f09d17ce55b0802d91f75379e9724891d035a096d6a2e2057323c65c94",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/스펙트럼 돔.png",
+      "sha256": "289276f09d17ce55b0802d91f75379e9724891d035a096d6a2e2057323c65c94",
+      "original_sha256": "289276f09d17ce55b0802d91f75379e9724891d035a096d6a2e2057323c65c94",
+      "bytes": 818258
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "루미너스 리커버리",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7aeeb81d1b98e0c9e0af62cd1e41de7731b62011863265689c92f31b350c1070",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/루미너스 리커버리.png",
+      "sha256": "7aeeb81d1b98e0c9e0af62cd1e41de7731b62011863265689c92f31b350c1070",
+      "original_sha256": "7aeeb81d1b98e0c9e0af62cd1e41de7731b62011863265689c92f31b350c1070",
+      "bytes": 385089
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "레이저 리플렉션",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:8372900d8513613a1a0a73d326574cfba8a7b15ce378f97e7cf2f1bb6f5c764a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/레이저 리플렉션.png",
+      "sha256": "8372900d8513613a1a0a73d326574cfba8a7b15ce378f97e7cf2f1bb6f5c764a",
+      "original_sha256": "8372900d8513613a1a0a73d326574cfba8a7b15ce378f97e7cf2f1bb6f5c764a",
+      "bytes": 654732
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "프리즘 코어",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:271fb4567b552769414e31a135073b576306d5016f783d756604ca460f5c3d6c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/프리즘 코어.png",
+      "sha256": "271fb4567b552769414e31a135073b576306d5016f783d756604ca460f5c3d6c",
+      "original_sha256": "271fb4567b552769414e31a135073b576306d5016f783d756604ca460f5c3d6c",
+      "bytes": 845013
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "이터널 프리즘",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ef8df8e3c454a3de24a7ae254fe36b08db0a3d1944a1189c0543adc1b77cc0a0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/이터널 프리즘.png",
+      "sha256": "ef8df8e3c454a3de24a7ae254fe36b08db0a3d1944a1189c0543adc1b77cc0a0",
+      "original_sha256": "ef8df8e3c454a3de24a7ae254fe36b08db0a3d1944a1189c0543adc1b77cc0a0",
+      "bytes": 674865
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "미러 아머",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7d4da1aed97f71dccb2b862ef4c9e788e9d7e507cdedf0aff1c98d6731d93047",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/미러 아머.png",
+      "sha256": "7d4da1aed97f71dccb2b862ef4c9e788e9d7e507cdedf0aff1c98d6731d93047",
+      "original_sha256": "7d4da1aed97f71dccb2b862ef4c9e788e9d7e507cdedf0aff1c98d6731d93047",
+      "bytes": 619228
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "홀로그램 디코이",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:96928458f24a2a3b8fbbda7251fa06ba2e648f00a8336c51f078a065e26aca89",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/홀로그램 디코이.png",
+      "sha256": "96928458f24a2a3b8fbbda7251fa06ba2e648f00a8336c51f078a065e26aca89",
+      "original_sha256": "96928458f24a2a3b8fbbda7251fa06ba2e648f00a8336c51f078a065e26aca89",
+      "bytes": 677658
+    },
+    {
+      "owner": "주인공 광막",
+      "approved_name": "앱솔루트 프리즘",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:63c660548ad2cdd58c35d834c6bb164831492575abc6a929f3d9637a464b2588",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "prism/앱솔루트 프리즘.png",
+      "sha256": "63c660548ad2cdd58c35d834c6bb164831492575abc6a929f3d9637a464b2588",
+      "original_sha256": "63c660548ad2cdd58c35d834c6bb164831492575abc6a929f3d9637a464b2588",
+      "bytes": 1048058
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "임팩트 너클",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:43721cc03716103d55549a3538bba57368b53b1130ce9c1810f8f82cedb23580",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/임팩트 너클.png",
+      "sha256": "43721cc03716103d55549a3538bba57368b53b1130ce9c1810f8f82cedb23580",
+      "original_sha256": "43721cc03716103d55549a3538bba57368b53b1130ce9c1810f8f82cedb23580",
+      "bytes": 699845
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "아이언 가드",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:201fc94d1ae6be04a98ce6d45b288cae1c51515b6cf8765560befa85c057a466",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/아이언 가드.png",
+      "sha256": "201fc94d1ae6be04a98ce6d45b288cae1c51515b6cf8765560befa85c057a466",
+      "original_sha256": "201fc94d1ae6be04a98ce6d45b288cae1c51515b6cf8765560befa85c057a466",
+      "bytes": 648535
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "리미트 브레이커",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7e0f5e5e08367547f068e6ee962fb696a7168b399a6cd36be3912b4399d1abda",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/리미트 브레이커.png",
+      "sha256": "7e0f5e5e08367547f068e6ee962fb696a7168b399a6cd36be3912b4399d1abda",
+      "original_sha256": "7e0f5e5e08367547f068e6ee962fb696a7168b399a6cd36be3912b4399d1abda",
+      "bytes": 867184
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "파워 펌프",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:78bfa017a683d2629fa9f94067d74604e12ec7d74acaaef6139d3b1f5c031f2c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/파워 펌프.png",
+      "sha256": "78bfa017a683d2629fa9f94067d74604e12ec7d74acaaef6139d3b1f5c031f2c",
+      "original_sha256": "78bfa017a683d2629fa9f94067d74604e12ec7d74acaaef6139d3b1f5c031f2c",
+      "bytes": 677763
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "래피드 크래시",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:015dbf8d901e057d16d2aae7601fa6de27b6f06d0b320a4da58a04a81231b0ab",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/래피드 크래시.png",
+      "sha256": "015dbf8d901e057d16d2aae7601fa6de27b6f06d0b320a4da58a04a81231b0ab",
+      "original_sha256": "015dbf8d901e057d16d2aae7601fa6de27b6f06d0b320a4da58a04a81231b0ab",
+      "bytes": 716113
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "카운터 임팩트",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:0c937ca4228a6b6e9bc96688ba348dea113f31b9fc5208a48810a670a0a5f6a9",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/카운터 임팩트.png",
+      "sha256": "0c937ca4228a6b6e9bc96688ba348dea113f31b9fc5208a48810a670a0a5f6a9",
+      "original_sha256": "0c937ca4228a6b6e9bc96688ba348dea113f31b9fc5208a48810a670a0a5f6a9",
+      "bytes": 538629
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "블리츠 러시",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:f76c5ae040baa65b1d07a7d17fa9c1266d70e56a2047e8b9fe2f1ea95b87d8d4",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/블리츠 러시.png",
+      "sha256": "f76c5ae040baa65b1d07a7d17fa9c1266d70e56a2047e8b9fe2f1ea95b87d8d4",
+      "original_sha256": "f76c5ae040baa65b1d07a7d17fa9c1266d70e56a2047e8b9fe2f1ea95b87d8d4",
+      "bytes": 618410
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "그라운드 제로",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:0de650568eee663b4072a7cc0b663acfb2428c8b3ccb5b31355da38e9463741e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/그라운드 제로.png",
+      "sha256": "0de650568eee663b4072a7cc0b663acfb2428c8b3ccb5b31355da38e9463741e",
+      "original_sha256": "0de650568eee663b4072a7cc0b663acfb2428c8b3ccb5b31355da38e9463741e",
+      "bytes": 845783
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "아머 브레이커",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5daab86d9138165651caf92d1fdf59160de149a958d461ab85ac24644f254bc0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/아머 브레이커.png",
+      "sha256": "5daab86d9138165651caf92d1fdf59160de149a958d461ab85ac24644f254bc0",
+      "original_sha256": "5daab86d9138165651caf92d1fdf59160de149a958d461ab85ac24644f254bc0",
+      "bytes": 679254
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "포스 차징",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:765516f9a62e7027c44503ed181524b0ab8a011e30016b2a178546a5ed60f300",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/포스 차징.png",
+      "sha256": "765516f9a62e7027c44503ed181524b0ab8a011e30016b2a178546a5ed60f300",
+      "original_sha256": "765516f9a62e7027c44503ed181524b0ab8a011e30016b2a178546a5ed60f300",
+      "bytes": 727570
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "기가 브레이크",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:4ce68ddf6ae3236afc4b66a9931aa97979ef0d00642cd2d6c1c558ddb4664b4f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/기가 브레이크.png",
+      "sha256": "4ce68ddf6ae3236afc4b66a9931aa97979ef0d00642cd2d6c1c558ddb4664b4f",
+      "original_sha256": "4ce68ddf6ae3236afc4b66a9931aa97979ef0d00642cd2d6c1c558ddb4664b4f",
+      "bytes": 1476958
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "풀 스로틀",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:7e53bcaa173bdb9ae5aeb759b1e09303c6be674c79af4eb621fdfc33d0a67d0e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/풀 스로틀.png",
+      "sha256": "7e53bcaa173bdb9ae5aeb759b1e09303c6be674c79af4eb621fdfc33d0a67d0e",
+      "original_sha256": "7e53bcaa173bdb9ae5aeb759b1e09303c6be674c79af4eb621fdfc33d0a67d0e",
+      "bytes": 731826
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "머슬 포트리스",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:6f51d42acb3e806256efc3e764fc395abaa3e20021eb3c57fe75e6429c21ee2f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/머슬 포트리스.png",
+      "sha256": "6f51d42acb3e806256efc3e764fc395abaa3e20021eb3c57fe75e6429c21ee2f",
+      "original_sha256": "6f51d42acb3e806256efc3e764fc395abaa3e20021eb3c57fe75e6429c21ee2f",
+      "bytes": 774270
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "오버드라이브",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:ea8c673c2af70e18adc525ef0d34e9ca7417db0e3e474361fd5c1c63d06e9e61",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/오버드라이브.png",
+      "sha256": "ea8c673c2af70e18adc525ef0d34e9ca7417db0e3e474361fd5c1c63d06e9e61",
+      "original_sha256": "ea8c673c2af70e18adc525ef0d34e9ca7417db0e3e474361fd5c1c63d06e9e61",
+      "bytes": 947272
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "컴뱃 부스터",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:5885e11ae74753aeb08d1802749ccec0d3f98ddc9fd7345fdb74621b311bbcb3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/컴뱃 부스터.png",
+      "sha256": "5885e11ae74753aeb08d1802749ccec0d3f98ddc9fd7345fdb74621b311bbcb3",
+      "original_sha256": "5885e11ae74753aeb08d1802749ccec0d3f98ddc9fd7345fdb74621b311bbcb3",
+      "bytes": 515395
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "하이퍼 머슬",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:00b18be54b24285b5096e4ac89fdfab7a43dffddf51f2432f11ec046b8fec6e5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/하이퍼 머슬.png",
+      "sha256": "00b18be54b24285b5096e4ac89fdfab7a43dffddf51f2432f11ec046b8fec6e5",
+      "original_sha256": "00b18be54b24285b5096e4ac89fdfab7a43dffddf51f2432f11ec046b8fec6e5",
+      "bytes": 557965
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "액셀러레이터",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:e84fa3d8df91d7b82242d72a5c5b19aa265282cf05ea5e767af559bf69b2788a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/액셀러레이터.png",
+      "sha256": "e84fa3d8df91d7b82242d72a5c5b19aa265282cf05ea5e767af559bf69b2788a",
+      "original_sha256": "e84fa3d8df91d7b82242d72a5c5b19aa265282cf05ea5e767af559bf69b2788a",
+      "bytes": 401508
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "맥스 아웃",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:53581d5a262e518881daf212cee6afeec6b54893b06051c894884c9fb2b17656",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/맥스 아웃.png",
+      "sha256": "53581d5a262e518881daf212cee6afeec6b54893b06051c894884c9fb2b17656",
+      "original_sha256": "53581d5a262e518881daf212cee6afeec6b54893b06051c894884c9fb2b17656",
+      "bytes": 1569956
+    },
+    {
+      "owner": "주인공 괴력",
+      "approved_name": "브레이크스루",
+      "asset_group": "기본",
+      "kb_card_key": null,
+      "art_key": "art-sha256:128490bc8d9473708278d5d3ef1c0239b499e719f79b0f812339032cb473b270",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "strength/브레이크스루.png",
+      "sha256": "128490bc8d9473708278d5d3ef1c0239b499e719f79b0f812339032cb473b270",
+      "original_sha256": "128490bc8d9473708278d5d3ef1c0239b499e719f79b0f812339032cb473b270",
+      "bytes": 777720
+    },
+    {
+      "owner": "백하",
+      "approved_name": "장검 공격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-45554631c24b",
+      "art_key": "art-sha256:73f5ab1737bdc90bd6abb34f970b8b8f5172606c822eb61458690f30ce43ee65",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/장검 공격.png",
+      "sha256": "73f5ab1737bdc90bd6abb34f970b8b8f5172606c822eb61458690f30ce43ee65",
+      "original_sha256": "73f5ab1737bdc90bd6abb34f970b8b8f5172606c822eb61458690f30ce43ee65",
+      "bytes": 607174
+    },
+    {
+      "owner": "백하",
+      "approved_name": "검술 방어",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-10ce9622c8bb",
+      "art_key": "art-sha256:926ceb1e91bcea8b8405b793c4c5d28c8264d6958a63f014008973509b4583e4",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/검술 방어.png",
+      "sha256": "926ceb1e91bcea8b8405b793c4c5d28c8264d6958a63f014008973509b4583e4",
+      "original_sha256": "926ceb1e91bcea8b8405b793c4c5d28c8264d6958a63f014008973509b4583e4",
+      "bytes": 616839
+    },
+    {
+      "owner": "백하",
+      "approved_name": "어검 전개",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-42286b477ea5",
+      "art_key": "art-sha256:d2dacc0f92d01b20eda31b67cdee094996ea508d7c723187dd365cadda356117",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/어검 전개.png",
+      "sha256": "d2dacc0f92d01b20eda31b67cdee094996ea508d7c723187dd365cadda356117",
+      "original_sha256": "d2dacc0f92d01b20eda31b67cdee094996ea508d7c723187dd365cadda356117",
+      "bytes": 748174
+    },
+    {
+      "owner": "백하",
+      "approved_name": "부유 준비",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-763c2e9c9408",
+      "art_key": "art-sha256:e0b23ca0c3b38fd0afba6b91aeab59d9c6bff1c548f6480f983010e6a5262bdc",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/부유 준비.png",
+      "sha256": "e0b23ca0c3b38fd0afba6b91aeab59d9c6bff1c548f6480f983010e6a5262bdc",
+      "original_sha256": "e0b23ca0c3b38fd0afba6b91aeab59d9c6bff1c548f6480f983010e6a5262bdc",
+      "bytes": 631302
+    },
+    {
+      "owner": "백하",
+      "approved_name": "기동 검격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-6c10afe34be5",
+      "art_key": "art-sha256:dd09267a0c1238c982306ea02a2897d51279ac0bf1f9dedf351405ebec59c8c3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/기동 검격.png",
+      "sha256": "dd09267a0c1238c982306ea02a2897d51279ac0bf1f9dedf351405ebec59c8c3",
+      "original_sha256": "dd09267a0c1238c982306ea02a2897d51279ac0bf1f9dedf351405ebec59c8c3",
+      "bytes": 652393
+    },
+    {
+      "owner": "백하",
+      "approved_name": "어검 연격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-6a9d3e480241",
+      "art_key": "art-sha256:dab34ff663c68c9b0e75e74e609162a70c97cdbb0662bf7819a91cb02a9042a5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/어검 연격.png",
+      "sha256": "dab34ff663c68c9b0e75e74e609162a70c97cdbb0662bf7819a91cb02a9042a5",
+      "original_sha256": "dab34ff663c68c9b0e75e74e609162a70c97cdbb0662bf7819a91cb02a9042a5",
+      "bytes": 746222
+    },
+    {
+      "owner": "백하",
+      "approved_name": "비검",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-13ee7ab903ca",
+      "art_key": "art-sha256:9f5fecd441a5f20ace82c2d0a6dd9196455606aff59d40b4018a65b922705977",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/비검.png",
+      "sha256": "9f5fecd441a5f20ace82c2d0a6dd9196455606aff59d40b4018a65b922705977",
+      "original_sha256": "9f5fecd441a5f20ace82c2d0a6dd9196455606aff59d40b4018a65b922705977",
+      "bytes": 637158
+    },
+    {
+      "owner": "백하",
+      "approved_name": "진악산장류 검격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-b74dd9d391b2",
+      "art_key": "art-sha256:e4c2ca5cc746f527be2e20a5623dff23aa0e89f02418c7f2a813f5cdbbdce917",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/진악산장류 검격.png",
+      "sha256": "e4c2ca5cc746f527be2e20a5623dff23aa0e89f02418c7f2a813f5cdbbdce917",
+      "original_sha256": "e4c2ca5cc746f527be2e20a5623dff23aa0e89f02418c7f2a813f5cdbbdce917",
+      "bytes": 731911
+    },
+    {
+      "owner": "백하",
+      "approved_name": "검세 정돈",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-73f2169ee053",
+      "art_key": "art-sha256:d947d2461c4d4cdfc0c89fc88d11f4b40448127d79b9c2b0f7c2776ae84022a7",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/검세 정돈.png",
+      "sha256": "d947d2461c4d4cdfc0c89fc88d11f4b40448127d79b9c2b0f7c2776ae84022a7",
+      "original_sha256": "d947d2461c4d4cdfc0c89fc88d11f4b40448127d79b9c2b0f7c2776ae84022a7",
+      "bytes": 815285
+    },
+    {
+      "owner": "백하",
+      "approved_name": "어검방진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-688f1732eda9",
+      "art_key": "art-sha256:21395c678ced2fc2c2364c9d6794a5af805006c534113fd7ce0f5eb3526fabfd",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/어검방진.png",
+      "sha256": "21395c678ced2fc2c2364c9d6794a5af805006c534113fd7ce0f5eb3526fabfd",
+      "original_sha256": "21395c678ced2fc2c2364c9d6794a5af805006c534113fd7ce0f5eb3526fabfd",
+      "bytes": 613257
+    },
+    {
+      "owner": "백하",
+      "approved_name": "어검경공",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-58eb182bbfcb",
+      "art_key": "art-sha256:17a11ff22e4ed275217b0bccee8d8de0dec66b3a09140bdcf1b311b76c79f361",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/어검경공.png",
+      "sha256": "3c4fec92547aa26220cce196721b6882da604afeca3cafb15d8275d8c7a53be1",
+      "original_sha256": "17a11ff22e4ed275217b0bccee8d8de0dec66b3a09140bdcf1b311b76c79f361",
+      "bytes": 970938
+    },
+    {
+      "owner": "백하",
+      "approved_name": "검진 압박",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-d050c9216669",
+      "art_key": "art-sha256:4860b9bc191402323853bd510f590e57da7bab99346c525c14e5da8ffdfbdc84",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/검진 압박.png",
+      "sha256": "572a245ca4cc49e6d28905bc32dd7a94068a5928cfa2f3124413774bdce827a8",
+      "original_sha256": "4860b9bc191402323853bd510f590e57da7bab99346c525c14e5da8ffdfbdc84",
+      "bytes": 1041768
+    },
+    {
+      "owner": "백하",
+      "approved_name": "기운 전달",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-dd884b859567",
+      "art_key": "art-sha256:2cc2aadac259b3f33f83a13509d7d6702e76c2be74bf742652bf141cd1f9debe",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/기운 전달.png",
+      "sha256": "2cc2aadac259b3f33f83a13509d7d6702e76c2be74bf742652bf141cd1f9debe",
+      "original_sha256": "2cc2aadac259b3f33f83a13509d7d6702e76c2be74bf742652bf141cd1f9debe",
+      "bytes": 144513
+    },
+    {
+      "owner": "백하",
+      "approved_name": "발도",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-bc1fe396b31e",
+      "art_key": "art-sha256:19086a81d72a1ff6034b14d09b290a5691e1f96b722422de630bb036f3621d28",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/발도.png",
+      "sha256": "79ad6c8cd26c7362c8f66daf5188813b21375deeda7154b4d3bd9889aa4cc218",
+      "original_sha256": "19086a81d72a1ff6034b14d09b290a5691e1f96b722422de630bb036f3621d28",
+      "bytes": 779960
+    },
+    {
+      "owner": "백하",
+      "approved_name": "검의 속삭임",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-71e7b7e5679e",
+      "art_key": "art-sha256:dfa8d8e868f65297c2f9a93306ccc7a611d6ad335dc0fb94c962445e584babde",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/검의 속삭임.png",
+      "sha256": "4087bc7d8d79c300e7866e76572ae60494f29a8a12c04be3bdb7e1f61ba84249",
+      "original_sha256": "dfa8d8e868f65297c2f9a93306ccc7a611d6ad335dc0fb94c962445e584babde",
+      "bytes": 1362431
+    },
+    {
+      "owner": "백하",
+      "approved_name": "쾌검(快劍)",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-3dce070d6898",
+      "art_key": "art-sha256:748a9eb5e48850296c77645156068ff536f001038c15542ca6f36147d14faf6b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/쾌검(快劍).png",
+      "sha256": "9a34c967d3a98d1f994cc78c9576f862124bca8e834653bf158ad3cab320ce37",
+      "original_sha256": "748a9eb5e48850296c77645156068ff536f001038c15542ca6f36147d14faf6b",
+      "bytes": 951914
+    },
+    {
+      "owner": "백하",
+      "approved_name": "쌍검 전개",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-4834626f0670",
+      "art_key": "art-sha256:7eae8212b84e0ceef4f8e3a7a8ffd614eea012b4151ea5f889a9efa589db7fc0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/쌍검 전개.png",
+      "sha256": "7eae8212b84e0ceef4f8e3a7a8ffd614eea012b4151ea5f889a9efa589db7fc0",
+      "original_sha256": "7eae8212b84e0ceef4f8e3a7a8ffd614eea012b4151ea5f889a9efa589db7fc0",
+      "bytes": 878313
+    },
+    {
+      "owner": "백하",
+      "approved_name": "삼검합격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-d3abef00d031",
+      "art_key": "art-sha256:eb17630f62a264bc0f0e46942035ac66c102fc341efe713f6c731a7d0e55d721",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/삼검합격.png",
+      "sha256": "eb17630f62a264bc0f0e46942035ac66c102fc341efe713f6c731a7d0e55d721",
+      "original_sha256": "eb17630f62a264bc0f0e46942035ac66c102fc341efe713f6c731a7d0e55d721",
+      "bytes": 844736
+    },
+    {
+      "owner": "백하",
+      "approved_name": "귀검",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-180be06d6fb0",
+      "art_key": "art-sha256:5ddfc8c622e08b484b98c2bd360be1a2753860cd8da5e12a1a2b2a95db344216",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/귀검.png",
+      "sha256": "5ddfc8c622e08b484b98c2bd360be1a2753860cd8da5e12a1a2b2a95db344216",
+      "original_sha256": "5ddfc8c622e08b484b98c2bd360be1a2753860cd8da5e12a1a2b2a95db344216",
+      "bytes": 646569
+    },
+    {
+      "owner": "백하",
+      "approved_name": "연환검",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-3503da33d9ea",
+      "art_key": "art-sha256:28692c37017d9e073ac053cd7fa25212531eeb6e7271408e2f8bc0d840284d0c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/연환검.png",
+      "sha256": "2004a4b1c6a354b12c24a8c9e8928bca133e908f8abbe36f3c915af17245d4d5",
+      "original_sha256": "28692c37017d9e073ac053cd7fa25212531eeb6e7271408e2f8bc0d840284d0c",
+      "bytes": 548654
+    },
+    {
+      "owner": "백하",
+      "approved_name": "삼재검진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-0e68b962dc73",
+      "art_key": "art-sha256:f2f44b3dc52321afdf9641a669a87888664587d9a93f950e173b8e2c5a641841",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/삼재검진.png",
+      "sha256": "f2f44b3dc52321afdf9641a669a87888664587d9a93f950e173b8e2c5a641841",
+      "original_sha256": "f2f44b3dc52321afdf9641a669a87888664587d9a93f950e173b8e2c5a641841",
+      "bytes": 539639
+    },
+    {
+      "owner": "백하",
+      "approved_name": "호위 검진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-c61f697869d8",
+      "art_key": "art-sha256:48d00605827481aaf77f44a0c341ddf301822e267184bb338cd490bdda24ec3c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/호위 검진.png",
+      "sha256": "48d00605827481aaf77f44a0c341ddf301822e267184bb338cd490bdda24ec3c",
+      "original_sha256": "48d00605827481aaf77f44a0c341ddf301822e267184bb338cd490bdda24ec3c",
+      "bytes": 795134
+    },
+    {
+      "owner": "백하",
+      "approved_name": "검의 장막",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-a2981ab103db",
+      "art_key": "art-sha256:5ff17cf97ad1925f32edb6daffc7666211b913179a81d91443d8d949c7900813",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/검의 장막.png",
+      "sha256": "5ff17cf97ad1925f32edb6daffc7666211b913179a81d91443d8d949c7900813",
+      "original_sha256": "5ff17cf97ad1925f32edb6daffc7666211b913179a81d91443d8d949c7900813",
+      "bytes": 812988
+    },
+    {
+      "owner": "백하",
+      "approved_name": "온화한 기운",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-145cb9366f42",
+      "art_key": "art-sha256:31c27a52a14975821ae52e03e4e9640730fa9788289a9903311756a48022f2e3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/온화한 기운.png",
+      "sha256": "31c27a52a14975821ae52e03e4e9640730fa9788289a9903311756a48022f2e3",
+      "original_sha256": "31c27a52a14975821ae52e03e4e9640730fa9788289a9903311756a48022f2e3",
+      "bytes": 802354
+    },
+    {
+      "owner": "백하",
+      "approved_name": "교차 발도",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-f34c6e1a7e1a",
+      "art_key": "art-sha256:2afe609fbe523334b509c962ecf0d7d51d894b7d42807d542de404d09e4f5854",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/교차 발도.png",
+      "sha256": "2afe609fbe523334b509c962ecf0d7d51d894b7d42807d542de404d09e4f5854",
+      "original_sha256": "2afe609fbe523334b509c962ecf0d7d51d894b7d42807d542de404d09e4f5854",
+      "bytes": 764900
+    },
+    {
+      "owner": "백하",
+      "approved_name": "검로 읽기",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-5e44f7b18df3",
+      "art_key": "art-sha256:3fb0ccd9563ed9a23f674a2ffb37b3cbf3cc1d2a929e51abcc40710bd3453a62",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/검로 읽기.png",
+      "sha256": "3fb0ccd9563ed9a23f674a2ffb37b3cbf3cc1d2a929e51abcc40710bd3453a62",
+      "original_sha256": "3fb0ccd9563ed9a23f674a2ffb37b3cbf3cc1d2a929e51abcc40710bd3453a62",
+      "bytes": 841103
+    },
+    {
+      "owner": "백하",
+      "approved_name": "섬광(閃光)",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-d0c1dfc2d4e9",
+      "art_key": "art-sha256:aa6ab4a8cd7178cb9d1d508f49182b749ec2eae186a8fe5984490483e9e10bf8",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/섬광(閃光).png",
+      "sha256": "aa6ab4a8cd7178cb9d1d508f49182b749ec2eae186a8fe5984490483e9e10bf8",
+      "original_sha256": "aa6ab4a8cd7178cb9d1d508f49182b749ec2eae186a8fe5984490483e9e10bf8",
+      "bytes": 609254
+    },
+    {
+      "owner": "백하",
+      "approved_name": "진악산장의 검법",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-a6dedfc9da61",
+      "art_key": "art-sha256:3138752226bb135d95d5cbdf088bac08e60c4a415c47c9ec576d68b27999160e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/진악산장의 검법.png",
+      "sha256": "3138752226bb135d95d5cbdf088bac08e60c4a415c47c9ec576d68b27999160e",
+      "original_sha256": "3138752226bb135d95d5cbdf088bac08e60c4a415c47c9ec576d68b27999160e",
+      "bytes": 813730
+    },
+    {
+      "owner": "백하",
+      "approved_name": "회류(回流)",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-0121a729354e",
+      "art_key": "art-sha256:3136c659696db8ad68d058322f7ce591a0a20f251af40d147c4b3737bc088f3a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/회류(回流).png",
+      "sha256": "3136c659696db8ad68d058322f7ce591a0a20f251af40d147c4b3737bc088f3a",
+      "original_sha256": "3136c659696db8ad68d058322f7ce591a0a20f251af40d147c4b3737bc088f3a",
+      "bytes": 794781
+    },
+    {
+      "owner": "백하",
+      "approved_name": "굳건한 검진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-d544f027ac67",
+      "art_key": "art-sha256:6267ca80fa2325f5ef9adaa71e7c745765e54ab7e3fa117bce793843d8e29293",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/굳건한 검진.png",
+      "sha256": "6267ca80fa2325f5ef9adaa71e7c745765e54ab7e3fa117bce793843d8e29293",
+      "original_sha256": "6267ca80fa2325f5ef9adaa71e7c745765e54ab7e3fa117bce793843d8e29293",
+      "bytes": 908098
+    },
+    {
+      "owner": "백하",
+      "approved_name": "진악산장류 · 어검진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-579ad8fbd0a4",
+      "art_key": "art-sha256:6b8edbaf43998743270099c466e0a4fa8314dead0504c58f03c7824a7aeb7c02",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/진악산장류 · 어검진.png",
+      "sha256": "6b8edbaf43998743270099c466e0a4fa8314dead0504c58f03c7824a7aeb7c02",
+      "original_sha256": "6b8edbaf43998743270099c466e0a4fa8314dead0504c58f03c7824a7aeb7c02",
+      "bytes": 787310
+    },
+    {
+      "owner": "백하",
+      "approved_name": "청명검(淸明劍)",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-0afcefeb7ea7",
+      "art_key": "art-sha256:8e41dd3e2e9b5af550862103af292b7f7c3547b0bd3458e4af7b6bd7ba9a4cad",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/청명검(淸明劍).png",
+      "sha256": "8e41dd3e2e9b5af550862103af292b7f7c3547b0bd3458e4af7b6bd7ba9a4cad",
+      "original_sha256": "8e41dd3e2e9b5af550862103af292b7f7c3547b0bd3458e4af7b6bd7ba9a4cad",
+      "bytes": 712527
+    },
+    {
+      "owner": "백하",
+      "approved_name": "만검귀일(萬劍歸一)",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-baekha-b8894ffbfc99",
+      "art_key": "art-sha256:77f1f4bca7c95cb6919b1d384defaae112ea512c0c306ab569097415ffef3d00",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "baekha/만검귀일(萬劍歸一).png",
+      "sha256": "77f1f4bca7c95cb6919b1d384defaae112ea512c0c306ab569097415ffef3d00",
+      "original_sha256": "77f1f4bca7c95cb6919b1d384defaae112ea512c0c306ab569097415ffef3d00",
+      "bytes": 1038194
+    },
+    {
+      "owner": "백하",
+      "approved_name": "참(斬)",
+      "asset_group": "생성 전용",
+      "kb_card_key": "KB-CARD-baekha-6eee65cdfdde",
+      "art_key": "art-sha256:a2ef22e3543aaf2dd1b1c36edcef8d50e3c5b725a02f0ee3389b28fd02d0c288",
+      "variants": [
+        "base"
+      ],
+      "path": "generated/baekha/참(斬).png",
+      "sha256": "a2ef22e3543aaf2dd1b1c36edcef8d50e3c5b725a02f0ee3389b28fd02d0c288",
+      "original_sha256": "a2ef22e3543aaf2dd1b1c36edcef8d50e3c5b725a02f0ee3389b28fd02d0c288",
+      "bytes": 363196
+    },
+    {
+      "owner": "보든",
+      "approved_name": "기관권총",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-a5964603f442",
+      "art_key": "art-sha256:85e3d1bb2195f8acce2dd83eb06b404316228005fdc6bb5d1232885fcc34c656",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/기관권총.png",
+      "sha256": "85e3d1bb2195f8acce2dd83eb06b404316228005fdc6bb5d1232885fcc34c656",
+      "original_sha256": "85e3d1bb2195f8acce2dd83eb06b404316228005fdc6bb5d1232885fcc34c656",
+      "bytes": 699122
+    },
+    {
+      "owner": "보든",
+      "approved_name": "중형 방패",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-9e51b745b697",
+      "art_key": "art-sha256:06f70f5cf1a5954d28986fd79bc342f1a64226483d0e19663aa20e3c2a883cb5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/중형 방패.png",
+      "sha256": "06f70f5cf1a5954d28986fd79bc342f1a64226483d0e19663aa20e3c2a883cb5",
+      "original_sha256": "06f70f5cf1a5954d28986fd79bc342f1a64226483d0e19663aa20e3c2a883cb5",
+      "bytes": 745324
+    },
+    {
+      "owner": "보든",
+      "approved_name": "정확한 사격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-6c2d63a3ea3d",
+      "art_key": "art-sha256:be9c23bf9f3f40a4ee59be508dbe9f15604265d9814e30eb0f1a59af556f1744",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/정확한 사격.png",
+      "sha256": "be9c23bf9f3f40a4ee59be508dbe9f15604265d9814e30eb0f1a59af556f1744",
+      "original_sha256": "be9c23bf9f3f40a4ee59be508dbe9f15604265d9814e30eb0f1a59af556f1744",
+      "bytes": 798472
+    },
+    {
+      "owner": "보든",
+      "approved_name": "무차별 연사",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-e1d8fa04c97f",
+      "art_key": "art-sha256:ff6c8bf2eb40b7ce3f97d98225bd1da114a51a3a1aefde702d0c5d5533fefbca",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/무차별 연사.png",
+      "sha256": "ff6c8bf2eb40b7ce3f97d98225bd1da114a51a3a1aefde702d0c5d5533fefbca",
+      "original_sha256": "ff6c8bf2eb40b7ce3f97d98225bd1da114a51a3a1aefde702d0c5d5533fefbca",
+      "bytes": 676580
+    },
+    {
+      "owner": "보든",
+      "approved_name": "총알은 거짓말하지 않는다",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-af2a189aa010",
+      "art_key": "art-sha256:e83f7a2e711cbe6b5bfc824a39c37fc230e56bd8b3b8979a5f1e75f9ec38327b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/총알은 거짓말하지 않는다.png",
+      "sha256": "e83f7a2e711cbe6b5bfc824a39c37fc230e56bd8b3b8979a5f1e75f9ec38327b",
+      "original_sha256": "e83f7a2e711cbe6b5bfc824a39c37fc230e56bd8b3b8979a5f1e75f9ec38327b",
+      "bytes": 829466
+    },
+    {
+      "owner": "보든",
+      "approved_name": "베테랑의 감각",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-c13d11d4d1df",
+      "art_key": "art-sha256:213ed676d65f673f52d6616daa7fcd22690f0dc2ec98ed546e7d62c25f6c7a20",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/베테랑의 감각.png",
+      "sha256": "213ed676d65f673f52d6616daa7fcd22690f0dc2ec98ed546e7d62c25f6c7a20",
+      "original_sha256": "213ed676d65f673f52d6616daa7fcd22690f0dc2ec98ed546e7d62c25f6c7a20",
+      "bytes": 621398
+    },
+    {
+      "owner": "보든",
+      "approved_name": "근거 없는 비난",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-1a1ece2c107e",
+      "art_key": "art-sha256:9e5ebfda44f7303fadafab2e936538918e52d4363af02ee5c2acc9a6791617ba",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/근거 없는 비난.png",
+      "sha256": "9e5ebfda44f7303fadafab2e936538918e52d4363af02ee5c2acc9a6791617ba",
+      "original_sha256": "9e5ebfda44f7303fadafab2e936538918e52d4363af02ee5c2acc9a6791617ba",
+      "bytes": 783142
+    },
+    {
+      "owner": "보든",
+      "approved_name": "악의적인 편집",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-a2d134ed834a",
+      "art_key": "art-sha256:75990914f346add35573d3eee246e90366a8086dd03e72c968d26d260e61a364",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/악의적인 편집.png",
+      "sha256": "75990914f346add35573d3eee246e90366a8086dd03e72c968d26d260e61a364",
+      "original_sha256": "75990914f346add35573d3eee246e90366a8086dd03e72c968d26d260e61a364",
+      "bytes": 864241
+    },
+    {
+      "owner": "보든",
+      "approved_name": "논점 흐리기",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-0d22b73c6063",
+      "art_key": "art-sha256:82fe95f7e1ac0554ae34ee9eee09774ee963f36d94ea39962c6dd1f35a1aca3f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/논점 흐리기.png",
+      "sha256": "82fe95f7e1ac0554ae34ee9eee09774ee963f36d94ea39962c6dd1f35a1aca3f",
+      "original_sha256": "82fe95f7e1ac0554ae34ee9eee09774ee963f36d94ea39962c6dd1f35a1aca3f",
+      "bytes": 904909
+    },
+    {
+      "owner": "보든",
+      "approved_name": "피해자 코스프레",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-bcb20017cb83",
+      "art_key": "art-sha256:3714adcbd37c1e900d293572ad00786b7e7281ce4ffa0882e3f7a4baed56a48a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/피해자 코스프레.png",
+      "sha256": "3714adcbd37c1e900d293572ad00786b7e7281ce4ffa0882e3f7a4baed56a48a",
+      "original_sha256": "3714adcbd37c1e900d293572ad00786b7e7281ce4ffa0882e3f7a4baed56a48a",
+      "bytes": 907722
+    },
+    {
+      "owner": "보든",
+      "approved_name": "특종 확보",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-c56626579010",
+      "art_key": "art-sha256:37bb8105f0db5d50a28ae567cc4b19c37b5ecd9d0842897c4f1a640c23f1f2e0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/특종 확보.png",
+      "sha256": "37bb8105f0db5d50a28ae567cc4b19c37b5ecd9d0842897c4f1a640c23f1f2e0",
+      "original_sha256": "37bb8105f0db5d50a28ae567cc4b19c37b5ecd9d0842897c4f1a640c23f1f2e0",
+      "bytes": 884205
+    },
+    {
+      "owner": "보든",
+      "approved_name": "엠바고 무시",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-1cc8eb9a21bf",
+      "art_key": "art-sha256:3488461be0f358bdbc7ab27490d49bf1b689c550d8ed3d5cd36db1b6a774d03b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/엠바고 무시.png",
+      "sha256": "3488461be0f358bdbc7ab27490d49bf1b689c550d8ed3d5cd36db1b6a774d03b",
+      "original_sha256": "3488461be0f358bdbc7ab27490d49bf1b689c550d8ed3d5cd36db1b6a774d03b",
+      "bytes": 728449
+    },
+    {
+      "owner": "보든",
+      "approved_name": "유료 후원",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-cd312491b60d",
+      "art_key": "art-sha256:2dde34a784f79bc470975793fe8f1aaacc3dc378d7ff2aa68b5769e00a1c724c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/유료 후원.png",
+      "sha256": "2dde34a784f79bc470975793fe8f1aaacc3dc378d7ff2aa68b5769e00a1c724c",
+      "original_sha256": "2dde34a784f79bc470975793fe8f1aaacc3dc378d7ff2aa68b5769e00a1c724c",
+      "bytes": 538156
+    },
+    {
+      "owner": "보든",
+      "approved_name": "조회수 폭발",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-4d0be71892a3",
+      "art_key": "art-sha256:6fc4ad436824ea416a5514e9afacf04ebd5043e18c2fd25c6ff448cc25524abf",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/조회수 폭발.png",
+      "sha256": "6fc4ad436824ea416a5514e9afacf04ebd5043e18c2fd25c6ff448cc25524abf",
+      "original_sha256": "6fc4ad436824ea416a5514e9afacf04ebd5043e18c2fd25c6ff448cc25524abf",
+      "bytes": 766161
+    },
+    {
+      "owner": "보든",
+      "approved_name": "사과 방송",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-3b2d9234b9e8",
+      "art_key": "art-sha256:dfb9884d7acd9211fddd807f46d83e1ecce4598509d887dde10658a103c102ce",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/사과 방송.png",
+      "sha256": "dfb9884d7acd9211fddd807f46d83e1ecce4598509d887dde10658a103c102ce",
+      "original_sha256": "dfb9884d7acd9211fddd807f46d83e1ecce4598509d887dde10658a103c102ce",
+      "bytes": 1007230
+    },
+    {
+      "owner": "보든",
+      "approved_name": "수상한 제보",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-910a5afd6918",
+      "art_key": "art-sha256:3b04cb7e009039fd5b0ce14cb241091f96c9517c2e77e257169b3832cf83383e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/수상한 제보.png",
+      "sha256": "3b04cb7e009039fd5b0ce14cb241091f96c9517c2e77e257169b3832cf83383e",
+      "original_sha256": "3b04cb7e009039fd5b0ce14cb241091f96c9517c2e77e257169b3832cf83383e",
+      "bytes": 748029
+    },
+    {
+      "owner": "보든",
+      "approved_name": "알고리즘의 선택",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-450e9077f2fe",
+      "art_key": "art-sha256:08fb26a8c4a4c41b5d6c613cde3c9ebacf58d3da62ff42986c66b114cdb22ddc",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/알고리즘의 선택.png",
+      "sha256": "08fb26a8c4a4c41b5d6c613cde3c9ebacf58d3da62ff42986c66b114cdb22ddc",
+      "original_sha256": "08fb26a8c4a4c41b5d6c613cde3c9ebacf58d3da62ff42986c66b114cdb22ddc",
+      "bytes": 1053988
+    },
+    {
+      "owner": "보든",
+      "approved_name": "악플도 관심이다",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-2479f1c9b2d1",
+      "art_key": "art-sha256:0fa1c3abcec5548840f88d68274aa716b3702cfee2bdb736d112fb4bc5771c5d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/악플도 관심이다.png",
+      "sha256": "0fa1c3abcec5548840f88d68274aa716b3702cfee2bdb736d112fb4bc5771c5d",
+      "original_sha256": "0fa1c3abcec5548840f88d68274aa716b3702cfee2bdb736d112fb4bc5771c5d",
+      "bytes": 631383
+    },
+    {
+      "owner": "보든",
+      "approved_name": "이 모든 것은 음모입니다!",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-61a94eb1074d",
+      "art_key": "art-sha256:d353a33df8726cbc9a7bf42ff0015ab959d7c0e1fabb7c4f875e636f268fd053",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/이 모든 것은 음모입니다!.png",
+      "sha256": "d353a33df8726cbc9a7bf42ff0015ab959d7c0e1fabb7c4f875e636f268fd053",
+      "original_sha256": "d353a33df8726cbc9a7bf42ff0015ab959d7c0e1fabb7c4f875e636f268fd053",
+      "bytes": 760968
+    },
+    {
+      "owner": "보든",
+      "approved_name": "실시간 급상승",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-0c111ca0d360",
+      "art_key": "art-sha256:c3f528e6962a7dc9693378e491ad17d86e1bb44a8bcecee5702129a014c81e26",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/실시간 급상승.png",
+      "sha256": "c3f528e6962a7dc9693378e491ad17d86e1bb44a8bcecee5702129a014c81e26",
+      "original_sha256": "c3f528e6962a7dc9693378e491ad17d86e1bb44a8bcecee5702129a014c81e26",
+      "bytes": 520540
+    },
+    {
+      "owner": "보든",
+      "approved_name": "자신감 과잉",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-borden-9d07aae2cd73",
+      "art_key": "art-sha256:02c17e5b5b3af180fdf5da9484a38f85c0d0371487829742fdee87a240f901c8",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "borden/자신감 과잉.png",
+      "sha256": "02c17e5b5b3af180fdf5da9484a38f85c0d0371487829742fdee87a240f901c8",
+      "original_sha256": "02c17e5b5b3af180fdf5da9484a38f85c0d0371487829742fdee87a240f901c8",
+      "bytes": 579329
+    },
+    {
+      "owner": "루이",
+      "approved_name": "번개의 창",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-3450840f5f1e",
+      "art_key": "art-sha256:d7bc31f48fea60e7f688884ebbfea39ed40ede1f364f0e33a7985e529572017a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/번개의 창.png",
+      "sha256": "d7bc31f48fea60e7f688884ebbfea39ed40ede1f364f0e33a7985e529572017a",
+      "original_sha256": "d7bc31f48fea60e7f688884ebbfea39ed40ede1f364f0e33a7985e529572017a",
+      "bytes": 1059170
+    },
+    {
+      "owner": "루이",
+      "approved_name": "이능 방패",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-32826b6618d2",
+      "art_key": "art-sha256:ee3e0b45c28cb5156cb550fb019ae2631f8d6114b7fa53e1d7d67b99f6790a56",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/이능 방패.png",
+      "sha256": "ee3e0b45c28cb5156cb550fb019ae2631f8d6114b7fa53e1d7d67b99f6790a56",
+      "original_sha256": "ee3e0b45c28cb5156cb550fb019ae2631f8d6114b7fa53e1d7d67b99f6790a56",
+      "bytes": 914246
+    },
+    {
+      "owner": "루이",
+      "approved_name": "마력 유도",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-0f0865a6a6e6",
+      "art_key": "art-sha256:2d70559353d6a3344ad0df04c7107c6d87a20bca97180ab4d5ddcd50723e36e2",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/마력 유도.png",
+      "sha256": "2d70559353d6a3344ad0df04c7107c6d87a20bca97180ab4d5ddcd50723e36e2",
+      "original_sha256": "2d70559353d6a3344ad0df04c7107c6d87a20bca97180ab4d5ddcd50723e36e2",
+      "bytes": 918472
+    },
+    {
+      "owner": "루이",
+      "approved_name": "볼트, 부탁해!",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-614fb5128a4e",
+      "art_key": "art-sha256:20ccf083806d6805ed9d5e834ede5c58d2628f23fa9cf461b945032600e2a32b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/볼트, 부탁해!.png",
+      "sha256": "20ccf083806d6805ed9d5e834ede5c58d2628f23fa9cf461b945032600e2a32b",
+      "original_sha256": "20ccf083806d6805ed9d5e834ede5c58d2628f23fa9cf461b945032600e2a32b",
+      "bytes": 1163801
+    },
+    {
+      "owner": "루이",
+      "approved_name": "스크류드라이버",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-df4a8d89962b",
+      "art_key": "art-sha256:98f2872230661cffd8b7d9b00a963496a432bd832c32f78251353cfe4c6bc3c0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/스크류드라이버.png",
+      "sha256": "98f2872230661cffd8b7d9b00a963496a432bd832c32f78251353cfe4c6bc3c0",
+      "original_sha256": "98f2872230661cffd8b7d9b00a963496a432bd832c32f78251353cfe4c6bc3c0",
+      "bytes": 999086
+    },
+    {
+      "owner": "루이",
+      "approved_name": "마법 미사일",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-b6fcdaef4217",
+      "art_key": "art-sha256:bb129442e580b592d97b7cc083f4ce5334778ac42f1a668aec7d0355e0c9ac68",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/마법 미사일.png",
+      "sha256": "bb129442e580b592d97b7cc083f4ce5334778ac42f1a668aec7d0355e0c9ac68",
+      "original_sha256": "bb129442e580b592d97b7cc083f4ce5334778ac42f1a668aec7d0355e0c9ac68",
+      "bytes": 896464
+    },
+    {
+      "owner": "루이",
+      "approved_name": "전격 돌진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-ada902499db7",
+      "art_key": "art-sha256:6d9526dc98ebcf48d7d272fc985d62b8fb97b5cfa6bea7d1913c25ae3dfb908d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/전격 돌진.png",
+      "sha256": "6d9526dc98ebcf48d7d272fc985d62b8fb97b5cfa6bea7d1913c25ae3dfb908d",
+      "original_sha256": "6d9526dc98ebcf48d7d272fc985d62b8fb97b5cfa6bea7d1913c25ae3dfb908d",
+      "bytes": 301573
+    },
+    {
+      "owner": "루이",
+      "approved_name": "전광석화",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-937af979cac9",
+      "art_key": "art-sha256:e55fb63de6f5cbc34fca3c511f3b123063ecbf83da4d384af36a5e35f2ee27e5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/전광석화.png",
+      "sha256": "e55fb63de6f5cbc34fca3c511f3b123063ecbf83da4d384af36a5e35f2ee27e5",
+      "original_sha256": "e55fb63de6f5cbc34fca3c511f3b123063ecbf83da4d384af36a5e35f2ee27e5",
+      "bytes": 433690
+    },
+    {
+      "owner": "루이",
+      "approved_name": "보호의 팔찌",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-86065b088e86",
+      "art_key": "art-sha256:fb97c171b290ae500f8afd4a24b2765087716e233f06dce85dbac390c26341cb",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/보호의 팔찌.png",
+      "sha256": "fb97c171b290ae500f8afd4a24b2765087716e233f06dce85dbac390c26341cb",
+      "original_sha256": "fb97c171b290ae500f8afd4a24b2765087716e233f06dce85dbac390c26341cb",
+      "bytes": 458704
+    },
+    {
+      "owner": "루이",
+      "approved_name": "고속 충전",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-650935b71a2d",
+      "art_key": "art-sha256:8ea390115761ab715b73f1c3411f2a8375f64fcbb202ccad68942edb0dc881c1",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/고속 충전.png",
+      "sha256": "8ea390115761ab715b73f1c3411f2a8375f64fcbb202ccad68942edb0dc881c1",
+      "original_sha256": "8ea390115761ab715b73f1c3411f2a8375f64fcbb202ccad68942edb0dc881c1",
+      "bytes": 1040725
+    },
+    {
+      "owner": "루이",
+      "approved_name": "마공학적 해체",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-9eea2b78e378",
+      "art_key": "art-sha256:756e1e0fbb2f1134d2b6098159b2830829975118cd9e8f62feafdbd2ede20b8b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/마공학적 해체.png",
+      "sha256": "756e1e0fbb2f1134d2b6098159b2830829975118cd9e8f62feafdbd2ede20b8b",
+      "original_sha256": "756e1e0fbb2f1134d2b6098159b2830829975118cd9e8f62feafdbd2ede20b8b",
+      "bytes": 1073397
+    },
+    {
+      "owner": "루이",
+      "approved_name": "비상용 배터리",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-0cb68ae97352",
+      "art_key": "art-sha256:8e04fc91379d2ef6818a446babd4d3a59d128459dc27af73d96ccf82f6731b62",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/비상용 배터리.png",
+      "sha256": "8e04fc91379d2ef6818a446babd4d3a59d128459dc27af73d96ccf82f6731b62",
+      "original_sha256": "8e04fc91379d2ef6818a446babd4d3a59d128459dc27af73d96ccf82f6731b62",
+      "bytes": 1208666
+    },
+    {
+      "owner": "루이",
+      "approved_name": "정령 방호",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-d1325e4753fc",
+      "art_key": "art-sha256:1e2526bf92e2128e72e25be13ed07cc329baaf48da134b8b23ca3808beb9b698",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/정령 방호.png",
+      "sha256": "1e2526bf92e2128e72e25be13ed07cc329baaf48da134b8b23ca3808beb9b698",
+      "original_sha256": "1e2526bf92e2128e72e25be13ed07cc329baaf48da134b8b23ca3808beb9b698",
+      "bytes": 968660
+    },
+    {
+      "owner": "루이",
+      "approved_name": "보조 연산",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-fe9770bd20d7",
+      "art_key": "art-sha256:7c84a0f9d6819bcaa24b60b0e43ba2cc6fce55e032b2f6f18d2b0e72531a2267",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/보조 연산.png",
+      "sha256": "7c84a0f9d6819bcaa24b60b0e43ba2cc6fce55e032b2f6f18d2b0e72531a2267",
+      "original_sha256": "7c84a0f9d6819bcaa24b60b0e43ba2cc6fce55e032b2f6f18d2b0e72531a2267",
+      "bytes": 909804
+    },
+    {
+      "owner": "루이",
+      "approved_name": "번개 송곳니",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-f716750eef7a",
+      "art_key": "art-sha256:f7af590feeb88a97b7ca5a565ed698abd1fbb1356c508112b664bf739979070e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/번개 송곳니.png",
+      "sha256": "f7af590feeb88a97b7ca5a565ed698abd1fbb1356c508112b664bf739979070e",
+      "original_sha256": "f7af590feeb88a97b7ca5a565ed698abd1fbb1356c508112b664bf739979070e",
+      "bytes": 437283
+    },
+    {
+      "owner": "루이",
+      "approved_name": "교차 전격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-8c6c1f5ca712",
+      "art_key": "art-sha256:ff32d5abe7361546d118bc65b972888bd089f6b3de84f967a3467c769af1f1e3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/교차 전격.png",
+      "sha256": "ff32d5abe7361546d118bc65b972888bd089f6b3de84f967a3467c769af1f1e3",
+      "original_sha256": "ff32d5abe7361546d118bc65b972888bd089f6b3de84f967a3467c769af1f1e3",
+      "bytes": 1183941
+    },
+    {
+      "owner": "루이",
+      "approved_name": "연쇄 번개",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-a7bc30f7350d",
+      "art_key": "art-sha256:d24b71c206345e96b67efa593fcc0bfd5c549b8099c7eadb815413da04e02fc3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/연쇄 번개.png",
+      "sha256": "d24b71c206345e96b67efa593fcc0bfd5c549b8099c7eadb815413da04e02fc3",
+      "original_sha256": "d24b71c206345e96b67efa593fcc0bfd5c549b8099c7eadb815413da04e02fc3",
+      "bytes": 301477
+    },
+    {
+      "owner": "루이",
+      "approved_name": "스파크 폭발",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-d1b41202bc67",
+      "art_key": "art-sha256:36f3128a7db33cd2b6bc6b9db036b66a1fb9ca2f5bde788829ee39026f413411",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/스파크 폭발.png",
+      "sha256": "36f3128a7db33cd2b6bc6b9db036b66a1fb9ca2f5bde788829ee39026f413411",
+      "original_sha256": "36f3128a7db33cd2b6bc6b9db036b66a1fb9ca2f5bde788829ee39026f413411",
+      "bytes": 819868
+    },
+    {
+      "owner": "루이",
+      "approved_name": "전력 공급",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-c43348ba1293",
+      "art_key": "art-sha256:a8aa1113b8c36c690062dc4e47b08975840c859b0b43f98da49c9fcd14efcfc8",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/전력 공급.png",
+      "sha256": "a8aa1113b8c36c690062dc4e47b08975840c859b0b43f98da49c9fcd14efcfc8",
+      "original_sha256": "a8aa1113b8c36c690062dc4e47b08975840c859b0b43f98da49c9fcd14efcfc8",
+      "bytes": 1210777
+    },
+    {
+      "owner": "루이",
+      "approved_name": "잔류 전력",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-8bab7d369f5b",
+      "art_key": "art-sha256:9014187616b1a97ff74be980e230216c7d2ac4bf2bbe167461acb435aa75052e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/잔류 전력.png",
+      "sha256": "9014187616b1a97ff74be980e230216c7d2ac4bf2bbe167461acb435aa75052e",
+      "original_sha256": "9014187616b1a97ff74be980e230216c7d2ac4bf2bbe167461acb435aa75052e",
+      "bytes": 938533
+    },
+    {
+      "owner": "루이",
+      "approved_name": "완전 동기화",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-a509891a4160",
+      "art_key": "art-sha256:2b882a1d99412ae66d4c74501d70f660b075c9cc5fc4844f133d5958aec8212a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/완전 동기화.png",
+      "sha256": "2b882a1d99412ae66d4c74501d70f660b075c9cc5fc4844f133d5958aec8212a",
+      "original_sha256": "2b882a1d99412ae66d4c74501d70f660b075c9cc5fc4844f133d5958aec8212a",
+      "bytes": 1192239
+    },
+    {
+      "owner": "루이",
+      "approved_name": "모든 톱니바퀴는 맞물린다!",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-72a9f1e1389e",
+      "art_key": "art-sha256:b90b91cf1143634edbbd3870162c97e1df219d72b1dd78e96ec301a8927611be",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/모든 톱니바퀴는 맞물린다!.png",
+      "sha256": "b90b91cf1143634edbbd3870162c97e1df219d72b1dd78e96ec301a8927611be",
+      "original_sha256": "b90b91cf1143634edbbd3870162c97e1df219d72b1dd78e96ec301a8927611be",
+      "bytes": 1325825
+    },
+    {
+      "owner": "루이",
+      "approved_name": "볼트, 마음껏 뛰어놀아!",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-louis-0d3e9845616d",
+      "art_key": "art-sha256:f8fb9cb86a6cb4a441fb67cde12f452f8ed3efa214a96bc877cb46298d6cd4b2",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "louis/볼트, 마음껏 뛰어놀아!.png",
+      "sha256": "f8fb9cb86a6cb4a441fb67cde12f452f8ed3efa214a96bc877cb46298d6cd4b2",
+      "original_sha256": "f8fb9cb86a6cb4a441fb67cde12f452f8ed3efa214a96bc877cb46298d6cd4b2",
+      "bytes": 1201935
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "장검 공격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-45554631c24b",
+      "art_key": "art-sha256:c881b788cf222fe5400d0fdca95a6858150844413fa009e17d9f4182e850ad9f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/장검 공격.png",
+      "sha256": "c881b788cf222fe5400d0fdca95a6858150844413fa009e17d9f4182e850ad9f",
+      "original_sha256": "c881b788cf222fe5400d0fdca95a6858150844413fa009e17d9f4182e850ad9f",
+      "bytes": 667192
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "결속 방패",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-5e342261e096",
+      "art_key": "art-sha256:5bc7cd8d6be1b9b17cb1a435f3b04d9bd1c49d550014c07a3e0db6e1a53e802e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/결속 방패.png",
+      "sha256": "5bc7cd8d6be1b9b17cb1a435f3b04d9bd1c49d550014c07a3e0db6e1a53e802e",
+      "original_sha256": "5bc7cd8d6be1b9b17cb1a435f3b04d9bd1c49d550014c07a3e0db6e1a53e802e",
+      "bytes": 1033757
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "회복의 일격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-6e4e2586925e",
+      "art_key": "art-sha256:bd79b37cc2ce71a7c7a87febd795eefafc6f6f53e925f2a5d7565ffc83117c73",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/회복의 일격.png",
+      "sha256": "bd79b37cc2ce71a7c7a87febd795eefafc6f6f53e925f2a5d7565ffc83117c73",
+      "original_sha256": "bd79b37cc2ce71a7c7a87febd795eefafc6f6f53e925f2a5d7565ffc83117c73",
+      "bytes": 653276
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "흔들리지 않는 자세",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-58fc2dfea529",
+      "art_key": "art-sha256:84143da61a39bb8f66ee3ec1eb7eba5b4e7da9e46c47f2f2c09775e83efab9c9",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/흔들리지 않는 자세.png",
+      "sha256": "84143da61a39bb8f66ee3ec1eb7eba5b4e7da9e46c47f2f2c09775e83efab9c9",
+      "original_sha256": "84143da61a39bb8f66ee3ec1eb7eba5b4e7da9e46c47f2f2c09775e83efab9c9",
+      "bytes": 924544
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "전열 압박",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-6e3b52310c9a",
+      "art_key": "art-sha256:9e171a8e0f2463d61b7f3c263a5087f43fcd20333c33212b902ea288d8bb1136",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/전열 압박.png",
+      "sha256": "9e171a8e0f2463d61b7f3c263a5087f43fcd20333c33212b902ea288d8bb1136",
+      "original_sha256": "9e171a8e0f2463d61b7f3c263a5087f43fcd20333c33212b902ea288d8bb1136",
+      "bytes": 726431
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "도발",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-73bf6c1628dc",
+      "art_key": "art-sha256:cb87d353ea7531f9b0f2611d1b6038e2daa25833072007e7fa4f34ef5acd1b11",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/도발.png",
+      "sha256": "cb87d353ea7531f9b0f2611d1b6038e2daa25833072007e7fa4f34ef5acd1b11",
+      "original_sha256": "cb87d353ea7531f9b0f2611d1b6038e2daa25833072007e7fa4f34ef5acd1b11",
+      "bytes": 1094609
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "굳건한 의지",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-8de3e325adaa",
+      "art_key": "art-sha256:66ffb67b4175f43a8dd48569ffd7b56beda9845f9dfb37b20cc3d3157f4eccdd",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/굳건한 의지.png",
+      "sha256": "66ffb67b4175f43a8dd48569ffd7b56beda9845f9dfb37b20cc3d3157f4eccdd",
+      "original_sha256": "66ffb67b4175f43a8dd48569ffd7b56beda9845f9dfb37b20cc3d3157f4eccdd",
+      "bytes": 1136311
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "동료의 방패",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-56c420c39d79",
+      "art_key": "art-sha256:c1ff8e798386fbb7d81e5ffd8d41bcfe64916e55608061d4a1cc3dffa6452d61",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/동료의 방패.png",
+      "sha256": "c1ff8e798386fbb7d81e5ffd8d41bcfe64916e55608061d4a1cc3dffa6452d61",
+      "original_sha256": "c1ff8e798386fbb7d81e5ffd8d41bcfe64916e55608061d4a1cc3dffa6452d61",
+      "bytes": 664361
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "생명력 활성화",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-fe6f9f84caaa",
+      "art_key": "art-sha256:743a982a91880fef3546976c1990714d09b1c3e06f8e34a5a975e49335dc19bc",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/생명력 활성화.png",
+      "sha256": "743a982a91880fef3546976c1990714d09b1c3e06f8e34a5a975e49335dc19bc",
+      "original_sha256": "743a982a91880fef3546976c1990714d09b1c3e06f8e34a5a975e49335dc19bc",
+      "bytes": 846337
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "무리한 돌격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-a86804b10f23",
+      "art_key": "art-sha256:99f209b34ce0d2f860ff774c40144d273b0bddb25ac50a3e0b54c4dce944b8b8",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/무리한 돌격.png",
+      "sha256": "99f209b34ce0d2f860ff774c40144d273b0bddb25ac50a3e0b54c4dce944b8b8",
+      "original_sha256": "99f209b34ce0d2f860ff774c40144d273b0bddb25ac50a3e0b54c4dce944b8b8",
+      "bytes": 631738
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "신경 가속",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-b4792ac83fed",
+      "art_key": "art-sha256:ce15a4ca919804434ad3a4b1afbf87b5a600c661457e397d82bdca0cc7d4540c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/신경 가속.png",
+      "sha256": "ce15a4ca919804434ad3a4b1afbf87b5a600c661457e397d82bdca0cc7d4540c",
+      "original_sha256": "ce15a4ca919804434ad3a4b1afbf87b5a600c661457e397d82bdca0cc7d4540c",
+      "bytes": 1063014
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "기회 포착",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-b913e979c571",
+      "art_key": "art-sha256:0fbec1b3524f58f01519ea2eacc6e6dfd68f898620ec1ccd355de9128890ea8a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/기회 포착.png",
+      "sha256": "0fbec1b3524f58f01519ea2eacc6e6dfd68f898620ec1ccd355de9128890ea8a",
+      "original_sha256": "0fbec1b3524f58f01519ea2eacc6e6dfd68f898620ec1ccd355de9128890ea8a",
+      "bytes": 988202
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "무지개 방패 투척",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-a475aaed542e",
+      "art_key": "art-sha256:d6166e9d3c052b5a77d0a5bcf494a148c20340b3961f4e25be526c92b4584913",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/무지개 방패 투척.png",
+      "sha256": "d6166e9d3c052b5a77d0a5bcf494a148c20340b3961f4e25be526c92b4584913",
+      "original_sha256": "d6166e9d3c052b5a77d0a5bcf494a148c20340b3961f4e25be526c92b4584913",
+      "bytes": 861466
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "방패 회수",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-303369aad753",
+      "art_key": "art-sha256:111e9b7b18877a0bd91e4c330bdcb57467ad26ba1356caa8b6d256dc5f38d85d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/방패 회수.png",
+      "sha256": "111e9b7b18877a0bd91e4c330bdcb57467ad26ba1356caa8b6d256dc5f38d85d",
+      "original_sha256": "111e9b7b18877a0bd91e4c330bdcb57467ad26ba1356caa8b6d256dc5f38d85d",
+      "bytes": 820778
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "방패 강타",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-0452a2b381e9",
+      "art_key": "art-sha256:4432a2ef7cbbe02a8058a4645c1197a0f4b087034820a42b62056aefa85c3ace",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/방패 강타.png",
+      "sha256": "4432a2ef7cbbe02a8058a4645c1197a0f4b087034820a42b62056aefa85c3ace",
+      "original_sha256": "4432a2ef7cbbe02a8058a4645c1197a0f4b087034820a42b62056aefa85c3ace",
+      "bytes": 771478
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "대신 맞겠습니다",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-cd2b09bd2b74",
+      "art_key": "art-sha256:9e2f655cc520fd692cae4f0bebfc86ced74a161ccdbb700c7008c3e8f5d79cce",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/대신 맞겠습니다.png",
+      "sha256": "9e2f655cc520fd692cae4f0bebfc86ced74a161ccdbb700c7008c3e8f5d79cce",
+      "original_sha256": "9e2f655cc520fd692cae4f0bebfc86ced74a161ccdbb700c7008c3e8f5d79cce",
+      "bytes": 930113
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "몸을 던져서라도",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-9ff7e446cdda",
+      "art_key": "art-sha256:6eee438dc4b121ad0f6ea402f8f02a017da32f174b60bc7be2d03a02386b605c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/몸을 던져서라도.png",
+      "sha256": "6eee438dc4b121ad0f6ea402f8f02a017da32f174b60bc7be2d03a02386b605c",
+      "original_sha256": "6eee438dc4b121ad0f6ea402f8f02a017da32f174b60bc7be2d03a02386b605c",
+      "bytes": 697582
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "사력을 다해",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-3951b9a81f23",
+      "art_key": "art-sha256:4413093960b5453176dd73b344c252523a84b26907c1149365a1f524aabe88d2",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/사력을 다해.png",
+      "sha256": "4413093960b5453176dd73b344c252523a84b26907c1149365a1f524aabe88d2",
+      "original_sha256": "4413093960b5453176dd73b344c252523a84b26907c1149365a1f524aabe88d2",
+      "bytes": 773109
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "강한 육체",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-da1cda6c7af7",
+      "art_key": "art-sha256:ad07ad71685df075b801eba426e929e02285755850ccc64ce2a1cd31ed7df27f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/강한 육체.png",
+      "sha256": "ad07ad71685df075b801eba426e929e02285755850ccc64ce2a1cd31ed7df27f",
+      "original_sha256": "ad07ad71685df075b801eba426e929e02285755850ccc64ce2a1cd31ed7df27f",
+      "bytes": 964013
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "고통을 딛고",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-3deeb98ac53e",
+      "art_key": "art-sha256:3dbfe7fd62e793ba71035577c588b0e5b179a7a4041fe1d0271941e2e160b0c4",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/고통을 딛고.png",
+      "sha256": "3dbfe7fd62e793ba71035577c588b0e5b179a7a4041fe1d0271941e2e160b0c4",
+      "original_sha256": "3dbfe7fd62e793ba71035577c588b0e5b179a7a4041fe1d0271941e2e160b0c4",
+      "bytes": 903898
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "응급 회복",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-7c751df07fb2",
+      "art_key": "art-sha256:02eb921e6383cb5c85cb9f396a0066db1d3f12e98f30703692f63e0d353c2f32",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/응급 회복.png",
+      "sha256": "02eb921e6383cb5c85cb9f396a0066db1d3f12e98f30703692f63e0d353c2f32",
+      "original_sha256": "02eb921e6383cb5c85cb9f396a0066db1d3f12e98f30703692f63e0d353c2f32",
+      "bytes": 861711
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "자가 치유 촉진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-214384b66d7a",
+      "art_key": "art-sha256:3e8dd916f590c61aa16a48ea541a5dbcefea6a61b351e93e6d5acfc98ef9d31b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/자가 치유 촉진.png",
+      "sha256": "3e8dd916f590c61aa16a48ea541a5dbcefea6a61b351e93e6d5acfc98ef9d31b",
+      "original_sha256": "3e8dd916f590c61aa16a48ea541a5dbcefea6a61b351e93e6d5acfc98ef9d31b",
+      "bytes": 876573
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "이를 악물고",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-c9b4fe454d7e",
+      "art_key": "art-sha256:7af9d9933b39fc50e1768e20ae13afbce54771689268257026cbb73d08d77a02",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/이를 악물고.png",
+      "sha256": "7af9d9933b39fc50e1768e20ae13afbce54771689268257026cbb73d08d77a02",
+      "original_sha256": "7af9d9933b39fc50e1768e20ae13afbce54771689268257026cbb73d08d77a02",
+      "bytes": 1227265
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "재생 촉진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-4a012b993071",
+      "art_key": "art-sha256:85c866143fd55b3fcadc8787cc74178cdcb6890f50fa74d304c20fb54314d57c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/재생 촉진.png",
+      "sha256": "85c866143fd55b3fcadc8787cc74178cdcb6890f50fa74d304c20fb54314d57c",
+      "original_sha256": "85c866143fd55b3fcadc8787cc74178cdcb6890f50fa74d304c20fb54314d57c",
+      "bytes": 856325
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "아직 쓰러지지 않아요",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-ebb4caca4dd9",
+      "art_key": "art-sha256:6d3e04b559230259f41be65933843f65c3857b4b40242387576c6606822ffd26",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/아직 쓰러지지 않아요.png",
+      "sha256": "6d3e04b559230259f41be65933843f65c3857b4b40242387576c6606822ffd26",
+      "original_sha256": "6d3e04b559230259f41be65933843f65c3857b4b40242387576c6606822ffd26",
+      "bytes": 1074100
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "흔들림 없는 전진",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-0209e0cdbfd6",
+      "art_key": "art-sha256:ee8588bd2df6b53c0a371676e62c76eff7dea570058d1bd4a4367316d71ae86a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/흔들림 없는 전진.png",
+      "sha256": "ee8588bd2df6b53c0a371676e62c76eff7dea570058d1bd4a4367316d71ae86a",
+      "original_sha256": "ee8588bd2df6b53c0a371676e62c76eff7dea570058d1bd4a4367316d71ae86a",
+      "bytes": 930906
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "이제 괜찮아요",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-eb8e0fb12ab6",
+      "art_key": "art-sha256:e288d6bcd176aab5113d321594715baa371ddb8d2503eeaf31e91c8114078721",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/이제 괜찮아요.png",
+      "sha256": "e288d6bcd176aab5113d321594715baa371ddb8d2503eeaf31e91c8114078721",
+      "original_sha256": "e288d6bcd176aab5113d321594715baa371ddb8d2503eeaf31e91c8114078721",
+      "bytes": 903656
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "물러서지 않겠어요",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-7f54e38a19c7",
+      "art_key": "art-sha256:089ed4727e48739abfa0eb31d3bf847e1fce576a256c4b4f5f07cab132b06f6d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/물러서지 않겠어요.png",
+      "sha256": "089ed4727e48739abfa0eb31d3bf847e1fce576a256c4b4f5f07cab132b06f6d",
+      "original_sha256": "089ed4727e48739abfa0eb31d3bf847e1fce576a256c4b4f5f07cab132b06f6d",
+      "bytes": 976311
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "한계를 넘어서",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-1d6500bd8540",
+      "art_key": "art-sha256:99adc0ef69841480e9fced406ca4540fb6c55e3a0a61655df4e6ad7aacafff18",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/한계를 넘어서.png",
+      "sha256": "99adc0ef69841480e9fced406ca4540fb6c55e3a0a61655df4e6ad7aacafff18",
+      "original_sha256": "99adc0ef69841480e9fced406ca4540fb6c55e3a0a61655df4e6ad7aacafff18",
+      "bytes": 1104466
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "과생명",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-2677f9126127",
+      "art_key": "art-sha256:24d797e481c16fbba4abf86caf5aed24007530c8b7ac05fcecd15336ae923f33",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/과생명.png",
+      "sha256": "24d797e481c16fbba4abf86caf5aed24007530c8b7ac05fcecd15336ae923f33",
+      "original_sha256": "24d797e481c16fbba4abf86caf5aed24007530c8b7ac05fcecd15336ae923f33",
+      "bytes": 966402
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "지켜야 할 것들",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-1e3431de7eb6",
+      "art_key": "art-sha256:6d1d24c10c8aa8c9f52998d8941f98a0664be02458037d676d74e09df0a524cf",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/지켜야 할 것들.png",
+      "sha256": "6d1d24c10c8aa8c9f52998d8941f98a0664be02458037d676d74e09df0a524cf",
+      "original_sha256": "6d1d24c10c8aa8c9f52998d8941f98a0664be02458037d676d74e09df0a524cf",
+      "bytes": 1067751
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "신경 임플란트",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-339a2b59be95",
+      "art_key": "art-sha256:f8bc812bbd2d057f87fd3b75d06f3b053bc555cca0f4363b3475e5e7359801b3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/신경 임플란트.png",
+      "sha256": "f8bc812bbd2d057f87fd3b75d06f3b053bc555cca0f4363b3475e5e7359801b3",
+      "original_sha256": "f8bc812bbd2d057f87fd3b75d06f3b053bc555cca0f4363b3475e5e7359801b3",
+      "bytes": 1060885
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "다시 일어서는 힘",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-ec63e0f709ab",
+      "art_key": "art-sha256:a07ea315999618dedd8a9e613456d4015570e5b2bb6ce949516d1602a3d8ce73",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/다시 일어서는 힘.png",
+      "sha256": "a07ea315999618dedd8a9e613456d4015570e5b2bb6ce949516d1602a3d8ce73",
+      "original_sha256": "a07ea315999618dedd8a9e613456d4015570e5b2bb6ce949516d1602a3d8ce73",
+      "bytes": 1174200
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "다시 일어서겠습니다",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-93039bb0c31f",
+      "art_key": "art-sha256:7e8ca6a5d73fe5388d48e74215842614ab37075ae9c593e505cb8b349bc98b7f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/다시 일어서겠습니다.png",
+      "sha256": "7e8ca6a5d73fe5388d48e74215842614ab37075ae9c593e505cb8b349bc98b7f",
+      "original_sha256": "7e8ca6a5d73fe5388d48e74215842614ab37075ae9c593e505cb8b349bc98b7f",
+      "bytes": 822802
+    },
+    {
+      "owner": "리샤",
+      "approved_name": "불굴의 연격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-risha-41c2575b646a",
+      "art_key": "art-sha256:3520a1b4942773b4e5e2cdc758dcd1442eac5eb730b01ea3e57c424b11fc7f46",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "risha/불굴의 연격.png",
+      "sha256": "3520a1b4942773b4e5e2cdc758dcd1442eac5eb730b01ea3e57c424b11fc7f46",
+      "original_sha256": "3520a1b4942773b4e5e2cdc758dcd1442eac5eb730b01ea3e57c424b11fc7f46",
+      "bytes": 972860
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "장검 공격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-45554631c24b",
+      "art_key": "art-sha256:5c2ad770492ece85dbd1911f0b6451f5143b1ef652bfba24038b3a366d8ec51a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/장검 공격.png",
+      "sha256": "5c2ad770492ece85dbd1911f0b6451f5143b1ef652bfba24038b3a366d8ec51a",
+      "original_sha256": "5c2ad770492ece85dbd1911f0b6451f5143b1ef652bfba24038b3a366d8ec51a",
+      "bytes": 880951
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "원형 방패",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-df6bbad3f4f6",
+      "art_key": "art-sha256:b3fdc2719815ff2129a9592bc2c5f6fefd1227843573dcca1e484d3292f1a28a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/원형 방패.png",
+      "sha256": "b3fdc2719815ff2129a9592bc2c5f6fefd1227843573dcca1e484d3292f1a28a",
+      "original_sha256": "b3fdc2719815ff2129a9592bc2c5f6fefd1227843573dcca1e484d3292f1a28a",
+      "bytes": 825394
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "치유의 물",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-82cc644c4036",
+      "art_key": "art-sha256:e9bfc10bfa116be4d317a37c7db7207598b63a32c31a24a822627838df1126c7",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/치유의 물.png",
+      "sha256": "e9bfc10bfa116be4d317a37c7db7207598b63a32c31a24a822627838df1126c7",
+      "original_sha256": "e9bfc10bfa116be4d317a37c7db7207598b63a32c31a24a822627838df1126c7",
+      "bytes": 747249
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "고요한 샘물",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-a4bf23dc9b21",
+      "art_key": "art-sha256:6fb72580a6a3ce009933cc824149dd4c475518320699b9b5b8865b8ce8ee9757",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/고요한 샘물.png",
+      "sha256": "6fb72580a6a3ce009933cc824149dd4c475518320699b9b5b8865b8ce8ee9757",
+      "original_sha256": "6fb72580a6a3ce009933cc824149dd4c475518320699b9b5b8865b8ce8ee9757",
+      "bytes": 635774
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "생명의 샘",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-be45c371c22e",
+      "art_key": "art-sha256:7b938f2a18a556fdee7e728c443252e9cc872f87c499fe9bb5c5e387874d643f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/생명의 샘.png",
+      "sha256": "7b938f2a18a556fdee7e728c443252e9cc872f87c499fe9bb5c5e387874d643f",
+      "original_sha256": "7b938f2a18a556fdee7e728c443252e9cc872f87c499fe9bb5c5e387874d643f",
+      "bytes": 898518
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "정화의 샘",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-bfde4095f4b6",
+      "art_key": "art-sha256:2020bd5bf04387024c8c81e37fca40de6c6c9b9c8193d38c4f01e49af9512aec",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/정화의 샘.png",
+      "sha256": "2020bd5bf04387024c8c81e37fca40de6c6c9b9c8193d38c4f01e49af9512aec",
+      "original_sha256": "2020bd5bf04387024c8c81e37fca40de6c6c9b9c8193d38c4f01e49af9512aec",
+      "bytes": 913697
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "생명을 품은 물결",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-6c0677f85b20",
+      "art_key": "art-sha256:785e725b6f511b341fcf45f8780fe764f50671c164a580f58c929bab207e47ae",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/생명을 품은 물결.png",
+      "sha256": "785e725b6f511b341fcf45f8780fe764f50671c164a580f58c929bab207e47ae",
+      "original_sha256": "785e725b6f511b341fcf45f8780fe764f50671c164a580f58c929bab207e47ae",
+      "bytes": 858603
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "대지의 수호",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-0f32e91cf83b",
+      "art_key": "art-sha256:73c0780650e64dfb4b9860061e0630202acb1900edc3e7140e83477f56d3415b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/대지의 수호.png",
+      "sha256": "73c0780650e64dfb4b9860061e0630202acb1900edc3e7140e83477f56d3415b",
+      "original_sha256": "73c0780650e64dfb4b9860061e0630202acb1900edc3e7140e83477f56d3415b",
+      "bytes": 700300
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "가시 돋친 암석",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-a24edb6b2a5a",
+      "art_key": "art-sha256:05392ce0c53c6615b8069f11cfddfe76379012a6728afefcf66f48a88d3f764b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/가시 돋친 암석.png",
+      "sha256": "05392ce0c53c6615b8069f11cfddfe76379012a6728afefcf66f48a88d3f764b",
+      "original_sha256": "05392ce0c53c6615b8069f11cfddfe76379012a6728afefcf66f48a88d3f764b",
+      "bytes": 742510
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "대지의 축복",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-ab2e4ae3f32c",
+      "art_key": "art-sha256:2bea37bb38f28261c7967ff47cd6ff25675b906639ced4b4da6db7c0fc89251b",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/대지의 축복.png",
+      "sha256": "2bea37bb38f28261c7967ff47cd6ff25675b906639ced4b4da6db7c0fc89251b",
+      "original_sha256": "2bea37bb38f28261c7967ff47cd6ff25675b906639ced4b4da6db7c0fc89251b",
+      "bytes": 854369
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "굳건한 수호",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-60f245a638e6",
+      "art_key": "art-sha256:fbabbe0ec8ec923f00aa6d878f771f8cf72c21e42d2bd10be9c96ae5ec8f8594",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/굳건한 수호.png",
+      "sha256": "fbabbe0ec8ec923f00aa6d878f771f8cf72c21e42d2bd10be9c96ae5ec8f8594",
+      "original_sha256": "fbabbe0ec8ec923f00aa6d878f771f8cf72c21e42d2bd10be9c96ae5ec8f8594",
+      "bytes": 620627
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "대지의 반격",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-113d8031128f",
+      "art_key": "art-sha256:f7434ccca836112d15ffce462017bbaf8450be57907e4a6d4cf4c8b97ca77ebb",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/대지의 반격.png",
+      "sha256": "f7434ccca836112d15ffce462017bbaf8450be57907e4a6d4cf4c8b97ca77ebb",
+      "original_sha256": "f7434ccca836112d15ffce462017bbaf8450be57907e4a6d4cf4c8b97ca77ebb",
+      "bytes": 862079
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "속박 주술",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-2b66ccef7e80",
+      "art_key": "art-sha256:ab7aba9ee498b7e8fc8ae2c03b9f05ce357d2571939d5c2acfcf22aca6adb519",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/속박 주술.png",
+      "sha256": "ab7aba9ee498b7e8fc8ae2c03b9f05ce357d2571939d5c2acfcf22aca6adb519",
+      "original_sha256": "ab7aba9ee498b7e8fc8ae2c03b9f05ce357d2571939d5c2acfcf22aca6adb519",
+      "bytes": 979330
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "균열 주술",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-6b6094acea07",
+      "art_key": "art-sha256:ae1fb29b530d6f745df42133ebb0783f0d34289bca4b7168a84c2efc4b71854e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/균열 주술.png",
+      "sha256": "ae1fb29b530d6f745df42133ebb0783f0d34289bca4b7168a84c2efc4b71854e",
+      "original_sha256": "ae1fb29b530d6f745df42133ebb0783f0d34289bca4b7168a84c2efc4b71854e",
+      "bytes": 1094899
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "억제 주술",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-d8d224e8caaa",
+      "art_key": "art-sha256:771c6425680d480b8e294bc738816c67365631fb4ddecc6ed454891b39c7eaaa",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/억제 주술.png",
+      "sha256": "771c6425680d480b8e294bc738816c67365631fb4ddecc6ed454891b39c7eaaa",
+      "original_sha256": "771c6425680d480b8e294bc738816c67365631fb4ddecc6ed454891b39c7eaaa",
+      "bytes": 711019
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "반전 파동",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-5b9a61275420",
+      "art_key": "art-sha256:6892543bd5635e30054e56eb03d2d387569f4c8297c1d1af2919da6e06214c4e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/반전 파동.png",
+      "sha256": "6892543bd5635e30054e56eb03d2d387569f4c8297c1d1af2919da6e06214c4e",
+      "original_sha256": "6892543bd5635e30054e56eb03d2d387569f4c8297c1d1af2919da6e06214c4e",
+      "bytes": 920308
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "해체 주술",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-dff550b8a022",
+      "art_key": "art-sha256:b30a91bfd79d678cd3df9e5fecd2ee8879b9e60b0e0e988679c67579c3686202",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/해체 주술.png",
+      "sha256": "b30a91bfd79d678cd3df9e5fecd2ee8879b9e60b0e0e988679c67579c3686202",
+      "original_sha256": "b30a91bfd79d678cd3df9e5fecd2ee8879b9e60b0e0e988679c67579c3686202",
+      "bytes": 975908
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "침묵의 장막",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-de95c265bfc9",
+      "art_key": "art-sha256:0de22d0002975eb8a5cc450e27bcd454d99228fbb06ccaeca967181c4ffbcd82",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/침묵의 장막.png",
+      "sha256": "0de22d0002975eb8a5cc450e27bcd454d99228fbb06ccaeca967181c4ffbcd82",
+      "original_sha256": "0de22d0002975eb8a5cc450e27bcd454d99228fbb06ccaeca967181c4ffbcd82",
+      "bytes": 1472412
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "강제 속박",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-af5275698173",
+      "art_key": "art-sha256:7d79ab6e046b25e7fc60b4070524488cf5ad5864fc723aa0a7149adc1d3db4c2",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/강제 속박.png",
+      "sha256": "7d79ab6e046b25e7fc60b4070524488cf5ad5864fc723aa0a7149adc1d3db4c2",
+      "original_sha256": "7d79ab6e046b25e7fc60b4070524488cf5ad5864fc723aa0a7149adc1d3db4c2",
+      "bytes": 1150790
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "정신 집중",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-b519cb21dc07",
+      "art_key": "art-sha256:1ea3d884140673fbaf7bf116efed3a6afa48b7947a239aef5d235e2c5607f637",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/정신 집중.png",
+      "sha256": "1ea3d884140673fbaf7bf116efed3a6afa48b7947a239aef5d235e2c5607f637",
+      "original_sha256": "1ea3d884140673fbaf7bf116efed3a6afa48b7947a239aef5d235e2c5607f637",
+      "bytes": 779665
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "검과 주술",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-9781d3b061e6",
+      "art_key": "art-sha256:39aba13c3bc77ccc9d996be0a02419b9033010919f7487084b401a94b0fe2161",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/검과 주술.png",
+      "sha256": "39aba13c3bc77ccc9d996be0a02419b9033010919f7487084b401a94b0fe2161",
+      "original_sha256": "39aba13c3bc77ccc9d996be0a02419b9033010919f7487084b401a94b0fe2161",
+      "bytes": 917753
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "주술의 잔향",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-3e5f416d2c12",
+      "art_key": "art-sha256:404db57489cef510e9b686bfd0a37ea240d1109f7fa257695ca79b3eac42c5b3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/주술의 잔향.png",
+      "sha256": "404db57489cef510e9b686bfd0a37ea240d1109f7fa257695ca79b3eac42c5b3",
+      "original_sha256": "404db57489cef510e9b686bfd0a37ea240d1109f7fa257695ca79b3eac42c5b3",
+      "bytes": 1087785
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "잔향의 방벽",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-e2981955e265",
+      "art_key": "art-sha256:8b398ee047fc766cf2f0501181a2a8206ab26ee26b76f653c3edc62a53cf2731",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/잔향의 방벽.png",
+      "sha256": "8b398ee047fc766cf2f0501181a2a8206ab26ee26b76f653c3edc62a53cf2731",
+      "original_sha256": "8b398ee047fc766cf2f0501181a2a8206ab26ee26b76f653c3edc62a53cf2731",
+      "bytes": 1262968
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "신비술의 이해",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-9782a977782c",
+      "art_key": "art-sha256:923d96954cb603837d1d7a53b205f84fc9a93e6ea1924f90ca44888c4a82d62e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/신비술의 이해.png",
+      "sha256": "923d96954cb603837d1d7a53b205f84fc9a93e6ea1924f90ca44888c4a82d62e",
+      "original_sha256": "923d96954cb603837d1d7a53b205f84fc9a93e6ea1924f90ca44888c4a82d62e",
+      "bytes": 998947
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "깊은 유대",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-51aab481b5ea",
+      "art_key": "art-sha256:64ab26821ccfd7191dd7bc39a7c55183f4ce6daf60ab5ee8fb01a0a6bbe33723",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/깊은 유대.png",
+      "sha256": "64ab26821ccfd7191dd7bc39a7c55183f4ce6daf60ab5ee8fb01a0a6bbe33723",
+      "original_sha256": "64ab26821ccfd7191dd7bc39a7c55183f4ce6daf60ab5ee8fb01a0a6bbe33723",
+      "bytes": 597471
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "서로를 지켜주는 마음",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-d9bd1bba2889",
+      "art_key": "art-sha256:40efb52d1b4d11f0429475a93b5e11d54e5731f7ed5d4b1559f39bec6a078cd5",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/서로를 지켜주는 마음.png",
+      "sha256": "40efb52d1b4d11f0429475a93b5e11d54e5731f7ed5d4b1559f39bec6a078cd5",
+      "original_sha256": "40efb52d1b4d11f0429475a93b5e11d54e5731f7ed5d4b1559f39bec6a078cd5",
+      "bytes": 663961
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "소중한 동반자들",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-rubelia-6ce44c92abdc",
+      "art_key": "art-sha256:6954b014b5ab62e77bde61a54063e21f953d4e4d4cb3749c040f3ef108e2fc77",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "rubelia/소중한 동반자들.png",
+      "sha256": "6954b014b5ab62e77bde61a54063e21f953d4e4d4cb3749c040f3ef108e2fc77",
+      "original_sha256": "6954b014b5ab62e77bde61a54063e21f953d4e4d4cb3749c040f3ef108e2fc77",
+      "bytes": 654992
+    },
+    {
+      "owner": "루벨리아",
+      "approved_name": "순환하는 물",
+      "asset_group": "생성 전용",
+      "kb_card_key": "KB-CARD-rubelia-c34b9dfd13e9",
+      "art_key": "art-sha256:83ab7efe32e3aa4d399651700d8eea3bb2222474663d23ecae4b8149e37f7f70",
+      "variants": [
+        "base"
+      ],
+      "path": "generated/rubelia/순환하는 물.png",
+      "sha256": "83ab7efe32e3aa4d399651700d8eea3bb2222474663d23ecae4b8149e37f7f70",
+      "original_sha256": "83ab7efe32e3aa4d399651700d8eea3bb2222474663d23ecae4b8149e37f7f70",
+      "bytes": 456086
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "근접 격투술",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-9624dbe7fce1",
+      "art_key": "art-sha256:26eb9783e93116241debd424d28ee224571127f406e6f72b7f99e3b5aebd310d",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/근접 격투술.png",
+      "sha256": "26eb9783e93116241debd424d28ee224571127f406e6f72b7f99e3b5aebd310d",
+      "original_sha256": "26eb9783e93116241debd424d28ee224571127f406e6f72b7f99e3b5aebd310d",
+      "bytes": 630905
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "중갑 방어",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-8d97fd0d3b46",
+      "art_key": "art-sha256:acd823869c65cf5bbe59a3558e0c1facd25ab718c9505dc835fd7837b8fc2a53",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/중갑 방어.png",
+      "sha256": "acd823869c65cf5bbe59a3558e0c1facd25ab718c9505dc835fd7837b8fc2a53",
+      "original_sha256": "acd823869c65cf5bbe59a3558e0c1facd25ab718c9505dc835fd7837b8fc2a53",
+      "bytes": 676495
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "기체 오버클럭",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-692246337507",
+      "art_key": "art-sha256:fd550b514ed70619f484bde2d58bf77ee9eb1a653c355c3289ae0142770ab86c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/기체 오버클럭.png",
+      "sha256": "fd550b514ed70619f484bde2d58bf77ee9eb1a653c355c3289ae0142770ab86c",
+      "original_sha256": "fd550b514ed70619f484bde2d58bf77ee9eb1a653c355c3289ae0142770ab86c",
+      "bytes": 641667
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "긴급 방호 체계",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-5b705f1e3e5d",
+      "art_key": "art-sha256:151cc94c32610044d5ed25d9c8765e76bf32344aa171477625fb30e2108f38e0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/긴급 방호 체계.png",
+      "sha256": "151cc94c32610044d5ed25d9c8765e76bf32344aa171477625fb30e2108f38e0",
+      "original_sha256": "151cc94c32610044d5ed25d9c8765e76bf32344aa171477625fb30e2108f38e0",
+      "bytes": 850961
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "무리한 투자",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-3ef8f570997e",
+      "art_key": "art-sha256:452a0553281d2eab956548e3de672a072ccd38d44b7eac781c3b9f239e30c208",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/무리한 투자.png",
+      "sha256": "452a0553281d2eab956548e3de672a072ccd38d44b7eac781c3b9f239e30c208",
+      "original_sha256": "452a0553281d2eab956548e3de672a072ccd38d44b7eac781c3b9f239e30c208",
+      "bytes": 732911
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "외상 거래",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-3c5fa467f6fd",
+      "art_key": "art-sha256:810bd22cd17df025c6804790a278996e28fb2c3fb09353e18b21a6dd03078425",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/외상 거래.png",
+      "sha256": "810bd22cd17df025c6804790a278996e28fb2c3fb09353e18b21a6dd03078425",
+      "original_sha256": "810bd22cd17df025c6804790a278996e28fb2c3fb09353e18b21a6dd03078425",
+      "bytes": 634601
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "고위험 고수익",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-3c06f1d87b6b",
+      "art_key": "art-sha256:95b0034bd88330bd0e0f7c4b41ac38ea09cb98888c0547a77295a3195e17a54f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/고위험 고수익.png",
+      "sha256": "95b0034bd88330bd0e0f7c4b41ac38ea09cb98888c0547a77295a3195e17a54f",
+      "original_sha256": "95b0034bd88330bd0e0f7c4b41ac38ea09cb98888c0547a77295a3195e17a54f",
+      "bytes": 614085
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "한도 초과",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-e18d0864f478",
+      "art_key": "art-sha256:0d30a44c2defe889125d2dc67c6b1e31fd0aa809402fd21aebf4094825325c31",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/한도 초과.png",
+      "sha256": "0d30a44c2defe889125d2dc67c6b1e31fd0aa809402fd21aebf4094825325c31",
+      "original_sha256": "0d30a44c2defe889125d2dc67c6b1e31fd0aa809402fd21aebf4094825325c31",
+      "bytes": 630494
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "오류 수정",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-32063306401a",
+      "art_key": "art-sha256:841dc32521d9ff46c4d1032a1f6a29020ed5900883c8c915f8e7f9be4d87ca22",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/오류 수정.png",
+      "sha256": "841dc32521d9ff46c4d1032a1f6a29020ed5900883c8c915f8e7f9be4d87ca22",
+      "original_sha256": "841dc32521d9ff46c4d1032a1f6a29020ed5900883c8c915f8e7f9be4d87ca22",
+      "bytes": 694063
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "손실 처리",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-0072e1cd0086",
+      "art_key": "art-sha256:94dd3d44fd914a0cf3ed5aec51db1fb01910d11b603ae64ccdbbe23d73c850fc",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/손실 처리.png",
+      "sha256": "94dd3d44fd914a0cf3ed5aec51db1fb01910d11b603ae64ccdbbe23d73c850fc",
+      "original_sha256": "94dd3d44fd914a0cf3ed5aec51db1fb01910d11b603ae64ccdbbe23d73c850fc",
+      "bytes": 744944
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "부실채권 정리",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-46dd8bc848fc",
+      "art_key": "art-sha256:b71a944f36d3cb92aa0a5ebe6b9fcc5c7fd25c35496286dadef88749a318e0f0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/부실채권 정리.png",
+      "sha256": "b71a944f36d3cb92aa0a5ebe6b9fcc5c7fd25c35496286dadef88749a318e0f0",
+      "original_sha256": "b71a944f36d3cb92aa0a5ebe6b9fcc5c7fd25c35496286dadef88749a318e0f0",
+      "bytes": 697511
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "채무불이행",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-fe5939b966e3",
+      "art_key": "art-sha256:953772bdb3b86c331b00ce7bc29327e701f8c5394242cc1a811faf4d4bde4d8e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/채무불이행.png",
+      "sha256": "953772bdb3b86c331b00ce7bc29327e701f8c5394242cc1a811faf4d4bde4d8e",
+      "original_sha256": "953772bdb3b86c331b00ce7bc29327e701f8c5394242cc1a811faf4d4bde4d8e",
+      "bytes": 712000
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "손실의 전가",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-7d26b2e2ba4a",
+      "art_key": "art-sha256:9378fc58e7ddc295b81e9bce2d7fa82297234362376dbb1f23d2ea34dd34dc29",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/손실의 전가.png",
+      "sha256": "9378fc58e7ddc295b81e9bce2d7fa82297234362376dbb1f23d2ea34dd34dc29",
+      "original_sha256": "9378fc58e7ddc295b81e9bce2d7fa82297234362376dbb1f23d2ea34dd34dc29",
+      "bytes": 759687
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "자동 오류 검출",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-3225376b984a",
+      "art_key": "art-sha256:7c16d9d0e64975ee959245229f11a4932e672d9cbef0cc6f908ca135c8e59d99",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/자동 오류 검출.png",
+      "sha256": "7c16d9d0e64975ee959245229f11a4932e672d9cbef0cc6f908ca135c8e59d99",
+      "original_sha256": "7c16d9d0e64975ee959245229f11a4932e672d9cbef0cc6f908ca135c8e59d99",
+      "bytes": 784221
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "손실의 자산화",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-df42979562fd",
+      "art_key": "art-sha256:7a57639247b07f62a201d782990a29c3595e259f70313467d352854f93832716",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/손실의 자산화.png",
+      "sha256": "7a57639247b07f62a201d782990a29c3595e259f70313467d352854f93832716",
+      "original_sha256": "7a57639247b07f62a201d782990a29c3595e259f70313467d352854f93832716",
+      "bytes": 757357
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "채권 설정",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-aff1d3876d9a",
+      "art_key": "art-sha256:76c9ca69ef251890a0960190fa960e2716764646b4273b1ea465a4a0be1dfc28",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/채권 설정.png",
+      "sha256": "76c9ca69ef251890a0960190fa960e2716764646b4273b1ea465a4a0be1dfc28",
+      "original_sha256": "76c9ca69ef251890a0960190fa960e2716764646b4273b1ea465a4a0be1dfc28",
+      "bytes": 772567
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "독촉장",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-3677e404e10a",
+      "art_key": "art-sha256:de9445acff52d2b715a5c647930f4a03d0684b37d4f8104e168fa74bdbf8689a",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/독촉장.png",
+      "sha256": "de9445acff52d2b715a5c647930f4a03d0684b37d4f8104e168fa74bdbf8689a",
+      "original_sha256": "de9445acff52d2b715a5c647930f4a03d0684b37d4f8104e168fa74bdbf8689a",
+      "bytes": 781346
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "강압적 협상",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-66ffcee0d040",
+      "art_key": "art-sha256:e90e4d702c83a03c9015a61a7ed705f2082f1f46d7512305d66d37689975ef2e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/강압적 협상.png",
+      "sha256": "e90e4d702c83a03c9015a61a7ed705f2082f1f46d7512305d66d37689975ef2e",
+      "original_sha256": "e90e4d702c83a03c9015a61a7ed705f2082f1f46d7512305d66d37689975ef2e",
+      "bytes": 657265
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "미쳤습니까, 휴먼?",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-89f313fb71de",
+      "art_key": "art-sha256:83598393e1e273a3b92b55c9ea0238288089e4ddac79b6e948030cacbe924243",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/미쳤습니까, 휴먼.png",
+      "sha256": "83598393e1e273a3b92b55c9ea0238288089e4ddac79b6e948030cacbe924243",
+      "original_sha256": "83598393e1e273a3b92b55c9ea0238288089e4ddac79b6e948030cacbe924243",
+      "bytes": 578676
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "담보 압류",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-ac16f4d3b974",
+      "art_key": "art-sha256:3635f22697ab8f90eb2a9d14208b274ac5d97d40c55969c2f1ecacb3fec8c72e",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/담보 압류.png",
+      "sha256": "3635f22697ab8f90eb2a9d14208b274ac5d97d40c55969c2f1ecacb3fec8c72e",
+      "original_sha256": "3635f22697ab8f90eb2a9d14208b274ac5d97d40c55969c2f1ecacb3fec8c72e",
+      "bytes": 877277
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "정당한 물리적 추심",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-8b6627af0f5c",
+      "art_key": "art-sha256:1120466eaccdf8b4fc0ea8fcc56944242422435623f53f7011ce5f4dcbca717f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/정당한 물리적 추심.png",
+      "sha256": "1120466eaccdf8b4fc0ea8fcc56944242422435623f53f7011ce5f4dcbca717f",
+      "original_sha256": "1120466eaccdf8b4fc0ea8fcc56944242422435623f53f7011ce5f4dcbca717f",
+      "bytes": 774694
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "강제 집행",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-32b028a9e6e4",
+      "art_key": "art-sha256:a6671260580275da96013ae30a5926e40712b464977807402d6cbd195450e73c",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/강제 집행.png",
+      "sha256": "a6671260580275da96013ae30a5926e40712b464977807402d6cbd195450e73c",
+      "original_sha256": "a6671260580275da96013ae30a5926e40712b464977807402d6cbd195450e73c",
+      "bytes": 663394
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "채무자 명단",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-e7b67156c37b",
+      "art_key": "art-sha256:f33c211329295002f134a6e02ee81fc45d162ae375e4b704ab5223882c083e56",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/채무자 명단.png",
+      "sha256": "f33c211329295002f134a6e02ee81fc45d162ae375e4b704ab5223882c083e56",
+      "original_sha256": "f33c211329295002f134a6e02ee81fc45d162ae375e4b704ab5223882c083e56",
+      "bytes": 736358
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "미수금 회수",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-792c827a2336",
+      "art_key": "art-sha256:804b03fc4f0d5869b77b9360aa30d28ca34fdb6d0067d0bc0ad0fac827f8b2e3",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/미수금 회수.png",
+      "sha256": "804b03fc4f0d5869b77b9360aa30d28ca34fdb6d0067d0bc0ad0fac827f8b2e3",
+      "original_sha256": "804b03fc4f0d5869b77b9360aa30d28ca34fdb6d0067d0bc0ad0fac827f8b2e3",
+      "bytes": 587229
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "시리우스 론",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-9f6d12a18fed",
+      "art_key": "art-sha256:5e379d57d96935f57f687c7cf39673a5c16649415f01d2694e418fbc6ddf09e6",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/시리우스 론.png",
+      "sha256": "5e379d57d96935f57f687c7cf39673a5c16649415f01d2694e418fbc6ddf09e6",
+      "original_sha256": "5e379d57d96935f57f687c7cf39673a5c16649415f01d2694e418fbc6ddf09e6",
+      "bytes": 953883
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "채무 재조정",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-30f5ccf405fa",
+      "art_key": "art-sha256:1d390951648fa9671458faa3a8a524b69f6d4d385a471ca4d79b7e26aeaa7dd0",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/채무 재조정.png",
+      "sha256": "1d390951648fa9671458faa3a8a524b69f6d4d385a471ca4d79b7e26aeaa7dd0",
+      "original_sha256": "1d390951648fa9671458faa3a8a524b69f6d4d385a471ca4d79b7e26aeaa7dd0",
+      "bytes": 871753
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "협상 결렬",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-3e50b84054a2",
+      "art_key": "art-sha256:782ed09630034ebdd3215dc8f2e655652288751e87494098706917706849b7a9",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/협상 결렬.png",
+      "sha256": "782ed09630034ebdd3215dc8f2e655652288751e87494098706917706849b7a9",
+      "original_sha256": "782ed09630034ebdd3215dc8f2e655652288751e87494098706917706849b7a9",
+      "bytes": 591376
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "전력 강타",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-980d00e96f50",
+      "art_key": "art-sha256:0b0b417ba413321e053818849eb6b62ffd26162f7e699ed462e8a3f679b7ed0f",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/전력 강타.png",
+      "sha256": "0b0b417ba413321e053818849eb6b62ffd26162f7e699ed462e8a3f679b7ed0f",
+      "original_sha256": "0b0b417ba413321e053818849eb6b62ffd26162f7e699ed462e8a3f679b7ed0f",
+      "bytes": 671263
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "준비 운동",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-e1e479ae2f88",
+      "art_key": "art-sha256:eac1ad85719934c7c58aee106f9f05048e3bac75ecddd4d8416b767b6243ecd7",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/준비 운동.png",
+      "sha256": "eac1ad85719934c7c58aee106f9f05048e3bac75ecddd4d8416b767b6243ecd7",
+      "original_sha256": "eac1ad85719934c7c58aee106f9f05048e3bac75ecddd4d8416b767b6243ecd7",
+      "bytes": 759607
+    },
+    {
+      "owner": "시리우스",
+      "approved_name": "기계의 육체",
+      "asset_group": "기본",
+      "kb_card_key": "KB-CARD-sirius-68fbde52013b",
+      "art_key": "art-sha256:845f876376c76166dcc1d5a32f84350d00876033ab1392958e10a8886f8a0391",
+      "variants": [
+        "base",
+        "upgraded"
+      ],
+      "path": "sirius/기계의 육체.png",
+      "sha256": "845f876376c76166dcc1d5a32f84350d00876033ab1392958e10a8886f8a0391",
+      "original_sha256": "845f876376c76166dcc1d5a32f84350d00876033ab1392958e10a8886f8a0391",
+      "bytes": 995718
+    },
+    {
+      "owner": "교란",
+      "approved_name": "잡음",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:3794b51c3e87d7dc1201fa544f3df3e5ee79c93a8e700764cfc13944d7b3c948",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/잡음.png",
+      "sha256": "3794b51c3e87d7dc1201fa544f3df3e5ee79c93a8e700764cfc13944d7b3c948",
+      "original_sha256": "3794b51c3e87d7dc1201fa544f3df3e5ee79c93a8e700764cfc13944d7b3c948",
+      "bytes": 463103
+    },
+    {
+      "owner": "교란",
+      "approved_name": "파편",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:2d5048d95b92dbe3df0b11964140ed33e3f1bb09b0683657257f9e4b0b038049",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/파편.png",
+      "sha256": "2d5048d95b92dbe3df0b11964140ed33e3f1bb09b0683657257f9e4b0b038049",
+      "original_sha256": "2d5048d95b92dbe3df0b11964140ed33e3f1bb09b0683657257f9e4b0b038049",
+      "bytes": 497573
+    },
+    {
+      "owner": "교란",
+      "approved_name": "신경 교란",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:65c2c60d397a6887df001f9a96b2121fe440c1cffb8d50ba1886bfa4389e700e",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/신경 교란.png",
+      "sha256": "65c2c60d397a6887df001f9a96b2121fe440c1cffb8d50ba1886bfa4389e700e",
+      "original_sha256": "65c2c60d397a6887df001f9a96b2121fe440c1cffb8d50ba1886bfa4389e700e",
+      "bytes": 571746
+    },
+    {
+      "owner": "교란",
+      "approved_name": "불안정한 전하",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:0310338780742f7a80524152f455d151d60d809623a35a2fb24a04bc61762cae",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/불안정한 전하.png",
+      "sha256": "0310338780742f7a80524152f455d151d60d809623a35a2fb24a04bc61762cae",
+      "original_sha256": "0310338780742f7a80524152f455d151d60d809623a35a2fb24a04bc61762cae",
+      "bytes": 656229
+    },
+    {
+      "owner": "교란",
+      "approved_name": "부식",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:70954280a7cba27d26ccc1e182bcf266f6981103b3e97769a6564a3d4c9422fe",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/부식.png",
+      "sha256": "70954280a7cba27d26ccc1e182bcf266f6981103b3e97769a6564a3d4c9422fe",
+      "original_sha256": "70954280a7cba27d26ccc1e182bcf266f6981103b3e97769a6564a3d4c9422fe",
+      "bytes": 564779
+    },
+    {
+      "owner": "교란",
+      "approved_name": "점착물",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:6f5804949936191c9a5942b61177ea1a01988bfded9e4e50d27cd93eb127d2ea",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/점착물.png",
+      "sha256": "6f5804949936191c9a5942b61177ea1a01988bfded9e4e50d27cd93eb127d2ea",
+      "original_sha256": "6f5804949936191c9a5942b61177ea1a01988bfded9e4e50d27cd93eb127d2ea",
+      "bytes": 643027
+    },
+    {
+      "owner": "교란",
+      "approved_name": "침식",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:c6f45988d493b86e504f99e6c6a0e5887a07c1f61fc544bc52e92276079eda30",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/침식.png",
+      "sha256": "c6f45988d493b86e504f99e6c6a0e5887a07c1f61fc544bc52e92276079eda30",
+      "original_sha256": "c6f45988d493b86e504f99e6c6a0e5887a07c1f61fc544bc52e92276079eda30",
+      "bytes": 634177
+    },
+    {
+      "owner": "교란",
+      "approved_name": "인지 봉쇄",
+      "asset_group": "일반 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:96750e0a1ad84e390b5e6e70abda916045159e98f859b9fc2d4cad3a294b2cad",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/standard/인지 봉쇄.png",
+      "sha256": "96750e0a1ad84e390b5e6e70abda916045159e98f859b9fc2d4cad3a294b2cad",
+      "original_sha256": "96750e0a1ad84e390b5e6e70abda916045159e98f859b9fc2d4cad3a294b2cad",
+      "bytes": 624259
+    },
+    {
+      "owner": "교란",
+      "approved_name": "오염 잡음",
+      "asset_group": "오염 변형 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:e15946b3c23be939f667ec5b8a595125eb91497585b8a1883726b2d60747c8ec",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/polluted/오염 잡음.png",
+      "sha256": "e15946b3c23be939f667ec5b8a595125eb91497585b8a1883726b2d60747c8ec",
+      "original_sha256": "e15946b3c23be939f667ec5b8a595125eb91497585b8a1883726b2d60747c8ec",
+      "bytes": 397820
+    },
+    {
+      "owner": "교란",
+      "approved_name": "오염 부식",
+      "asset_group": "오염 변형 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:81667ad182beb64240e27a5fb9d5c270e8d289d3deeca2e3132a395b9a61a20c",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/polluted/오염 부식.png",
+      "sha256": "81667ad182beb64240e27a5fb9d5c270e8d289d3deeca2e3132a395b9a61a20c",
+      "original_sha256": "81667ad182beb64240e27a5fb9d5c270e8d289d3deeca2e3132a395b9a61a20c",
+      "bytes": 769104
+    },
+    {
+      "owner": "교란",
+      "approved_name": "오염 신경",
+      "asset_group": "오염 변형 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:8a592d54369697b0fe3d1835dd96c91210217265c19a0da94412843dd951864e",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/polluted/오염 신경.png",
+      "sha256": "8a592d54369697b0fe3d1835dd96c91210217265c19a0da94412843dd951864e",
+      "original_sha256": "8a592d54369697b0fe3d1835dd96c91210217265c19a0da94412843dd951864e",
+      "bytes": 724378
+    },
+    {
+      "owner": "교란",
+      "approved_name": "오염 침식",
+      "asset_group": "오염 변형 교란",
+      "kb_card_key": null,
+      "art_key": "art-sha256:b8dd791cdf87830a1c1838eb011f210a0a4ee36f08c3b1a7721cd52756bd3e5b",
+      "variants": [
+        "base"
+      ],
+      "path": "disruption/polluted/오염 침식.png",
+      "sha256": "b8dd791cdf87830a1c1838eb011f210a0a4ee36f08c3b1a7721cd52756bd3e5b",
+      "original_sha256": "b8dd791cdf87830a1c1838eb011f210a0a4ee36f08c3b1a7721cd52756bd3e5b",
+      "bytes": 515890
+    }
+  ],
+  "aliases": [
+    {
+      "name": "오염 전하",
+      "art_key": "art-sha256:0310338780742f7a80524152f455d151d60d809623a35a2fb24a04bc61762cae",
+      "path": "disruption/standard/불안정한 전하.png",
+      "sha256": "0310338780742f7a80524152f455d151d60d809623a35a2fb24a04bc61762cae"
+    }
+  ]
+}
