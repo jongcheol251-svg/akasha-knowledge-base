@@ -1,4 +1,4 @@
-# 현재 상태 · 2026-11-27 KST
+# 현재 상태 · 2026-11-28 KST
 
 | 구분 | 확인된 기준 |
 |---|---|
@@ -14,3 +14,6 @@
 - [현재 인수인계 §5–8](08_roadmap/HANDOFF_V15_REBOOT_04_C.md) · KB-7d16064ff4ab16cb
 - [4-B 최신 승인 원문](07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) · KB-0e6721e15cc1b4d5
 - [구현 반환 검증 기록](07_approvals/RETURN_VERIFICATION_V14.json) · KB-4e473925de03eb68
+
+## 2026-11-28 플레이 피드백 편입
+총감독 요청에 따라 [PLAYTEST FEEDBACK v1.0](08_roadmap/PLAYTEST_FEEDBACK_V1_0.md)을 후속 기획 기준으로 추가한다. 04-C 조건부 카드 강조, 04-D 조건 매핑/피격 초상화, 04-E OFFLINE 및 공통 대화 호환, 04-F 적 순차 행동/중상 표시, 04-G 승인 항목 통합 및 VFX 연결 기반을 검토한다. 영입·알피·휴식·프롤로그 개정·공통 대화 완성·VFX 자산 적용은 후속 작업으로 보존한다. 상세 승인과 구현은 별도이며 기존 실행 기준 및 단계 순서는 유지한다. 기존 v1.5 인수인계와 함께 신규 기록을 읽는다.
