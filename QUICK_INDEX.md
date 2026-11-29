@@ -22,3 +22,8 @@
 [루이](02_characters/louis/README.md) · [루벨리아](02_characters/rubelia/README.md) · [보든](02_characters/borden/README.md) · [시리우스](02_characters/sirius/README.md) · [리샤](02_characters/risha/README.md) · [백하](02_characters/baekha/README.md)
 
 [작업별 읽기 순서](08_roadmap/TASK_CONTEXT_GUIDE.md) · [전체 자료 검색](MASTER_INDEX.md)
+
+
+## 2026-11-29 정합성 점검 승인
+총감독 승인: 차기 구현 폰트 Chakra Petch / D2Coding / IBM Plex Sans KR / Noto Serif KR. 기존 Pretendard 실행 이력 보존. OPERATION/OPERATOR 분리 유지, 미개방·미편성 표시 범위는 04-E 목업 이후 결정. 주인공은 자신이 신비술사라는 사실을 확신하지 않고 짐작한다. 기존 독백 수정본 보존, 삽입 및 원고 개정 별도. 카드 조건 강조 공통 노란색 최신 승인 우선. 04-C/D 승인 완료, 04-E E1 재개. 실제 구현 미실시.
+[정합성 점검 승인 원문](07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md)
