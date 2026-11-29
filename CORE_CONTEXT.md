@@ -1,6 +1,6 @@
 # 먼빛의 항로 · 창작 담당자 탐색 안내
 
-> **최신 재개 안내 (2026-11-30 KST):** R6-2 승인 완료. R6-3 총감독 직접 수정: P04 단계/턴 한도 삭제(전투2회), M03 첫 턴 종료 원하는 수 유지/교란 허용(전투1회), RI03 표시문 '실제' 삭제. P21 개전HP 상한 폐지 및 M03 범용 전환 여부 확인 대기. [직접 수정 기록](07_approvals/REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01.md) · [R6-3 검토안 v0.2](08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md). R6-C01~04 전체 승인 대기, 109종 유지, M01 2회 승인 유지. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
+> **최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 유물 외형·NovelAI 자산화 검토**. [R6-3 최종 승인](07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, 프롬프트/파일 규격 제안 검토 대기, 실제 이미지 미제작/미검수. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
 
 ## 프로젝트와 읽기 순서
 
