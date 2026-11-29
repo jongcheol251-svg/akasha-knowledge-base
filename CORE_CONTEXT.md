@@ -1,6 +1,6 @@
 # 먼빛의 항로 · 창작 담당자 탐색 안내
 
-> **최신 재개 안내 (2026-11-30 KST):** [HANDOFF v1.7](08_roadmap/HANDOFF_V17_REBOOT_04_R_REVIEW.md) 및 [재개 지시](08_roadmap/RESUME.md) 우선. 04-R R1~R5 기획 승인109종, 신규 유물61종 독립 평가 보고서 수령 대기, 기존48종 참조. 실제 실행 기준 03.2 MONITOR v1.2. 아래의 구40종 유물 수량 및 04-C/E 재개 설명은 이전 시점의 역사적 기준이며 최신 승인 오버레이가 우선한다. 평가 후 R6/04-G 진행, 신규 창작 중단.
+> **최신 재개 안내 (2026-11-30 KST):** 독립 평가 3건 종합 완료 및 총감독 A01~A04 4/4 승인. 109종 기준선 유지, M01 이번 사용 비용만 -1 명확화, 수치·구조 비교안 및 R6-V01~10 채택(효과 변경 미승인). 현재 **04-R R6 획득·경제·지참 통합 설계 검토**. [종합 승인](07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md) · [R6 검토안](08_roadmap/REBOOT_04_R_R6_ACQUISITION_ECONOMY_DRAFT_V01.md). 실제 실행 REBOOT03.2 MONITOR v1.2, 신규 검수 NOT_RUN. 아래 독립 평가 대기 지시는 역사적 기록.
 
 ## 프로젝트와 읽기 순서
 
