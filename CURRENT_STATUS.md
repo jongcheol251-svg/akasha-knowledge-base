@@ -91,3 +91,7 @@
 
 ## 2026-11-29 04-E E5 최종 승인
 총감독 10/10 승인, 294개 매핑 중36 변경/258 유지. 신규 승인 JSON OPERATOR_DIALOGUE_WITH_EXPRESSIONS_E5_APPROVED_V01.json 별도 보존(차기 구현 기준), 기존 매핑/원고 불변. 눈 깜박임3~7초/130ms, Pained single, 타이핑38ms, 채널별 음향, 폰트4종 및 환경설정. [E5 승인 원문](07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md). E1~E5 마감, E6 통합 목업/기획 검수 재개. 원본 배포/실행 검수 NOT_RUN. 04-E 전체 마감은 E6 승인 이후.
+
+
+## 2026-11-29 04-E E6 v0.2 최종 승인 및 04-E 마감
+총감독 8/8 승인. AGENT 2×2 고정, 클릭 손패 전환, 미편성 빈칸/KO 위치 유지, 선택/대상 분리 및 기존 조작자 유지, PC 좌우/모바일 하단 OPERATOR 및 손패 전환, E1~E5 유지, E-T01~06 검수군 채택. [E6 승인 원문](07_approvals/REBOOT_04_E_E6_INTEGRATION_APPROVED_V02.md). **04-E 기획 완료, 04-F 공통 미결 재개**. 기존 승인 효과/원고 및 실행본 REBOOT03.2 유지. 실제 통합 구현 및 검수 NOT_RUN. 04-F Q10~12 등 원문 재조회 → 04-G → 총감독 구현 승인 → Codex 구현 → 05 → 06 순서 유지.
