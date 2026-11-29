@@ -1,3 +1,10 @@
+# 새 ChatGPT 채팅용 재개 지시서 — R6-2
+
+**최신 재개 안내 (2026-11-30 KST):** R6-1 R6-A01~A04 4/4 승인, M01 전투당 2회 상향 및 총감독 문구 확정. 전체109종/52·35·22/개인89·공유20 유지. 현재 **04-R R6-2 통합 효과·시너지 검토**. [R6-1 승인](../07_approvals/REBOOT_04_R_R6_ACQUISITION_ECONOMY_APPROVED_V01.md) · [R6-2 검토안](REBOOT_04_R_R6_INTEGRATION_DRAFT_V01.md). R6-2 신규 처리 순서는 검토 대기, 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN. 과거 M01 1회 및 평가 기준선은 역사 보존.
+
+다음: R6-2 신규 통합 판정 검토 및 승인 → R6-3 설명문 전수 감사 → R6-4 자산화 → R6 최종 승인 → 04-G → 구현 승인 → Codex04 → 05 → 06. 추가 창작 중단. 정확한 원문 참조 곤란 시 즉시 보고.
+
+## 역사 기록 — 이전 재개 지시
 # 새 ChatGPT 채팅용 재개 지시서 — R6 착수
 
 **최신 재개 안내 (2026-11-30 KST):** 독립 평가 3건 종합 완료 및 총감독 A01~A04 4/4 승인. 109종 기준선 유지, M01 이번 사용 비용만 -1 명확화, 수치·구조 비교안 및 R6-V01~10 채택(효과 변경 미승인). 현재 **04-R R6 획득·경제·지참 통합 설계 검토**. [종합 승인](../07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md) · [R6 검토안](REBOOT_04_R_R6_ACQUISITION_ECONOMY_DRAFT_V01.md). 실제 실행 REBOOT03.2 MONITOR v1.2, 신규 검수 NOT_RUN. 아래 독립 평가 대기 지시는 역사적 기록.
