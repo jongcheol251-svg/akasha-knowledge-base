@@ -1,12 +1,12 @@
 # 현재 상태 · 2026-11-30 KST
 
-**최신 재개 안내 (2026-11-30 KST):** R6-2 승인 완료. R6-3 총감독 직접 수정: P04 단계/턴 한도 삭제(전투2회), M03 첫 턴 종료 원하는 수 유지/교란 허용(전투1회), RI03 표시문 '실제' 삭제. P21 개전HP 상한 폐지 및 M03 범용 전환 여부 확인 대기. [직접 수정 기록](07_approvals/REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01.md) · [R6-3 검토안 v0.2](08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md). R6-C01~04 전체 승인 대기, 109종 유지, M01 2회 승인 유지. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
+**최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 유물 외형·NovelAI 자산화 검토**. [R6-3 최종 승인](07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, 프롬프트/파일 규격 제안 검토 대기, 실제 이미지 미제작/미검수. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
 
 | 구분 | 확인된 기준 |
 |---|---|
 | 실제 구현 반환 | REBOOT 03.2 — FAR LIGHT MONITOR v1.2 |
 | 최신 기획 승인 | 04-C/D/E/F 및 04-R R1~R5 마감, 신규 유물109종 승인. 구현 완료가 아니다. |
-| 재개 위치 | 04-R R6-3 유물 설명문 정합성 검토 |
+| 재개 위치 | 04-R R6-4 유물 외형·NovelAI 자산화 검토 |
 | 카드 아트 제작 | Codex v1.2 보고: 고유 아트 299/299, 정적 매핑 584판본. 원본 규격 286/299, 보정 13/13 적합 보고 및 총감독 적용 승인 완료. 실제 연결 NOT_RUN. |
 | 검토 주체 | 총감독. 4단계 구현과 정식 배포는 별도 승인 대상이다. |
 
@@ -194,3 +194,7 @@ R6 확률표·가격 유지안·후보 생성·지참 및 검수 세부 제안�
 
 ## 2026-11-30 R6-3 총감독 직접 수정
 **최신 재개 안내 (2026-11-30 KST):** R6-2 승인 완료. R6-3 총감독 직접 수정: P04 단계/턴 한도 삭제(전투2회), M03 첫 턴 종료 원하는 수 유지/교란 허용(전투1회), RI03 표시문 '실제' 삭제. P21 개전HP 상한 폐지 및 M03 범용 전환 여부 확인 대기. [직접 수정 기록](07_approvals/REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01.md) · [R6-3 검토안 v0.2](08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md). R6-C01~04 전체 승인 대기, 109종 유지, M01 2회 승인 유지. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
+
+
+## 2026-11-30 R6-3 승인 / R6-4 진입
+**최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 유물 외형·NovelAI 자산화 검토**. [R6-3 최종 승인](07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, 프롬프트/파일 규격 제안 검토 대기, 실제 이미지 미제작/미검수. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
