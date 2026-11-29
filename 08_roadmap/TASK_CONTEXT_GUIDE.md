@@ -1,5 +1,9 @@
 # 작업별 선택 열람
 
+## 현행 작업 — 04-R 독립 평가 및 R6
+
+[HANDOFF v1.7](HANDOFF_V17_REBOOT_04_R_REVIEW.md) → [평가 기준선 v0.2](REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V02.md) → [평가 지시 v0.2](REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md) → 실제 제공된 독립 평가 보고서. ID별 비교에 필요한 승인 원문만 추가 조회. [R6 준비](REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md) 및 [R2 검수표](REBOOT_04_R_R2_PLAYTEST_CHECKLIST_V01.md). 보고서 미수령 시 결과 추정 금지; 109종 기준선 및 61/48 범위 유지.
+
 ## 카드 디자인
 
 [§05 손패·순발력](../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) → [소유자·카드명](../04_cards/README.md) → [예시 원본 · /cards/0](../02_characters/louis/LOUIS_V05_DATA.json). 기본·강화의 원문과 UI 표시 조건만 대조한다.
