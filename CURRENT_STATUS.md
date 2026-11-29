@@ -87,3 +87,7 @@
 
 ## 2026-11-29 04-E E5 신규 포트레잇 자산 디자인 승인
 총감독 7/7 승인. 루이 eureka/curious neutral 통합 및 기존 보존, 볼트 동시 깜박임, 루벨리아 happy Open, 루벨리아·시리우스 wound 사용 및 실검수, pained single/no blink, wound 시각 연출만. Codex 감사130 제출/126 고유, 활성 후보124프레임. 원본 감사 결과 보존, 디자인 승인과 실행 검수 구분. [자산 승인 원문](07_approvals/REBOOT_04_E_E5_PORTRAIT_ASSET_APPROVED_V01.md). E5 진행 중: 294개 통신 표정 재검토 및 전체 연출 승인 대기. 기존 레지스트리/대사/엔진 미변경.
+
+
+## 2026-11-29 04-E E5 최종 승인
+총감독 10/10 승인, 294개 매핑 중36 변경/258 유지. 신규 승인 JSON OPERATOR_DIALOGUE_WITH_EXPRESSIONS_E5_APPROVED_V01.json 별도 보존(차기 구현 기준), 기존 매핑/원고 불변. 눈 깜박임3~7초/130ms, Pained single, 타이핑38ms, 채널별 음향, 폰트4종 및 환경설정. [E5 승인 원문](07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md). E1~E5 마감, E6 통합 목업/기획 검수 재개. 원본 배포/실행 검수 NOT_RUN. 04-E 전체 마감은 E6 승인 이후.
