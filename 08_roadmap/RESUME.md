@@ -1,3 +1,14 @@
+# 새 ChatGPT 채팅용 재개 지시서 — v1.7
+
+먼빛의 항로 — FAR LIGHT (AKASHA PROJECT), 2026-11-30 KST. 총감독 최신 요청, [CORE_CONTEXT](../CORE_CONTEXT.md), [CURRENT_STATUS](../CURRENT_STATUS.md)의 최신 상태 및 **[HANDOFF v1.7 — 04-R 독립 평가](HANDOFF_V17_REBOOT_04_R_REVIEW.md)** 우선 조회. v1.6의 04-E 재개 지시는 역사적 기록이다.
+
+현재 재개 위치: **04-R R1~R5 기획 마감 후 독립 평가 결과 수령 및 종합 분석**. 유물109종 승인, 신규61종 평가/기존48종 참조. 총감독이 외부 에이전트 평가를 의뢰했으며 보고서 미수령. [최종 평가 자료 v0.2](REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V02.md), [최종 평가 지시 v0.2](REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md), [R5 최종 승인](../07_approvals/REBOOT_04_R_R5_FINAL_APPROVED_V02.md). 보고서가 제공되면 실제 내용을 읽어 검산·비교·수정 제안, 승인 후 R6 통합 밸런스/자산화. 기존 효과 임의 변경 금지, 추가 유물 창작 중단. 평가 결과 미제공이면 준비 상태만 확인. 이벤트 전용 카드/유물 미래 확장은 [R6 준비 기록](REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md) 참조.
+
+실제 실행 기준 REBOOT03.2 MONITOR v1.2, 04-C/D/E/F/R1~5 기획 승인과 구현을 구분. 모든 신규 실제 검수 NOT_RUN. R6 → 04-G → 총감독 구현 승인 → Codex04 → 05 → 06. 대화 요약/원문 인용 곤란 즉시 알림. 필요한 원문만 선택 조회, 이전 대화 전부 재현하지 않는다.
+
+[과거 인수인계 v1.6](HANDOFF_V16_REBOOT_04_E.md) · [빠른 찾기](../QUICK_INDEX.md) · [작업별 선택 열람](TASK_CONTEXT_GUIDE.md)
+
+## 역사 기록 — 이전 재개 지시 (현행 아님)
 # 새 ChatGPT 채팅용 재개 지시서
 
 먼빛의 항로 — FAR LIGHT (AKASHA PROJECT). 총감독 최신 요청 및 CORE_CONTEXT.md, CURRENT_STATUS.md, **[HANDOFF v1.6 — 04-E](HANDOFF_V16_REBOOT_04_E.md)** 먼저 조회. 이 문서가 과거 v1.5와 이전 대기 기록을 대체한다.
