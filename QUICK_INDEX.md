@@ -27,3 +27,7 @@
 ## 2026-11-29 정합성 점검 승인
 총감독 승인: 차기 구현 폰트 Chakra Petch / D2Coding / IBM Plex Sans KR / Noto Serif KR. 기존 Pretendard 실행 이력 보존. OPERATION/OPERATOR 분리 유지, 미개방·미편성 표시 범위는 04-E 목업 이후 결정. 주인공은 자신이 신비술사라는 사실을 확신하지 않고 짐작한다. 기존 독백 수정본 보존, 삽입 및 원고 개정 별도. 카드 조건 강조 공통 노란색 최신 승인 우선. 04-C/D 승인 완료, 04-E E1 재개. 실제 구현 미실시.
 [정합성 점검 승인 원문](07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md)
+
+
+## FB-16 — 캐릭터 공통 원고 규격 및 먼빛 합류 연출 (2026-11-29)
+총감독 방향 승인: 정식 합류 인사 및 영입 결말 중복 방지, CHARACTER SCRIPT STANDARD v1.0, 함선/전열 공통 대사, 특수 관계 중심 선택적 조합 대화. 세부 원고·수량 미확정. 04-E 발화/출력 규격, 04-G 데이터 구조, 후속 영입/함선/휴식/알피 및 변경우주 캐릭터 확장에 편입. 기존 승인 원고와 후열294개 보존. 공식 단계 변경 없음, 04-E E1 유지. 구현 미실시. [독립 규격 기록](08_roadmap/CHARACTER_SCRIPT_STANDARD_V1_0.md).
