@@ -1,7 +1,10 @@
 # FAR LIGHT · 빠른 찾기
 
-현재 구현은 **03.2 MONITOR v1.2**, 기획 재개는 **04-C 카드 디자인**이다.
+현재 구현은 **03.2 MONITOR v1.2**, 기획 재개는 **04-R 신규 유물61종 독립 평가 결과 종합 → R6**이다. 109종 기획 승인, 실제 구현 NOT_RUN.
 
+- [최신 인수인계 v1.7](08_roadmap/HANDOFF_V17_REBOOT_04_R_REVIEW.md) · [재개 지시](08_roadmap/RESUME.md)
+- [최종 평가 자료 v0.2](08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V02.md) · [평가 지시 v0.2](08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md)
+- [R6 준비 및 이벤트 확장](08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md)
 - [진행 상태](CURRENT_STATUS.md)
 - [플레이 피드백 v1.0 및 04단계 편입](08_roadmap/PLAYTEST_FEEDBACK_V1_0.md)
 - [확정 세계관](01_canon/AKASHA_MASTER_CANON.md)
