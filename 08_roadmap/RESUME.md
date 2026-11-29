@@ -1,3 +1,10 @@
+# 새 ChatGPT 채팅용 재개 지시서 — R6 착수
+
+**최신 재개 안내 (2026-11-30 KST):** 독립 평가 3건 종합 완료 및 총감독 A01~A04 4/4 승인. 109종 기준선 유지, M01 이번 사용 비용만 -1 명확화, 수치·구조 비교안 및 R6-V01~10 채택(효과 변경 미승인). 현재 **04-R R6 획득·경제·지참 통합 설계 검토**. [종합 승인](../07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md) · [R6 검토안](REBOOT_04_R_R6_ACQUISITION_ECONOMY_DRAFT_V01.md). 실제 실행 REBOOT03.2 MONITOR v1.2, 신규 검수 NOT_RUN. 아래 독립 평가 대기 지시는 역사적 기록.
+
+[HANDOFF v1.7](HANDOFF_V17_REBOOT_04_R_REVIEW.md)은 독립 평가 수령 이전 역사적 인수인계 및 승인 링크로 보존. 최신 종합 승인 및 R6 검토안 우선. 이후 109종 표시문/통합 판정/자산화 → 04-G → 총감독 구현 승인 → Codex04 → 05 → 06. 추가 유물 창작 중지, 맥락 요약/원문 참조 곤란 즉시 알림.
+
+## 역사 기록 — 이전 재개 지시
 # 새 ChatGPT 채팅용 재개 지시서 — v1.7
 
 먼빛의 항로 — FAR LIGHT (AKASHA PROJECT), 2026-11-30 KST. 총감독 최신 요청, [CORE_CONTEXT](../CORE_CONTEXT.md), [CURRENT_STATUS](../CURRENT_STATUS.md)의 최신 상태 및 **[HANDOFF v1.7 — 04-R 독립 평가](HANDOFF_V17_REBOOT_04_R_REVIEW.md)** 우선 조회. v1.6의 04-E 재개 지시는 역사적 기록이다.
