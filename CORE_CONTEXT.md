@@ -1,6 +1,6 @@
 # 먼빛의 항로 · 창작 담당자 탐색 안내
 
-> **최신 재개 안내 (2026-11-30 KST):** R6-2 R6-B01~B07 7/7 승인, 추가 지시 없음. R6-1 및 M01 전투당2회 승인 유지. 전체109종(52/35/22, 개인89/공유20). 현재 **04-R R6-3 유물 설명문 정합성 검토**. [R6-2 승인](07_approvals/REBOOT_04_R_R6_INTEGRATION_APPROVED_V01.md) · [R6-3 검토안](08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md). 109종 L1/L3 대조 및 주요 L2 보완 제안, R6-3 승인 대기. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN. 카드 전체 표시문 감사 및 개별 기술 예외는 후속. 신규 창작 중단.
+> **최신 재개 안내 (2026-11-30 KST):** R6-2 승인 완료. R6-3 총감독 직접 수정: P04 단계/턴 한도 삭제(전투2회), M03 첫 턴 종료 원하는 수 유지/교란 허용(전투1회), RI03 표시문 '실제' 삭제. P21 개전HP 상한 폐지 및 M03 범용 전환 여부 확인 대기. [직접 수정 기록](07_approvals/REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01.md) · [R6-3 검토안 v0.2](08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md). R6-C01~04 전체 승인 대기, 109종 유지, M01 2회 승인 유지. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
 
 ## 프로젝트와 읽기 순서
 
