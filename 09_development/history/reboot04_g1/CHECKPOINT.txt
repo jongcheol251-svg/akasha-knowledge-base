@@ -1,0 +1,7 @@
+G1-10 DRAFT / 총감독 검토 대기
+기준 main: 7e0744d1e37f546d26af4d095761fdcf2c05c136
+명세 SHA-256: cce14890075dc815e66a0f161a1ec396f37e852c3f962c609f299053af0e1d01
+원본 복구 ZIP SHA-256: ab523b7d9e057927bcef9c0b2100c47e16b4948317642ecf55653ab2cb390e73
+결정 ID 35, G-OPEN 36, 검수 ID 152 전부 NOT_RUN
+GitHub 등록/코드 변경/실제 테스트 미수행.
+다음: 명세 §9.2~9.3 총감독 검토 및 Codex 기록 보존.

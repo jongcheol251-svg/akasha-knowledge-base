@@ -1,0 +1,153 @@
+﻿test_id,source,line,original_table_row,execution_status
+G1-DMG-T01,답변 2.txt,361,"| G1-DMG-T01 | 피해12, 방어8, 잔광8          | 일반 방어8·잔광4 흡수, HP 피해0 |",NOT_RUN
+G1-DMG-T02,답변 2.txt,362,"| G1-DMG-T02 | 피해12, 방어8, 잔광8, 고정 무시5  | 일반 방어7 흡수, HP 피해5     |",NOT_RUN
+G1-DMG-T03,답변 2.txt,363,"| G1-DMG-T03 | 피해14, 완전 무시, 방어10, 잔광10 | HP 피해14, 방어·잔광 유지     |",NOT_RUN
+G1-DMG-T04,답변 2.txt,364,"| G1-DMG-T04 | 피해7, 50% 무시, 방어10       | A안 승인 시 HP 피해3        |",NOT_RUN
+G1-DMG-T05,답변 2.txt,365,"| G1-DMG-T05 | 피해1, 50% 무시, 방어10       | A안 승인 시 HP 피해0        |",NOT_RUN
+G1-DMG-T06,답변 2.txt,366,"| G1-DMG-T06 | 최종 피해3, 고정 무시5          | 제안한 상한 적용 시 HP 피해3    |",NOT_RUN
+G1-DMG-T07,답변 2.txt,367,| G1-DMG-T07 | 완전 무시 다중 타격             | 각 타격별 보정 및 반응         |,NOT_RUN
+G1-DMG-T08,답변 2.txt,368,| G1-DMG-T08 | 방어 무시 공격과 가시            | 적격 가시 반응 발생           |,NOT_RUN
+G1-DMG-T09,답변 2.txt,369,| G1-DMG-T09 | 방어 무시 공격과 수호자의 조언       | 미발동 및 기회 보존           |,NOT_RUN
+G1-DMG-T10,답변 2.txt,370,| G1-DMG-T10 | 방어 무시 공격과 방어선 분석·N02    | 추가 피해 보정 제외           |,NOT_RUN
+G1-DMG-T11,답변 2.txt,371,| G1-DMG-T11 | 부분 무시 공격의 실제 방어 흡수      | 적격 잔광 및 W01 반응        |,NOT_RUN
+G1-DMG-T12,답변 2.txt,372,| G1-DMG-T12 | 완전 무시 공격과 적의 영구 피해 면역   | 기존 면역 유지              |,NOT_RUN
+G1-DMG-T13,답변 2.txt,373,| G1-DMG-T13 | 방어 무시 공격으로 치명 피해        | 불굴의 의지 정상 검사          |,NOT_RUN
+G1-DMG-T14,답변 2.txt,374,| G1-DMG-T14 | 저장·복원 후 동일 공격           | 동일 판정 결과              |,NOT_RUN
+G1-COST-T01,답변 3.txt,601,| G1-COST-T01 | P27 세 번째 직접 사용     | 비용+1               |,NOT_RUN
+G1-COST-T02,답변 3.txt,602,| G1-COST-T02 | 자연 0비용의 세 번째 직접 사용 | 비용1                |,NOT_RUN
+G1-COST-T03,답변 3.txt,603,| G1-COST-T03 | 명시 무료 직접 사용과 P27   | 승인안에 따라 비용0        |,NOT_RUN
+G1-COST-T04,답변 3.txt,604,"| G1-COST-T04 | 협상 결렬 무료 자동 사용     | 비용0, P27 횟수 미집계    |",NOT_RUN
+G1-COST-T05,답변 3.txt,605,"| G1-COST-T05 | 만검귀일 참 재사용         | 비용0, P27 횟수 미집계    |",NOT_RUN
+G1-COST-T06,답변 3.txt,606,| G1-COST-T06 | 준비된 전술과 자연 0비용     | 할인 기회 소비           |,NOT_RUN
+G1-COST-T07,답변 3.txt,607,| G1-COST-T07 | 복수 준비된 전술          | 활성 설치분 할인 합산       |,NOT_RUN
+G1-COST-T08,답변 3.txt,608,| G1-COST-T08 | M01 동일 카드 4회       | 정상/-1/-1/정상        |,NOT_RUN
+G1-COST-T09,답변 3.txt,609,| G1-COST-T09 | M04 선택 및 복제        | 선택 인스턴스에만 할인       |,NOT_RUN
+G1-COST-T10,답변 3.txt,610,| G1-COST-T10 | Q04/P22 경합         | Q04 먼저             |,NOT_RUN
+G1-COST-T11,답변 3.txt,611,| G1-COST-T11 | Q04로 비용0 달성        | P22 할인 기회 보존       |,NOT_RUN
+G1-COST-T12,답변 3.txt,612,| G1-COST-T12 | 준비 운동과 P27         | 제안 순서에 따른 할인       |,NOT_RUN
+G1-COST-T13,답변 3.txt,613,| G1-COST-T13 | 준비 운동과 무료 자동 사용    | 제안안에서 할인 보존        |,NOT_RUN
+G1-COST-T14,답변 3.txt,614,| G1-COST-T14 | 전쟁의 유산             | 원래 판본 비용 참조        |,NOT_RUN
+G1-COST-T15,답변 3.txt,615,| G1-COST-T15 | 흔들림 없는 전진          | 지난 라운드 실제 회복 기록    |,NOT_RUN
+G1-COST-T16,답변 3.txt,616,| G1-COST-T16 | P05/P27 집계 비교      | 실제 사용과 직접 사용 분리    |,NOT_RUN
+G1-COST-T17,답변 3.txt,617,"| G1-COST-T17 | OP11 무료 지원         | 지원 사용 기록, 카드 사용 제외 |",NOT_RUN
+G1-COST-T18,답변 3.txt,618,| G1-COST-T18 | 취소·실패·미리보기         | 비용 및 충전 미소비        |,NOT_RUN
+G1-COST-T19,답변 3.txt,619,| G1-COST-T19 | 저장·복원              | 예약·카운터·비용 동일       |,NOT_RUN
+G1-COST-T20,답변 3.txt,620,| G1-COST-T20 | AG04 사이에 비용0 카드 사용 | 직전 직접 사용 기록 교체     |,NOT_RUN
+G1-STS-T01,답변 5.txt,582,| G1-STS-T01  | 상태별 수치·기간 중첩         |,NOT_RUN
+G1-STS-T02,답변 5.txt,583,| G1-STS-T02  | 면역 독립 부여 사건 소비       |,NOT_RUN
+G1-STS-T03,답변 5.txt,584,| G1-STS-T03  | 기절 저항 우선             |,NOT_RUN
+G1-STS-T04,답변 5.txt,585,| G1-STS-T04  | 신규 종료 상태의 틱 유예       |,NOT_RUN
+G1-STS-T05,답변 5.txt,586,| G1-STS-T05  | 기존 화상 중첩 추가          |,NOT_RUN
+G1-STS-T06,답변 5.txt,587,| G1-STS-T06  | 지속 피해 KO 후 일반 재생 금지  |,NOT_RUN
+G1-STS-T07,답변 5.txt,588,| G1-STS-T07  | 가시 완막 및 치명 타격        |,NOT_RUN
+G1-STS-T08,답변 5.txt,589,| G1-STS-T08  | 침잠 적용 대상 및 최대 순발력 복구 |,NOT_RUN
+G1-STS-T09,답변 5.txt,590,| G1-STS-T09  | 자연 화상·강제 발동 분리       |,NOT_RUN
+G1-STS-T10,답변 5.txt,591,| G1-STS-T10  | 잔화 설치별 중첩            |,NOT_RUN
+G1-STS-T11,답변 5.txt,592,| G1-STS-T11  | 결속 부여 성공 조건          |,NOT_RUN
+G1-STS-T12,답변 5.txt,593,| G1-STS-T12  | 인력 출처 보존 및 제거        |,NOT_RUN
+G1-STS-T13,답변 5.txt,594,| G1-STS-T13  | 중력매듭 설치 중첩           |,NOT_RUN
+G1-LIFE-T01,답변 5.txt,595,| G1-LIFE-T01 | 사용 중 카드 재드로우 방지      |,NOT_RUN
+G1-LIFE-T02,답변 5.txt,596,| G1-LIFE-T02 | 생성·변환·소멸 사건 분리       |,NOT_RUN
+G1-LIFE-T03,답변 5.txt,597,| G1-LIFE-T03 | 종료 교란과 정리 스냅샷        |,NOT_RUN
+G1-LIFE-T04,답변 5.txt,598,| G1-LIFE-T04 | 결계의 결정 및 휘발 우선       |,NOT_RUN
+G1-LIFE-T05,답변 5.txt,599,| G1-LIFE-T05 | 설치 자신의 소멸 제외         |,NOT_RUN
+G1-LIFE-T06,답변 5.txt,600,| G1-LIFE-T06 | 복수 불굴의 의지 충전         |,NOT_RUN
+G1-LIFE-T07,답변 5.txt,601,| G1-LIFE-T07 | 만검귀일 적격 인스턴스         |,NOT_RUN
+G1-LIFE-T08,답변 5.txt,602,| G1-LIFE-T08 | 만검귀일 유물 반응           |,NOT_RUN
+G1-LIFE-T09,답변 5.txt,603,| G1-LIFE-T09 | 백하 드로우 차단            |,NOT_RUN
+G1-LIFE-T10,답변 5.txt,604,| G1-LIFE-T10 | 사건 재귀 차단             |,NOT_RUN
+G1-LIFE-T11,답변 5.txt,605,| G1-LIFE-T11 | 안전 한도 초과 명령 미적용      |,NOT_RUN
+G1-STACK-T01,답변 6.txt,620,| G1-STACK-T01 | 루이 고유 충전 규칙 중복       |,NOT_RUN
+G1-STACK-T02,답변 6.txt,621,| G1-STACK-T02 | 볼트 자동 공격 복수 설치       |,NOT_RUN
+G1-STACK-T03,답변 6.txt,622,| G1-STACK-T03 | 정령 명령 슬롯 및 깊은 유대     |,NOT_RUN
+G1-STACK-T04,답변 6.txt,623,| G1-STACK-T04 | 루벨리아 소멸 카드 반응        |,NOT_RUN
+G1-STACK-T05,답변 6.txt,624,| G1-STACK-T05 | 보든 설치별 판정 보상         |,NOT_RUN
+G1-STACK-T06,답변 6.txt,625,| G1-STACK-T06 | 보든 독립 드로우 카운터        |,NOT_RUN
+G1-STACK-T07,답변 6.txt,626,| G1-STACK-T07 | 시리우스 복수 교란 반응        |,NOT_RUN
+G1-STACK-T08,답변 6.txt,627,| G1-STACK-T08 | 리샤 독립 끈기·회복 누적       |,NOT_RUN
+G1-STACK-T09,답변 6.txt,628,| G1-STACK-T09 | 백하 전개·회수 반응          |,NOT_RUN
+G1-STACK-T10,답변 6.txt,629,| G1-STACK-T10 | 청명검 중첩 및 재귀 차단       |,NOT_RUN
+G1-STACK-T11,답변 6.txt,630,| G1-STACK-T11 | 해체 주술 후보 부족·취소       |,NOT_RUN
+G1-STACK-T12,답변 6.txt,631,| G1-STACK-T12 | 백하 자기 방어 배치          |,NOT_RUN
+G1-KO-T01,답변 6.txt,632,| G1-KO-T01    | 주인공만 KO 시 전투 지속      |,NOT_RUN
+G1-KO-T02,답변 6.txt,633,| G1-KO-T02    | 조작 캐릭터 자동 전환         |,NOT_RUN
+G1-KO-T03,답변 6.txt,634,| G1-KO-T03    | KO 손패 보존 및 기간 만료     |,NOT_RUN
+G1-KO-T04,답변 6.txt,635,| G1-KO-T04    | 카드 사용 도중 KO 및 영역 마무리 |,NOT_RUN
+G1-KO-T05,답변 6.txt,636,| G1-KO-T05    | 소드캐리어 수납 및 방어 보존     |,NOT_RUN
+G1-KO-T06,답변 6.txt,637,| G1-KO-T06    | 정령 미완료 취소와 확정 반격     |,NOT_RUN
+G1-KO-T07,답변 6.txt,638,| G1-KO-T07    | 대신 받기 다중 타격 중 KO     |,NOT_RUN
+G1-KO-T08,답변 6.txt,639,| G1-KO-T08    | 최종 적 가시로 인한 동시 전멸    |,NOT_RUN
+G1-KO-T09,답변 6.txt,640,| G1-KO-T09    | 축압의 거상 임계 방출         |,NOT_RUN
+G1-KO-T10,답변 6.txt,641,| G1-KO-T10    | 적 권속 부활 및 생명 연결      |,NOT_RUN
+G1-KO-T11,답변 6.txt,642,| G1-KO-T11    | 승리 회복 처리 순서          |,NOT_RUN
+G1-KO-T12,답변 6.txt,643,| G1-KO-T12    | 승리 회복의 전투 반응 미발동     |,NOT_RUN
+G1-KO-T13,답변 6.txt,644,| G1-KO-T13    | 과생명 최대 HP 복원 및 정산 경계 |,NOT_RUN
+G1-RI-T01,답변 8.txt,108,| G1-RI-T01 | 단일 대상 공격 피해 전담   |,NOT_RUN
+G1-RI-T02,답변 8.txt,109,| G1-RI-T02 | 다중 타격 피해 전담      |,NOT_RUN
+G1-RI-T03,답변 8.txt,110,| G1-RI-T03 | 광역 공격 독립 타격      |,NOT_RUN
+G1-RI-T04,답변 8.txt,111,| G1-RI-T04 | 복수 에이전트 동시 보호    |,NOT_RUN
+G1-RI-T05,답변 8.txt,112,| G1-RI-T05 | 여러 적의 연속 공격 전담   |,NOT_RUN
+G1-RI-T06,답변 8.txt,113,| G1-RI-T06 | 간접 피해 및 HP 소모 제외 |,NOT_RUN
+G1-RI-T07,답변 8.txt,114,| G1-RI-T07 | 보호 대상 방어 자원 보존   |,NOT_RUN
+G1-RI-T08,답변 8.txt,115,| G1-RI-T08 | 리샤 피해 보정 및 끈기 획득 |,NOT_RUN
+G1-RI-T09,답변 8.txt,116,| G1-RI-T09 | 페블스·오닉스·가시 반응    |,NOT_RUN
+G1-RI-T10,답변 8.txt,117,| G1-RI-T10 | 공격 도중 리샤 KO      |,NOT_RUN
+G1-RI-T11,답변 8.txt,118,| G1-RI-T11 | 동일 대상 재지정        |,NOT_RUN
+G1-RI-T12,답변 8.txt,119,| G1-RI-T12 | 적 턴 종료 및 관계 해제   |,NOT_RUN
+G1-RI-T13,답변 8.txt,120,| G1-RI-T13 | 유인과 피해 전담 경합     |,NOT_RUN
+G1-RI-T14,답변 8.txt,121,| G1-RI-T14 | 저장·복원 및 연출 생략    |,NOT_RUN
+G1-SETTLE-T01,답변 9.txt,658,| G1-SETTLE-T01 | 과생명 기본·강화 최대 HP 복원 |,NOT_RUN
+G1-SETTLE-T02,답변 9.txt,659,| G1-SETTLE-T02 | 복수 과생명 합산 및 복원     |,NOT_RUN
+G1-SETTLE-T03,답변 9.txt,660,| G1-SETTLE-T03 | 생체 복원액의 회복량·통계     |,NOT_RUN
+G1-SETTLE-T04,답변 9.txt,661,| G1-SETTLE-T04 | 선봉 깃발 HP 비율 및 수혜자  |,NOT_RUN
+G1-SETTLE-T05,답변 9.txt,662,| G1-SETTLE-T05 | KO·패배·복원 중 반응 제외   |,NOT_RUN
+G1-ENEMY-T01,답변 9.txt,663,| G1-ENEMY-T01  | 적35종·특성8종 정의 연결    |,NOT_RUN
+G1-ENEMY-T02,답변 9.txt,664,| G1-ENEMY-T02  | 카드·타격·행동 완료 사건 구분  |,NOT_RUN
+G1-ENEMY-T03,답변 9.txt,665,| G1-ENEMY-T03  | 일반 순환과 기절 스킵       |,NOT_RUN
+G1-ENEMY-T04,답변 9.txt,666,| G1-ENEMY-T04  | 임계 행동 예약 및 취소      |,NOT_RUN
+G1-ENEMY-T05,답변 9.txt,667,| G1-ENEMY-T05  | 모듈 제거와 고유 기능 소실    |,NOT_RUN
+G1-ENEMY-T06,답변 9.txt,668,| G1-ENEMY-T06  | 권속 생명 주기·부활·보상     |,NOT_RUN
+G1-ENEMY-T07,답변 9.txt,669,| G1-ENEMY-T07  | 심해의 지휘자 페이즈 및 침잠   |,NOT_RUN
+G1-ENEMY-T08,답변 9.txt,670,| G1-ENEMY-T08  | 정보 포식과 피해 전담       |,NOT_RUN
+G1-ENEMY-T09,답변 9.txt,671,| G1-ENEMY-T09  | 복수의 추적자와 유인·피해 전담  |,NOT_RUN
+G1-ENEMY-T10,답변 9.txt,672,| G1-ENEMY-T10  | 후속 교란·상태 부여 대상     |,NOT_RUN
+G1-ENEMY-T11,답변 9.txt,673,| G1-ENEMY-T11  | 기존 수치 및 시험 프리셋 분리  |,NOT_RUN
+G1-PLAY-T01,답변 9.txt,674,| G1-PLAY-T01   | 실제 행동 순서 재생        |,NOT_RUN
+G1-PLAY-T02,답변 9.txt,675,| G1-PLAY-T02   | 다중·광역·피해 전담 출력     |,NOT_RUN
+G1-PLAY-T03,답변 9.txt,676,| G1-PLAY-T03   | 재생 시점별 공개 상태       |,NOT_RUN
+G1-PLAY-T04,답변 9.txt,677,| G1-PLAY-T04   | 배속·간략·건너뛰기 동일 결과   |,NOT_RUN
+G1-PLAY-T05,답변 9.txt,678,| G1-PLAY-T05   | 입력 잠금 및 중복 명령 방지   |,NOT_RUN
+G1-PLAY-T06,답변 9.txt,679,| G1-PLAY-T06   | 미제공 VFX 기본 표현      |,NOT_RUN
+G1-PLAY-T07,답변 9.txt,680,| G1-PLAY-T07   | 재생 중단 및 저장 복원 연계   |,NOT_RUN
+G1-RNG-T01,답변 11.txt,614,| G1-RNG-T01  | 동일 시드·상태·명령의 동일 결과   |,NOT_RUN
+G1-RNG-T02,답변 11.txt,615,| G1-RNG-T02  | 미리보기 RNG 및 상태 불변     |,NOT_RUN
+G1-RNG-T03,답변 11.txt,616,| G1-RNG-T03  | 취소·잘못된 드롭의 RNG 불변    |,NOT_RUN
+G1-RNG-T04,답변 11.txt,617,| G1-RNG-T04  | 보든 일반·운 소비 판정        |,NOT_RUN
+G1-RNG-T05,답변 11.txt,618,| G1-RNG-T05  | 확정된 주사위 결과 복원        |,NOT_RUN
+G1-RNG-T06,답변 11.txt,619,| G1-RNG-T06  | 무작위 대상 및 카드 위치 복원    |,NOT_RUN
+G1-RNG-T07,답변 11.txt,620,| G1-RNG-T07  | 보상 후보 재추첨 방지         |,NOT_RUN
+G1-RNG-T08,답변 11.txt,621,| G1-RNG-T08  | 통신 RNG와 전투 RNG 분리    |,NOT_RUN
+G1-SAVE-T01,답변 11.txt,622,| G1-SAVE-T01 | 수동10·자동1 및 JSON 가져오기 |,NOT_RUN
+G1-SAVE-T02,답변 11.txt,623,| G1-SAVE-T02 | 명령 도중 미완료 저장 차단      |,NOT_RUN
+G1-SAVE-T03,답변 11.txt,624,| G1-SAVE-T03 | 필수 선택 대기 복원          |,NOT_RUN
+G1-SAVE-T04,답변 11.txt,625,| G1-SAVE-T04 | 이전 확정 효과 및 소비 보존     |,NOT_RUN
+G1-SAVE-T05,답변 11.txt,626,| G1-SAVE-T05 | 미확정 운·카드 예약 해제       |,NOT_RUN
+G1-SAVE-T06,답변 11.txt,627,| G1-SAVE-T06 | 적 턴 연출 위치 복원         |,NOT_RUN
+G1-SAVE-T07,답변 11.txt,628,| G1-SAVE-T07 | 연출 건너뛰기 후 동일 결과      |,NOT_RUN
+G1-SAVE-T08,답변 11.txt,629,| G1-SAVE-T08 | 독립 설치 및 카드 인스턴스      |,NOT_RUN
+G1-SAVE-T09,답변 11.txt,630,| G1-SAVE-T09 | 리샤 복수 피해 전담 관계       |,NOT_RUN
+G1-SAVE-T10,답변 11.txt,631,| G1-SAVE-T10 | 권속 생명 주기 및 특수 행동 예약  |,NOT_RUN
+G1-SAVE-T11,답변 11.txt,632,| G1-SAVE-T11 | 유물 충전·선택·예약 기록       |,NOT_RUN
+G1-SAVE-T12,답변 11.txt,633,| G1-SAVE-T12 | 명령 및 보상 중복 방지        |,NOT_RUN
+G1-SAVE-T13,답변 11.txt,634,| G1-SAVE-T13 | 안전 한도 초과 명령 롤백       |,NOT_RUN
+G1-SAVE-T14,답변 11.txt,635,| G1-SAVE-T14 | 저장 실패 및 손상 데이터 격리    |,NOT_RUN
+G1-SAVE-T15,답변 11.txt,636,| G1-SAVE-T15 | 구 저장과 신규 규칙 세트 격리    |,NOT_RUN
+G1-SAVE-T16,답변 11.txt,637,| G1-SAVE-T16 | 통신 기록 및 반복 방지 복원     |,NOT_RUN
+G1-SAVE-T17,답변 11.txt,638,| G1-SAVE-T17 | 최대 저장 크기 및 웹·오프라인 호환 |,NOT_RUN
+G1-DECK-T01,답변 14.txt,57,| G1-DECK-T01 | 마지막 카드 제거 후 0장 허용     |,NOT_RUN
+G1-DECK-T02,답변 14.txt,58,| G1-DECK-T02 | 빈 덱 상태의 전투 진입         |,NOT_RUN
+G1-DECK-T03,답변 14.txt,59,| G1-DECK-T03 | 빈 뽑을 더미·버린 더미의 드로우 처리 |,NOT_RUN
+G1-DECK-T04,답변 14.txt,60,| G1-DECK-T04 | 빈 덱에서 카드 획득 및 생성      |,NOT_RUN
+G1-DECK-T05,답변 14.txt,61,| G1-DECK-T05 | 정화의 인장 제거 및 충전 소비     |,NOT_RUN
+G1-DECK-T06,답변 14.txt,62,| G1-DECK-T06 | 빈 덱의 저장·복원            |,NOT_RUN
+G1-DECK-T07,답변 14.txt,63,| G1-DECK-T07 | 빈 덱 재편 과정의 무한 반복 방지   |,NOT_RUN
