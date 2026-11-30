@@ -10,6 +10,10 @@ from kb_index import ROOT, ACTIVE, MANIFEST, make_indexes, read, rows
 from kb_relic_assets import DIRECTORY as RELIC_DIRECTORY, MANIFEST as RELIC_MANIFEST, audit_git
 from kb_g1 import ARCHIVE as G1_ARCHIVE, DECISION_PATHS, FINAL as G1_FINAL, SPEC as G1_SPEC, audit_g1
 from kb_g2 import DECISIONS as G2_DECISIONS, FILES as G3_FILES, FINAL as G2_FINAL, REQUEST as G3_REQUEST, SPEC as G2_SPEC, audit_g2, audit_g3
+from kb_g4 import (
+    DECISION as G3_DECISION, FILES as G4_FILES, FINAL as G3_FINAL, REQUEST as G4_REQUEST,
+    SOURCES as G3_SOURCES, SPEC as G3_SPEC, audit_g3_approval, audit_g4,
+)
 
 INITIAL = '5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00'
 PROFILE = 'CURRENT_KB_BASELINE.json'
@@ -124,6 +128,20 @@ def audit():
                 g2_result, g3_result = audit_g2(), audit_g3()
             except (IndexError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
                 errors.append('G2/G3 sources: ' + str(error))
+    g3_approval_result = g4_result = None
+    if G3_FINAL in tracked:
+        g3_profile = profile.get('g3_closeout_g4_analysis', {})
+        if (g3_profile.get('final_approval') != G3_FINAL or g3_profile.get('direct_decision') != G3_DECISION
+                or g3_profile.get('specification') != G3_SPEC or g3_profile.get('g4_request') != G4_REQUEST
+                or g3_profile.get('analysis_routes') != G4_FILES
+                or not {G3_FINAL, G3_DECISION} <= approvals
+                or not {*G3_SOURCES, *G4_FILES.values()} <= pins.keys()):
+            errors.append('G3 adoption or G4 analysis routes')
+        else:
+            try:
+                g3_approval_result, g4_result = audit_g3_approval(), audit_g4()
+            except (IndexError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
+                errors.append('G3/G4 sources: ' + str(error))
     ids = sorted(re.findall(r'^\|(G-OPEN-\d+)\|',read(g0),re.M))
     if ids!=profile['open_ids']:
         errors.append('open item IDs')
@@ -132,7 +150,8 @@ def audit():
             errors.append('index drift: '+path)
     return dict(source_commit=anchor, approval_count=len(approvals), protected_sources=len(pins),
                 relics=len(relics), relic_assets=asset_result, combat_g1=g1_result, g2_closeout=g2_result,
-                g3_analysis=g3_result, open_ids=len(ids), errors=errors)
+                g3_analysis=g3_result, g3_closeout=g3_approval_result, g4_analysis=g4_result,
+                open_ids=len(ids), errors=errors)
 
 
 if __name__=='__main__':

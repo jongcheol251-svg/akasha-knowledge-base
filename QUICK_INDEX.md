@@ -1,6 +1,6 @@
 # 현행 빠른 색인
 
-- [현재 단계](CURRENT_STATUS.md) · [G3 재개](08_roadmap/RESUME.md) · [작업별 원문](08_roadmap/TASK_CONTEXT_GUIDE.md)
+- [현재 단계](CURRENT_STATUS.md) · [G4 재개](08_roadmap/RESUME.md) · [작업별 원문](08_roadmap/TASK_CONTEXT_GUIDE.md)
 - [G1 최종 승인](07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 통합 명세](08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md) · [G2 기획 인수인계](09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md)
 - [G2 최종 승인](07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 명세](08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md) · [스타터 정의 필터](09_development/returns/reboot04_g3/G2_STARTER_ELIGIBILITY_MAPPING_V01.csv)
 - [G2 승인 등록 검증](09_development/returns/reboot04_g3/G2_KB_REGISTRATION_VALIDATION_V01.json)
@@ -8,7 +8,10 @@
 - [유물 PNG 원본·SHA-256·Git blob](10_asset_index/RELIC_ASSET_MANIFEST_V01.csv) · [저장소 검수](10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json)
 - [카드 287건 및 교란 12항목](04_cards/README.md) · [자산 299 / 표시 584](07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md)
 - [G2 카드 판본 매핑](09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv) · [패시브 매핑](09_development/returns/reboot04_g2/G2_PASSIVE_MAPPING_V01.csv) · [정합성·미결·충돌](09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md)
+- [G3 최종 승인](07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md) · [G3-D01 구 도감](07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md) · [채택 명세](08_roadmap/REBOOT_04_G_G3_RELIC_INTEGRATION_DRAFT_V01.md)
 - [G3 유물 매핑](09_development/returns/reboot04_g3/G3_RELIC_MAPPING_V01.csv) · [효과별 판정](09_development/returns/reboot04_g3/G3_RELIC_EFFECT_MAPPING_V01.csv) · [G3 기획 인수인계](09_development/returns/reboot04_g3/G3_CHATGPT_HANDOFF_V01.md)
+- [G3 승인 등록 검증](09_development/returns/reboot04_g4/G3_KB_REGISTRATION_VALIDATION_V01.json)
+- [G4 지원 능력](09_development/returns/reboot04_g4/G4_OPERATOR_ABILITY_MAPPING_V01.csv) · [통신 294행](09_development/returns/reboot04_g4/G4_COMMUNICATION_MAPPING_V01.csv) · [G4 기획 인수인계](09_development/returns/reboot04_g4/G4_CHATGPT_HANDOFF_V01.md)
 - [선택 UI](07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md) · [클릭·드롭](07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md) · [현행 4종 서체 AUD-02](07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md)
 - [실제 MONITOR v1.2 반환](09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md) · [미결 대조](SUPERSESSION_AND_CONFLICT_REPORT.md)
 - [현행 전체 색인](MASTER_INDEX.md) · [이력 전용 색인](HISTORICAL_INDEX.md)

@@ -28,6 +28,7 @@
 
 ## G3 유물
 
+- [G3 최종 채택](../07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md) · [G3-D01](../07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md) · [통합 명세](../08_roadmap/REBOOT_04_G_G3_RELIC_INTEGRATION_DRAFT_V01.md)
 - [G3 사전 분석 범위](../08_roadmap/REBOOT_04_G_G3_CODEX_PREANALYSIS_REQUEST_V01.md) · [기술 분석 및 미결](../09_development/returns/reboot04_g3/G3_TECHNICAL_REVIEW_V01.md) · [기획 인수인계](../09_development/returns/reboot04_g3/G3_CHATGPT_HANDOFF_V01.md)
 - [유물별 승인 출처](../09_development/returns/reboot04_g3/G3_RELIC_MAPPING_V01.csv) · [효과별 사건·카운터](../09_development/returns/reboot04_g3/G3_RELIC_EFFECT_MAPPING_V01.csv) · [구40 ID 인벤토리](../09_development/returns/reboot04_g3/G3_LEGACY_RELIC_ID_INVENTORY_V01.csv)
 - [REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv)
@@ -38,6 +39,9 @@
 
 ## G4 지원·통신
 
+- [사전 분석 범위](../08_roadmap/REBOOT_04_G_G4_CODEX_PREANALYSIS_REQUEST_V01.md) · [기술 분석](../09_development/returns/reboot04_g4/G4_TECHNICAL_REVIEW_V01.md) · [기획 인수인계](../09_development/returns/reboot04_g4/G4_CHATGPT_HANDOFF_V01.md)
+- [능력·편성](../09_development/returns/reboot04_g4/G4_OPERATOR_ABILITY_MAPPING_V01.csv) · [통신·원고](../09_development/returns/reboot04_g4/G4_COMMUNICATION_MAPPING_V01.csv) · [현행 표정 원문](../05_scenarios/approved/operator_expressions/OPERATOR_DIALOGUE_WITH_EXPRESSIONS_E5_APPROVED_V01.json)
+- [E1 배치](../07_approvals/REBOOT_04_E_E1_OPERATOR_UI_APPROVED_V01.md) · [E2 지원 흐름](../07_approvals/REBOOT_04_E_E2_SUPPORT_FLOW_APPROVED_V01.md) · [E4 통신](../07_approvals/REBOOT_04_E_E4_COMMUNICATION_APPROVED_V01.md) · [E5 자산](../07_approvals/REBOOT_04_E_E5_PORTRAIT_ASSET_APPROVED_V01.md)
 - [REBOOT_04_E_E3_ABILITY_LINK_APPROVED_V01](../07_approvals/REBOOT_04_E_E3_ABILITY_LINK_APPROVED_V01.md)
 - [REBOOT_04_E_E5_PRESENTATION_APPROVED_V01](../07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md)
 - [REBOOT_04_E_E6_INTEGRATION_APPROVED_V02](../07_approvals/REBOOT_04_E_E6_INTEGRATION_APPROVED_V02.md)
