@@ -1,6 +1,6 @@
 {
-  "source_commit": "42c46f2e52b15f2fe638f9f40a42f290237aaa46",
-  "previous_approved_profile_commit": "3c3f71af20af1d5c5db62cee7c0c3d248414b136",
+  "source_commit": "825904be6dbca5921ea91a52fcc44fb7f0833839",
+  "previous_approved_profile_commit": "a5ff8c616664878c21df4ecd92c9230b1d755bf6",
   "source_selectors": {
     "07_approvals/CONSISTENCY": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
     "07_approvals/C_ASSET": "07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md",
@@ -45,7 +45,11 @@
     "07_approvals/G_G3_DIRECT_DECISION": "07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md",
     "07_approvals/G_G3_FINAL_INTEGRATION": "07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md",
     "08_roadmap/G_G3_RELIC_INTEGRATION": "08_roadmap/REBOOT_04_G_G3_RELIC_INTEGRATION_DRAFT_V01.md",
-    "08_roadmap/G_G4_PREANALYSIS_REQUEST": "08_roadmap/REBOOT_04_G_G4_CODEX_PREANALYSIS_REQUEST_V01.md"
+    "08_roadmap/G_G4_PREANALYSIS_REQUEST": "08_roadmap/REBOOT_04_G_G4_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "07_approvals/G_G4_FINAL": "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+    "07_approvals/G_G4_D01_D02": "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+    "08_roadmap/G_G4_SUPPORT_FORMATION": "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+    "08_roadmap/G_G5_CODEX": "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md"
   },
   "protected_blobs": {
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md": "5c5e27d09f15ec0015a14a96d11518091711c070",
@@ -276,7 +280,25 @@
     "assets/relics/fl_relic_r5_op11.png": "3728b2bb5435d874af1661704ab0137489365967",
     "tools/kb_g1.py": "f545cb5e6078ed2593756d4263e728dd9e007e8b",
     "tools/kb_g2.py": "cfe8a364067d049bf709bf596cbbdbedb5aeefad",
-    "tools/kb_g4.py": "ab1c8214373b991ad31aa23c31fe97eeb12afbb3"
+    "tools/kb_g4.py": "ab1c8214373b991ad31aa23c31fe97eeb12afbb3",
+    "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md": "82df746c8cd66c5fa6e9bc91f8057a447a6ef1e9",
+    "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md": "2e6bcbe17fb0e66a2629e98259b153d4ef9fc0e5",
+    "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md": "f1a258fbe6ee038b319088cd61d12c4ecaa5fa43",
+    "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md": "cb14f813aa0b90b703e622f88390217459e8d94c",
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md": "fd73cf7c4d62d12283c56cb47aa00dbf78634c7f",
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_CHECKPOINT_V01.md": "2b769a55dab2c29bad406e7b909a77523ecc5012",
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt": "6e64ecde4ab7f84bd97e32f896d308a99f52d1e6",
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_V01.txt": "14f01b6204655a1fc22798b98fbc5a9f51e23193",
+    "09_development/returns/reboot04_g5/G4_KB_REGISTRATION_VALIDATION_V01.json": "fcbf0a866922700ea136c5cf7f3ed9172391289c",
+    "09_development/returns/reboot04_g5/G5_CARD_SELECTION_MAPPING_V01.csv": "d24ec1b1d30188bfb98c356c8a62e6a312f17ec0",
+    "09_development/returns/reboot04_g5/G5_CHATGPT_HANDOFF_V01.md": "7331a4e99920818351309681dac18524013e071a",
+    "09_development/returns/reboot04_g5/G5_CONFLICTS_AND_OPEN_ITEMS_V01.csv": "2eaf404a226b7a9efe809628ea05b1802c1a2a6d",
+    "09_development/returns/reboot04_g5/G5_RELIC_SELECTION_MAPPING_V01.csv": "7789c92fc424bdba15d5b07392944f1466493429",
+    "09_development/returns/reboot04_g5/G5_SELECTION_INPUT_CONTRACT_V01.md": "086184d66ac23500826284b99227da5566d1b21a",
+    "09_development/returns/reboot04_g5/G5_SUPPORT_AND_WIDGET_MAPPING_V01.csv": "33aba1668e249136e4922deeb78da108ca06b641",
+    "09_development/returns/reboot04_g5/G5_TECHNICAL_REVIEW_V01.md": "8130d21489493dde48978545fea849ba9fb36938",
+    "09_development/returns/reboot04_g5/G5_UI_LAYOUT_AND_INPUT_MAPPING_V01.csv": "f85e42163c07bcb026bc9b583c02731d228f0eba",
+    "09_development/returns/reboot04_g5/G5_VALIDATION_PLAN_V01.md": "09007d62bb5e91d2a6538fcce43cfcd4daba0d0a"
   },
   "current_approval_paths": [
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md",
@@ -318,6 +340,8 @@
     "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md",
@@ -447,5 +471,47 @@
       "evidence": "09_development/returns/reboot04_g4/G4_STATIC_EVIDENCE_V01.json"
     },
     "registration_validation": "09_development/returns/reboot04_g4/G3_KB_REGISTRATION_VALIDATION_V01.json"
+  },
+  "g4_closeout_g5_analysis": {
+    "final_approval": "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+    "direct_decisions": "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+    "g5_request": "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "approval_provenance": "DIRECT_TRANSCRIPTION_IN_ATTACHED_FINAL_APPROVAL",
+    "g4_status": "APPROVED",
+    "g4_d01": "B",
+    "g4_d02": "A",
+    "g4_planned_tests": 6,
+    "runtime_status": "NOT_RUN",
+    "g5_status": "STATIC_REVIEWED_AWAITING_DESIGN_REVIEW",
+    "registration_validation": "09_development/returns/reboot04_g5/G4_KB_REGISTRATION_VALIDATION_V01.json",
+    "analysis_routes": {
+      "card_selection_mapping": "09_development/returns/reboot04_g5/G5_CARD_SELECTION_MAPPING_V01.csv",
+      "chatgpt_handoff": "09_development/returns/reboot04_g5/G5_CHATGPT_HANDOFF_V01.md",
+      "conflicts_and_open_items": "09_development/returns/reboot04_g5/G5_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "relic_selection_mapping": "09_development/returns/reboot04_g5/G5_RELIC_SELECTION_MAPPING_V01.csv",
+      "selection_input_contract": "09_development/returns/reboot04_g5/G5_SELECTION_INPUT_CONTRACT_V01.md",
+      "support_and_widget_mapping": "09_development/returns/reboot04_g5/G5_SUPPORT_AND_WIDGET_MAPPING_V01.csv",
+      "technical_review": "09_development/returns/reboot04_g5/G5_TECHNICAL_REVIEW_V01.md",
+      "ui_layout_and_input_mapping": "09_development/returns/reboot04_g5/G5_UI_LAYOUT_AND_INPUT_MAPPING_V01.csv",
+      "validation_plan": "09_development/returns/reboot04_g5/G5_VALIDATION_PLAN_V01.md"
+    },
+    "counts": {
+      "card_definitions": 299,
+      "card_variants": 584,
+      "relics": 109,
+      "relic_effects": 145,
+      "direct_relic_choices": 16,
+      "support": 12,
+      "formation": 17,
+      "widgets": 10,
+      "combat_slots": 15
+    },
+    "g5_decisions": [
+      "G5-DEC-01"
+    ],
+    "g_open_36": "D02_A_POLICY_APPROVED_G7_TECHNICAL",
+    "g_open_17": "FIELD_SOURCE_UNCONFIRMED",
+    "portrait_originals_missing_g6": 84
   }
 }
