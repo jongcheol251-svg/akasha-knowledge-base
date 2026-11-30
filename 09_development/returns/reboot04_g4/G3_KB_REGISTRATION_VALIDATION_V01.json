@@ -1,0 +1,218 @@
+{
+  "status": "PASS",
+  "main_at_start": "e18cd20609bac4eebc51025a870e05a5971a44de",
+  "approval_source_commit": "9c02efe176fc17532e89b5728ccf9ce183f163b0",
+  "analysis_source_commit": "b88758499a2376244575120c8a6703f083624292",
+  "management_commit_locator": "git log -1 --format=%H -- CURRENT_KB_BASELINE.json",
+  "attachment_sha256": "f8874eb971101875da32e6086b2cc3ca668402e67ca5f70e0af2357a53f1642e",
+  "attachment_crc": "PASS",
+  "provenance": "ATTACHED_FINAL_DIRECT_APPROVAL",
+  "files_verified": {
+    "07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md": {
+      "sha256": "572d289202e985ab2aed7cacaff96af02ae3063c6e01b9497a39bd1b2187e721",
+      "blob": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "bytes": 3293
+    },
+    "07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md": {
+      "sha256": "b1087e12e58ae3600f6bd287c0041143372319a6c492e0fd8fa18c7c53c63e9d",
+      "blob": "d918347c6f0c3f02159b766f175466d57feb8508",
+      "bytes": 4376
+    },
+    "08_roadmap/REBOOT_04_G_G3_RELIC_INTEGRATION_DRAFT_V01.md": {
+      "sha256": "6b34e107a8b4df9183869b5252102c9ae96d43ccdf28e65ff9d0a433519193a0",
+      "blob": "0a5d86b5a5f24b34d8c3fd4c6f40f8f6e92884ab",
+      "bytes": 16020
+    },
+    "08_roadmap/REBOOT_04_G_G4_CODEX_PREANALYSIS_REQUEST_V01.md": {
+      "sha256": "ab27c1c399a76dcfc3a52a8d6aff063abc36ec854a0bb375be0ddcab55eca581",
+      "blob": "1aa1636750d8d0aca4cd8dfd94f873171e49343b",
+      "bytes": 14845
+    },
+    "09_development/history/reboot04_g3_closeout/CHECKPOINT.md": {
+      "sha256": "4794db575c6c9cf202a7d7a15f4fbce7ee2ffd839f92548e1ad953d4d3085ec9",
+      "blob": "548b03b62f207609674fe4568ae2b39603ca75f5",
+      "bytes": 1720
+    },
+    "09_development/history/reboot04_g3_closeout/SHA256SUMS.txt": {
+      "sha256": "0ff405f4644222cd370a4d5ae8a21760aceb482df3509fc2af814cea6775c3fd",
+      "blob": "49227764825508cc327ebd3049c52cac821767db",
+      "bytes": 424
+    },
+    "09_development/history/reboot04_g3_closeout/CHECKPOINT_FINAL_APPROVED.md": {
+      "sha256": "cf14492540c43a017159dc7d920b3c094e8a436904f395dc7c5929084b2f2b1a",
+      "blob": "ceb280eb423b31b5f77a14524e2624667ec38120",
+      "bytes": 894
+    },
+    "09_development/history/reboot04_g3_closeout/SHA256SUMS_FINAL_APPROVED.txt": {
+      "sha256": "ca7f28d8b9e8391159dc53259b50727fadb4ac83abcfffe5905ba55a8b2ef371",
+      "blob": "3ef38c1c1ccf3ba25532be65e1f67733aa73992e",
+      "bytes": 715
+    }
+  },
+  "note": "단계별 검증 결과 파일 해시. 현행 샘플은 이 검증 보고서와 관리 커밋을 고정하기 전 staged 상태에서 실행. 최종 커밋도 별도 검증.",
+  "commands": {
+    "kb_index_write": {
+      "exit": 0,
+      "sha256": "8becf57565c60ef39d84e4cb37c10208cada07763e585220d2de5d45450e4b03"
+    },
+    "kb_index_check": {
+      "exit": 0,
+      "sha256": "f69b7f9ce672d3d47036211e32af169919953138b5f5a8a4ac4c04ddf082cc6e",
+      "drift": []
+    },
+    "kb_current": {
+      "exit": 0,
+      "sha256": "f487d3b635af320459007bdc921b6edeee53d426a73f895289536852f9c65cf4",
+      "previous_protected_blobs": 209,
+      "verification": {
+        "source_commit": "b88758499a2376244575120c8a6703f083624292",
+        "approval_count": 59,
+        "protected_sources": 228,
+        "relics": 109,
+        "relic_assets": {
+          "revision": "b88758499a2376244575120c8a6703f083624292",
+          "png_count": 109,
+          "png_bytes": 41203135,
+          "approved_sha256_matches": 109,
+          "manifest_count": 109
+        },
+        "combat_g1": {
+          "status": "PASS",
+          "approval_base": "7e0744d1e37f546d26af4d095761fdcf2c05c136",
+          "decisions": 35,
+          "final_decisions": 3,
+          "originals": 14,
+          "excerpt_lines": 790,
+          "historical_base_blob_references": 31,
+          "tracked_open_ids": 36,
+          "test_status": "NOT_RUN",
+          "planned_tests": 152,
+          "spec_sha256": "cce14890075dc815e66a0f161a1ec396f37e852c3f962c609f299053af0e1d01",
+          "recovery_sha256": "ab523b7d9e057927bcef9c0b2100c47e16b4948317642ecf55653ab2cb390e73"
+        },
+        "g2_closeout": {
+          "status": "PASS",
+          "decisions": 2,
+          "adopted_plans": 10,
+          "planned_tests": "NOT_RUN",
+          "fixed_blob_references": 18,
+          "card_variants": 584,
+          "passives": 24,
+          "default_passives_after_overlay": 6,
+          "starter_profiles": 10,
+          "starter_definitions": 45,
+          "starter_instances": 82
+        },
+        "g3_analysis": {
+          "status": "PASS",
+          "relics": 109,
+          "effect_rows": 145,
+          "legacy_relic_ids": 40,
+          "approved_asset_sha256_matches": 109,
+          "runtime_status": "NOT_RUN"
+        },
+        "g3_closeout": {
+          "status": "PASS",
+          "decision": "G3-D01:B",
+          "historical_merge": "e18cd20609bac4eebc51025a870e05a5971a44de",
+          "source_members": 8,
+          "approved_references": 35,
+          "adopted_plans": 8,
+          "planned_tests": "NOT_RUN"
+        },
+        "g4_analysis": {
+          "status": "PASS",
+          "formation_rows": 17,
+          "abilities": 12,
+          "dialogue": 294,
+          "dialogue_conditions": 18,
+          "expression_changes": 36,
+          "expression_unchanged": 258,
+          "event_priorities": 19,
+          "relics": 109,
+          "relic_effect_links": 145,
+          "e5_frames": 126,
+          "matched_e5_original_hashes": 42,
+          "remaining_e5_original_bytes": 84,
+          "runtime_status": "NOT_RUN"
+        },
+        "open_ids": 17,
+        "errors": []
+      }
+    },
+    "kb_validate_historical": {
+      "exit": 1,
+      "sha256": "e7c34338a1ed50710589977b16d4812f0c2f8c109fcd82886203e1b114cf0499",
+      "commit": "931d25dbd00fd61bb23e11cc5cea646207b12852",
+      "tests": {
+        "KB-CLEAN-T01": "PASS",
+        "KB-CLEAN-T02": "PASS",
+        "KB-CLEAN-T03": "PASS",
+        "KB-CLEAN-T04": "FAIL",
+        "KB-CLEAN-T05": "PASS",
+        "KB-CLEAN-T06": "PASS",
+        "KB-CLEAN-T07": "PASS",
+        "KB-CLEAN-T08": "PASS",
+        "KB-CLEAN-T09": "PASS",
+        "KB-CLEAN-T10": "PASS",
+        "KB-CLEAN-T11": "PASS",
+        "KB-CLEAN-T12": "PASS"
+      }
+    },
+    "kb_validate_previous_main_tree": {
+      "exit": 1,
+      "sha256": "66807d33ebf6ffd6cae879893a602c62e8b5111d34e91eef7f9d2c695997a690",
+      "commit": "3c3f71af20af1d5c5db62cee7c0c3d248414b136",
+      "tests": {
+        "KB-CLEAN-T01": "PASS",
+        "KB-CLEAN-T02": "PASS",
+        "KB-CLEAN-T03": "PASS",
+        "KB-CLEAN-T04": "FAIL",
+        "KB-CLEAN-T05": "PASS",
+        "KB-CLEAN-T06": "PASS",
+        "KB-CLEAN-T07": "PASS",
+        "KB-CLEAN-T08": "PASS",
+        "KB-CLEAN-T09": "FAIL",
+        "KB-CLEAN-T10": "PASS",
+        "KB-CLEAN-T11": "PASS",
+        "KB-CLEAN-T12": "FAIL"
+      }
+    },
+    "kb_validate_working_fixed_rules": {
+      "exit": 1,
+      "sha256": "0be894db100444c572b75ee1225f322f787c50eab32792d86f79bf3a771fa159",
+      "tests": {
+        "KB-CLEAN-T01": "PASS",
+        "KB-CLEAN-T02": "PASS",
+        "KB-CLEAN-T03": "PASS",
+        "KB-CLEAN-T04": "FAIL",
+        "KB-CLEAN-T05": "PASS",
+        "KB-CLEAN-T06": "PASS",
+        "KB-CLEAN-T07": "PASS",
+        "KB-CLEAN-T08": "PASS",
+        "KB-CLEAN-T09": "FAIL",
+        "KB-CLEAN-T10": "PASS",
+        "KB-CLEAN-T11": "PASS",
+        "KB-CLEAN-T12": "FAIL"
+      },
+      "introduced_broken_links": 0,
+      "reason": "고정 T04 이전 실패 및 원본 이력, T09 G1 재개 문자열, T12 당시 파일 범위. 이전 main tree와 상태 동일."
+    },
+    "kb_validate_historical_references": {
+      "exit": 0,
+      "sha256": "91af0bb02328ad8f552ee0d357e8ce8a3cc0aba3c8b2dc93759b8c78fefdc13e",
+      "rows": 174
+    },
+    "kb_validate_working_references": {
+      "exit": 0,
+      "sha256": "91af0bb02328ad8f552ee0d357e8ce8a3cc0aba3c8b2dc93759b8c78fefdc13e",
+      "rows": 174,
+      "equal_to_historical": true
+    }
+  },
+  "preserved_failures": [
+    "KB-CLEAN-T04",
+    "ART-04_ORIGINAL"
+  ],
+  "g1_152_g2_10_g3_8_g4_runtime": "NOT_RUN"
+}
