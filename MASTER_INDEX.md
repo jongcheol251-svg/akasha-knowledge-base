@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## ACTIVE (216)
+## ACTIVE (225)
 
 - [.gitattributes](<.gitattributes>) — .gitattributes
 - [01_canon/AKASHA_MASTER_CANON.md](<01_canon/AKASHA_MASTER_CANON.md>) — 최신 확정 세계관 및 서사 (창작자 전용, 스포일러)
@@ -61,6 +61,7 @@
 - [07_approvals/REBOOT_04_F_F6_INTEGRATION_APPROVED_V01.md](<07_approvals/REBOOT_04_F_F6_INTEGRATION_APPROVED_V01.md>) — REBOOT 04-F F6 — 공통 전투 통합 최종 승인 v0.1
 - [07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md](<07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md>) — REBOOT 04-G — 카드 드래그 앤 드롭 최종 승인 v0.1
 - [07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md](<07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md>) — REBOOT 04-G — 공용 선택 UI 최종 승인 v0.1
+- [07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md>) — REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md
 - [07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md](<07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md>) — REBOOT 04-R 효과 설명문 및 범용 유물 추가 최종 승인
 - [07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md](<07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md>) — REBOOT 04-R 독립 평가 종합 반영 승인 v0.1
 - [07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md](<07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md>) — REBOOT 04-R R1 보충 — 유물 소유권·배정 최종 승인 v0.1
@@ -86,6 +87,13 @@
 - [08_roadmap/RESUME.md](<08_roadmap/RESUME.md>) — 새 ChatGPT 채팅용 재개 지시서 — 04-G
 - [08_roadmap/TASK_CONTEXT_GUIDE.md](<08_roadmap/TASK_CONTEXT_GUIDE.md>) — 작업별 선택 열람
 - [09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md](<09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md>) — 유물 저장소 등록 보고서 v0.1
+- [09_development/returns/reboot04_g2/G1_KB_REGISTRATION_VALIDATION_V01.json](<09_development/returns/reboot04_g2/G1_KB_REGISTRATION_VALIDATION_V01.json>) — G1_KB_REGISTRATION_VALIDATION_V01.json
+- [09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv](<09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv>) — G2_CARD_VARIANT_MAPPING_V01.csv
+- [09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md](<09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md>) — G2_CHATGPT_HANDOFF_V01.md
+- [09_development/returns/reboot04_g2/G2_LEGACY_ID_COLLISIONS_V01.csv](<09_development/returns/reboot04_g2/G2_LEGACY_ID_COLLISIONS_V01.csv>) — G2_LEGACY_ID_COLLISIONS_V01.csv
+- [09_development/returns/reboot04_g2/G2_PASSIVE_MAPPING_V01.csv](<09_development/returns/reboot04_g2/G2_PASSIVE_MAPPING_V01.csv>) — G2_PASSIVE_MAPPING_V01.csv
+- [09_development/returns/reboot04_g2/G2_STATIC_EVIDENCE_V01.json](<09_development/returns/reboot04_g2/G2_STATIC_EVIDENCE_V01.json>) — G2_STATIC_EVIDENCE_V01.json
+- [09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md](<09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md>) — G2_TECHNICAL_REVIEW_V01.md
 - [10_asset_index/FILES.txt](<10_asset_index/FILES.txt>) — FILES
 - [10_asset_index/RELIC_ASSET_MANIFEST_V01.csv](<10_asset_index/RELIC_ASSET_MANIFEST_V01.csv>) — 유물 실물 자산 등록표 v0.1
 - [10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json](<10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json>) — 유물 저장소 등록 검수 v0.1
@@ -219,11 +227,12 @@
 - [assets/relics/fl_relic_r5_op10.png](<assets/relics/fl_relic_r5_op10.png>) — 광역 탐사 안테나 PNG
 - [assets/relics/fl_relic_r5_op11.png](<assets/relics/fl_relic_r5_op11.png>) — 합동 전술 중계기 PNG
 - [tools/kb_current.py](<tools/kb_current.py>) — 현행 승인 기준 독립 검사
+- [tools/kb_g1.py](<tools/kb_g1.py>) — kb_g1.py
 - [tools/kb_index.py](<tools/kb_index.py>) — kb_index
 - [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (153)
+## ACTIVE_DEPENDENCY (167)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -335,6 +344,14 @@
 - [07_approvals/CONTENT_REGISTRY.md](<07_approvals/CONTENT_REGISTRY.md>) — 콘텐츠 레지스트리
 - [07_approvals/OPEN_ITEMS.md](<07_approvals/OPEN_ITEMS.md>) — 미결 사항
 - [07_approvals/REBOOT_04_G_CARD_DRAG_DROP_DIRECTIVE_V01.md](<07_approvals/REBOOT_04_G_CARD_DRAG_DROP_DIRECTIVE_V01.md>) — REBOOT 04-G 카드 드래그 앤 드롭 추가 — 총감독 직접 지시
+- [07_approvals/REBOOT_04_G_G1_D01_DAMAGE_BYPASS_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D01_DAMAGE_BYPASS_APPROVED_V01.md>) — REBOOT_04_G_G1_D01_DAMAGE_BYPASS_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D02_CARD_COST_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D02_CARD_COST_APPROVED_V01.md>) — REBOOT_04_G_G1_D02_CARD_COST_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D03_STATUS_REACTION_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D03_STATUS_REACTION_APPROVED_V01.md>) — REBOOT_04_G_G1_D03_STATUS_REACTION_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D04_RISHA_DAMAGE_INTERCEPTION_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D04_RISHA_DAMAGE_INTERCEPTION_APPROVED_V01.md>) — REBOOT_04_G_G1_D04_RISHA_DAMAGE_INTERCEPTION_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D04_STACK_KO_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D04_STACK_KO_APPROVED_V01.md>) — REBOOT_04_G_G1_D04_STACK_KO_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D05_SETTLEMENT_ENEMY_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D05_SETTLEMENT_ENEMY_APPROVED_V01.md>) — REBOOT_04_G_G1_D05_SETTLEMENT_ENEMY_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md>) — REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G1_D07_OPEN_ITEMS_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G1_D07_OPEN_ITEMS_APPROVED_V01.md>) — REBOOT_04_G_G1_D07_OPEN_ITEMS_APPROVED_V01.md
 - [07_approvals/REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01.md](<07_approvals/REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01.md>) — REBOOT 04-R R6-3 총감독 직접 수정 지시 및 확인 사항
 - [07_approvals/RETURN_VERIFICATION_V13.json](<07_approvals/RETURN_VERIFICATION_V13.json>) — RETURN_VERIFICATION_V13.json
 - [07_approvals/RETURN_VERIFICATION_V14.json](<07_approvals/RETURN_VERIFICATION_V14.json>) — RETURN_VERIFICATION_V14.json
@@ -344,6 +361,7 @@
 - [08_roadmap/PLAYTEST_FEEDBACK_V1_0.md](<08_roadmap/PLAYTEST_FEEDBACK_V1_0.md>) — FAR LIGHT — PLAYTEST FEEDBACK v1.0
 - [08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md](<08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md>) — REBOOT 04-G — 카드 드래그 앤 드롭 입력 보충 명세 v0.1
 - [08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md](<08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md>) — REBOOT 04-G — 공용 선택 UI 상세 명세 v0.1
+- [08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md](<08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md>) — REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md
 - [08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md>) — FAR LIGHT 카드·유물 효과 설명문 표준 및 R3 표시문 수정안 v0.1
 - [08_roadmap/REBOOT_04_R_GENERAL_RELIC_ADDENDUM_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_GENERAL_RELIC_ADDENDUM_DRAFT_V01.md>) — REBOOT 04-R 범용 유물 추가 제안 v0.1
 - [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V02.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V02.md>) — FAR LIGHT 신규 유물 통합 독립 평가 자료 v0.2 — FINAL REVIEW BASELINE
@@ -370,6 +388,11 @@
 - [09_development/KB_REVIEW_FOLLOWUP.md](<09_development/KB_REVIEW_FOLLOWUP.md>) — 지식베이스 검토 후속 조치
 - [09_development/KB_V11_BUILD_REPORT.md](<09_development/KB_V11_BUILD_REPORT.md>) — KB v1.1 구축·검수 보고서
 - [09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md](<09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md>) — CODEX ACCEPTANCE TEST SPEC — FAR LIGHT v1.2
+- [09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip](<09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip>) — AKASHA_G1_SOURCE_RECOVERY_V01.zip
+- [09_development/history/reboot04_g1/CHECKPOINT_APPROVED.txt](<09_development/history/reboot04_g1/CHECKPOINT_APPROVED.txt>) — CHECKPOINT_APPROVED.txt
+- [09_development/history/reboot04_g1/open_index.csv](<09_development/history/reboot04_g1/open_index.csv>) — open_index.csv
+- [09_development/history/reboot04_g1/source_manifest.csv](<09_development/history/reboot04_g1/source_manifest.csv>) — source_manifest.csv
+- [09_development/history/reboot04_g1/test_index.csv](<09_development/history/reboot04_g1/test_index.csv>) — test_index.csv
 - [09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md](<09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md>) — REBOOT 04-C 카드 자산 감사 마감 v1.2
 - [09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md](<09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md>) — 먼빛의 항로 · REBOOT 03.2 구현 및 검수 보고서
 - [09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt](<09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt>) — FAR_LIGHT_MONITOR_V12_BROWSER.txt

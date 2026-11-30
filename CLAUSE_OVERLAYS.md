@@ -5,9 +5,9 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | 원문 위치 | 당시 조항 | 후속 근거 | 현재 적용·대체 범위 | 유지 범위 | 미결·검수 |
 |---|---|---|---|---|---|
 | [시스템 L10·13](03_systems/AKASHA_MASTER_SYSTEM.md) | 40 유물 및 구 계통 호환 검토 | [F1 구 유물 폐기](07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md) · [R6-E01~05](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) | 신규 109종과 개별 자격. 구 40종 효과·계통 자격 자동 계승 폐기 | 기존 실행 반환·저장 자료 및 최초 발견 기록(L6) | 저장·도감·밴·지참 전환은 G-OPEN-16 |
-| [시스템 L10 관통](03_systems/AKASHA_MASTER_SYSTEM.md) | 관통을 별도 키워드로 열거 | [F2 총감독 추가 지시](07_approvals/REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01.md) | 일반 공격 피해의 방어 무시 속성 | 완전·부분 무시 구분과 기존 비율·공격 사건 | 부분 무시 반올림·구 ID 대조 G1 |
+| [시스템 L10 관통](03_systems/AKASHA_MASTER_SYSTEM.md) | 관통을 별도 키워드로 열거 | [F2 총감독 추가 지시](07_approvals/REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01.md) | 일반 공격 피해의 방어 무시 속성 | 완전·부분 무시 구분과 기존 비율·공격 사건 | 부분 무시 반올림은 D01 확정. 구 ID와 실제 판정 검수는 G2/G7 |
 | [시스템 L10 카드](03_systems/AKASHA_MASTER_SYSTEM.md) | 전용76·공용40 및 신규 동료 미결 | [04-C 자산 최종 승인](07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md) | 두 수량은 주인공·공용 범위. 동료169 포함 기본285, 생성2·교란12 별도 | 기본/강화·소유자·획득 필터 확인 | 171 null·레거시 중복17 및 실제 연결 |
-| [시스템 L4·6 저장](03_systems/AKASHA_MASTER_SYSTEM.md) | schema2·안전 저장·레거시 자동 이관 금지 | [G-S04](07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md) · [F1 구 유물 폐기](07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md) · [R6-E01~05](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) | 선택 대기·확정·재검사와 신규 유물 전환은 후속 명세 대상 | 03.2 실행·저장 기준, 발견 기록 | 신규 저장 호환·RNG·멱등 미확정 |
+| [시스템 L4·6 저장](03_systems/AKASHA_MASTER_SYSTEM.md) | schema2·안전 저장·레거시 자동 이관 금지 | [G-S04](07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md) · [F1 구 유물 폐기](07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md) · [R6-E01~05](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) | 선택 대기·확정·재검사와 신규 유물 전환은 후속 명세 대상 | 03.2 실행·저장 기준, 발견 기록 | D06에서 안전 경계·RNG·멱등 원칙 확정. 신규 스키마와 실제 호환 검수 별도 |
 | [01_SYSTEM_SPEC §2·7·12](03_systems/original/01_SYSTEM_SPEC.md) | 기본 편성·개별 전투 자원·구 카탈로그와 저장 | [F6](07_approvals/REBOOT_04_F_F6_INTEGRATION_APPROVED_V01.md) · [F1 구 유물 폐기](07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md) · [R6-E01~05](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) | §7 구 수량·자격에 F/R 후속 승인 적용 | 신분/능력 분리, 전열별 자원과 기존 저장 경계. 시험값은 원문 상태 유지 | 개별 예외는 F1~6 및 G1 원문 대조 |
 | [공식 검수 §D D01~D06](09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md) | D01 유물40, D04 구 지원 유물, D05 기존 6×7 초상화 | [F6 통합](07_approvals/REBOOT_04_F_F6_INTEGRATION_APPROVED_V01.md) · [E5 표현](07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md) · [F1 구 유물 폐기](07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md) · [R6-E01~05](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) | D01 현행109, D04 구 유물 예외 역사 보존, D05 승인 표정 매핑과 신규 프레임 적용 | D01 공통 전투·카드 / D02 전열 6인 / D03 후열·지원 / D04 능력별 상호작용 / D05 통신·표정 / D06 EVS·실전 시뮬레이션 | REBOOT 04 실제 검수 NOT_RUN |
 | [R6 준비 §미래 확장](08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md) | 이벤트 한정 카드·유물과 확장 필드 제안 | [R6-E05 이관](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) | 행성·구역 이벤트 전용 확장 의향을 후속 추적 | 현재 109종과 기존 히든 비노출 | 효과·등급·필드·획득 정책·일정 별도 승인 |
@@ -18,3 +18,17 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | [리샤 원문 L10](02_characters/risha/RISHA_V08_APPROVED.md) · [지원 L18·22](02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md) | 공격·관통·간접 나열, 두 지원 능력의 관통 제외 | [F2 추가 지시](07_approvals/REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01.md) | 방어 무시 속성으로 예외 검사 | 실제 HP 피해와 비용 지출 구분, 방어선 분석·수호자의 조언의 기존 제외 | 부분 무시 및 개별 카드 경계 대조 |
 | [04-C UI L12](07_approvals/REBOOT_04_C_TACTICAL_CARD_UI_APPROVED_V04.md) | Pretendard 계승 | [AUD-02](07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md) | 차기 구현 서체 4종 적용 | 절삭형 이중 프레임·희귀도 텍스트 등 기존 표시 | 실제 입력·렌더링 실측 |
 | [전투 효과 가치 기준 EVS §1~3·5~6](03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md) | 내부 EV 계산·효율/상태 평가·누적 소모전·반복 실험. §4 및 구 구현 부록에 당시 시험값 수록 | [공식 검수 §D의 D06](09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md) · [F6 통합 검수](07_approvals/REBOOT_04_F_F6_INTEGRATION_APPROVED_V01.md) | D06에서 내부 EV 계산과 실전 비교의 방법으로 조회. 실제 판정·카드/적/유물 효과 및 대상은 해당 최신 승인 원문 적용 | 반올림 전 계산, 조건/기회비용의 별도 기록, 완막과 순 HP 손실의 구분, 여러 시드의 결과·무한 연쇄·경제/밸런스 기록 | §4 및 구 구현 부록의 시험값은 역사적 기준선. D06 런타임 NOT_RUN |
+
+## G1 최종 승인과 후속 적용
+
+[최종 승인](07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md)으로 [통합 명세](08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md)의 검토 대기 표기를 승인 상태로 대체한다. 아래 변경 조항과 기존 F/R/E/개별 승인 중 유지 범위를 함께 적용한다. 발췌의 주변 제안과 승인 전 체크포인트는 해당 시점의 기록이다.
+
+| 승인 | 적용 조항 및 범위 | 후속 확인 |
+|---|---|---|
+| [D01](07_approvals/REBOOT_04_G_G1_D01_DAMAGE_BYPASS_APPROVED_V01.md) | 명세 §2. 지정률 내림·고정량 상한·실제 무시 0이어도 속성 검사. F2의 공격 판정 및 기존 예외 유지 | 카드·UI 문구, 구 식별자, 실행 검수 |
+| [D02](07_approvals/REBOOT_04_G_G1_D02_CARD_COST_APPROVED_V01.md) | §3. 명시 무료 우선, 자연 0과 자동 사용 구분. 준비 운동·준비된 전술 및 유물 충전 경계. 유물 표시명은 승인 v0.4 | §9.2 명시 무료 직접 소비 미결 |
+| [D03](07_approvals/REBOOT_04_G_G1_D03_STATUS_REACTION_APPROVED_V01.md) | §2·4·5. 유효 상태·자연/강제 틱·가시/출혈과 사건 경계. F3 개별 승인 유지 | 카드별 개별 사건 및 검수 |
+| [D04](07_approvals/REBOOT_04_G_G1_D04_STACK_KO_APPROVED_V01.md) | §5·6. 설치, 해체 주술, KO 보존 및 완료, 어검방진·호위 검진 자기 대상. F4 필수 완료/출혈 유지 | 상태·카드·대기 중 해소 검수 |
+| [D04-ADD](07_approvals/REBOOT_04_G_G1_D04_RISHA_DAMAGE_INTERCEPTION_APPROVED_V01.md) · [D05](07_approvals/REBOOT_04_G_G1_D05_SETTLEMENT_ENEMY_APPROVED_V01.md) | §6·7. 리샤 전담에 적 광역·복수·다중 공격 포함, 간접 피해·체력 소모 제외. 유인 및 상태 지정 조건 보존. 승리 정산과 적 개별 조항 | 전담·타격·원대상 상태·승리의 실행 검수 |
+| [D06](07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md) | §1.3·8. 능력 근력/중력/광막/화염, 에이전트(AGENT)/오퍼레이터(OPERATOR), OPERATION. 정의 ID와 저장 키 유지. RNG·안전 저장·재생·재귀 경계 | 데이터 스키마·이관 정책·실제 재현 |
+| [D07](07_approvals/REBOOT_04_G_G1_D07_OPEN_ITEMS_APPROVED_V01.md) | §5·8·9. 최소 덱 0장. 기존 제거 자격·가격 유지. S06 필수 선택 및 안전 저장. 수정된 D07-1이 초안의 G3 이관안을 대체 | 36개 추적 항목은 원래 상태와 단계별 검수를 유지 |

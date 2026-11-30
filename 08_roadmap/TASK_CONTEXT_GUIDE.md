@@ -4,6 +4,7 @@
 
 ## G1 공통 전투
 
+- [G1 최종 승인](../07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 통합 명세](../08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md) · [검수 목록](../09_development/history/reboot04_g1/test_index.csv) · [G-OPEN 이관표](../09_development/history/reboot04_g1/open_index.csv)
 - [REBOOT_04_F_F1_BOUNDARY_APPROVED_V02](../07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md)
 - [REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01](../07_approvals/REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01.md)
 - [REBOOT_04_F_F3_STATUS_REACTION_APPROVED_V01](../07_approvals/REBOOT_04_F_F3_STATUS_REACTION_APPROVED_V01.md)
@@ -16,6 +17,8 @@
 
 ## G2 카드·패시브
 
+- [기획 인수인계](../09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md) · [기술 분석과 미결](../09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md)
+- [카드 판본별 매핑](../09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv) · [패시브 매핑](../09_development/returns/reboot04_g2/G2_PASSIVE_MAPPING_V01.csv)
 - [README](../04_cards/README.md)
 - [AKASHA_ENEMY_COMBAT_DESIGN_v1.0](../03_systems/original/stage02_docs/enemies-v1.0/AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md)
 - [REBOOT_04_C_ASSET_FINAL_APPROVED_V01](../07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md)

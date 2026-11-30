@@ -1,5 +1,6 @@
 """Check the current approved profile and its immutable history. Read-only."""
 import json
+from zipfile import BadZipFile
 import re
 import subprocess
 import sys
@@ -7,6 +8,7 @@ import sys
 sys.dont_write_bytecode = True
 from kb_index import ROOT, ACTIVE, MANIFEST, make_indexes, read, rows
 from kb_relic_assets import DIRECTORY as RELIC_DIRECTORY, MANIFEST as RELIC_MANIFEST, audit_git
+from kb_g1 import ARCHIVE as G1_ARCHIVE, DECISION_PATHS, FINAL as G1_FINAL, SPEC as G1_SPEC, audit_g1
 
 INITIAL = '5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00'
 PROFILE = 'CURRENT_KB_BASELINE.json'
@@ -93,6 +95,20 @@ def audit():
                 asset_result = audit_git('HEAD', worktree=True)
             except (ValueError, OSError, subprocess.CalledProcessError) as error:
                 errors.append('relic assets: ' + str(error))
+    g1_result = None
+    if G1_FINAL in tracked:
+        g1_profile = profile.get('combat_g1', {})
+        if (g1_profile.get('final_approval') != G1_FINAL or g1_profile.get('specification') != G1_SPEC
+                or g1_profile.get('recovery_archive') != G1_ARCHIVE
+                or g1_profile.get('decision_sources') != DECISION_PATHS
+                or not {G1_FINAL, *DECISION_PATHS.values()} <= approvals
+                or not {G1_ARCHIVE, G1_SPEC, *g1_profile.get('g2_analysis', {}).values()} <= pins.keys()):
+            errors.append('G1 profile routes or protected sources')
+        else:
+            try:
+                g1_result = audit_g1()
+            except (BadZipFile, IndexError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
+                errors.append('G1 sources: ' + str(error))
     ids = sorted(re.findall(r'^\|(G-OPEN-\d+)\|',read(g0),re.M))
     if ids!=profile['open_ids']:
         errors.append('open item IDs')
@@ -100,7 +116,7 @@ def audit():
         if (ROOT/path).read_bytes()!=content.encode():
             errors.append('index drift: '+path)
     return dict(source_commit=anchor, approval_count=len(approvals), protected_sources=len(pins),
-                relics=len(relics), relic_assets=asset_result, open_ids=len(ids), errors=errors)
+                relics=len(relics), relic_assets=asset_result, combat_g1=g1_result, open_ids=len(ids), errors=errors)
 
 
 if __name__=='__main__':
