@@ -18,6 +18,8 @@ R6-5 최종 통합 검토안 작성: [최종 통합 및 04-G 이관 v0.1](08_roa
 
 04-R 최종 기획 마감: [R6-E01~05 최종 승인](07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) 5/5, 추가 지시 없음. [현행 유물 등록표 v0.4](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv) 109종·5개 분류 및 승인 원본109종 확정. **현재 재개 위치: 04-G 통합 구현 명세**. 전체 카드/유물 원문별 연결, 기존 미결 사항, 자산/ID/저장/입력 및 통합 검수 준비. 구현 승인 별도, 실제 실행 REBOOT03.2 MONITOR v1.2 유지, 실제 검수 NOT_RUN. 신규 유물 창작 중지.
 
+04-G G0 착수: [통합 명세 작업·추적 기준 v0.1](08_roadmap/REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01.md) 및 [승인 출처 색인46건](08_roadmap/REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv) 등록. 초기 미결/누락·충돌 후보17건, FB-01~17 범위 추적. 원문 조항별 전수 연결 미완료, 실제 검수 NOT_RUN. 다음 G1 공통 전투 및 비용/부분 방어 무시/관통·사건 경계 원문 대조. 이전 승인 원문/효과 변경 금지, 구현 승인 별도.
+
 | 구분 | 확인된 기준 |
 |---|---|
 | 실제 구현 반환 | REBOOT 03.2 — FAR LIGHT MONITOR v1.2 |
