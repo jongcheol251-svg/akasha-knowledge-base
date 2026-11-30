@@ -1,0 +1,82 @@
+{
+  "base_main_sha": "4611b44fbc988f8ce40f4f97a568dae206249616",
+  "asset_source_commit": "c9dc951b71b105d3db11376007a51509d178c51c",
+  "approved_catalog": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
+  "approved_catalog_blob": "843821a8c912e1f02ddcfd5c24eae8db9bdca087",
+  "manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+  "input_source_type": "LOCAL_DIRECTORY",
+  "directory": "assets/relics/",
+  "local_png_count": 109,
+  "registered_png_count": 109,
+  "approved_sha256_matches": 109,
+  "png_bytes": 41203135,
+  "largest_png_bytes": 688382,
+  "missing": 0,
+  "extra": 0,
+  "duplicate": 0,
+  "non_png_files": [],
+  "historical_archive_sha256": "c4105a48ddf605597a01a039789b41ad391b18d935699910c0fde65077db025f",
+  "archive_verification_status": "NOT_RUN",
+  "runtime_status": "NOT_RUN",
+  "checks": {
+    "RELIC-REPO-T01": {
+      "status": "PASS",
+      "detail": "로컬 폴더 및 파일 목록 확인. PNG 109장, 부가 파일 0개"
+    },
+    "RELIC-REPO-T02": {
+      "status": "PASS",
+      "detail": "승인 v0.4와 파일명·코드·정의 ID 109개 일대일 대응"
+    },
+    "RELIC-REPO-T03": {
+      "status": "PASS",
+      "detail": "로컬 PNG 109개 SHA-256 전수 일치"
+    },
+    "RELIC-REPO-T04": {
+      "status": "PASS",
+      "detail": "109개 PNG 정상 디코딩. 1024×1024 RGBA, 알파 최솟값 0·최댓값 255"
+    },
+    "RELIC-REPO-T05": {
+      "status": "PASS",
+      "detail": "누락·추가·중복·대소문자 충돌·링크 0건"
+    },
+    "RELIC-REPO-T06": {
+      "status": "PASS",
+      "detail": "승인 경로 109개와 작업 트리·Git tree 일치"
+    },
+    "RELIC-REPO-T07": {
+      "status": "PASS",
+      "detail": "일반 Git blob 109개 바이트·SHA-256 일치"
+    },
+    "RELIC-REPO-T08": {
+      "status": "PASS",
+      "detail": "현행 색인 재생성 및 드리프트 0건. 승인 매핑과 PNG 109종을 연결"
+    },
+    "RELIC-REPO-T09": {
+      "status": "PASS",
+      "detail": "기준 main 대비 승인 원문·원고·게임 소스·기존 자산 변경 0건. 삭제·이름 변경 0건"
+    },
+    "RELIC-REPO-T10": {
+      "status": "PASS",
+      "detail": "별도 Git 저장소에서 원격 작업 브랜치를 fetch. 승인 경로 109개 및 실제 Git blob SHA-256 109개 일치"
+    }
+  },
+  "pr_url": "https://github.com/jongcheol251-svg/akasha-knowledge-base/pull/6",
+  "merged": false,
+  "current_kb": {
+    "kb_index": "PASS",
+    "index_drift": [],
+    "kb_current": "PASS",
+    "approval_count": 46,
+    "protected_blob_count": 168,
+    "open_item_count": 17,
+    "errors": []
+  },
+  "remote": {
+    "branch": "assets/relic-original-png-109",
+    "verified_revision": "8c4187608a9921d7af1b21b72ba923c2091fdd0e",
+    "png_count": 109,
+    "approved_sha256_matches": 109,
+    "png_bytes": 41203135,
+    "pr_commits_url": "https://github.com/jongcheol251-svg/akasha-knowledge-base/pull/6/commits"
+  }
+}

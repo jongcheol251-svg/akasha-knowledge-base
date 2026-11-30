@@ -1132,6 +1132,11 @@
       "scope": "03.2 실행 증빙, 자산 감사 또는 이전 경로/검증 후속 대조용. 실제 실행과 정적 감사 분리"
     },
     {
+      "path": "09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md",
+      "status": "ACTIVE",
+      "scope": "승인 PNG 등록 결과와 04-G 이관 범위"
+    },
+    {
       "path": "09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "03.2 실행 증빙, 자산 감사 또는 이전 경로/검증 후속 대조용. 실제 실행과 정적 감사 분리"
@@ -1170,6 +1175,16 @@
       "path": "10_asset_index/PDF_PAGES.json",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "출처·해시·승인 범위·미결 또는 실제 반환 대조. 버전별 적용 범위를 유지"
+    },
+    {
+      "path": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "status": "ACTIVE",
+      "scope": "v0.4 정의 ID에 승인 PNG 경로·바이트·Git blob 연결"
+    },
+    {
+      "path": "10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json",
+      "status": "ACTIVE",
+      "scope": "유물 저장소 등록의 현행 검수 결과"
     },
     {
       "path": "ACTIVE_SOURCE_REGISTRY.json",
@@ -1272,6 +1287,551 @@
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
     },
     {
+      "path": "assets/relics/fl_relic_r2_p01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p05.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p06.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p07.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p08.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p09.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p10.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p11.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p12.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p13.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p14.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p15.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p16.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p17.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p18.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p19.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p20.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p21.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p22.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p23.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p24.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p25.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p26.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p27.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p28.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p29.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p30.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p31.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_p32.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s05.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s06.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s07.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s08.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s09.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s10.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s11.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s12.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s13.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s14.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s15.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s16.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s17.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s18.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s19.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r2_s20.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_h01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_h02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_h03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_h04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_m01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_m02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_m03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_m04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_n01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_n02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_n03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_n04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_q01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_q02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_q03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_q04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_w01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_w02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_w03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r3_w04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_b01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_b02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_b03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_ba01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_ba02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_ba03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_c01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_c02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_c03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_c04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_l01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_l02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_l03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_r01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_r02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_r03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_ri01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_ri02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_ri03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_sir01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_sir02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r4_sir03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_ag01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_ag02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_ag03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_ag04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op01.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op02.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op03.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op04.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op05.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op06.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op07.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op08.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op09.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op10.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
+      "path": "assets/relics/fl_relic_r5_op11.png",
+      "status": "ACTIVE",
+      "scope": "총감독 승인 유물 PNG 원본. v0.4 및 실물 자산 등록표의 SHA-256과 일치"
+    },
+    {
       "path": "tools/kb_current.py",
       "status": "ACTIVE",
       "scope": "자료관리 및 검토 증빙"
@@ -1280,6 +1840,11 @@
       "path": "tools/kb_index.py",
       "status": "ACTIVE",
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
+    },
+    {
+      "path": "tools/kb_relic_assets.py",
+      "status": "ACTIVE",
+      "scope": "유물 승인 카탈로그·Git blob·로컬 원본 검증"
     },
     {
       "path": "tools/kb_validate.py",
@@ -2197,7 +2762,9 @@
         159
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p01.png"
     },
     {
       "code": "P02",
@@ -2221,7 +2788,9 @@
         160
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p02.png"
     },
     {
       "code": "P03",
@@ -2249,7 +2818,9 @@
         161
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p03.png"
     },
     {
       "code": "P04",
@@ -2277,7 +2848,9 @@
         162
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p04.png"
     },
     {
       "code": "P05",
@@ -2305,7 +2878,9 @@
         163
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p05.png"
     },
     {
       "code": "P06",
@@ -2329,7 +2904,9 @@
         164
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p06.png"
     },
     {
       "code": "P07",
@@ -2353,7 +2930,9 @@
         165
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p07.png"
     },
     {
       "code": "P08",
@@ -2381,7 +2960,9 @@
         166
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p08.png"
     },
     {
       "code": "P09",
@@ -2405,7 +2986,9 @@
         167
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p09.png"
     },
     {
       "code": "P10",
@@ -2429,7 +3012,9 @@
         168
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p10.png"
     },
     {
       "code": "P11",
@@ -2453,7 +3038,9 @@
         169
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p11.png"
     },
     {
       "code": "P12",
@@ -2477,7 +3064,9 @@
         170
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p12.png"
     },
     {
       "code": "P13",
@@ -2501,7 +3090,9 @@
         171
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p13.png"
     },
     {
       "code": "P14",
@@ -2529,7 +3120,9 @@
         172
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p14.png"
     },
     {
       "code": "P15",
@@ -2557,7 +3150,9 @@
         173
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p15.png"
     },
     {
       "code": "P16",
@@ -2585,7 +3180,9 @@
         174
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p16.png"
     },
     {
       "code": "P17",
@@ -2613,7 +3210,9 @@
         175
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p17.png"
     },
     {
       "code": "P18",
@@ -2641,7 +3240,9 @@
         176
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p18.png"
     },
     {
       "code": "P19",
@@ -2669,7 +3270,9 @@
         177
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p19.png"
     },
     {
       "code": "P20",
@@ -2693,7 +3296,9 @@
         178
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p20.png"
     },
     {
       "code": "P21",
@@ -2721,7 +3326,9 @@
         179
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p21.png"
     },
     {
       "code": "P22",
@@ -2753,7 +3360,9 @@
         180
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p22.png"
     },
     {
       "code": "P23",
@@ -2777,7 +3386,9 @@
         181
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p23.png"
     },
     {
       "code": "P24",
@@ -2801,7 +3412,9 @@
         182
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p24.png"
     },
     {
       "code": "P25",
@@ -2833,7 +3446,9 @@
         183
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p25.png"
     },
     {
       "code": "P26",
@@ -2861,7 +3476,9 @@
         184
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p26.png"
     },
     {
       "code": "P27",
@@ -2885,7 +3502,9 @@
         185
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p27.png"
     },
     {
       "code": "P28",
@@ -2909,7 +3528,9 @@
         186
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p28.png"
     },
     {
       "code": "P29",
@@ -2933,7 +3554,9 @@
         187
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p29.png"
     },
     {
       "code": "P30",
@@ -2957,7 +3580,9 @@
         188
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p30.png"
     },
     {
       "code": "P31",
@@ -2981,7 +3606,9 @@
         189
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p31.png"
     },
     {
       "code": "P32",
@@ -3009,7 +3636,9 @@
         190
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "ADD-T01~04; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_p32.png"
     },
     {
       "code": "S01",
@@ -3033,7 +3662,9 @@
         191
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s01.png"
     },
     {
       "code": "S02",
@@ -3057,7 +3688,9 @@
         192
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s02.png"
     },
     {
       "code": "S03",
@@ -3081,7 +3714,9 @@
         193
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s03.png"
     },
     {
       "code": "S04",
@@ -3105,7 +3740,9 @@
         194
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s04.png"
     },
     {
       "code": "S05",
@@ -3133,7 +3770,9 @@
         195
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s05.png"
     },
     {
       "code": "S06",
@@ -3161,7 +3800,9 @@
         196
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s06.png"
     },
     {
       "code": "S07",
@@ -3185,7 +3826,9 @@
         197
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s07.png"
     },
     {
       "code": "S08",
@@ -3209,7 +3852,9 @@
         198
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s08.png"
     },
     {
       "code": "S09",
@@ -3233,7 +3878,9 @@
         199
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s09.png"
     },
     {
       "code": "S10",
@@ -3261,7 +3908,9 @@
         200
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s10.png"
     },
     {
       "code": "S11",
@@ -3285,7 +3934,9 @@
         201
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s11.png"
     },
     {
       "code": "S12",
@@ -3309,7 +3960,9 @@
         202
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s12.png"
     },
     {
       "code": "S13",
@@ -3333,7 +3986,9 @@
         203
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s13.png"
     },
     {
       "code": "S14",
@@ -3357,7 +4012,9 @@
         204
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s14.png"
     },
     {
       "code": "S15",
@@ -3381,7 +4038,9 @@
         205
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s15.png"
     },
     {
       "code": "S16",
@@ -3413,7 +4072,9 @@
         206
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s16.png"
     },
     {
       "code": "S17",
@@ -3437,7 +4098,9 @@
         207
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s17.png"
     },
     {
       "code": "S18",
@@ -3461,7 +4124,9 @@
         208
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s18.png"
     },
     {
       "code": "S19",
@@ -3485,7 +4150,9 @@
         209
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s19.png"
     },
     {
       "code": "S20",
@@ -3509,7 +4176,9 @@
         210
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "V2-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r2_s20.png"
     },
     {
       "code": "M01",
@@ -3541,7 +4210,9 @@
         211
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_m01.png"
     },
     {
       "code": "M02",
@@ -3565,7 +4236,9 @@
         212
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_m02.png"
     },
     {
       "code": "M03",
@@ -3597,7 +4270,9 @@
         213
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_m03.png"
     },
     {
       "code": "M04",
@@ -3625,7 +4300,9 @@
         214
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_m04.png"
     },
     {
       "code": "H01",
@@ -3649,7 +4326,9 @@
         215
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_h01.png"
     },
     {
       "code": "H02",
@@ -3673,7 +4352,9 @@
         216
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_h02.png"
     },
     {
       "code": "H03",
@@ -3697,7 +4378,9 @@
         217
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_h03.png"
     },
     {
       "code": "H04",
@@ -3721,7 +4404,9 @@
         218
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_h04.png"
     },
     {
       "code": "N01",
@@ -3745,7 +4430,9 @@
         219
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_n01.png"
     },
     {
       "code": "N02",
@@ -3769,7 +4456,9 @@
         220
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_n02.png"
     },
     {
       "code": "N03",
@@ -3797,7 +4486,9 @@
         221
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_n03.png"
     },
     {
       "code": "N04",
@@ -3825,7 +4516,9 @@
         222
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_n04.png"
     },
     {
       "code": "Q01",
@@ -3849,7 +4542,9 @@
         223
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_q01.png"
     },
     {
       "code": "Q02",
@@ -3873,7 +4568,9 @@
         224
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_q02.png"
     },
     {
       "code": "Q03",
@@ -3901,7 +4598,9 @@
         225
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_q03.png"
     },
     {
       "code": "Q04",
@@ -3925,7 +4624,9 @@
         226
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_q04.png"
     },
     {
       "code": "W01",
@@ -3953,7 +4654,9 @@
         227
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_w01.png"
     },
     {
       "code": "W02",
@@ -3981,7 +4684,9 @@
         228
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_w02.png"
     },
     {
       "code": "W03",
@@ -4009,7 +4714,9 @@
         229
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_w03.png"
     },
     {
       "code": "W04",
@@ -4041,7 +4748,9 @@
         230
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R3-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r3_w04.png"
     },
     {
       "code": "C01",
@@ -4065,7 +4774,9 @@
         231
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_c01.png"
     },
     {
       "code": "C02",
@@ -4089,7 +4800,9 @@
         232
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_c02.png"
     },
     {
       "code": "C03",
@@ -4113,7 +4826,9 @@
         233
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_c03.png"
     },
     {
       "code": "C04",
@@ -4137,7 +4852,9 @@
         234
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_c04.png"
     },
     {
       "code": "L01",
@@ -4161,7 +4878,9 @@
         235
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_l01.png"
     },
     {
       "code": "L02",
@@ -4185,7 +4904,9 @@
         236
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_l02.png"
     },
     {
       "code": "L03",
@@ -4209,7 +4930,9 @@
         237
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_l03.png"
     },
     {
       "code": "R01",
@@ -4233,7 +4956,9 @@
         238
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_r01.png"
     },
     {
       "code": "R02",
@@ -4257,7 +4982,9 @@
         239
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_r02.png"
     },
     {
       "code": "R03",
@@ -4281,7 +5008,9 @@
         240
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_r03.png"
     },
     {
       "code": "B01",
@@ -4305,7 +5034,9 @@
         241
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_b01.png"
     },
     {
       "code": "B02",
@@ -4329,7 +5060,9 @@
         242
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_b02.png"
     },
     {
       "code": "B03",
@@ -4353,7 +5086,9 @@
         243
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_b03.png"
     },
     {
       "code": "SIR01",
@@ -4377,7 +5112,9 @@
         244
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_sir01.png"
     },
     {
       "code": "SIR02",
@@ -4401,7 +5138,9 @@
         245
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_sir02.png"
     },
     {
       "code": "SIR03",
@@ -4425,7 +5164,9 @@
         246
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_sir03.png"
     },
     {
       "code": "RI01",
@@ -4449,7 +5190,9 @@
         247
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_ri01.png"
     },
     {
       "code": "RI02",
@@ -4473,7 +5216,9 @@
         248
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_ri02.png"
     },
     {
       "code": "RI03",
@@ -4501,7 +5246,9 @@
         249
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_ri03.png"
     },
     {
       "code": "BA01",
@@ -4525,7 +5272,9 @@
         250
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_ba01.png"
     },
     {
       "code": "BA02",
@@ -4549,7 +5298,9 @@
         251
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_ba02.png"
     },
     {
       "code": "BA03",
@@ -4573,7 +5324,9 @@
         252
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R4-T01~10; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r4_ba03.png"
     },
     {
       "code": "AG01",
@@ -4601,7 +5354,9 @@
         253
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_ag01.png"
     },
     {
       "code": "AG02",
@@ -4629,7 +5384,9 @@
         254
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_ag02.png"
     },
     {
       "code": "AG03",
@@ -4661,7 +5418,9 @@
         255
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_ag03.png"
     },
     {
       "code": "AG04",
@@ -4693,7 +5452,9 @@
         256
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_ag04.png"
     },
     {
       "code": "OP01",
@@ -4717,7 +5478,9 @@
         257
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op01.png"
     },
     {
       "code": "OP02",
@@ -4741,7 +5504,9 @@
         258
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op02.png"
     },
     {
       "code": "OP03",
@@ -4765,7 +5530,9 @@
         259
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op03.png"
     },
     {
       "code": "OP04",
@@ -4789,7 +5556,9 @@
         260
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op04.png"
     },
     {
       "code": "OP05",
@@ -4813,7 +5582,9 @@
         261
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op05.png"
     },
     {
       "code": "OP06",
@@ -4837,7 +5608,9 @@
         262
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-T01~08; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op06.png"
     },
     {
       "code": "OP07",
@@ -4861,7 +5634,9 @@
         263
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op07.png"
     },
     {
       "code": "OP08",
@@ -4885,7 +5660,9 @@
         264
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op08.png"
     },
     {
       "code": "OP09",
@@ -4909,7 +5686,9 @@
         265
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op09.png"
     },
     {
       "code": "OP10",
@@ -4933,7 +5712,9 @@
         266
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op10.png"
     },
     {
       "code": "OP11",
@@ -4957,7 +5738,9 @@
         267
       ],
       "effective_registry": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv",
-      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART"
+      "test_group": "R5-ADD-T01~05; R6-V01~10 관련 검수; R6-ART",
+      "asset_manifest": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+      "png_path": "assets/relics/fl_relic_r5_op11.png"
     }
   ],
   "character_clause_history": "07_approvals/CLAUSE_HISTORY.json",

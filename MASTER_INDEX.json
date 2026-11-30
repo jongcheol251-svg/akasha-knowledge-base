@@ -7111,7 +7111,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "c62ff18dac95807cab06affd3a4c7a90ca3e02f94a628114a2efcb105ebf3693",
+    "derived_sha256": "e354dc62e3b36eb80014bb37d0b406df38a4d0a6c43862484e546df00cbe13de",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7149,6 +7149,26 @@
     "previous_derived_sha256": "26f7d3efca0b65af7341623809f0f5cac700e0ac1c6274ef2bafff2d2ab50a0c"
   },
   {
+    "id": "KB-NAV-8fc15f61b9393c358cf8",
+    "path": "09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md",
+    "title": "RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-c9a4ee065c8cfa702f42",
     "path": "10_asset_index/FILES.txt",
     "title": "FILES.txt",
@@ -7162,6 +7182,46 @@
     "approval": "관리 색인",
     "version": "",
     "source": "10_asset_index/FILES.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-71ca9ba5de4256a37b44",
+    "path": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+    "title": "RELIC_ASSET_MANIFEST_V01.csv",
+    "category": "10_asset_index",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "RELIC_ASSET_MANIFEST_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "10_asset_index/RELIC_ASSET_MANIFEST_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-10bd120e7f4086510d96",
+    "path": "10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json",
+    "title": "RELIC_ASSET_REPOSITORY_VALIDATION_V01.json",
+    "category": "10_asset_index",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "RELIC_ASSET_REPOSITORY_VALIDATION_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -7328,7 +7388,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "58b71f464d1ee7ab5f38d293817a661db3edbf2f203683924011a537f21a3e8f",
+    "derived_sha256": "47313ff3979477de50e198df343f75c2a488b05a002cc9d915c6dbfba45d80fc",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -7533,7 +7593,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "f6dc2b6ad3d024ba7e2ac768c24211f6bea63d2a942e5d8f73534dc2ea0eb52e",
+    "derived_sha256": "621f4eb8612e77465b94c4617c3df45a793b8d769db3d9a162d36f4396d29164",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -7590,6 +7650,2186 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-027a3cbcd10e7b45f5d1",
+    "path": "assets/relics/fl_relic_r2_p01.png",
+    "title": "fl_relic_r2_p01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7731e670d22125e5b752",
+    "path": "assets/relics/fl_relic_r2_p02.png",
+    "title": "fl_relic_r2_p02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-06645c25a3e6f171a45e",
+    "path": "assets/relics/fl_relic_r2_p03.png",
+    "title": "fl_relic_r2_p03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9696ae99ff42eca6aaec",
+    "path": "assets/relics/fl_relic_r2_p04.png",
+    "title": "fl_relic_r2_p04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-eaacaaacdfc64c0ffa0c",
+    "path": "assets/relics/fl_relic_r2_p05.png",
+    "title": "fl_relic_r2_p05.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p05.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p05.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d4ab5461cffa847629b8",
+    "path": "assets/relics/fl_relic_r2_p06.png",
+    "title": "fl_relic_r2_p06.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p06.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p06.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-42ee4ea53c7b2ae51443",
+    "path": "assets/relics/fl_relic_r2_p07.png",
+    "title": "fl_relic_r2_p07.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p07.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p07.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6ca9742898234fbf2382",
+    "path": "assets/relics/fl_relic_r2_p08.png",
+    "title": "fl_relic_r2_p08.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p08.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p08.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7e94e4a40b6e8cf1be5b",
+    "path": "assets/relics/fl_relic_r2_p09.png",
+    "title": "fl_relic_r2_p09.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p09.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p09.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2f012f9d07152bad9ef5",
+    "path": "assets/relics/fl_relic_r2_p10.png",
+    "title": "fl_relic_r2_p10.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p10.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p10.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-da34e1c8072a28b4e6ee",
+    "path": "assets/relics/fl_relic_r2_p11.png",
+    "title": "fl_relic_r2_p11.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p11.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p11.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7e4493239f74fdf3200d",
+    "path": "assets/relics/fl_relic_r2_p12.png",
+    "title": "fl_relic_r2_p12.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p12.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p12.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c8eaee74353df54a7e6b",
+    "path": "assets/relics/fl_relic_r2_p13.png",
+    "title": "fl_relic_r2_p13.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p13.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p13.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f352aa5ee66953e5dbab",
+    "path": "assets/relics/fl_relic_r2_p14.png",
+    "title": "fl_relic_r2_p14.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p14.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p14.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-623966ad0415f12c8cbe",
+    "path": "assets/relics/fl_relic_r2_p15.png",
+    "title": "fl_relic_r2_p15.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p15.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p15.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-92c622b695b35716b6ce",
+    "path": "assets/relics/fl_relic_r2_p16.png",
+    "title": "fl_relic_r2_p16.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p16.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p16.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a321d904a3198b0e6cd6",
+    "path": "assets/relics/fl_relic_r2_p17.png",
+    "title": "fl_relic_r2_p17.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p17.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p17.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6ddfeea98453d4b92bbc",
+    "path": "assets/relics/fl_relic_r2_p18.png",
+    "title": "fl_relic_r2_p18.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p18.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p18.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-161aa3dba203cd0118bd",
+    "path": "assets/relics/fl_relic_r2_p19.png",
+    "title": "fl_relic_r2_p19.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p19.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p19.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d64ee6abb65f194ab567",
+    "path": "assets/relics/fl_relic_r2_p20.png",
+    "title": "fl_relic_r2_p20.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p20.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p20.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fe5a7b1d888712da8fd0",
+    "path": "assets/relics/fl_relic_r2_p21.png",
+    "title": "fl_relic_r2_p21.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p21.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p21.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6eb006fb65672b325543",
+    "path": "assets/relics/fl_relic_r2_p22.png",
+    "title": "fl_relic_r2_p22.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p22.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p22.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-efc9a9387db9066956ea",
+    "path": "assets/relics/fl_relic_r2_p23.png",
+    "title": "fl_relic_r2_p23.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p23.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p23.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-14d3cc4a41b600b902ce",
+    "path": "assets/relics/fl_relic_r2_p24.png",
+    "title": "fl_relic_r2_p24.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p24.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p24.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9c18e37dee343b25f766",
+    "path": "assets/relics/fl_relic_r2_p25.png",
+    "title": "fl_relic_r2_p25.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p25.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p25.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ca836545ddbfae04a6d4",
+    "path": "assets/relics/fl_relic_r2_p26.png",
+    "title": "fl_relic_r2_p26.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p26.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p26.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3f0e5dd84e8a4de6245c",
+    "path": "assets/relics/fl_relic_r2_p27.png",
+    "title": "fl_relic_r2_p27.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p27.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p27.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a5b59a524de9ee0b24a5",
+    "path": "assets/relics/fl_relic_r2_p28.png",
+    "title": "fl_relic_r2_p28.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p28.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p28.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-84890ebadd866c35d924",
+    "path": "assets/relics/fl_relic_r2_p29.png",
+    "title": "fl_relic_r2_p29.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p29.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p29.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d92cd8dd62cdcfd0b00a",
+    "path": "assets/relics/fl_relic_r2_p30.png",
+    "title": "fl_relic_r2_p30.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p30.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p30.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1fdd0b8c85c193b24ade",
+    "path": "assets/relics/fl_relic_r2_p31.png",
+    "title": "fl_relic_r2_p31.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p31.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p31.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-785dd08053d841484926",
+    "path": "assets/relics/fl_relic_r2_p32.png",
+    "title": "fl_relic_r2_p32.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_p32.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_p32.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2e825268d977a3eb60f6",
+    "path": "assets/relics/fl_relic_r2_s01.png",
+    "title": "fl_relic_r2_s01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-311b18baae18840b9189",
+    "path": "assets/relics/fl_relic_r2_s02.png",
+    "title": "fl_relic_r2_s02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-433c28e188ae7dc76234",
+    "path": "assets/relics/fl_relic_r2_s03.png",
+    "title": "fl_relic_r2_s03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b6b4e7d5e27ba3010fc9",
+    "path": "assets/relics/fl_relic_r2_s04.png",
+    "title": "fl_relic_r2_s04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-265c0b763a6a188ae841",
+    "path": "assets/relics/fl_relic_r2_s05.png",
+    "title": "fl_relic_r2_s05.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s05.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s05.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-10229ddf0a126cbd34aa",
+    "path": "assets/relics/fl_relic_r2_s06.png",
+    "title": "fl_relic_r2_s06.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s06.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s06.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-77b5c3187756c6bd6b92",
+    "path": "assets/relics/fl_relic_r2_s07.png",
+    "title": "fl_relic_r2_s07.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s07.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s07.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f7a61b9b1752b5ade487",
+    "path": "assets/relics/fl_relic_r2_s08.png",
+    "title": "fl_relic_r2_s08.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s08.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s08.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-be8e7042dd7cae62742e",
+    "path": "assets/relics/fl_relic_r2_s09.png",
+    "title": "fl_relic_r2_s09.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s09.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s09.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5e784abd27566e1f7cb3",
+    "path": "assets/relics/fl_relic_r2_s10.png",
+    "title": "fl_relic_r2_s10.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s10.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s10.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-09fbf750dada456395d4",
+    "path": "assets/relics/fl_relic_r2_s11.png",
+    "title": "fl_relic_r2_s11.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s11.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s11.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1b20632e0ac8b0375256",
+    "path": "assets/relics/fl_relic_r2_s12.png",
+    "title": "fl_relic_r2_s12.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s12.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s12.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-434cc8516e914956b296",
+    "path": "assets/relics/fl_relic_r2_s13.png",
+    "title": "fl_relic_r2_s13.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s13.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s13.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-074e80f9309939ba1ddb",
+    "path": "assets/relics/fl_relic_r2_s14.png",
+    "title": "fl_relic_r2_s14.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s14.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s14.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-11600fce1a54f2856a76",
+    "path": "assets/relics/fl_relic_r2_s15.png",
+    "title": "fl_relic_r2_s15.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s15.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s15.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ee21f5d15ea644e7f81f",
+    "path": "assets/relics/fl_relic_r2_s16.png",
+    "title": "fl_relic_r2_s16.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s16.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s16.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3309b6802c437e1af607",
+    "path": "assets/relics/fl_relic_r2_s17.png",
+    "title": "fl_relic_r2_s17.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s17.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s17.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-88f7128a6bbca500cb7e",
+    "path": "assets/relics/fl_relic_r2_s18.png",
+    "title": "fl_relic_r2_s18.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s18.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s18.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bc03df17ecc12adc55b5",
+    "path": "assets/relics/fl_relic_r2_s19.png",
+    "title": "fl_relic_r2_s19.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s19.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s19.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7af38fc6ee66508beacf",
+    "path": "assets/relics/fl_relic_r2_s20.png",
+    "title": "fl_relic_r2_s20.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r2_s20.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r2_s20.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6a22b8adf9401e874cca",
+    "path": "assets/relics/fl_relic_r3_h01.png",
+    "title": "fl_relic_r3_h01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_h01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_h01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ad9beae05747a0220872",
+    "path": "assets/relics/fl_relic_r3_h02.png",
+    "title": "fl_relic_r3_h02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_h02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_h02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4e8f55657001b3793a1c",
+    "path": "assets/relics/fl_relic_r3_h03.png",
+    "title": "fl_relic_r3_h03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_h03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_h03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5807eb8fd8b029e8a9e3",
+    "path": "assets/relics/fl_relic_r3_h04.png",
+    "title": "fl_relic_r3_h04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_h04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_h04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f682ff4111c76ddad1f2",
+    "path": "assets/relics/fl_relic_r3_m01.png",
+    "title": "fl_relic_r3_m01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_m01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_m01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9460ac04490cabc740c1",
+    "path": "assets/relics/fl_relic_r3_m02.png",
+    "title": "fl_relic_r3_m02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_m02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_m02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-df5f2294629351c4d614",
+    "path": "assets/relics/fl_relic_r3_m03.png",
+    "title": "fl_relic_r3_m03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_m03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_m03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-305a74559ed3a258073e",
+    "path": "assets/relics/fl_relic_r3_m04.png",
+    "title": "fl_relic_r3_m04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_m04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_m04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7d800a166a375ac99eeb",
+    "path": "assets/relics/fl_relic_r3_n01.png",
+    "title": "fl_relic_r3_n01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_n01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_n01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-223d703d8dcf577e5589",
+    "path": "assets/relics/fl_relic_r3_n02.png",
+    "title": "fl_relic_r3_n02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_n02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_n02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3d59d9da57d0abdc20af",
+    "path": "assets/relics/fl_relic_r3_n03.png",
+    "title": "fl_relic_r3_n03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_n03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_n03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2ed0f0a58707ecb69927",
+    "path": "assets/relics/fl_relic_r3_n04.png",
+    "title": "fl_relic_r3_n04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_n04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_n04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9d5081a4c3c1689e951e",
+    "path": "assets/relics/fl_relic_r3_q01.png",
+    "title": "fl_relic_r3_q01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_q01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_q01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2b13e264461cec9f6c4a",
+    "path": "assets/relics/fl_relic_r3_q02.png",
+    "title": "fl_relic_r3_q02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_q02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_q02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9745f34951bf9dec1a80",
+    "path": "assets/relics/fl_relic_r3_q03.png",
+    "title": "fl_relic_r3_q03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_q03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_q03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5fed3669e0c8f11b65b9",
+    "path": "assets/relics/fl_relic_r3_q04.png",
+    "title": "fl_relic_r3_q04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_q04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_q04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-04bd41250e52ae214586",
+    "path": "assets/relics/fl_relic_r3_w01.png",
+    "title": "fl_relic_r3_w01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_w01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_w01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b66ed835b9ff11f6d6c3",
+    "path": "assets/relics/fl_relic_r3_w02.png",
+    "title": "fl_relic_r3_w02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_w02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_w02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3e23c2b7141d77dc6de1",
+    "path": "assets/relics/fl_relic_r3_w03.png",
+    "title": "fl_relic_r3_w03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_w03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_w03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-60ed69660cf846db75ef",
+    "path": "assets/relics/fl_relic_r3_w04.png",
+    "title": "fl_relic_r3_w04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r3_w04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r3_w04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-401f3a86d7cf2e47d5bd",
+    "path": "assets/relics/fl_relic_r4_b01.png",
+    "title": "fl_relic_r4_b01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_b01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_b01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a07c03c0d59652969502",
+    "path": "assets/relics/fl_relic_r4_b02.png",
+    "title": "fl_relic_r4_b02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_b02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_b02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-80af8a10113633abb5e6",
+    "path": "assets/relics/fl_relic_r4_b03.png",
+    "title": "fl_relic_r4_b03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_b03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_b03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-482cfefb2b19d9ea3e1c",
+    "path": "assets/relics/fl_relic_r4_ba01.png",
+    "title": "fl_relic_r4_ba01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_ba01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_ba01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-513afed080d4b309df5a",
+    "path": "assets/relics/fl_relic_r4_ba02.png",
+    "title": "fl_relic_r4_ba02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_ba02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_ba02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d460fa5d17d391a9e5a3",
+    "path": "assets/relics/fl_relic_r4_ba03.png",
+    "title": "fl_relic_r4_ba03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_ba03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_ba03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-35e18048b7be3ca859ea",
+    "path": "assets/relics/fl_relic_r4_c01.png",
+    "title": "fl_relic_r4_c01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_c01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_c01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-74a35e0b40ee6a408d2a",
+    "path": "assets/relics/fl_relic_r4_c02.png",
+    "title": "fl_relic_r4_c02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_c02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_c02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5dd17948d635f03af180",
+    "path": "assets/relics/fl_relic_r4_c03.png",
+    "title": "fl_relic_r4_c03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_c03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_c03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-73a35cf1553e917277b6",
+    "path": "assets/relics/fl_relic_r4_c04.png",
+    "title": "fl_relic_r4_c04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_c04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_c04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0daa4d87d06c12484f7c",
+    "path": "assets/relics/fl_relic_r4_l01.png",
+    "title": "fl_relic_r4_l01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_l01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_l01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-398d1506c05e25376f39",
+    "path": "assets/relics/fl_relic_r4_l02.png",
+    "title": "fl_relic_r4_l02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_l02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_l02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b5430e824f39e84dfabe",
+    "path": "assets/relics/fl_relic_r4_l03.png",
+    "title": "fl_relic_r4_l03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_l03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_l03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2ce53683d890228f57c8",
+    "path": "assets/relics/fl_relic_r4_r01.png",
+    "title": "fl_relic_r4_r01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_r01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_r01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-66862e483c273020c674",
+    "path": "assets/relics/fl_relic_r4_r02.png",
+    "title": "fl_relic_r4_r02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_r02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_r02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e9dcf7591c2ce2e4d49e",
+    "path": "assets/relics/fl_relic_r4_r03.png",
+    "title": "fl_relic_r4_r03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_r03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_r03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0a986539f1294606988b",
+    "path": "assets/relics/fl_relic_r4_ri01.png",
+    "title": "fl_relic_r4_ri01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_ri01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_ri01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d433dddd9b8bf26e52cd",
+    "path": "assets/relics/fl_relic_r4_ri02.png",
+    "title": "fl_relic_r4_ri02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_ri02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_ri02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7362db7cc26def792246",
+    "path": "assets/relics/fl_relic_r4_ri03.png",
+    "title": "fl_relic_r4_ri03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_ri03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_ri03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-45563bd55680dd125e78",
+    "path": "assets/relics/fl_relic_r4_sir01.png",
+    "title": "fl_relic_r4_sir01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_sir01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_sir01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-11c3170918abbff5b305",
+    "path": "assets/relics/fl_relic_r4_sir02.png",
+    "title": "fl_relic_r4_sir02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_sir02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_sir02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-430300a63d08bc0171d1",
+    "path": "assets/relics/fl_relic_r4_sir03.png",
+    "title": "fl_relic_r4_sir03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r4_sir03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r4_sir03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0b1624538cb854ac6215",
+    "path": "assets/relics/fl_relic_r5_ag01.png",
+    "title": "fl_relic_r5_ag01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_ag01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_ag01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2b1fa36192f64a871e50",
+    "path": "assets/relics/fl_relic_r5_ag02.png",
+    "title": "fl_relic_r5_ag02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_ag02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_ag02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2824bbbd0cd4ac9c5f00",
+    "path": "assets/relics/fl_relic_r5_ag03.png",
+    "title": "fl_relic_r5_ag03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_ag03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_ag03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a14a28d2e8e4e91661d8",
+    "path": "assets/relics/fl_relic_r5_ag04.png",
+    "title": "fl_relic_r5_ag04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_ag04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_ag04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fac7577379541cd563e3",
+    "path": "assets/relics/fl_relic_r5_op01.png",
+    "title": "fl_relic_r5_op01.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op01.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op01.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3a6c5fe167437e405069",
+    "path": "assets/relics/fl_relic_r5_op02.png",
+    "title": "fl_relic_r5_op02.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op02.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op02.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2b62daf8f101847e41d5",
+    "path": "assets/relics/fl_relic_r5_op03.png",
+    "title": "fl_relic_r5_op03.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op03.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op03.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3b865f58939340fd19e4",
+    "path": "assets/relics/fl_relic_r5_op04.png",
+    "title": "fl_relic_r5_op04.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op04.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op04.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e65f4209a01f5117eb52",
+    "path": "assets/relics/fl_relic_r5_op05.png",
+    "title": "fl_relic_r5_op05.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op05.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op05.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c935a16d33e099f88dc2",
+    "path": "assets/relics/fl_relic_r5_op06.png",
+    "title": "fl_relic_r5_op06.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op06.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op06.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4ddda4960e810aef494e",
+    "path": "assets/relics/fl_relic_r5_op07.png",
+    "title": "fl_relic_r5_op07.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op07.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op07.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3632e7ccaba6a8ab8abe",
+    "path": "assets/relics/fl_relic_r5_op08.png",
+    "title": "fl_relic_r5_op08.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op08.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op08.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-baa4c944db29ae4f0716",
+    "path": "assets/relics/fl_relic_r5_op09.png",
+    "title": "fl_relic_r5_op09.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op09.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op09.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b3daa9dbbf4bfc42b173",
+    "path": "assets/relics/fl_relic_r5_op10.png",
+    "title": "fl_relic_r5_op10.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op10.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op10.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d97eaa9350a7c9f9ece8",
+    "path": "assets/relics/fl_relic_r5_op11.png",
+    "title": "fl_relic_r5_op11.png",
+    "category": "assets",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "fl_relic_r5_op11.png"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "assets/relics/fl_relic_r5_op11.png",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-5d2d2cae990513dea11f",
     "path": "tools/kb_current.py",
     "title": "kb_current.py",
@@ -7623,6 +9863,26 @@
     "approval": "관리 색인",
     "version": "",
     "source": "tools/kb_index.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7ad12532e87588cbd37b",
+    "path": "tools/kb_relic_assets.py",
+    "title": "kb_relic_assets.py",
+    "category": "tools",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "kb_relic_assets.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "tools/kb_relic_assets.py",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",

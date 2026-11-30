@@ -6,6 +6,7 @@ import sys
 
 sys.dont_write_bytecode = True
 from kb_index import ROOT, ACTIVE, MANIFEST, make_indexes, read, rows
+from kb_relic_assets import DIRECTORY as RELIC_DIRECTORY, MANIFEST as RELIC_MANIFEST, audit_git
 
 INITIAL = '5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00'
 PROFILE = 'CURRENT_KB_BASELINE.json'
@@ -49,8 +50,14 @@ def audit():
         initial_pins.update(previous['protected_blobs'])
     pins = profile['protected_blobs']
     original_paths = set(git('ls-tree','-rz','--name-only',INITIAL).decode().rstrip('\0').split('\0'))
-    for path in tracked - original_paths:
-        if re.match(r'^\d{2}_',path) and status.get(path) in ACTIVE and path not in pins:
+    # Registration evidence is updated after push. The PNGs and their manifest are pinned.
+    registration_reports = {
+        '09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md',
+        '10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json',
+    }
+    for path in tracked - original_paths - registration_reports:
+        if (path.startswith(RELIC_DIRECTORY) or
+                (re.match(r'^\d{2}_', path) and status.get(path) in ACTIVE)) and path not in pins:
             errors.append('new source missing protected blob: '+path)
     for path, oid in initial_pins.items():
         if pins.get(path)!=oid:
@@ -77,6 +84,15 @@ def audit():
         unique={r[field] for r in relics}
         if len(relics)!=profile['expected_relics'] or len(unique)!=len(relics) or '' in unique:
             errors.append('relic population: '+field)
+    asset_result = None
+    if profile.get('relic_asset_manifest') or any(p.startswith(RELIC_DIRECTORY) for p in tracked):
+        if profile.get('relic_asset_manifest') != RELIC_MANIFEST or RELIC_MANIFEST not in pins:
+            errors.append('missing protected relic asset manifest')
+        else:
+            try:
+                asset_result = audit_git('HEAD', worktree=True)
+            except (ValueError, OSError, subprocess.CalledProcessError) as error:
+                errors.append('relic assets: ' + str(error))
     ids = sorted(re.findall(r'^\|(G-OPEN-\d+)\|',read(g0),re.M))
     if ids!=profile['open_ids']:
         errors.append('open item IDs')
@@ -84,7 +100,7 @@ def audit():
         if (ROOT/path).read_bytes()!=content.encode():
             errors.append('index drift: '+path)
     return dict(source_commit=anchor, approval_count=len(approvals), protected_sources=len(pins),
-                relics=len(relics), open_ids=len(ids), errors=errors)
+                relics=len(relics), relic_assets=asset_result, open_ids=len(ids), errors=errors)
 
 
 if __name__=='__main__':
