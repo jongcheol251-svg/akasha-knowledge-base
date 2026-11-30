@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## ACTIVE (103)
+## ACTIVE (216)
 
 - [.gitattributes](<.gitattributes>) — .gitattributes
 - [01_canon/AKASHA_MASTER_CANON.md](<01_canon/AKASHA_MASTER_CANON.md>) — 최신 확정 세계관 및 서사 (창작자 전용, 스포일러)
@@ -85,7 +85,10 @@
 - [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv>) — REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04
 - [08_roadmap/RESUME.md](<08_roadmap/RESUME.md>) — 새 ChatGPT 채팅용 재개 지시서 — 04-G
 - [08_roadmap/TASK_CONTEXT_GUIDE.md](<08_roadmap/TASK_CONTEXT_GUIDE.md>) — 작업별 선택 열람
+- [09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md](<09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md>) — 유물 저장소 등록 보고서 v0.1
 - [10_asset_index/FILES.txt](<10_asset_index/FILES.txt>) — FILES
+- [10_asset_index/RELIC_ASSET_MANIFEST_V01.csv](<10_asset_index/RELIC_ASSET_MANIFEST_V01.csv>) — 유물 실물 자산 등록표 v0.1
+- [10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json](<10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json>) — 유물 저장소 등록 검수 v0.1
 - [ACTIVE_SOURCE_REGISTRY.json](<ACTIVE_SOURCE_REGISTRY.json>) — ACTIVE_SOURCE_REGISTRY
 - [AGENTS.md](<AGENTS.md>) — 자료실 작업 규칙
 - [CLAUSE_OVERLAYS.md](<CLAUSE_OVERLAYS.md>) — 조항별 적용·대체·미결 표
@@ -106,8 +109,118 @@
 - [QUICK_INDEX.md](<QUICK_INDEX.md>) — FAR LIGHT · 빠른 찾기
 - [README.md](<README.md>) — AKASHA PROJECT — 먼빛의 항로
 - [SUPERSESSION_AND_CONFLICT_REPORT.md](<SUPERSESSION_AND_CONFLICT_REPORT.md>) — SUPERSESSION_AND_CONFLICT_REPORT
+- [assets/relics/fl_relic_r2_p01.png](<assets/relics/fl_relic_r2_p01.png>) — 중량 분산 버클 PNG
+- [assets/relics/fl_relic_r2_p02.png](<assets/relics/fl_relic_r2_p02.png>) — 균열을 새기는 침 PNG
+- [assets/relics/fl_relic_r2_p03.png](<assets/relics/fl_relic_r2_p03.png>) — 충격 기록계 PNG
+- [assets/relics/fl_relic_r2_p04.png](<assets/relics/fl_relic_r2_p04.png>) — 회복 반응 섬유 PNG
+- [assets/relics/fl_relic_r2_p05.png](<assets/relics/fl_relic_r2_p05.png>) — 세 번째 잠금쇠 PNG
+- [assets/relics/fl_relic_r2_p06.png](<assets/relics/fl_relic_r2_p06.png>) — 파편 수집통 PNG
+- [assets/relics/fl_relic_r2_p07.png](<assets/relics/fl_relic_r2_p07.png>) — 지연 점화 캡슐 PNG
+- [assets/relics/fl_relic_r2_p08.png](<assets/relics/fl_relic_r2_p08.png>) — 위험 반응 감지기 PNG
+- [assets/relics/fl_relic_r2_p09.png](<assets/relics/fl_relic_r2_p09.png>) — 정비용 호흡기 PNG
+- [assets/relics/fl_relic_r2_p10.png](<assets/relics/fl_relic_r2_p10.png>) — 재배열 표식 PNG
+- [assets/relics/fl_relic_r2_p11.png](<assets/relics/fl_relic_r2_p11.png>) — 접이식 차폐판 PNG
+- [assets/relics/fl_relic_r2_p12.png](<assets/relics/fl_relic_r2_p12.png>) — 생존자의 인장 PNG
+- [assets/relics/fl_relic_r2_p13.png](<assets/relics/fl_relic_r2_p13.png>) — 별빛 실타래 PNG
+- [assets/relics/fl_relic_r2_p14.png](<assets/relics/fl_relic_r2_p14.png>) — 야생의 이슬결정 PNG
+- [assets/relics/fl_relic_r2_p15.png](<assets/relics/fl_relic_r2_p15.png>) — 압력 조절 계기 PNG
+- [assets/relics/fl_relic_r2_p16.png](<assets/relics/fl_relic_r2_p16.png>) — 과부하 누적 계기 PNG
+- [assets/relics/fl_relic_r2_p17.png](<assets/relics/fl_relic_r2_p17.png>) — 초경량 클립 PNG
+- [assets/relics/fl_relic_r2_p18.png](<assets/relics/fl_relic_r2_p18.png>) — 연계 조준 렌즈 PNG
+- [assets/relics/fl_relic_r2_p19.png](<assets/relics/fl_relic_r2_p19.png>) — 연속 충격 분석기 PNG
+- [assets/relics/fl_relic_r2_p20.png](<assets/relics/fl_relic_r2_p20.png>) — 차폐판 조절기 PNG
+- [assets/relics/fl_relic_r2_p21.png](<assets/relics/fl_relic_r2_p21.png>) — 생체 복원액 PNG
+- [assets/relics/fl_relic_r2_p22.png](<assets/relics/fl_relic_r2_p22.png>) — 숙련 회로 PNG
+- [assets/relics/fl_relic_r2_p23.png](<assets/relics/fl_relic_r2_p23.png>) — 기억의 책갈피 PNG
+- [assets/relics/fl_relic_r2_p24.png](<assets/relics/fl_relic_r2_p24.png>) — 응급 각인기 PNG
+- [assets/relics/fl_relic_r2_p25.png](<assets/relics/fl_relic_r2_p25.png>) — 카드 교정 단말기 PNG
+- [assets/relics/fl_relic_r2_p26.png](<assets/relics/fl_relic_r2_p26.png>) — 이중 박동 장치 PNG
+- [assets/relics/fl_relic_r2_p27.png](<assets/relics/fl_relic_r2_p27.png>) — 과열 연산 장치 PNG
+- [assets/relics/fl_relic_r2_p28.png](<assets/relics/fl_relic_r2_p28.png>) — 복제 인쇄판 PNG
+- [assets/relics/fl_relic_r2_p29.png](<assets/relics/fl_relic_r2_p29.png>) — 수집가의 진열함 PNG
+- [assets/relics/fl_relic_r2_p30.png](<assets/relics/fl_relic_r2_p30.png>) — 비움의 백옥 PNG
+- [assets/relics/fl_relic_r2_p31.png](<assets/relics/fl_relic_r2_p31.png>) — 소수의 방패 PNG
+- [assets/relics/fl_relic_r2_p32.png](<assets/relics/fl_relic_r2_p32.png>) — 홀로 걷는 별 PNG
+- [assets/relics/fl_relic_r2_s01.png](<assets/relics/fl_relic_r2_s01.png>) — 보행 유도 신호기 PNG
+- [assets/relics/fl_relic_r2_s02.png](<assets/relics/fl_relic_r2_s02.png>) — 정밀 채집망 PNG
+- [assets/relics/fl_relic_r2_s03.png](<assets/relics/fl_relic_r2_s03.png>) — 개척단 통행증 PNG
+- [assets/relics/fl_relic_r2_s04.png](<assets/relics/fl_relic_r2_s04.png>) — 교환용 인장 PNG
+- [assets/relics/fl_relic_r2_s05.png](<assets/relics/fl_relic_r2_s05.png>) — 정화의 인장 PNG
+- [assets/relics/fl_relic_r2_s06.png](<assets/relics/fl_relic_r2_s06.png>) — 개척자의 보급함 PNG
+- [assets/relics/fl_relic_r2_s07.png](<assets/relics/fl_relic_r2_s07.png>) — 야전 급수 장치 PNG
+- [assets/relics/fl_relic_r2_s08.png](<assets/relics/fl_relic_r2_s08.png>) — 협동 차폐 매트 PNG
+- [assets/relics/fl_relic_r2_s09.png](<assets/relics/fl_relic_r2_s09.png>) — 교란 신호탄 PNG
+- [assets/relics/fl_relic_r2_s10.png](<assets/relics/fl_relic_r2_s10.png>) — 수호자의 매듭 PNG
+- [assets/relics/fl_relic_r2_s11.png](<assets/relics/fl_relic_r2_s11.png>) — 전진 기지 좌표판 PNG
+- [assets/relics/fl_relic_r2_s12.png](<assets/relics/fl_relic_r2_s12.png>) — 희귀 표본 추출기 PNG
+- [assets/relics/fl_relic_r2_s13.png](<assets/relics/fl_relic_r2_s13.png>) — 공방 협약 문서 PNG
+- [assets/relics/fl_relic_r2_s14.png](<assets/relics/fl_relic_r2_s14.png>) — 우대 고객 카드 PNG
+- [assets/relics/fl_relic_r2_s15.png](<assets/relics/fl_relic_r2_s15.png>) — 공동 전술 시계 PNG
+- [assets/relics/fl_relic_r2_s16.png](<assets/relics/fl_relic_r2_s16.png>) — 전술 교신 허브 PNG
+- [assets/relics/fl_relic_r2_s17.png](<assets/relics/fl_relic_r2_s17.png>) — 선봉 깃발 PNG
+- [assets/relics/fl_relic_r2_s18.png](<assets/relics/fl_relic_r2_s18.png>) — 발굴 허가증 PNG
+- [assets/relics/fl_relic_r2_s19.png](<assets/relics/fl_relic_r2_s19.png>) — 조기 점화 엔진 PNG
+- [assets/relics/fl_relic_r2_s20.png](<assets/relics/fl_relic_r2_s20.png>) — 귀환 화물 봉인기 PNG
+- [assets/relics/fl_relic_r3_h01.png](<assets/relics/fl_relic_r3_h01.png>) — 풀잎으로 엮은 부적 PNG
+- [assets/relics/fl_relic_r3_h02.png](<assets/relics/fl_relic_r3_h02.png>) — 흙으로 빚은 표상 PNG
+- [assets/relics/fl_relic_r3_h03.png](<assets/relics/fl_relic_r3_h03.png>) — 상생의 고리 PNG
+- [assets/relics/fl_relic_r3_h04.png](<assets/relics/fl_relic_r3_h04.png>) — 계절의 원반 PNG
+- [assets/relics/fl_relic_r3_m01.png](<assets/relics/fl_relic_r3_m01.png>) — 익숙한 주문의 색인 PNG
+- [assets/relics/fl_relic_r3_m02.png](<assets/relics/fl_relic_r3_m02.png>) — 청금석 주문패 PNG
+- [assets/relics/fl_relic_r3_m03.png](<assets/relics/fl_relic_r3_m03.png>) — 결계의 결정 PNG
+- [assets/relics/fl_relic_r3_m04.png](<assets/relics/fl_relic_r3_m04.png>) — 미완의 주문집 PNG
+- [assets/relics/fl_relic_r3_n01.png](<assets/relics/fl_relic_r3_n01.png>) — 현장 수리 공구 PNG
+- [assets/relics/fl_relic_r3_n02.png](<assets/relics/fl_relic_r3_n02.png>) — 전술 거리계 PNG
+- [assets/relics/fl_relic_r3_n03.png](<assets/relics/fl_relic_r3_n03.png>) — 예비 장비 가방 PNG
+- [assets/relics/fl_relic_r3_n04.png](<assets/relics/fl_relic_r3_n04.png>) — 현장 작전 교범 PNG
+- [assets/relics/fl_relic_r3_q01.png](<assets/relics/fl_relic_r3_q01.png>) — 마음의 닻 PNG
+- [assets/relics/fl_relic_r3_q02.png](<assets/relics/fl_relic_r3_q02.png>) — 정신 집중 구슬 PNG
+- [assets/relics/fl_relic_r3_q03.png](<assets/relics/fl_relic_r3_q03.png>) — 고요한 거울 PNG
+- [assets/relics/fl_relic_r3_q04.png](<assets/relics/fl_relic_r3_q04.png>) — 집중의 렌즈 PNG
+- [assets/relics/fl_relic_r3_w01.png](<assets/relics/fl_relic_r3_w01.png>) — 수련자의 무게추 PNG
+- [assets/relics/fl_relic_r3_w02.png](<assets/relics/fl_relic_r3_w02.png>) — 호흡의 매듭 PNG
+- [assets/relics/fl_relic_r3_w03.png](<assets/relics/fl_relic_r3_w03.png>) — 전환의 허리띠 PNG
+- [assets/relics/fl_relic_r3_w04.png](<assets/relics/fl_relic_r3_w04.png>) — 순환하는 기맥 PNG
+- [assets/relics/fl_relic_r4_b01.png](<assets/relics/fl_relic_r4_b01.png>) — 예비 클로버 PNG
+- [assets/relics/fl_relic_r4_b02.png](<assets/relics/fl_relic_r4_b02.png>) — 방송 사고 매뉴얼 PNG
+- [assets/relics/fl_relic_r4_b03.png](<assets/relics/fl_relic_r4_b03.png>) — 베테랑의 행운 주사위 PNG
+- [assets/relics/fl_relic_r4_ba01.png](<assets/relics/fl_relic_r4_ba01.png>) — 정비된 검집 PNG
+- [assets/relics/fl_relic_r4_ba02.png](<assets/relics/fl_relic_r4_ba02.png>) — 호위의 옥패 PNG
+- [assets/relics/fl_relic_r4_ba03.png](<assets/relics/fl_relic_r4_ba03.png>) — 칼자국 난 비단 PNG
+- [assets/relics/fl_relic_r4_c01.png](<assets/relics/fl_relic_r4_c01.png>) — 기억의 공명석 PNG
+- [assets/relics/fl_relic_r4_c02.png](<assets/relics/fl_relic_r4_c02.png>) — 먼 길의 표식 PNG
+- [assets/relics/fl_relic_r4_c03.png](<assets/relics/fl_relic_r4_c03.png>) — 흩어진 기억의 색인 PNG
+- [assets/relics/fl_relic_r4_c04.png](<assets/relics/fl_relic_r4_c04.png>) — 미지의 파형 기록기 PNG
+- [assets/relics/fl_relic_r4_l01.png](<assets/relics/fl_relic_r4_l01.png>) — 볼트의 작은 배터리 PNG
+- [assets/relics/fl_relic_r4_l02.png](<assets/relics/fl_relic_r4_l02.png>) — 전환 회로 PNG
+- [assets/relics/fl_relic_r4_l03.png](<assets/relics/fl_relic_r4_l03.png>) — 공명하는 톱니바퀴 PNG
+- [assets/relics/fl_relic_r4_r01.png](<assets/relics/fl_relic_r4_r01.png>) — 페블스의 조약돌 PNG
+- [assets/relics/fl_relic_r4_r02.png](<assets/relics/fl_relic_r4_r02.png>) — 맑은 물의 병 PNG
+- [assets/relics/fl_relic_r4_r03.png](<assets/relics/fl_relic_r4_r03.png>) — 함께 걷는 두 발자국 PNG
+- [assets/relics/fl_relic_r4_ri01.png](<assets/relics/fl_relic_r4_ri01.png>) — 가족사진이 든 펜던트 PNG
+- [assets/relics/fl_relic_r4_ri02.png](<assets/relics/fl_relic_r4_ri02.png>) — 헌신의 방패끈 PNG
+- [assets/relics/fl_relic_r4_ri03.png](<assets/relics/fl_relic_r4_ri03.png>) — 생명의 맥박 PNG
+- [assets/relics/fl_relic_r4_sir01.png](<assets/relics/fl_relic_r4_sir01.png>) — 충격 완충 모듈 PNG
+- [assets/relics/fl_relic_r4_sir02.png](<assets/relics/fl_relic_r4_sir02.png>) — 폐열 회수기 PNG
+- [assets/relics/fl_relic_r4_sir03.png](<assets/relics/fl_relic_r4_sir03.png>) — 이중 백업 장치 PNG
+- [assets/relics/fl_relic_r5_ag01.png](<assets/relics/fl_relic_r5_ag01.png>) — 협공의 표식 PNG
+- [assets/relics/fl_relic_r5_ag02.png](<assets/relics/fl_relic_r5_ag02.png>) — 상호 엄호 휘장 PNG
+- [assets/relics/fl_relic_r5_ag03.png](<assets/relics/fl_relic_r5_ag03.png>) — 현장 수신기 PNG
+- [assets/relics/fl_relic_r5_ag04.png](<assets/relics/fl_relic_r5_ag04.png>) — 교대 지휘봉 PNG
+- [assets/relics/fl_relic_r5_op01.png](<assets/relics/fl_relic_r5_op01.png>) — 긴급 엄호 신호기 PNG
+- [assets/relics/fl_relic_r5_op02.png](<assets/relics/fl_relic_r5_op02.png>) — 현지 의료 안내서 PNG
+- [assets/relics/fl_relic_r5_op03.png](<assets/relics/fl_relic_r5_op03.png>) — 비상 통신 전원 PNG
+- [assets/relics/fl_relic_r5_op04.png](<assets/relics/fl_relic_r5_op04.png>) — 합동 브리핑 자료 PNG
+- [assets/relics/fl_relic_r5_op05.png](<assets/relics/fl_relic_r5_op05.png>) — 예비 보급 단말기 PNG
+- [assets/relics/fl_relic_r5_op06.png](<assets/relics/fl_relic_r5_op06.png>) — 장거리 작전 송수신기 PNG
+- [assets/relics/fl_relic_r5_op07.png](<assets/relics/fl_relic_r5_op07.png>) — 제압 작전 지도 PNG
+- [assets/relics/fl_relic_r5_op08.png](<assets/relics/fl_relic_r5_op08.png>) — 취약점 분석 렌즈 PNG
+- [assets/relics/fl_relic_r5_op09.png](<assets/relics/fl_relic_r5_op09.png>) — 절전 작전 기록계 PNG
+- [assets/relics/fl_relic_r5_op10.png](<assets/relics/fl_relic_r5_op10.png>) — 광역 탐사 안테나 PNG
+- [assets/relics/fl_relic_r5_op11.png](<assets/relics/fl_relic_r5_op11.png>) — 합동 전술 중계기 PNG
 - [tools/kb_current.py](<tools/kb_current.py>) — 현행 승인 기준 독립 검사
 - [tools/kb_index.py](<tools/kb_index.py>) — kb_index
+- [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
 ## ACTIVE_DEPENDENCY (153)

@@ -63,6 +63,8 @@ def relic_sources():
         ('R_R6_ACQUISITION', 'M01', '전투당 2회'),
         ('R_R6_DESCRIPTION_APPROVED', 'P04 P21 M03 RI03 M01', 'R6-C01~04 적용 또는 명시 유지'),
     ]
+    manifest = json.loads(read('CURRENT_KB_BASELINE.json')).get('relic_asset_manifest')
+    assets = {row['code']: row for row in rows(manifest)} if manifest else {}
     by_item = []
     for row in rows(registry):
         code = row['code']
@@ -74,11 +76,14 @@ def relic_sources():
                 amendments.append({'source': p, 'scope': scope})
         if code.startswith('AG'):
             amendments.append({'source': approval('R_R6_VISUAL'), 'scope': '범용 개인 편입. 기존 자격 유지'})
-        by_item.append(dict(code=code, relic_id=row['relic_id'], catalog=cat, catalog_lines=table_refs(cat, code),
-                            initial_approval=first, applicable_item_overlays=amendments,
-                            name_ko=row['name_ko'], approved_l1=row['approved_l1'],
-                            description_source=detail, description_lines=table_refs(detail, code),
-                            effective_registry=registry, test_group=row['test_group']))
+        item = dict(code=code, relic_id=row['relic_id'], catalog=cat, catalog_lines=table_refs(cat, code),
+                    initial_approval=first, applicable_item_overlays=amendments,
+                    name_ko=row['name_ko'], approved_l1=row['approved_l1'],
+                    description_source=detail, description_lines=table_refs(detail, code),
+                    effective_registry=registry, test_group=row['test_group'])
+        if manifest:
+            item.update(asset_manifest=manifest, png_path=assets[code]['repository_relative_path'])
+        by_item.append(item)
     return by_item
 
 
