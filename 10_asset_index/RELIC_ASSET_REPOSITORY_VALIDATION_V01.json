@@ -56,11 +56,11 @@
       "detail": "기준 main 대비 승인 원문·원고·게임 소스·기존 자산 변경 0건. 삭제·이름 변경 0건"
     },
     "RELIC-REPO-T10": {
-      "status": "NOT_RUN",
-      "detail": "원격 작업 브랜치 푸시 및 검증 대기"
+      "status": "PASS",
+      "detail": "별도 Git 저장소에서 원격 작업 브랜치를 fetch. 승인 경로 109개 및 실제 Git blob SHA-256 109개 일치"
     }
   },
-  "pr_url": null,
+  "pr_url": "https://github.com/jongcheol251-svg/akasha-knowledge-base/pull/6",
   "merged": false,
   "current_kb": {
     "kb_index": "PASS",
@@ -70,5 +70,13 @@
     "protected_blob_count": 168,
     "open_item_count": 17,
     "errors": []
+  },
+  "remote": {
+    "branch": "assets/relic-original-png-109",
+    "verified_revision": "8c4187608a9921d7af1b21b72ba923c2091fdd0e",
+    "png_count": 109,
+    "approved_sha256_matches": 109,
+    "png_bytes": 41203135,
+    "pr_commits_url": "https://github.com/jongcheol251-svg/akasha-knowledge-base/pull/6/commits"
   }
 }
