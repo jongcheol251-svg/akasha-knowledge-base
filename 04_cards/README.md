@@ -2,6 +2,25 @@
 
 동료 원본 JSON의 위치는 JSON Pointer로, 주인공과 공용 카드는 승인 설계표의 행 번호로 표시한다. KB-CARD ID는 원본에 ID가 없는 항목을 구분하기 위한 검색 키다. 기본·강화 전문은 해당 원본에서 읽는다.
 
+## 교란 자산 12항목
+
+기존 검색 키 287건은 기본 285종과 생성 2종이다. 다음은 일반 8종과 오염 4종의 원문 키다. 오염 전하는 불안정한 전하의 별칭이다. 299개 아트 항목, 584개 표시 판본이며 엔진 ID 미확정 171종과 레거시 중복 17건은 유지한다. [적 설계 §8](../03_systems/original/stage02_docs/enemies-v1.0/AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md) · [04-C 최종 승인](../07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md)
+
+- 잡음 · `noise`
+- 파편 · `fragment`
+- 신경 교란 · `neural_noise`
+- 불안정한 전하 · `unstable_charge`
+- 부식 · `corrosion`
+- 점착물 · `adhesive`
+- 침식 · `erosion`
+- 인지 봉쇄 · `cognitive_lock`
+- 오염 잡음 · `polluted_noise`
+- 오염 부식 · `polluted_corrosion`
+- 오염 신경 · `polluted_neural`
+- 오염 침식 · `polluted_erosion`
+
+## 기본·생성 카드 검색
+
 - [연속 타격](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_combo_strike · L25
 - [강타](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_heavy_strike · L26
 - [정밀 사격](design/AKASHA_COMMON_CARD_DESIGN_v0.1.md) · common · common_precision_shot · L27

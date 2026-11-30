@@ -1,33 +1,52 @@
-# 작업별 선택 열람
+# 04-G 작업별 원문
 
-## 현행 작업 — 04-R 독립 평가 및 R6
+승인서에서 해당 조항을 먼저 읽고 명시적으로 채택된 상세 원문을 연다. 평가 점수는 비교 검수에서만 사용한다.
 
-[HANDOFF v1.7](HANDOFF_V17_REBOOT_04_R_REVIEW.md) → [평가 기준선 v0.2](REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V02.md) → [평가 지시 v0.2](REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md) → 실제 제공된 독립 평가 보고서. ID별 비교에 필요한 승인 원문만 추가 조회. [R6 준비](REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md) 및 [R2 검수표](REBOOT_04_R_R2_PLAYTEST_CHECKLIST_V01.md). 보고서 미수령 시 결과 추정 금지; 109종 기준선 및 61/48 범위 유지.
+## G1 공통 전투
 
-## 카드 디자인
+- [REBOOT_04_F_F1_BOUNDARY_APPROVED_V02](../07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md)
+- [REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01](../07_approvals/REBOOT_04_F_F2_DAMAGE_DEFENSE_HEAL_APPROVED_V01.md)
+- [REBOOT_04_F_F3_STATUS_REACTION_APPROVED_V01](../07_approvals/REBOOT_04_F_F3_STATUS_REACTION_APPROVED_V01.md)
+- [REBOOT_04_F_F4_KO_PORTRAIT_APPROVED_V01](../07_approvals/REBOOT_04_F_F4_KO_PORTRAIT_APPROVED_V01.md)
+- [REBOOT_04_F_F5_ENEMY_PRESENTATION_APPROVED_V01](../07_approvals/REBOOT_04_F_F5_ENEMY_PRESENTATION_APPROVED_V01.md)
+- [REBOOT_04_F_F6_INTEGRATION_APPROVED_V01](../07_approvals/REBOOT_04_F_F6_INTEGRATION_APPROVED_V01.md)
+- [REBOOT_04_R_R6_ACQUISITION_ECONOMY_APPROVED_V01](../07_approvals/REBOOT_04_R_R6_ACQUISITION_ECONOMY_APPROVED_V01.md)
+- [REBOOT_04_R_R6_INTEGRATION_APPROVED_V01](../07_approvals/REBOOT_04_R_R6_INTEGRATION_APPROVED_V01.md)
+- [REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01](../07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md)
 
-[§05 손패·순발력](../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md) → [소유자·카드명](../04_cards/README.md) → [예시 원본 · /cards/0](../02_characters/louis/LOUIS_V05_DATA.json). 기본·강화의 원문과 UI 표시 조건만 대조한다.
+## G2 카드·패시브
 
-## 캐릭터 전투 기믹
+- [README](../04_cards/README.md)
+- [AKASHA_ENEMY_COMBAT_DESIGN_v1.0](../03_systems/original/stage02_docs/enemies-v1.0/AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md)
+- [REBOOT_04_C_ASSET_FINAL_APPROVED_V01](../07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md)
+- [FRONTLINE_INDEX](../02_characters/FRONTLINE_INDEX.json)
+- [KB_REVIEW_FOLLOWUP](../09_development/KB_REVIEW_FOLLOWUP.md)
 
-[해당 동료 → 현행 규칙](../QUICK_INDEX.md) → [과거 조항과 적용 범위](../07_approvals/CLAUSE_HISTORY.json) → [§06 동료 전용 UI](../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md). 해당 인물의 전열 JSON과 승인·미결 기록을 연다.
+## G3 유물
 
-## 개인 퀘스트
+- [REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv)
+- [REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01](../07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md)
+- [REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01](REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md)
+- [REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02](REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md)
+- [ACTIVE_SOURCE_REGISTRY](../ACTIVE_SOURCE_REGISTRY.json)
 
-[인물 성경](../02_characters/CHARACTER_BIBLE_REDACTED.md) → [해당 동료 → 원작과 제안 → 시트 전문](../QUICK_INDEX.md) → [승인 말투](../02_characters/approved_operator/CHARACTER_VOICE_APPROVED.md). 완결된 사건, 현재 동기, 게임용 합류 제안을 구분한다.
+## G4 지원·통신
 
-## 특정 행성·국가
+- [REBOOT_04_E_E3_ABILITY_LINK_APPROVED_V01](../07_approvals/REBOOT_04_E_E3_ABILITY_LINK_APPROVED_V01.md)
+- [REBOOT_04_E_E5_PRESENTATION_APPROVED_V01](../07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md)
+- [REBOOT_04_E_E6_INTEGRATION_APPROVED_V02](../07_approvals/REBOOT_04_E_E6_INTEGRATION_APPROVED_V02.md)
 
-[게임 채택 설정](../01_canon/AKASHA_MASTER_CANON.md) → [항목명·넘겨주기·PDF](../10_asset_index/catalog/01_canon.md) → [승인 행성 원고](../05_scenarios/approved/monitor_v1.2/PLANET_SCRIPTS_APPROVED.md). 국가와 항성계를 확인한 후 필요한 한 항목과 해당 페이지만 읽는다.
+## 선택·입력·서체
 
-## 오퍼레이터 통신
+- [REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01](../07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md)
+- [REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01](REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md)
+- [REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01](../07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md)
+- [REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01](REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md)
+- [REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01](../07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md)
 
-[해당 인물의 발동·상시 능력](../02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md) → [대상별 말투](../02_characters/approved_operator/CHARACTER_VOICE_APPROVED.md) → [대사·표정 매핑](../05_scenarios/approved/operator_expressions/OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json). 상황과 화자를 먼저 정하고 해당 통신 원고를 찾는다.
+## 실행·검수
 
-## Codex 구현 지시서
-
-[구현·기획 경계](../CURRENT_STATUS.md) → [D01–D06](../09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md) → [승인된 범위](../07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md). 해당 기능의 승인 원문·구현 규격·검수 조건을 확인한다.
-
-## 기존 구현 검수
-
-[최신 반환](../CURRENT_STATUS.md) → [구현 보고](../09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md) → [당시 검증 결과](../07_approvals/RETURN_VERIFICATION_V14.json) → [GIF 후속 대조](../09_development/BUILD_REPORT.md). 반환 당시의 시험 기록과 새로 실행한 결과를 구분한다.
+- [AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12](../09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md)
+- [RETURN_VERIFICATION_V14](../07_approvals/RETURN_VERIFICATION_V14.json)
+- [BUILD_REPORT](../09_development/BUILD_REPORT.md)
+- [REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01](REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01.md)
