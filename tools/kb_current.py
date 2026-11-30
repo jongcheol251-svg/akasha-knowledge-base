@@ -1,0 +1,93 @@
+"""Check the current approved profile and its immutable history. Read-only."""
+import json
+import re
+import subprocess
+import sys
+
+sys.dont_write_bytecode = True
+from kb_index import ROOT, ACTIVE, MANIFEST, make_indexes, read, rows
+
+INITIAL = '5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00'
+PROFILE = 'CURRENT_KB_BASELINE.json'
+
+
+def git(*args):
+    return subprocess.check_output(['git', *args], cwd=ROOT)
+
+
+def audit():
+    profile = json.loads(read(PROFILE))
+    errors = []
+    tracked = set(git('ls-files','-z').decode().rstrip('\0').split('\0'))
+    manifest = rows(MANIFEST)
+    status = {v['path']:v['classification'] for v in manifest}
+    if tracked != set(status) or len(manifest)!=len(status):
+        errors.append('manifest coverage')
+    anchor = profile['source_commit']
+    if not re.fullmatch('[a-f0-9]{40}',anchor):
+        raise ValueError('source_commit must pin a full commit')
+    git('merge-base','--is-ancestor',INITIAL,anchor)
+    git('merge-base','--is-ancestor',anchor,'HEAD')
+    # Scope exceptions are fixed by the cleanup review, independent of the editable profile.
+    navigation = set('AGENTS.md README.md CORE_CONTEXT.md CURRENT_STATUS.md QUICK_INDEX.md MASTER_INDEX.md MASTER_INDEX.json 08_roadmap/TASK_CONTEXT_GUIDE.md 08_roadmap/RESUME.md 04_cards/README.md 10_asset_index/FILES.txt'.split())
+    changed = git('diff','--no-renames','--name-only','--diff-filter=MDT','-z',INITIAL).decode().split('\0')
+    errors.extend('original changed: '+p for p in changed if p and p not in navigation)
+    initial_pins = {}
+    for line in git('ls-tree',INITIAL,'07_approvals/').decode().splitlines():
+        meta, path = line.split('\t')
+        if path.startswith('07_approvals/REBOOT_04_'):
+            initial_pins[path] = meta.split()[-1]
+    prior = profile['previous_approved_profile_commit']
+    history = git('log','-1','--format=%H',anchor,'--',PROFILE).decode().strip()
+    if history and not prior:
+        errors.append('missing previous approved profile')
+    if prior:
+        if git('rev-parse',prior+':'+PROFILE)!=git('rev-parse',anchor+':'+PROFILE):
+            errors.append('previous profile is not the source checkpoint profile')
+        git('merge-base','--is-ancestor',prior,anchor)
+        previous = json.loads(git('show',prior+':'+PROFILE))
+        initial_pins.update(previous['protected_blobs'])
+    pins = profile['protected_blobs']
+    original_paths = set(git('ls-tree','-rz','--name-only',INITIAL).decode().rstrip('\0').split('\0'))
+    for path in tracked - original_paths:
+        if re.match(r'^\d{2}_',path) and status.get(path) in ACTIVE and path not in pins:
+            errors.append('new source missing protected blob: '+path)
+    for path, oid in initial_pins.items():
+        if pins.get(path)!=oid:
+            errors.append('historical pin: '+path)
+    for path, oid in pins.items():
+        stored = git('rev-parse',anchor+':'+path).decode().strip()
+        if stored!=oid or not (ROOT/path).is_file() or git('hash-object','--no-filters',path).decode().strip()!=oid:
+            errors.append('protected source: '+path)
+    approvals = set(profile['current_approval_paths'])
+    active_approvals = {p for p in tracked if p.startswith('07_approvals/REBOOT_') and status.get(p) in ACTIVE}
+    if approvals!=active_approvals or not approvals<=pins.keys():
+        errors.append('approval membership')
+    for path in profile['source_selectors'].values():
+        if path not in pins:
+            errors.append('unprotected selector: '+path)
+    catalog = profile['relic_catalog']
+    g0 = profile['open_items_source']
+    if profile['relic_authority'] not in approvals or not {catalog,g0}<=pins.keys():
+        errors.append('catalog or open-items authority')
+    if catalog!=profile['source_selectors']['08_roadmap/R_R6_RELIC_ASSET_REGISTRY_APPROVED']:
+        errors.append('selected catalog')
+    relics = rows(catalog)
+    for field in ['code','relic_id','sha256','proposed_filename']:
+        unique={r[field] for r in relics}
+        if len(relics)!=profile['expected_relics'] or len(unique)!=len(relics) or '' in unique:
+            errors.append('relic population: '+field)
+    ids = sorted(re.findall(r'^\|(G-OPEN-\d+)\|',read(g0),re.M))
+    if ids!=profile['open_ids']:
+        errors.append('open item IDs')
+    for path, content in make_indexes().items():
+        if (ROOT/path).read_bytes()!=content.encode():
+            errors.append('index drift: '+path)
+    return dict(source_commit=anchor, approval_count=len(approvals), protected_sources=len(pins),
+                relics=len(relics), open_ids=len(ids), errors=errors)
+
+
+if __name__=='__main__':
+    result=audit()
+    print(json.dumps(result, ensure_ascii=False,indent=2))
+    sys.exit(bool(result['errors']))

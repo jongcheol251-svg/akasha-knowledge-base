@@ -7136,7 +7136,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
     "source_sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
-    "derived_sha256": "528a269c7fe289d9e5694e46ab49381f2bb547bc951e5a7b606bb5e66034205c",
+    "derived_sha256": "9461654a43f483ac95ef160de13f95025dc08311f86990ade6cba83f13fb5ead",
     "currency": "현행 열람본",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -7212,6 +7212,26 @@
     "previous_derived_sha256": "1e81806371042ab88b088ed31a17b3962ac1a90fbc4174f7bac7f1daec7d7483"
   },
   {
+    "id": "KB-NAV-9b2d5a5faac70f3b216d",
+    "path": "CLAUSE_OVERLAYS.md",
+    "title": "CLAUSE_OVERLAYS.md",
+    "category": "CLAUSE_OVERLAYS.md",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "CLAUSE_OVERLAYS.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "CLAUSE_OVERLAYS.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-d367c40f88b96609dc54",
     "path": "CLEANUP_VALIDATION_RESULTS.json",
     "title": "CLEANUP_VALIDATION_RESULTS.json",
@@ -7244,7 +7264,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CORE_CONTEXT.md",
     "source_sha256": null,
-    "derived_sha256": "8eb0973621dfc3877c2991c9b727b587f334cda2b50ace95b8c30f3c62acd203",
+    "derived_sha256": "814893dbf0a85a440edd4c16a7dbe2db2a12ff8c4bc435cbb0912c29db7d4c14",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7254,6 +7274,46 @@
     "lookup_status": "ACTIVE",
     "lookup_kind": "document",
     "previous_derived_sha256": "f91e0cfe5affcc598b9153b90bfa1e894c184f8bb9be79a4afa26e3e1773caa1"
+  },
+  {
+    "id": "KB-NAV-a81209ceb8dc15b9f647",
+    "path": "CURRENT_KB_BASELINE.json",
+    "title": "CURRENT_KB_BASELINE.json",
+    "category": "CURRENT_KB_BASELINE.json",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "CURRENT_KB_BASELINE.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "CURRENT_KB_BASELINE.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-50f1db0aa4cfd3564845",
+    "path": "CURRENT_REFERENCE_MAP.json",
+    "title": "CURRENT_REFERENCE_MAP.json",
+    "category": "CURRENT_REFERENCE_MAP.json",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "CURRENT_REFERENCE_MAP.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "CURRENT_REFERENCE_MAP.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
   },
   {
     "id": "KB-bc321b84b62e85d2",
@@ -7333,6 +7393,26 @@
     "approval": "관리 색인",
     "version": "",
     "source": "HISTORICAL_INDEX.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9d9746c5dce14aeb89fd",
+    "path": "INDEPENDENT_SEARCH_REVIEW.md",
+    "title": "INDEPENDENT_SEARCH_REVIEW.md",
+    "category": "INDEPENDENT_SEARCH_REVIEW.md",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "INDEPENDENT_SEARCH_REVIEW.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "INDEPENDENT_SEARCH_REVIEW.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -7453,7 +7533,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "1767a41093873ee856304851c635630d8473dfee3520dee88c07e26ab5675dcb",
+    "derived_sha256": "53115d2dae773ec5897ea2a6e2a4542dfd69930c969dfd606a7923b1dd461774",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -7503,6 +7583,26 @@
     "approval": "관리 색인",
     "version": "",
     "source": "SUPERSESSION_AND_CONFLICT_REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5d2d2cae990513dea11f",
+    "path": "tools/kb_current.py",
+    "title": "kb_current.py",
+    "category": "tools",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "kb_current.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "tools/kb_current.py",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -8780,6 +8880,27 @@
     "supplements": [],
     "player_disclosure": "공개 승인 확인 필요",
     "checkpoint_path": "04_characters/approved_frontline/sirius/START_HERE.md",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "lookup_kind": "document"
+  },
+  {
+    "id": "KB-c94ae9b472d76a64",
+    "title": "01_SYSTEM_SPEC.md",
+    "category": "03_systems",
+    "path": "03_systems/original/01_SYSTEM_SPEC.md",
+    "keywords": [
+      "01_SYSTEM_SPEC.md"
+    ],
+    "related": [],
+    "approval": "참조 자료 · 개별 승인 확인",
+    "version": "통합 v1.4",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/01_SYSTEM_SPEC.md",
+    "source_sha256": "e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b",
+    "derived_sha256": "e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b",
+    "currency": "보존본",
+    "supplements": [],
+    "player_disclosure": "공개 승인 확인 필요",
+    "checkpoint_path": "02_system/original/01_SYSTEM_SPEC.md",
     "lookup_status": "ACTIVE_DEPENDENCY",
     "lookup_kind": "document"
   },
@@ -14706,6 +14827,26 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-97a2cb5b6e86156d2d42",
+    "path": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
+    "title": "REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-3c179222329182db4eb5",
     "path": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md",
     "title": "REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md",
@@ -14865,6 +15006,27 @@
       "KB-0e6721e15cc1b4d5"
     ],
     "player_disclosure": "비공개 제작 자료",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "lookup_kind": "document"
+  },
+  {
+    "id": "KB-fe910252f5435c65",
+    "title": "CODEX_ACCEPTANCE_TEST_SPEC.md",
+    "category": "09_development",
+    "path": "09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md",
+    "keywords": [
+      "CODEX_ACCEPTANCE_TEST_SPEC.md"
+    ],
+    "related": [],
+    "approval": "참조 자료 · 개별 승인 확인",
+    "version": "통합 v1.4",
+    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/CODEX_ACCEPTANCE_TEST_SPEC.md",
+    "source_sha256": "a63efd1bb879526e07db73594708fc4fdfaa6b02bfc2ec5222b2b23487cbffee",
+    "derived_sha256": "a63efd1bb879526e07db73594708fc4fdfaa6b02bfc2ec5222b2b23487cbffee",
+    "currency": "보존본",
+    "supplements": [],
+    "player_disclosure": "공개 승인 확인 필요",
+    "checkpoint_path": "CODEX_ACCEPTANCE_TEST_SPEC.md",
     "lookup_status": "ACTIVE_DEPENDENCY",
     "lookup_kind": "document"
   },
@@ -29450,27 +29612,6 @@
     "lookup_kind": "document"
   },
   {
-    "id": "KB-c94ae9b472d76a64",
-    "title": "01_SYSTEM_SPEC.md",
-    "category": "03_systems",
-    "path": "03_systems/original/01_SYSTEM_SPEC.md",
-    "keywords": [
-      "01_SYSTEM_SPEC.md"
-    ],
-    "related": [],
-    "approval": "참조 자료 · 개별 승인 확인",
-    "version": "통합 v1.4",
-    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/01_SYSTEM_SPEC.md",
-    "source_sha256": "e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b",
-    "derived_sha256": "e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b",
-    "currency": "보존본",
-    "supplements": [],
-    "player_disclosure": "공개 승인 확인 필요",
-    "checkpoint_path": "02_system/original/01_SYSTEM_SPEC.md",
-    "lookup_status": "HISTORICAL",
-    "lookup_kind": "document"
-  },
-  {
     "id": "KB-7d00db12f991ecd9",
     "title": "02_CODEX_IMPLEMENTATION.md",
     "category": "03_systems",
@@ -32414,26 +32555,6 @@
     "player_disclosure": "내부 색인"
   },
   {
-    "id": "KB-NAV-97a2cb5b6e86156d2d42",
-    "path": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
-    "title": "REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
-    "category": "08_roadmap",
-    "lookup_kind": "file",
-    "lookup_status": "HISTORICAL",
-    "keywords": [
-      "REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md"
-    ],
-    "related": [],
-    "approval": "관리 색인",
-    "version": "",
-    "source": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
-    "source_sha256": null,
-    "derived_sha256": null,
-    "currency": "관리 색인",
-    "supplements": [],
-    "player_disclosure": "내부 색인"
-  },
-  {
     "id": "KB-4d4d28ffbdbf69ee",
     "title": "CODEX_CONTENT_DELTA.md",
     "category": "09_development",
@@ -32451,27 +32572,6 @@
     "supplements": [],
     "player_disclosure": "공개 승인 확인 필요",
     "checkpoint_path": "06_codex/CODEX_CONTENT_DELTA.md",
-    "lookup_status": "HISTORICAL",
-    "lookup_kind": "document"
-  },
-  {
-    "id": "KB-fe910252f5435c65",
-    "title": "CODEX_ACCEPTANCE_TEST_SPEC.md",
-    "category": "09_development",
-    "path": "09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md",
-    "keywords": [
-      "CODEX_ACCEPTANCE_TEST_SPEC.md"
-    ],
-    "related": [],
-    "approval": "참조 자료 · 개별 승인 확인",
-    "version": "통합 v1.4",
-    "source": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/CODEX_ACCEPTANCE_TEST_SPEC.md",
-    "source_sha256": "a63efd1bb879526e07db73594708fc4fdfaa6b02bfc2ec5222b2b23487cbffee",
-    "derived_sha256": "a63efd1bb879526e07db73594708fc4fdfaa6b02bfc2ec5222b2b23487cbffee",
-    "currency": "보존본",
-    "supplements": [],
-    "player_disclosure": "공개 승인 확인 필요",
-    "checkpoint_path": "CODEX_ACCEPTANCE_TEST_SPEC.md",
     "lookup_status": "HISTORICAL",
     "lookup_kind": "document"
   },

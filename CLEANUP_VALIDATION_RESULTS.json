@@ -1,4 +1,5 @@
 {
+  "lookup_method": "사전에 지정한 경로에서 근거 문자열 보존 확인. 독립 검색 결과는 INDEPENDENT_SEARCH_REVIEW.md",
   "baseline": "5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00",
   "command": "python3 -B tools/kb_validate.py",
   "tests": [
@@ -238,6 +239,21 @@
       "id": "KB-CLEAN-T04",
       "status": "FAIL",
       "evidence": {
+        "reference_map": "CURRENT_REFERENCE_MAP.json",
+        "route_counts": {
+          "current": {
+            "EXTERNAL_VERSION_INDEXED": 1,
+            "EXACT_REPO_BYTES": 9
+          },
+          "historical": {
+            "EXACT_REPO_BYTES": 19,
+            "UNKNOWN": 49,
+            "EXTERNAL_VERSION_INDEXED": 9,
+            "NAME_CANDIDATE": 11,
+            "HISTORICAL_DERIVED_HASH": 76
+          }
+        },
+        "mapping_matches": true,
         "markdown_missing_local_targets": [
           {
             "path": "02_characters/COMBAT_DESIGN.md",
@@ -1770,7 +1786,7 @@
       "evidence": {
         "original_document_ids": 1416,
         "original_id_or_reference_changes": [],
-        "unique_current_ids": 1549
+        "unique_current_ids": 1554
       }
     },
     {
@@ -1820,7 +1836,7 @@
       "id": "KB-CLEAN-T07",
       "status": "PASS",
       "evidence": {
-        "active_paths": 248,
+        "active_paths": 256,
         "historical_edition_in_quick": [],
         "legacy_registry_status": {
           "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv": "SUPERSEDED",
@@ -1900,14 +1916,19 @@
         "unexpected_original_changes": [],
         "new_files": [
           "ACTIVE_SOURCE_REGISTRY.json",
+          "CLAUSE_OVERLAYS.md",
           "CLEANUP_VALIDATION_RESULTS.json",
+          "CURRENT_KB_BASELINE.json",
+          "CURRENT_REFERENCE_MAP.json",
           "EXTERNAL_ASSET_ACCESS.csv",
           "FILE_CLASSIFICATION_MANIFEST.csv",
           "HISTORICAL_INDEX.md",
+          "INDEPENDENT_SEARCH_REVIEW.md",
           "KB_MAINTENANCE.md",
           "KNOWLEDGE_BASE_CLEANUP_REPORT.md",
           "PROPOSED_DELETION_MANIFEST.csv",
           "SUPERSESSION_AND_CONFLICT_REPORT.md",
+          "tools/kb_current.py",
           "tools/kb_index.py",
           "tools/kb_validate.py"
         ]

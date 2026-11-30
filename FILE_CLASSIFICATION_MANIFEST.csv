@@ -654,10 +654,10 @@ path,classification,reason,source_title,baseline_bytes,baseline_sha256,baseline_
 02_characters/sirius/SOURCE_MAP.json,HISTORICAL,원작·설계 기준선 또는 출처/검증 스냅숏 보존,시리우스 절별 출처,18702,62945136c0b7cc90f5ab4ee2a19f824d9eb45ccf5fa9ac62f2f36657402eb620,0710defd325a4580a17ec257e98994992c462bb0,,KB11-2b1710f936c2c129
 02_characters/sirius/START_HERE.md,ACTIVE_DEPENDENCY,인물·연출·자산 원문 및 탐색 자료. D/E5 후속 승인 범위와 함께 사용,AKASHA PROJECT — 시리우스 v0.5 승인 증분 백업,700,139e3eca0721cadce99abc04e1866e348bfdf881a621c23c8f70260b3d716919,3be209dc8b1506f44a3c6bf8c26ed136609a82be,,KB-5ee08ad601eb0f37
 02_characters/sirius/TRPG_SHEET_REDACTED.md,HISTORICAL,원작·설계 기준선 또는 출처/검증 스냅숏 보존,시리우스 · 원작 TRPG 시트,8261,358a6215cae6e8d2c84cf5f0adf24c0c83f6486c02c7838f8441fe3d0cf41f96,1e8ef27b173840a9c92cb4931740726adc061ffb,,KB11-7246039824204083
-03_systems/AKASHA_MASTER_SYSTEM.md,ACTIVE,캐논·승인 원고·설계 데이터. 본문 내 제안·역사·미결은 해당 상태 유지,최신 승인 시스템 및 원본 찾아보기,4614,8d3933223e029cb15ae1aeb2f5175591396b165029fa9d02b376acc3798c6e43,939cfb0daa4b0bfa5388f21f037efada0aca778b,,KB-4e0da46658f5c933
+03_systems/AKASHA_MASTER_SYSTEM.md,ACTIVE,캐논·승인 원고·설계 데이터. 본문 내 제안·역사·미결은 해당 상태 유지 L4·6·10 구 조항은 CLAUSE_OVERLAYS.md 경유,최신 승인 시스템 및 원본 찾아보기,4614,8d3933223e029cb15ae1aeb2f5175591396b165029fa9d02b376acc3798c6e43,939cfb0daa4b0bfa5388f21f037efada0aca778b,,KB-4e0da46658f5c933
 03_systems/OPERATOR_DESIGN_START.md,HISTORICAL,원작·설계 기준선 또는 출처/검증 스냅숏 보존,오퍼레이터 설계 착수 — 승인 공통 규칙과 후속 안건,2701,45bdc53f9783afe454ce35ed435b6d96288582b15a859aa9141b3160b9614b3f,56de8fa12c91449424b468af4a13458edff4a244,02_characters/approved_operator/BASELINE_OPERATOR_DESIGN_START.md,KB-593e9559301b7ecd
 03_systems/original/00_README.md,HISTORICAL,"구 시스템·구 유물/저장 및 개발 기준선, 04 승인 조항과 독립 보존",AKASHA PROJECT — 모험가 리부트 개발 착수 패키지 v1.0,1859,c112f849df863c78ee8b9f9e399223cfd9e8f6570aa245a1d959b288bc60060d,e7075eb077d4edb3572aa58a0cbcdffb30d1ce74,,KB-406273ff5d531715 | KB-91bca61dd3c96995
-03_systems/original/01_SYSTEM_SPEC.md,HISTORICAL,"구 시스템·구 유물/저장 및 개발 기준선, 04 승인 조항과 독립 보존",AKASHA PROJECT 모험가 리부트 — 시스템 통합 기획서 v1.0,40715,e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b,3ef239cb1bc74f8f7be6726861f22b08c4fc335f,,KB-c94ae9b472d76a64 | KB-5b484799023abfec
+03_systems/original/01_SYSTEM_SPEC.md,ACTIVE_DEPENDENCY,기본 시스템 §2·7·12. 구 카탈로그 등은 CLAUSE_OVERLAYS 적용,AKASHA PROJECT 모험가 리부트 — 시스템 통합 기획서 v1.0,40715,e703b599001b6fba3fcda9324c4838fbb959709d207e76d9096cde8bc8fd6f0b,3ef239cb1bc74f8f7be6726861f22b08c4fc335f,,KB-c94ae9b472d76a64 | KB-5b484799023abfec
 03_systems/original/02_CODEX_IMPLEMENTATION.md,HISTORICAL,"구 시스템·구 유물/저장 및 개발 기준선, 04 승인 조항과 독립 보존",Codex 개발 착수 지시서 — AKASHA PROJECT 모험가 리부트 v1.0,10721,676e8258257745e5ca98e171f6db3612b5615b016c7cde62d05adb0c9acdfbc7,414b4f51a1c5adfedf401cfbf7dd623a8b0db162,,KB-f4f1ce1a3b7a38a0 | KB-7d00db12f991ecd9
 03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md,HISTORICAL,"구 시스템·구 유물/저장 및 개발 기준선, 04 승인 조항과 독립 보존",검산·미결 사항·스크립트 요청 규격 — AKASHA PROJECT v1.0,16061,9ee8a309e62a07a48d3a076b1087d05028c8b7b2cf32953d1e5c09e2eb3bdfa4,0351d5d1d2f9802c71eb85606fde2b39a0839bfc,,KB-8a2dde6d29d31640 | KB-9bbad937e27bc9ec
 03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(1).md,HISTORICAL,"구 시스템·구 유물/저장 및 개발 기준선, 04 승인 조항과 독립 보존",AKASHA PROJECT — 모험가 리부트 통합 인수인계서,44977,5fc50cbb4eae3566a75986a1fb7273fd803d77fdee6280ceb71d3c6f0facd63d,5f64f67ba2235ffdc4cc5e5d8a9da7ba66b65237,,KB-82918f3e8bedd7c9
@@ -929,7 +929,7 @@ path,classification,reason,source_title,baseline_bytes,baseline_sha256,baseline_
 08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md,ACTIVE_DEPENDENCY,"승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01, REBOOT_04_R_R6_DESCRIPTION_DIRECTOR_REVISION_V01",REBOOT 04-R R6-3 — 유물 109종 효과 설명문 정합성 검토안 v0.2,77157,34a728f8986992dbac36b762ca58cc089bce572006576ea8a4a24fc7218e412f,76ada17f3f3c894ac79caa65f678b2b4d1734fa1,,
 08_roadmap/REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md,ACTIVE_DEPENDENCY,승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01,REBOOT 04-R R6-5 — 유물 최종 통합 검토 및 04-G 이관 v0.1,9593,1d63bd06e2e9e6b6bd56cec14a3753d4bcd6475de271d4603daf96614e894054,08ecddaa4afb19d0895e4b6e5fd98adb7a3a9011,,
 08_roadmap/REBOOT_04_R_R6_INTEGRATION_DRAFT_V01.md,ACTIVE_DEPENDENCY,"승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_ACQUISITION_ECONOMY_APPROVED_V01, REBOOT_04_R_R6_INTEGRATION_APPROVED_V01",REBOOT 04-R R6-2 — 전체 유물 통합 효과·시너지 검토안 v0.1,6481,0b6f286c739bffe4860932db8d9ccfcc5648d487e944eb886164a577e160d0ad,82e96ef073e9db5b5fe00bf21a6698e3e4e11560,,
-08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md,HISTORICAL,당시 인계·평가·기준선 또는 수정 전 판정 보존. 현행 승인 수치 검색에서 제외,REBOOT 04-R — R6 준비 및 향후 이벤트 전용 콘텐츠 확장,3112,be4af78d1ab25fa73aca51d5a745ed6542fa73982c89ede0a34075b01d889695,3d598a1709bc4a47e98b65f2c42a0b0eed6593b4,,
+08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md,ACTIVE_DEPENDENCY,미래 확장 절의 후속 요구만 추적. 효과·수량·일정 미승인,REBOOT 04-R — R6 준비 및 향후 이벤트 전용 콘텐츠 확장,3112,be4af78d1ab25fa73aca51d5a745ed6542fa73982c89ede0a34075b01d889695,3d598a1709bc4a47e98b65f2c42a0b0eed6593b4,,
 08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md,ACTIVE_DEPENDENCY,승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_RELIC_ASSETS_APPROVED_V01,REBOOT 04-R R6-4 — Relic.zip 실물 이미지 감사 v0.1,4863,b0badf6a2ca91a9ef358ec0c5cfadf6119f3934b0aed8cfcff21dbcfce3f28d4,d2932c1780de8f28dfa1e321ceb4feb63b5bcbbc,,
 08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md,ACTIVE_DEPENDENCY,"승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01, REBOOT_04_R_R6_RELIC_ASSETS_APPROVED_V01",REBOOT 04-R R6-4 — 유물 외형·NovelAI 제작 및 자산화 검토안 v0.1,23466,2d138a4795a782a6f1b5cff63124a1a7df296a4db2fee28cbf9ab01f21a9787f,4763662fb1c1afcac355da33032e116f214e1877,,
 08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv,ACTIVE,R6-E01 현행 데이터 또는 G0 출처·작업 추적 기준,REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04,155906,f1c7d5feb344b7f0d590a6bbb9788bbb71664f0468a1c05d952d7ab478c22537,843821a8c912e1f02ddcfd5c24eae8db9bdca087,,
@@ -944,7 +944,7 @@ path,classification,reason,source_title,baseline_bytes,baseline_sha256,baseline_
 09_development/CODEX_CONTENT_DELTA.md,HISTORICAL,이전 반환·개발 지시·원본과 재구성/저장 호환 대조 근거 보존,Codex 동기화 준비 메모 — 체크포인트 (착수 지시 아님),2270,68d5e6429d6772e093c5490ef8e8352a1332608255288f7268090a8c725d7c51,bb6b98c79a418326c4f3495138ca5f48a4df3965,,KB-4d4d28ffbdbf69ee
 09_development/KB_REVIEW_FOLLOWUP.md,ACTIVE_DEPENDENCY,"03.2 실행 증빙, 자산 감사 또는 이전 경로/검증 후속 대조용. 실제 실행과 정적 감사 분리",지식베이스 검토 후속 조치,7608,0c1b1c8bbbc528549bd110f17c693299c2068690beae231ae99ff09245797ff1,e2baaa2b129f25ef67b5b2b4f1309bb4b3b7e614,,KB-REVIEW-FOLLOWUP-20261127
 09_development/KB_V11_BUILD_REPORT.md,ACTIVE_DEPENDENCY,KB_REVIEW_FOLLOWUP에서 연결하는 원본 상대 경로의 현행 위치 표 및 외부 파일 추적,KB v1.1 구축·검수 보고서,29291,a3322e6080f878304afc151d34ae9468c1e8e376de118eefd40f741389f2d3c2,0d470ee4d103999d6d65562d2541b5da105b98e2,,KB11-3f0023133de9368b
-09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md,HISTORICAL,이전 반환·개발 지시·원본과 재구성/저장 호환 대조 근거 보존,CODEX ACCEPTANCE TEST SPEC — FAR LIGHT v1.2,7425,a63efd1bb879526e07db73594708fc4fdfaa6b02bfc2ec5222b2b23487cbffee,f7d2fc05e76f2d1b3f3d956002333cb0ff42e01e,,KB-fe910252f5435c65
+09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md,ACTIVE_DEPENDENCY,공식 D01~D06 검수 축. 구 유물·초상화 기대값은 F/R/E5 오버레이 적용,CODEX ACCEPTANCE TEST SPEC — FAR LIGHT v1.2,7425,a63efd1bb879526e07db73594708fc4fdfaa6b02bfc2ec5222b2b23487cbffee,f7d2fc05e76f2d1b3f3d956002333cb0ff42e01e,,KB-fe910252f5435c65
 09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md,HISTORICAL,이전 반환·개발 지시·원본과 재구성/저장 호환 대조 근거 보존,CODEX IMPLEMENTATION DIRECTIVE — FAR LIGHT v1.2,9180,56e5a4e6559d15a9801b3eb12fb158479dc2f52394a7e4ae66c3bc10cacc363a,07e66477b5e8d536f00ca947595307b85bf27700,,KB-4d43593c376ea40c
 09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md,HISTORICAL,이전 반환·개발 지시·원본과 재구성/저장 호환 대조 근거 보존,REBOOT 03.2 — TYPOGRAPHY & PLANET INTRODUCTION,6800,bea8484faf65fe907a978cd5592b381b156ea91000935b3f93c88ac02890dda1,dbe285174170a15be63c8dae621dd6081dff15f9,,KB-efc63943bd6043ad
 09_development/checkpoint/MANIFEST_SHA256.tsv,HISTORICAL,이전 반환·개발 지시·원본과 재구성/저장 호환 대조 근거 보존,MANIFEST_SHA256.tsv,42391,60699d9b5cbbb0963844928e625f2311d864c4f1a4c431e9aa78b57483dda047,24fc9762a0411428c5b423ed68a497ad2bf66f3c,,KB-33a2206f6fed2998
@@ -1023,12 +1023,16 @@ path,classification,reason,source_title,baseline_bytes,baseline_sha256,baseline_
 10_asset_index/catalog/10_asset_index.md,HISTORICAL,기존 전체 색인의 버전별 출처·해시 스냅숏,10_asset_index 상세 색인,98341,782c79e8a2c179a9770771b602961c00b6413e5ed8594dab4e0e9b493bd24cc0,5883b5f832da6e05376778428a8feec2e10d3ace,,
 ACTIVE_SOURCE_REGISTRY.json,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,ACTIVE_SOURCE_REGISTRY,,,,,
 AGENTS.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,자료실 작업 규칙,613,1e81806371042ab88b088ed31a17b3962ac1a90fbc4174f7bac7f1daec7d7483,225a899ead651dc48361c6266810042147083ed1,,KB-06e04a07f413d16b
+CLAUSE_OVERLAYS.md,ACTIVE,자료관리 및 검토 증빙,조항별 적용·대체·미결 표,,,,,
 CLEANUP_VALIDATION_RESULTS.json,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,CLEANUP_VALIDATION_RESULTS,,,,,
 CORE_CONTEXT.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,먼빛의 항로 · 창작 담당자 탐색 안내,16981,8d78f6100c1014acd63bad84b65bf6bbde8f6368b843ae1916729eb2bba02181,479dfda3678a564a1734210f10d7d903bc0571b6,,KB-60d945b1f6f9c8a7
+CURRENT_KB_BASELINE.json,ACTIVE,자료관리 및 검토 증빙,현행 승인 기준 고정값,,,,,
+CURRENT_REFERENCE_MAP.json,ACTIVE,자료관리 및 검토 증빙,현재·역사 참조 대조,,,,,
 CURRENT_STATUS.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,현재 상태 · 2026-11-30 KST,44199,deff98cc5eac1ab27681d49be136e95cf8abd2e1cc5951a89deb3ef11e9fb010,be937f23bc837aa5375ccdea4d282ab03a8f9b48,,KB-bc321b84b62e85d2
 EXTERNAL_ASSET_ACCESS.csv,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,EXTERNAL_ASSET_ACCESS,,,,,
 FILE_CLASSIFICATION_MANIFEST.csv,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,FILE_CLASSIFICATION_MANIFEST,,,,,
 HISTORICAL_INDEX.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,HISTORICAL_INDEX,,,,,
+INDEPENDENT_SEARCH_REVIEW.md,ACTIVE,자료관리 및 검토 증빙,독립 세션 검색 검수,,,,,
 KB_MAINTENANCE.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,KB_MAINTENANCE,,,,,
 KNOWLEDGE_BASE_CLEANUP_REPORT.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,KNOWLEDGE_BASE_CLEANUP_REPORT,,,,,
 MASTER_INDEX.json,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,MASTER_INDEX,1210072,b2e48fd6cd3810a8f063f88f3b6a1043d6e674d191b0f0ecacf52cbee289d7f1,422e87fe674789100ee91b77ac633fcacfc68309,,
@@ -1037,5 +1041,6 @@ PROPOSED_DELETION_MANIFEST.csv,ACTIVE,자료실 탐색·보존·재현을 담당
 QUICK_INDEX.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,FAR LIGHT · 빠른 찾기,25733,0b2ff23fa273ca1d33a3b8a02f469c01717a756de0c98991c0fe418a1a07880e,8596e03cd5d418e84fd9fe530e22bfe460e04c1b,,KB11-227fb07313903f8a
 README.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,AKASHA PROJECT — 먼빛의 항로,1777,8093e1239dc48af18c57623219e0daec3fd3f40c95d836b44cbca46884d46ef4,3aad8c05f506cebee1afe9650501df61c19dd30a,,KB-ab7e71c62a20e262
 SUPERSESSION_AND_CONFLICT_REPORT.md,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,SUPERSESSION_AND_CONFLICT_REPORT,,,,,
+tools/kb_current.py,ACTIVE,자료관리 및 검토 증빙,현행 승인 기준 독립 검사,,,,,
 tools/kb_index.py,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,kb_index,,,,,
 tools/kb_validate.py,ACTIVE,자료실 탐색·보존·재현을 담당하는 관리 파일,kb_validate,,,,,

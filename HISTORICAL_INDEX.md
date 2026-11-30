@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## HISTORICAL (783)
+## HISTORICAL (780)
 
 - [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
 - [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
@@ -595,7 +595,6 @@
 - [02_characters/sirius/TRPG_SHEET_REDACTED.md](<02_characters/sirius/TRPG_SHEET_REDACTED.md>) — 시리우스 · 원작 TRPG 시트
 - [03_systems/OPERATOR_DESIGN_START.md](<03_systems/OPERATOR_DESIGN_START.md>) — 오퍼레이터 설계 착수 — 승인 공통 규칙과 후속 안건
 - [03_systems/original/00_README.md](<03_systems/original/00_README.md>) — AKASHA PROJECT — 모험가 리부트 개발 착수 패키지 v1.0
-- [03_systems/original/01_SYSTEM_SPEC.md](<03_systems/original/01_SYSTEM_SPEC.md>) — AKASHA PROJECT 모험가 리부트 — 시스템 통합 기획서 v1.0
 - [03_systems/original/02_CODEX_IMPLEMENTATION.md](<03_systems/original/02_CODEX_IMPLEMENTATION.md>) — Codex 개발 착수 지시서 — AKASHA PROJECT 모험가 리부트 v1.0
 - [03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md](<03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md>) — 검산·미결 사항·스크립트 요청 규격 — AKASHA PROJECT v1.0
 - [03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(1).md](<03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(1).md>) — AKASHA PROJECT — 모험가 리부트 통합 인수인계서
@@ -720,9 +719,7 @@
 - [08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_B_COMPARE.md](<08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_B_COMPARE.md>) — AKASHA PROJECT — R2 추가 독립 평가 B
 - [08_roadmap/REBOOT_04_R_R2_ROUND2_SYNTHESIS_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R2_ROUND2_SYNTHESIS_DRAFT_V01.md>) — REBOOT 04-R R2 — 2차 독립 비교평가 종합 및 최종 마감 제안 v0.1
 - [08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md>) — REBOOT 04-R R6-3 — 유물 109종 효과 설명문 정합성 검토안 v0.1
-- [08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md](<08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md>) — REBOOT 04-R — R6 준비 및 향후 이벤트 전용 콘텐츠 확장
 - [09_development/CODEX_CONTENT_DELTA.md](<09_development/CODEX_CONTENT_DELTA.md>) — Codex 동기화 준비 메모 — 체크포인트 (착수 지시 아님)
-- [09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md](<09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md>) — CODEX ACCEPTANCE TEST SPEC — FAR LIGHT v1.2
 - [09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md](<09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md>) — CODEX IMPLEMENTATION DIRECTIVE — FAR LIGHT v1.2
 - [09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md](<09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md>) — REBOOT 03.2 — TYPOGRAPHY & PLANET INTRODUCTION
 - [09_development/checkpoint/MANIFEST_SHA256.tsv](<09_development/checkpoint/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv

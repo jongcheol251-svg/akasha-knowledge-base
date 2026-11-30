@@ -339,7 +339,12 @@
     {
       "path": "03_systems/AKASHA_MASTER_SYSTEM.md",
       "status": "ACTIVE",
-      "scope": "캐논·승인 원고·설계 데이터. 본문 내 제안·역사·미결은 해당 상태 유지"
+      "scope": "캐논·승인 원고·설계 데이터. 본문 내 제안·역사·미결은 해당 상태 유지 L4·6·10 구 조항은 CLAUSE_OVERLAYS.md 경유"
+    },
+    {
+      "path": "03_systems/original/01_SYSTEM_SPEC.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "기본 시스템 §2·7·12. 구 카탈로그 등은 CLAUSE_OVERLAYS 적용"
     },
     {
       "path": "03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md",
@@ -1062,6 +1067,11 @@
       "scope": "승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_ACQUISITION_ECONOMY_APPROVED_V01, REBOOT_04_R_R6_INTEGRATION_APPROVED_V01"
     },
     {
+      "path": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "미래 확장 절의 후속 요구만 추적. 효과·수량·일정 미승인"
+    },
+    {
       "path": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "승인 범위의 상세 원문·검수 근거. REBOOT_04_R_R6_RELIC_ASSETS_APPROVED_V01"
@@ -1110,6 +1120,11 @@
       "path": "09_development/KB_V11_BUILD_REPORT.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "KB_REVIEW_FOLLOWUP에서 연결하는 원본 상대 경로의 현행 위치 표 및 외부 파일 추적"
+    },
+    {
+      "path": "09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "공식 D01~D06 검수 축. 구 유물·초상화 기대값은 F/R/E5 오버레이 적용"
     },
     {
       "path": "09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md",
@@ -1167,6 +1182,11 @@
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
     },
     {
+      "path": "CLAUSE_OVERLAYS.md",
+      "status": "ACTIVE",
+      "scope": "자료관리 및 검토 증빙"
+    },
+    {
       "path": "CLEANUP_VALIDATION_RESULTS.json",
       "status": "ACTIVE",
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
@@ -1175,6 +1195,16 @@
       "path": "CORE_CONTEXT.md",
       "status": "ACTIVE",
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
+    },
+    {
+      "path": "CURRENT_KB_BASELINE.json",
+      "status": "ACTIVE",
+      "scope": "자료관리 및 검토 증빙"
+    },
+    {
+      "path": "CURRENT_REFERENCE_MAP.json",
+      "status": "ACTIVE",
+      "scope": "자료관리 및 검토 증빙"
     },
     {
       "path": "CURRENT_STATUS.md",
@@ -1195,6 +1225,11 @@
       "path": "HISTORICAL_INDEX.md",
       "status": "ACTIVE",
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
+    },
+    {
+      "path": "INDEPENDENT_SEARCH_REVIEW.md",
+      "status": "ACTIVE",
+      "scope": "자료관리 및 검토 증빙"
     },
     {
       "path": "KB_MAINTENANCE.md",
@@ -1235,6 +1270,11 @@
       "path": "SUPERSESSION_AND_CONFLICT_REPORT.md",
       "status": "ACTIVE",
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
+    },
+    {
+      "path": "tools/kb_current.py",
+      "status": "ACTIVE",
+      "scope": "자료관리 및 검토 증빙"
     },
     {
       "path": "tools/kb_index.py",
@@ -4921,5 +4961,6 @@
     }
   ],
   "character_clause_history": "07_approvals/CLAUSE_HISTORY.json",
+  "section_overlays": "CLAUSE_OVERLAYS.md",
   "other_overlays": "SUPERSESSION_AND_CONFLICT_REPORT.md"
 }

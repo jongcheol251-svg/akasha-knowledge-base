@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## ACTIVE (98)
+## ACTIVE (103)
 
 - [.gitattributes](<.gitattributes>) — .gitattributes
 - [01_canon/AKASHA_MASTER_CANON.md](<01_canon/AKASHA_MASTER_CANON.md>) — 최신 확정 세계관 및 서사 (창작자 전용, 스포일러)
@@ -88,12 +88,16 @@
 - [10_asset_index/FILES.txt](<10_asset_index/FILES.txt>) — FILES
 - [ACTIVE_SOURCE_REGISTRY.json](<ACTIVE_SOURCE_REGISTRY.json>) — ACTIVE_SOURCE_REGISTRY
 - [AGENTS.md](<AGENTS.md>) — 자료실 작업 규칙
+- [CLAUSE_OVERLAYS.md](<CLAUSE_OVERLAYS.md>) — 조항별 적용·대체·미결 표
 - [CLEANUP_VALIDATION_RESULTS.json](<CLEANUP_VALIDATION_RESULTS.json>) — CLEANUP_VALIDATION_RESULTS
 - [CORE_CONTEXT.md](<CORE_CONTEXT.md>) — 먼빛의 항로 · 창작 담당자 탐색 안내
+- [CURRENT_KB_BASELINE.json](<CURRENT_KB_BASELINE.json>) — 현행 승인 기준 고정값
+- [CURRENT_REFERENCE_MAP.json](<CURRENT_REFERENCE_MAP.json>) — 현재·역사 참조 대조
 - [CURRENT_STATUS.md](<CURRENT_STATUS.md>) — 현재 상태 · 2026-11-30 KST
 - [EXTERNAL_ASSET_ACCESS.csv](<EXTERNAL_ASSET_ACCESS.csv>) — EXTERNAL_ASSET_ACCESS
 - [FILE_CLASSIFICATION_MANIFEST.csv](<FILE_CLASSIFICATION_MANIFEST.csv>) — FILE_CLASSIFICATION_MANIFEST
 - [HISTORICAL_INDEX.md](<HISTORICAL_INDEX.md>) — HISTORICAL_INDEX
+- [INDEPENDENT_SEARCH_REVIEW.md](<INDEPENDENT_SEARCH_REVIEW.md>) — 독립 세션 검색 검수
 - [KB_MAINTENANCE.md](<KB_MAINTENANCE.md>) — KB_MAINTENANCE
 - [KNOWLEDGE_BASE_CLEANUP_REPORT.md](<KNOWLEDGE_BASE_CLEANUP_REPORT.md>) — KNOWLEDGE_BASE_CLEANUP_REPORT
 - [MASTER_INDEX.json](<MASTER_INDEX.json>) — MASTER_INDEX
@@ -102,10 +106,11 @@
 - [QUICK_INDEX.md](<QUICK_INDEX.md>) — FAR LIGHT · 빠른 찾기
 - [README.md](<README.md>) — AKASHA PROJECT — 먼빛의 항로
 - [SUPERSESSION_AND_CONFLICT_REPORT.md](<SUPERSESSION_AND_CONFLICT_REPORT.md>) — SUPERSESSION_AND_CONFLICT_REPORT
+- [tools/kb_current.py](<tools/kb_current.py>) — 현행 승인 기준 독립 검사
 - [tools/kb_index.py](<tools/kb_index.py>) — kb_index
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (150)
+## ACTIVE_DEPENDENCY (153)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -155,6 +160,7 @@
 - [02_characters/sirius/PROFILE.md](<02_characters/sirius/PROFILE.md>) — 시리우스
 - [02_characters/sirius/README.md](<02_characters/sirius/README.md>) — 시리우스 자료실
 - [02_characters/sirius/START_HERE.md](<02_characters/sirius/START_HERE.md>) — AKASHA PROJECT — 시리우스 v0.5 승인 증분 백업
+- [03_systems/original/01_SYSTEM_SPEC.md](<03_systems/original/01_SYSTEM_SPEC.md>) — AKASHA PROJECT 모험가 리부트 — 시스템 통합 기획서 v1.0
 - [03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md](<03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md>) — AKASHA PROJECT · 신규 전투 엔진 및 데이터 구조 명세
 - [03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md](<03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md>) — AKASHA PROJECT — 공통 전투 규칙서
 - [03_systems/original/stage02_docs/enemies-v1.0/AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md](<03_systems/original/stage02_docs/enemies-v1.0/AKASHA_ENEMY_COMBAT_DESIGN_v1.0.md>) — AKASHA PROJECT — 적 콘텐츠 및 전투 기믹 공식 설계서 v1.0
@@ -242,6 +248,7 @@
 - [08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md](<08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md>) — REBOOT 04-R R6-3 — 유물 109종 효과 설명문 정합성 검토안 v0.2
 - [08_roadmap/REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md>) — REBOOT 04-R R6-5 — 유물 최종 통합 검토 및 04-G 이관 v0.1
 - [08_roadmap/REBOOT_04_R_R6_INTEGRATION_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_INTEGRATION_DRAFT_V01.md>) — REBOOT 04-R R6-2 — 전체 유물 통합 효과·시너지 검토안 v0.1
+- [08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md](<08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md>) — REBOOT 04-R — R6 준비 및 향후 이벤트 전용 콘텐츠 확장
 - [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md>) — REBOOT 04-R R6-4 — Relic.zip 실물 이미지 감사 v0.1
 - [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md>) — REBOOT 04-R R6-4 — 유물 외형·NovelAI 제작 및 자산화 검토안 v0.1
 - [08_roadmap/REBOOT_04_R_R6_RELIC_NAME_REVIEW_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_RELIC_NAME_REVIEW_DRAFT_V01.md>) — REBOOT 04-R R6-4 유물 명칭 개선 검토안 v0.1
@@ -249,6 +256,7 @@
 - [09_development/BUILD_REPORT.md](<09_development/BUILD_REPORT.md>) — 지식베이스 구축·검수 보고서
 - [09_development/KB_REVIEW_FOLLOWUP.md](<09_development/KB_REVIEW_FOLLOWUP.md>) — 지식베이스 검토 후속 조치
 - [09_development/KB_V11_BUILD_REPORT.md](<09_development/KB_V11_BUILD_REPORT.md>) — KB v1.1 구축·검수 보고서
+- [09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md](<09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md>) — CODEX ACCEPTANCE TEST SPEC — FAR LIGHT v1.2
 - [09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md](<09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md>) — REBOOT 04-C 카드 자산 감사 마감 v1.2
 - [09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md](<09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md>) — 먼빛의 항로 · REBOOT 03.2 구현 및 검수 보고서
 - [09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt](<09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt>) — FAR_LIGHT_MONITOR_V12_BROWSER.txt

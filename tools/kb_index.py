@@ -23,10 +23,8 @@ def rows(path):
 
 
 def source(directory, prefix):
-    paths = list((ROOT / directory).glob('REBOOT_04_' + prefix + '*'))
-    if len(paths) != 1:
-        raise ValueError(f'Ambiguous source {prefix}: {paths}')
-    return paths[0].relative_to(ROOT).as_posix()
+    profile = json.loads(read('CURRENT_KB_BASELINE.json'))
+    return profile['source_selectors'][directory + '/' + prefix]
 
 
 def approval(prefix):
@@ -127,7 +125,7 @@ def make_indexes():
     entries.sort(key=lambda r: (order[r['lookup_status']], r['path'], r.get('id', '')))
     active = [p for p in files if files[p]['classification'] in ACTIVE]
     edges = []
-    for p in sorted(v for v in active if v.startswith('07_approvals/REBOOT_04_')):
+    for p in sorted(v for v in active if v.startswith('07_approvals/REBOOT_')):
         for label, dest in re.findall(r'\[([^\]]+)\]\(([^)]+)\)', read(p)):
             dst = (ROOT / p).parent.joinpath(dest).resolve()
             if dst.is_file() and dst.is_relative_to(ROOT):
@@ -137,7 +135,7 @@ def make_indexes():
                     approval_citations=edges, citation_note='참조에는 과거 기록과 다음 검토안도 포함한다. 채택 범위는 인용 승인 조항에서 확인.',
                     relic_common_chain=[approval(p) for p in ['R_R1_FOUNDATION','R_R1_ASSIGNMENT','R_R6_ACQUISITION','R_R6_INTEGRATION','R_R6_DESCRIPTION_APPROVED','R_R6_RELIC_ASSETS','R_R6_VISUAL','R_R6_FINAL']],
                     relics=relic_sources(), character_clause_history='07_approvals/CLAUSE_HISTORY.json',
-                    other_overlays='SUPERSESSION_AND_CONFLICT_REPORT.md')
+                    section_overlays='CLAUSE_OVERLAYS.md', other_overlays='SUPERSESSION_AND_CONFLICT_REPORT.md')
     result = {}
     for live, name in [(True, 'MASTER_INDEX.md'), (False, 'HISTORICAL_INDEX.md')]:
         title = '현행 전체 색인' if live else '역사·대체·미결 색인'

@@ -90,6 +90,67 @@ def markdown_refs(text):
                 yield line_no, unquote(dest.split('#')[0])
 
 
+def reference_map(broken, source_errors, status, master):
+    """Resolve only documented source-to-target pairs, then compare provenance hashes."""
+    report = '09_development/KB_V11_BUILD_REPORT.md'
+    lookup = {}
+    root = (ROOT/report).parent
+    for i, line in enumerate(read(report).splitlines(), 1):
+        fields = line.split(' | ')
+        if len(fields) != 3 or not fields[0].startswith('| ['):
+            continue
+        doc_id = re.search(r'\b(KB(?:11)?-[\w-]+)', fields[2])
+        match = re.search(r'\]\((.+)\)', fields[0])
+        if match and doc_id:
+            referring = (root/match[1]).resolve().relative_to(ROOT).as_posix()
+            lookup[referring,fields[1]] = (doc_id[1],i)
+    by_id = {r['id']:r for r in master}
+    archive = {v['location']:v for v in json.loads(read('10_asset_index/ASSETS.json'))}
+    mapped = []
+    for row in broken:
+        path, dest = row['path'], row['target']
+        rec = dict(path=path, line=row['line'], old_target=dest, file_status=status[path])
+        citation = lookup.get((path,dest))
+        candidates = row.get('filename_candidates',row.get('external_index_candidates',[]))
+        rec.update(kind='NAME_CANDIDATE' if candidates else 'UNKNOWN', candidates=candidates)
+        if citation:
+            doc_id, line = citation
+            original = by_id[doc_id]
+            p, h = original['path'],original['source_sha256']
+            rec.update(crosswalk=report, crosswalk_line=line, document_id=doc_id,
+                       source_location=original['source'], source_sha256=h)
+            # A reviewed crosswalk establishes a route. For byte identity, also
+            # require the referring package or return version to identify the target.
+            origins = [v['source'] for v in master if v['path']==path and v.get('source_sha256')]
+            same_package = any(str(Path(origin).parent/dest)==original['source'] for origin in origins)
+            same_return = any(Path(origin).parent==Path(original['source']).parent for origin in origins)
+            version = re.search(r'v\d+(?:\.\d+)+',dest)
+            version_match = bool(version and version[0] in original['source'])
+            identity = same_package or (same_return and version_match)
+            if identity and h and sha((ROOT/p).read_bytes())==h:
+                rec.update(kind='EXACT_REPO_BYTES',route=p)
+            elif identity and original['source'] in archive and archive[original['source']]['sha256']==h:
+                rec.update(kind='EXTERNAL_VERSION_INDEXED',route='10_asset_index/ASSETS.json',
+                           physical_check='NOT_RUN')
+                if p!='10_asset_index/ASSETS.json' and original.get('derived_sha256')==sha((ROOT/p).read_bytes()):
+                    rec['local_reading_copy']=p
+            elif not identity:
+                rec['crosswalk_candidate']=p
+        mapped.append(rec)
+    revisions = {}
+    for path, digest in sorted({(v['derived_path'],v['recorded_sha256']) for v in source_errors}):
+        for commit in git('log',BASE,'--format=%H','--',path).decode().split():
+            ref = commit+':'+path
+            if sha(git('show',ref))==digest:
+                revisions[path,digest] = ref
+                break
+    for v in source_errors:
+        mapped.append(dict(kind='HISTORICAL_DERIVED_HASH',file_status=status[v['path']],
+                           route=v['derived_path'],target_status=status[v['derived_path']],
+                           verified_historical_ref=revisions.get((v['derived_path'],v['recorded_sha256'])),**v))
+    return mapped
+
+
 def audit():
     tree, blobs = objects()
     manifest = rows(MANIFEST)
@@ -201,10 +262,14 @@ def audit():
                     prior = tree.get(p)
                     inherited = bool(prior and (line, dest) in markdown_refs(blobs[prior].decode('utf-8-sig')))
                     broken.append(dict(path=p,line=line,target=dest,inherited=inherited,**resolve(dest)))
+    mapping = reference_map(broken, source_map_errors, status, oldmaster)
     missing_master = sorted({v['path'] for v in master if not (ROOT/v['path']).is_file()})
     missing_files = sorted(indexed ^ tracked)
     test(4, not (broken or missing_master or missing_files or source_map_errors or external_errors),
-         dict(markdown_missing_local_targets=broken, introduced_broken_links=sum(not v['inherited'] for v in broken),
+         dict(reference_map='CURRENT_REFERENCE_MAP.json',
+              route_counts={scope:dict(Counter(v['kind'] for v in mapping if (v['file_status'] in ACTIVE)==active)) for scope,active in [('current',True),('historical',False)]},
+              mapping_matches=(ROOT/'CURRENT_REFERENCE_MAP.json').exists() and read('CURRENT_REFERENCE_MAP.json')==json.dumps(mapping,ensure_ascii=False,indent=2)+'\n',
+              markdown_missing_local_targets=broken, introduced_broken_links=sum(not v['inherited'] for v in broken),
               frontline_checkpoint_routes=frontline_routes, source_map_errors=source_map_errors, external_index_hash_errors=external_errors,
               external_access_counts=dict(Counter(v['access'] for v in external)), master_missing=missing_master, tracked_vs_manifest=missing_files,
               scope='저장소 Markdown 인라인 상대 경로(앵커 본문 제외), 전체 색인의 파일 경로·Git 추적 목록. ZIP 내부 경로는 별도 자산 색인.'))
@@ -269,10 +334,12 @@ def audit():
     new=sorted(tracked-set(tree))
     test(12,not extra and tracked==indexed and all(p.startswith('tools/kb_') or ('/' not in p and Path(p).suffix in ['.md','.json','.csv']) for p in new),
          dict(unexpected_original_changes=extra,new_files=new))
-    return dict(baseline=BASE,command='python3 -B tools/kb_validate.py',tests=tests,lookup_scenarios=scenarios)
+    if '--references' in sys.argv:
+        return mapping
+    return dict(lookup_method='사전에 지정한 경로에서 근거 문자열 보존 확인. 독립 검색 결과는 INDEPENDENT_SEARCH_REVIEW.md',baseline=BASE,command='python3 -B tools/kb_validate.py',tests=tests,lookup_scenarios=scenarios)
 
 
 if __name__=='__main__':
     result=audit()
     print(json.dumps(result,ensure_ascii=False,indent=2))
-    sys.exit(any(v['status']!='PASS' for v in result['tests']))
+    sys.exit(0 if '--references' in sys.argv else any(v['status']!='PASS' for v in result['tests']))

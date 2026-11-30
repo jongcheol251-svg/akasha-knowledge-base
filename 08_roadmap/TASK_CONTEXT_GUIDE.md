@@ -50,3 +50,5 @@
 - [RETURN_VERIFICATION_V14](../07_approvals/RETURN_VERIFICATION_V14.json)
 - [BUILD_REPORT](../09_development/BUILD_REPORT.md)
 - [REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01](REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01.md)
+
+[시스템 구 조항·검수 범위](../CLAUSE_OVERLAYS.md) · [공식 D01~D06 원문 §D](../09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md) · [기본 시스템 명세](../03_systems/original/01_SYSTEM_SPEC.md) · [이벤트 전용 확장 의향](../08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md)
