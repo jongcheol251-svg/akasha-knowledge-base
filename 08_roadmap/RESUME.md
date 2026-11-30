@@ -1,14 +1,16 @@
 # 새 ChatGPT 채팅용 재개 지시서 — R6-4
 
-**최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 유물 외형·NovelAI 자산화 검토**. [R6-3 최종 승인](../07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, 프롬프트/파일 규격 제안 검토 대기, 실제 이미지 미제작/미검수. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
+**최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 유물 외형·NovelAI 자산화 검토**. [R6-3 최종 승인](../07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, 프롬프트/파일 규격 제안 검토 대기, 실제 이미지 109/109 수령 및 정적 감사 완료, 시각 최종 승인·런타임 검수 대기. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
 
-R6-4 명칭 최종 승인: 109종 중 표시명 변경27/유지82(M01/H02/C03 명시 유지), 중복0. [명칭 최종 승인](../07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md) · [최신 자산 등록표 v0.2](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv). name_ko 외 모든 필드 불변. 기존 이미지/프롬프트/ID/파일명/효과 유지. 총감독 이미지 제작 진행 중(실제 수량 미확인), R6-D01~04 승인 및 실제 자산 검수 별도.
+R6-4 명칭 최종 승인: 109종 중 표시명 변경27/유지82(M01/H02/C03 명시 유지), 중복0. [명칭 최종 승인](../07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md) · [최신 자산 등록표 v0.2](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv). name_ko 외 모든 필드 불변. 기존 이미지/프롬프트/ID/파일명/효과 유지. 총감독 이미지 109/109 수령 및 정적 감사 완료, R6-D01~04 승인 및 실제 자산 검수 별도.
 
-R6-4 설명문 간소화 전체 승인: [18종 L1 승인](../07_approvals/REBOOT_04_R_R6_COST_WORDING_APPROVED_V01.md), [최신 등록표 v0.3](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv), 109종 및 L1 이외 모든 데이터 유지. 총감독 이미지 제작 중(파일 수 미확인), R6-D01~04 및 R6-5 별도. **병행 작업: 04-G 공용 선택 UI 선행 설계** [상세 명세 v0.1](REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md) G-S01~07 7/7 승인 완료. [공용 선택 UI 최종 승인](../07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md). 04-G 전체 진입/구현 승인 아님. 카드 전체 선택 전수 매핑 및 실제 UI/저장 기술 검수 미결, NOT_RUN.
+R6-4 설명문 간소화 전체 승인: [18종 L1 승인](../07_approvals/REBOOT_04_R_R6_COST_WORDING_APPROVED_V01.md), [최신 등록표 v0.3](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv), 109종 및 L1 이외 모든 데이터 유지. 총감독 이미지 109/109 수령 및 정적 감사 완료, R6-D01~04 및 R6-5 별도. **병행 작업: 04-G 공용 선택 UI 선행 설계** [상세 명세 v0.1](REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md) G-S01~07 7/7 승인 완료. [공용 선택 UI 최종 승인](../07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md). 04-G 전체 진입/구현 승인 아님. 카드 전체 선택 전수 매핑 및 실제 UI/저장 기술 검수 미결, NOT_RUN.
 
 04-G 카드 사용 조작 추가: 총감독 직접 지시 [드래그 앤 드롭](../07_approvals/REBOOT_04_G_CARD_DRAG_DROP_DIRECTIVE_V01.md) 및 [세부 설계 검토안](REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md). 기존 클릭 대상 지정 유지, 유효 아군/적군 스프라이트 드롭 시 즉시 사용, 드래그 중 기존 효과 칸 표시. G-DR01~04 4/4 승인 완료. [드래그 앤 드롭 최종 승인](../07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md). DRAG-T01~07 및 실제 구현/검수 NOT_RUN.
 
-다음: 공용 선택 UI G-S01~07 및 드래그 앤 드롭 G-DR01~04 승인 완료, R6-4 자산화 및 후속 카드 선택 전수 매핑 → R6 최종 승인 → 04-G 전체 통합 → 구현 승인 → Codex04 → 05 → 06. 정확한 원문 참조 곤란 시 즉시 보고. 추가 유물 창작 중지.
+R6-4 이미지 실물 수령 및 정적 감사: Relic.zip 109/109, PNG RGBA 1024×1024, 실제 투명 알파 전부, ID/파일명 누락·정확 중복0. [실물 감사 v0.1](REBOOT_04_R_R6_RELIC_ASSET_AUDIT_V01.md) 참조. 권장 여백8% 미달12(잘림 확인 없음), 외형 우선 검토5(P05/P25/M03/H02/W04), 총감독 최종 채택/보완 결정 대기. 원본 무변경/바이너리 GitHub 미업로드. 실제 UI/런타임 검수 NOT_RUN. R6-D01~04/ART08/R6-5 별도.
+
+다음: R6-4 실물 감사 결과 총감독 채택/보완 결정 → R6-D01~04/ART08 및 R6-5 최종 승인 → 04-G 전체 통합/카드 선택 전수 매핑 → 구현 승인 → Codex04 → 05 → 06. 정확한 원문 참조 곤란 시 즉시 보고. 추가 유물 창작 중지.
 
 ## 역사 기록 — 이전 재개 지시
 # 새 ChatGPT 채팅용 재개 지시서 — R6-2
