@@ -2,7 +2,7 @@
 
 > **최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 유물 외형·NovelAI 자산화 검토**. [R6-3 최종 승인](07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, 프롬프트/파일 규격 제안 검토 대기, 실제 이미지 미제작/미검수. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
 
-> R6-4 명칭 추가 작업: 총감독 이미지 제작 진행 중(실제 파일 수 미확인). [유물 명칭 개선 검토안](08_roadmap/REBOOT_04_R_R6_RELIC_NAME_REVIEW_DRAFT_V01.md) 109종 대조, 30종 표시명 변경 제안/79종 유지. 명칭 승인 대기, 기존 외형·프롬프트·ID·파일명·효과 무변경. R6-D01~04 전체 승인 및 실제 자산 검수 별도.
+> R6-4 명칭 최종 승인: 109종 중 표시명 변경27/유지82(M01/H02/C03 명시 유지), 중복0. [명칭 최종 승인](07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md) · [최신 자산 등록표 v0.2](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv). name_ko 외 모든 필드 불변. 기존 이미지/프롬프트/ID/파일명/효과 유지. 총감독 이미지 제작 진행 중(실제 수량 미확인), R6-D01~04 승인 및 실제 자산 검수 별도.
 
 ## 프로젝트와 읽기 순서
 
