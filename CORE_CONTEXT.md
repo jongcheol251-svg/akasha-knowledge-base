@@ -6,6 +6,8 @@
 
 > R6-4 설명문 간소화 전체 승인: [18종 L1 승인](07_approvals/REBOOT_04_R_R6_COST_WORDING_APPROVED_V01.md), [최신 등록표 v0.3](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv), 109종 및 L1 이외 모든 데이터 유지. 총감독 이미지 제작 중(파일 수 미확인), R6-D01~04 및 R6-5 별도. **병행 작업: 04-G 공용 선택 UI 선행 설계** [상세 명세 v0.1](08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md) G-S01~07 7/7 승인 완료. [공용 선택 UI 최종 승인](07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md). 04-G 전체 진입/구현 승인 아님. 카드 전체 선택 전수 매핑 및 실제 UI/저장 기술 검수 미결, NOT_RUN.
 
+> 04-G 카드 사용 조작 추가: 총감독 직접 지시 [드래그 앤 드롭](07_approvals/REBOOT_04_G_CARD_DRAG_DROP_DIRECTIVE_V01.md) 및 [세부 설계 검토안](08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md). 기존 클릭 대상 지정 유지, 유효 아군/적군 스프라이트 드롭 시 즉시 사용, 드래그 중 기존 효과 칸 표시. G-DR01~04 세부 검토 대기, 실제 구현/검수 NOT_RUN.
+
 ## 프로젝트와 읽기 순서
 
 **먼빛의 항로 — FAR LIGHT**의 슬로건은 “머나먼 별을 향하여”다. AKASHA PROJECT는 제작 프로젝트의 이름이며 작품 안에서는 주인공이 관련된 실험 계획의 이름이기도 하다. 이 두 용례를 구분한다. 이 저장소는 창작 담당자와 기술 담당자가 같은 승인 기록을 다시 찾기 위한 비공개 자료실이다. 참가자의 시트, 창작자만 아는 주인공의 과거, 구현 전 설계와 플레이어가 실제로 읽는 대사가 함께 보관되어 있다.
