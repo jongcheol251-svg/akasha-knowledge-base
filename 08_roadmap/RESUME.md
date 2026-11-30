@@ -1,6 +1,6 @@
-# 새 ChatGPT 채팅용 재개 지시서 — R6-4
+# 새 ChatGPT 채팅용 재개 지시서 — 04-G
 
-**최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R R6-4 승인 마감, R6-5 최종 통합 검토 승인 대기**. [R6-3 최종 승인](../07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv). 전체109종 유지, R6-D01~06/ART08 승인 완료, 실제 이미지 109/109 수령 및 정적 감사 완료, 총감독 원본109종 최종 승인, 런타임 검수 대기. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
+**최신 재개 안내 (2026-11-30 KST):** R6-3 전체 승인, P21 개전HP 상한 폐지 확정, M03 마법사 전용 유지/첫 턴 종료 원하는 수 유지/교란 허용, P04 단계 제한 삭제, RI03 문구 수정, M01 전투2회 유지. 현재 **04-R 전체 기획 마감, 04-G 통합 구현 명세 진입**. [R6-3 최종 승인](../07_approvals/REBOOT_04_R_R6_DESCRIPTION_APPROVED_V01.md) · [R6-4 설계](REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md) · [109종 레지스트리](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv). 전체109종 유지, R6-D01~06/ART08 승인 완료, 실제 이미지 109/109 수령 및 정적 감사 완료, 총감독 원본109종 최종 승인, 런타임 검수 대기. 실제 실행 REBOOT03.2 MONITOR v1.2, 실제 검수 NOT_RUN.
 
 R6-4 명칭 최종 승인: 109종 중 표시명 변경27/유지82(M01/H02/C03 명시 유지), 중복0. [명칭 최종 승인](../07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md) · [최신 자산 등록표 v0.2](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv). name_ko 외 모든 필드 불변. 기존 이미지/프롬프트/ID/파일명/효과 유지. 총감독 이미지 109/109 수령 및 정적 감사 완료, R6-D01~04 및 ART08 승인 완료, 실제 자산 연결 검수 별도.
 
@@ -12,11 +12,13 @@ R6-4 이미지 실물 수령 및 정적 감사: Relic.zip 109/109, PNG RGBA 1024
 
 R6-4 총감독 이미지 최종 승인: [109종 전체 원본 채택·R6-D01~04/ART08 승인](../07_approvals/REBOOT_04_R_R6_RELIC_ASSETS_APPROVED_V01.md). 원본 수정/재제작 없음, ART06/07 실제 연결 NOT_RUN. [실물 기준 명칭6종 및 범용 개인36종 통합 검토안](REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_DRAFT_V01.md) R6-D05~06 승인 완료(아래 최신 기록 우선). 기존 109종/52·35·22/개인89·공유20 및 기존 획득 자격/효과/ID/파일명 유지. R6-5 별도.
 
-R6-4 최종 마감: [R6-D05~06 명칭·분류 승인](../07_approvals/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_APPROVED_V01.md), [최신 승인 레지스트리 v0.4](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv). 이름6종 변경(W04 순환하는 기맥), 나머지103 유지. 범용 개인36(P01~32+AG01~04), 공유20, 직업20, 캐릭터22, OPERATOR11. 전체109/52·35·22/개인89·공유20 유지, ID/자격/효과/파일명 불변. 원본109 ORIGINAL_APPROVED 및 SHA-256 등록 완료. R6-5 최종 통합 승인 대기, ART06/07 실제 연결 및 구현 NOT_RUN.
+R6-4 최종 마감: [R6-D05~06 명칭·분류 승인](../07_approvals/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_APPROVED_V01.md), [최신 승인 레지스트리 v0.4](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv). 이름6종 변경(W04 순환하는 기맥), 나머지103 유지. 범용 개인36(P01~32+AG01~04), 공유20, 직업20, 캐릭터22, OPERATOR11. 전체109/52·35·22/개인89·공유20 유지, ID/자격/효과/파일명 불변. 원본109 ORIGINAL_APPROVED 및 SHA-256 등록 완료. R6-5 최종 통합 승인 완료, ART06/07 실제 연결 및 구현 NOT_RUN.
 
-R6-5 최종 통합 검토안 작성: [최종 통합 및 04-G 이관 v0.1](REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md) R6-E01~05 승인 대기. 최신 v0.4 109종 L1 원문+후속19개 오버레이 전수 대조 불일치0, 고유 ID/명칭/파일/해시109, 분류·희귀도·소유권 일치. L3 참조109 존재, 전체 개별 기계 판정 원문 재감사/실행 검증은 아님. 미결 사항과 비교 검수 04-G 이관, 전체 구현 NOT_RUN.
+R6-5 최종 통합 검토안 작성: [최종 통합 및 04-G 이관 v0.1](REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md) R6-E01~05 승인 완료(아래 최신 기록 우선). 최신 v0.4 109종 L1 원문+후속19개 오버레이 전수 대조 불일치0, 고유 ID/명칭/파일/해시109, 분류·희귀도·소유권 일치. L3 참조109 존재, 전체 개별 기계 판정 원문 재감사/실행 검증은 아님. 미결 사항과 비교 검수 04-G 이관, 전체 구현 NOT_RUN.
 
-다음: R6-4 승인 및 최신 레지스트리 반영 완료 → R6-5 R6-E01~05 최종 통합 승인 → 04-G 전체 통합/카드 선택 전수 매핑 → 구현 승인 → Codex04 → 05 → 06. 정확한 원문 참조 곤란 시 즉시 보고. 추가 유물 창작 중지.
+04-R 최종 기획 마감: [R6-E01~05 최종 승인](../07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md) 5/5, 추가 지시 없음. [현행 유물 등록표 v0.4](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv) 109종·5개 분류 및 승인 원본109종 확정. **현재 재개 위치: 04-G 통합 구현 명세**. 전체 카드/유물 원문별 연결, 기존 미결 사항, 자산/ID/저장/입력 및 통합 검수 준비. 구현 승인 별도, 실제 실행 REBOOT03.2 MONITOR v1.2 유지, 실제 검수 NOT_RUN. 신규 유물 창작 중지.
+
+다음: 04-R R1~R6 기획 마감 → 04-G 전체 통합 명세/카드 선택 전수 매핑/미결 원문 검토 → 총감독 별도 구현 승인 → Codex04 → 05 → 06. 정확한 원문 참조 곤란 시 즉시 보고. 추가 유물 창작 중지.
 
 ## 역사 기록 — 이전 재개 지시
 # 새 ChatGPT 채팅용 재개 지시서 — R6-2
