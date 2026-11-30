@@ -32,3 +32,13 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | [D04-ADD](07_approvals/REBOOT_04_G_G1_D04_RISHA_DAMAGE_INTERCEPTION_APPROVED_V01.md) · [D05](07_approvals/REBOOT_04_G_G1_D05_SETTLEMENT_ENEMY_APPROVED_V01.md) | §6·7. 리샤 전담에 적 광역·복수·다중 공격 포함, 간접 피해·체력 소모 제외. 유인 및 상태 지정 조건 보존. 승리 정산과 적 개별 조항 | 전담·타격·원대상 상태·승리의 실행 검수 |
 | [D06](07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md) | §1.3·8. 능력 근력/중력/광막/화염, 에이전트(AGENT)/오퍼레이터(OPERATOR), OPERATION. 정의 ID와 저장 키 유지. RNG·안전 저장·재생·재귀 경계 | 데이터 스키마·이관 정책·실제 재현 |
 | [D07](07_approvals/REBOOT_04_G_G1_D07_OPEN_ITEMS_APPROVED_V01.md) | §5·8·9. 최소 덱 0장. 기존 제거 자격·가격 유지. S06 필수 선택 및 안전 저장. 수정된 D07-1이 초안의 G3 이관안을 대체 | 36개 추적 항목은 원래 상태와 단계별 검수를 유지 |
+
+## G2 최종 승인과 후속 적용
+
+[총감독 최종 승인 기록](07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md)으로 [채택 통합 명세](08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md)의 승인 대기 상태를 대체한다. [G2-D01/D02](07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md)의 직접 결정과 아래 적용 범위를 함께 조회한다.
+
+| 승인 | 적용 범위 | 후속 검수 |
+|---|---|---|
+| G2-D01 | 천재 마공학자를 루이의 기본 패시브로 지정. 기존 04-D 승인서와 반환 CSV의 기본 후보·미결 표기를 대체. 효과는 개전 충전으로 유지 | G2-T01/T02, 실제 모드 선택 및 안전 복원. 세부 해금 단계·비용은 05 |
+| G2-D02 | 주인공·동료 스타터 정의를 레벨업/상점/일반 무작위 카드 보상 후보·지급에서 제외. 명시 개별 승인 예외, 초기 지급, 기존 강화·적격 전투 복제 및 최소0장 유지 | G2-T03~06과 [45개 정의 근거](09_development/returns/reboot04_g3/G2_STARTER_ELIGIBILITY_MAPPING_V01.csv). 이름·현재 소유량으로 필터링하지 않음 |
+| G2 통합 채택 | G2-T01~10 계획 채택. G1 및 공식 검수군, 기존 실패, 미결과 비교 후보를 유지 | G2-T01~10 및 G3 실제 검수 NOT_RUN |

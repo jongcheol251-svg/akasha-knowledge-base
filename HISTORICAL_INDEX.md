@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## HISTORICAL (782)
+## HISTORICAL (784)
 
 - [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
 - [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
@@ -746,6 +746,8 @@
 - [09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md](<09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md>) — 하늘도시 · AKASHA PROJECT v0.8.10 전투 밸런스 추가 검증
 - [09_development/history/reboot04_g1/CHECKPOINT.txt](<09_development/history/reboot04_g1/CHECKPOINT.txt>) — CHECKPOINT.txt
 - [09_development/history/reboot04_g1/README.md](<09_development/history/reboot04_g1/README.md>) — README.md
+- [09_development/history/reboot04_g2_closeout/CHECKPOINT.md](<09_development/history/reboot04_g2_closeout/CHECKPOINT.md>) — CHECKPOINT.md
+- [09_development/history/reboot04_g2_closeout/SHA256SUMS.txt](<09_development/history/reboot04_g2_closeout/SHA256SUMS.txt>) — SHA256SUMS.txt
 - [09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt](<09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt>) — AKASHA_REBOOT_00_BROWSER_LOG.txt
 - [09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md](<09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md>) — AKASHA PROJECT 모험가 리부트 — 단계별 구현 및 검수 계획
 - [09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md](<09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md>) — AKASHA PROJECT 모험가 리부트 — 기획 담당 ChatGPT 원고 요구서

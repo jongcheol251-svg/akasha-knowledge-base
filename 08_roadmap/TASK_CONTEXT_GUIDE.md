@@ -17,6 +17,7 @@
 
 ## G2 카드·패시브
 
+- [G2 최종 채택](../07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md) · [D01/D02](../07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md) · [통합 명세](../08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md) · [스타터 정의 필터](../09_development/returns/reboot04_g3/G2_STARTER_ELIGIBILITY_MAPPING_V01.csv)
 - [기획 인수인계](../09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md) · [기술 분석과 미결](../09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md)
 - [카드 판본별 매핑](../09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv) · [패시브 매핑](../09_development/returns/reboot04_g2/G2_PASSIVE_MAPPING_V01.csv)
 - [README](../04_cards/README.md)
@@ -27,6 +28,8 @@
 
 ## G3 유물
 
+- [G3 사전 분석 범위](../08_roadmap/REBOOT_04_G_G3_CODEX_PREANALYSIS_REQUEST_V01.md) · [기술 분석 및 미결](../09_development/returns/reboot04_g3/G3_TECHNICAL_REVIEW_V01.md) · [기획 인수인계](../09_development/returns/reboot04_g3/G3_CHATGPT_HANDOFF_V01.md)
+- [유물별 승인 출처](../09_development/returns/reboot04_g3/G3_RELIC_MAPPING_V01.csv) · [효과별 사건·카운터](../09_development/returns/reboot04_g3/G3_RELIC_EFFECT_MAPPING_V01.csv) · [구40 ID 인벤토리](../09_development/returns/reboot04_g3/G3_LEGACY_RELIC_ID_INVENTORY_V01.csv)
 - [REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv)
 - [REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01](../07_approvals/REBOOT_04_R_R6_FINAL_INTEGRATION_APPROVED_V01.md)
 - [REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01](REBOOT_04_R_R6_FINAL_INTEGRATION_DRAFT_V01.md)
