@@ -1,0 +1,41 @@
+legacy_id,name_ko,rarity,legacy_category,original_effect,legacy_owner,eligibility_json,legacy_trigger,value_json,engine_source,migration_status,runtime_status
+relic_hero_strength_accelerator,가속 증폭기,common,hero,추진력 최대치 +2. 전투 시작 추진력 +2,front,"{""powerId"":""strength"",""protagonist"":true}",battle-start,"{""capacity"":2,""amount"":2}",dist/js/relic-data.js#L13,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_strength_inertia,관성 재구동 장치,special,hero,카드로 추진력을 소비하면 카드 사용 완료 후 실제 소비량의 50%를 되돌려 받음(버림),front,"{""powerId"":""strength"",""protagonist"":true}",card-complete,"{""percent"":50}",dist/js/relic-data.js#L14,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_prism_crystal,잔광 결정체,common,hero,전투 시작 잔광 6,front,"{""powerId"":""prism"",""protagonist"":true}",battle-start,"{""amount"":6}",dist/js/relic-data.js#L15,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_prism_lens,무한 굴절 렌즈,special,hero,일반 방어 흡수의 잔광 전환 기본 비율 1/3→2/3. 이터널 프리즘 증가분과 합산,front,"{""powerId"":""prism"",""protagonist"":true}",block-absorbed,"{""sixths"":2}",dist/js/relic-data.js#L16,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_ember_core,영구 발열 코어,common,hero,전투 시작 잔열 3,front,"{""powerId"":""ember"",""protagonist"":true}",battle-start,"{""amount"":3}",dist/js/relic-data.js#L17,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_ember_reactor,열역학 역전로,special,hero,잔열 1 획득에 필요한 자연 화상 실제 피해량 5→3,front,"{""powerId"":""ember"",""protagonist"":true}",natural-burn,"{""divisor"":3}",dist/js/relic-data.js#L18,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_gravity_coordinates,중력 좌표계,common,hero,전투 시작 모든 적에게 결속 1,front,"{""powerId"":""gravity"",""protagonist"":true}",battle-start,"{""amount"":1}",dist/js/relic-data.js#L19,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_hero_gravity_event_core,사건의 핵,special,hero,자신이 부여한 붕괴의 받는 공격 피해 증가량 30%→50%,front,"{""powerId"":""gravity"",""protagonist"":true}",collapse,"{""rate"":5000}",dist/js/relic-data.js#L20,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_strength_fiber,생체 강화 섬유,common,system,전투 시작 근력 1,front,"{""systemId"":""enhancement""}",battle-start,"{""status"":""strength"",""amount"":1}",dist/js/relic-data.js#L21,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_strength_limit_chip,한계 돌파 칩,rare,system,한 턴에 공격 카드 3장 사용할 때마다 근력 1,front,"{""systemId"":""enhancement""}",card-complete,"{""every"":3,""amount"":1}",dist/js/relic-data.js#L22,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_transform_membrane,적응형 세포막,common,system,전투 시작 기량 1,front,"{""systemId"":""transformation""}",battle-start,"{""status"":""dexterity"",""amount"":1}",dist/js/relic-data.js#L23,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_transform_structure,가변 구조체,rare,system,매 턴 공격 카드와 비공격 카드를 모두 사용하면 드로우 1(턴당 1회),front,"{""systemId"":""transformation""}",card-complete,"{""amount"":1}",dist/js/relic-data.js#L24,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_manifest_catalyst,발현 촉매,common,system,매 턴 첫 공격 카드의 기본 피해 +3,front,"{""systemId"":""manifestation""}",first-attack,"{""amount"":3}",dist/js/relic-data.js#L25,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_manifest_condenser,응축 증폭로,rare,system,매 턴 처음 사용하는 2코스트 이상 카드의 비용 -1,front,"{""systemId"":""manifestation""}",card-payment,"{""minimum"":2,""amount"":1}",dist/js/relic-data.js#L26,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_control_precision,정밀 제어 장치,common,system,전투 중 처음 부여하는 약화·취약·무방비의 지속시간 +1,front,"{""systemId"":""control""}",status-applied,"{""amount"":1}",dist/js/relic-data.js#L27,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_system_control_processor,다중 연산 모듈,rare,system,한 턴에 비공격 카드 3장 사용하면 행동 자원 1(턴당 1회),front,"{""systemId"":""control""}",card-complete,"{""threshold"":3,""amount"":1}",dist/js/relic-data.js#L28,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_supply_bag,전술 보급 가방,common,general,전투 첫 턴 드로우 +2,front,{},first-turn,"{""draw"":2}",dist/js/relic-data.js#L29,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_emergency_cell,비상용 축전지,common,general,전투 첫 턴 행동 자원 +1,front,{},first-turn,"{""energy"":1}",dist/js/relic-data.js#L30,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_hemostatic_patch,자동 지혈 패치,common,general,전투 승리 시 소유자 HP 3 회복,front,{},victory,"{""amount"":3}",dist/js/relic-data.js#L31,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_large_memory,대용량 메모리,rare,general,전투 시작 자신의 탐사 덱 카드 5장당 근력 1,front,{},battle-start,"{""perCards"":5}",dist/js/relic-data.js#L32,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_compressor,압축 프로세서,rare,general,자신의 버린 더미를 다시 섞을 때마다 방어도 4,front,{},reshuffle,"{""amount"":4}",dist/js/relic-data.js#L33,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_heat_recovery,폐열 회수 장치,rare,general,자신의 카드 누적 3장 소멸마다 행동 자원 1,front,{},card-exhausted,"{""every"":3,""amount"":1}",dist/js/relic-data.js#L34,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_fast_processor,초고속 연산기,rare,general,매 턴 0코스트 카드 3장 사용 시 드로우 2(턴당 1회),front,{},card-complete,"{""threshold"":3,""amount"":2}",dist/js/relic-data.js#L35,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_tactics_case,전술 보관함,rare,general,매 턴 종료 시 자신이 선택한 카드 1장 유지 가능,front,{},turn-end,"{""count"":1}",dist/js/relic-data.js#L36,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_merchant_token,상인 조합 증표,common,general,모든 상점 상품 및 서비스 가격 15% 할인,party,{},shop-price,"{""percent"":15}",dist/js/relic-data.js#L37,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_custom_manual,맞춤형 교본,rare,general,획득 시 자신의 덱 카드 2장 선택 강화,front,{},acquire,"{""count"":2}",dist/js/relic-data.js#L38,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_forbidden_cell,금단의 축전기,special,general,"매 턴 기본 행동 자원 +1, 기본 드로우 -1",front,{},turn-start,"{""energy"":1,""draw"":-1}",dist/js/relic-data.js#L39,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_general_dual_core,이중 연산 코어,special,general,매 턴 첫 공격 카드의 효과를 비용 없이 1회 더 실행,front,{},first-attack,"{""branches"":1}",dist/js/relic-data.js#L40,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_attack_gloves,충격 증폭 장갑,common,role,매 턴 첫 공격 카드의 모든 타격 기본 피해 +2,front,"{""recommendation"":""공격""}",first-attack,"{""amount"":2}",dist/js/relic-data.js#L41,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_attack_chain,연쇄 타격 보조기,rare,role,같은 턴 자신이 동일 적에게 공격 타격 5회 적중할 때마다 해당 적에게 간접 피해 6,front,"{""recommendation"":""공격""}",attack-hit,"{""every"":5,""amount"":6}",dist/js/relic-data.js#L42,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_attack_execution,처형자의 표식,rare,role,HP가 최대 HP의 30% 이하인 적에게 자신의 공격 피해 +30%,front,"{""recommendation"":""공격""}",attack-hit,"{""maxHpPercent"":30,""rate"":3000}",dist/js/relic-data.js#L43,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_tank_armor,충격 흡수 장갑판,common,role,전투 시작 방어도 8,front,"{""recommendation"":""방어""}",battle-start,"{""amount"":8}",dist/js/relic-data.js#L44,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_tank_feedback,방어 피드백 회로,rare,role,적 공격 피해를 완전히 막을 때마다 다음 자신의 턴 시작 방어도 2,front,"{""recommendation"":""방어""}",attack-blocked,"{""reserve"":2}",dist/js/relic-data.js#L45,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_tank_fortify,요새화 모듈,special,role,자신의 턴 시작 일반 방어도 50% 유지,front,"{""recommendation"":""방어""}",turn-start,"{""percent"":50}",dist/js/relic-data.js#L46,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_control_jammer,교란 전파 발생기,common,role,전투 시작 모든 적에게 약화 1,front,"{""recommendation"":""제어""}",battle-start,"{""status"":""weak"",""amount"":1}",dist/js/relic-data.js#L47,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_control_analyzer,취약점 분석기,rare,role,매 턴 처음 자신이 해로운 상태이상 3종 이상인 적에게 추가 상태이상 부여 성공 시 행동 자원 1,front,"{""recommendation"":""제어""}",status-applied,"{""threshold"":3,""amount"":1}",dist/js/relic-data.js#L48,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_support_medical,의료 증폭 장치,rare,role,자신이 카드로 아군 HP 회복 시 회복량 +2,front,"{""recommendation"":""지원""}",card-heal,"{""amount"":2}",dist/js/relic-data.js#L49,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_support_sync,전술 동기화 모듈,rare,role,매 턴 처음 자신 이외 아군에게 방어도 부여 시 해당 아군 드로우 1,front,"{""recommendation"":""지원""}",block-gained,"{""amount"":1}",dist/js/relic-data.js#L50,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_rear_antenna,중계 안테나,common,role,전투 중 첫 후열 지원 행동 사용 시 생존 전열 전원 방어도 4,rear,"{""recommendation"":""후열""}",first-support,"{""amount"":4}",dist/js/relic-data.js#L51,NO_AUTOMATIC_MAPPING,NOT_RUN
+relic_role_rear_backup,지원용 예비 전력,special,role,전투 중 처음 사용하는 횟수 제한형 후열 지원 행동의 사용 횟수 미소비,rear,"{""recommendation"":""후열""}",first-limited-support,"{""count"":1}",dist/js/relic-data.js#L52,NO_AUTOMATIC_MAPPING,NOT_RUN
