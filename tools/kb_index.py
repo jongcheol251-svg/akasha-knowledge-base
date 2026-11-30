@@ -141,6 +141,9 @@ def make_indexes():
                     relic_common_chain=[approval(p) for p in ['R_R1_FOUNDATION','R_R1_ASSIGNMENT','R_R6_ACQUISITION','R_R6_INTEGRATION','R_R6_DESCRIPTION_APPROVED','R_R6_RELIC_ASSETS','R_R6_VISUAL','R_R6_FINAL']],
                     relics=relic_sources(), character_clause_history='07_approvals/CLAUSE_HISTORY.json',
                     section_overlays='CLAUSE_OVERLAYS.md', other_overlays='SUPERSESSION_AND_CONFLICT_REPORT.md')
+    g1 = json.loads(read('CURRENT_KB_BASELINE.json')).get('combat_g1')
+    if g1:
+        registry['combat_g1'] = g1
     result = {}
     for live, name in [(True, 'MASTER_INDEX.md'), (False, 'HISTORICAL_INDEX.md')]:
         title = '현행 전체 색인' if live else '역사·대체·미결 색인'

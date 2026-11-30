@@ -1,0 +1,73 @@
+{
+  "kb_base": "7e0744d1e37f546d26af4d095761fdcf2c05c136",
+  "source_monitor_v12_sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+  "card_art_ref_commit": "974432bc5c30bc91eb771f356ace435944cb3ea1",
+  "source_inputs_sha256": {
+    "CARD_ART_MAPPING.csv": "3015a263d17cd34bdb3975813f030a12f62c8248b295284cf1ee1801970dfd12",
+    "CARD_ART_MANIFEST.json": "b7343375f6b35498e05fa888ae41efe770d89413424522cf3a694206a7aa6a02",
+    "ENGINE_ID_COLLISIONS_17.csv": "e9a70f341c8308a3fb45c6c607a3aee45b144fdb70301e9a56d362079da46208"
+  },
+  "card_count": {
+    "공용": 40,
+    "주인공": 76,
+    "동료": 169,
+    "생성 전용": 2,
+    "일반 교란": 8,
+    "오염 변형 교란": 4
+  },
+  "card_variant_rows": 584,
+  "passive_rows": 24,
+  "art_sha256_matches": 299,
+  "corrected_art": 13,
+  "existing_card_ruleset_id_pairs": 128,
+  "legacy_collisions": 17,
+  "blank_card_engine_ids": 171,
+  "blank_passive_engine_ids": 24,
+  "runtime_status": "NOT_RUN",
+  "legacy_card_variant_cost_differences": [],
+  "same_display_name": {
+    "정신 집중": [
+      {
+        "scope": "공용",
+        "owner": "공용",
+        "lookup_key": "common_mental_focus"
+      },
+      {
+        "scope": "동료",
+        "owner": "루벨리아",
+        "lookup_key": "KB-CARD-rubelia-b519cb21dc07"
+      }
+    ],
+    "장검 공격": [
+      {
+        "scope": "동료",
+        "owner": "백하",
+        "lookup_key": "KB-CARD-baekha-45554631c24b"
+      },
+      {
+        "scope": "동료",
+        "owner": "리샤",
+        "lookup_key": "KB-CARD-risha-45554631c24b"
+      },
+      {
+        "scope": "동료",
+        "owner": "루벨리아",
+        "lookup_key": "KB-CARD-rubelia-45554631c24b"
+      }
+    ]
+  },
+  "natural_zero_variants": 64,
+  "explicit_free_auto_source_variants": 4,
+  "article_keyword_candidate_lines": 37,
+  "mapping_sha256": {
+    "G2_CARD_VARIANT_MAPPING_V01.csv": "9a20727faa70524bd582b01026d6913d16ff70585c95fe85ad0c62a365f98a2d",
+    "G2_LEGACY_ID_COLLISIONS_V01.csv": "09ca8e13b315f0e648849af153104da3bf927e0407a6cfd5a9e0157602a2b40f",
+    "G2_PASSIVE_MAPPING_V01.csv": "ca3685b6e0d8082c947b0873cb6a80936aed5ad7f02fa7a2e866a14598e5c446"
+  },
+  "approved_companion_variant_match_counts": {
+    "MATCH": 338
+  },
+  "approved_companion_text_differences": [],
+  "explicit_free_direct_candidates": 0,
+  "free_direct_policy_status": "UNRESOLVED"
+}

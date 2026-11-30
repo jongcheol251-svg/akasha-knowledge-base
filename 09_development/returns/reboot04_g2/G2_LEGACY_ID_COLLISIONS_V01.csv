@@ -1,0 +1,18 @@
+owner,display_name,engine_id,ruleset_id,definition,legacy_namespace,legacy_display_name,legacy_definition
+주인공 광막,프리즘 버스트,prism_relay,dev-battle-prism-v02,dist/js/battle-prism.js:L33,RPG.Data.CARDS,전면 겹막,dist/js/data.js:L324
+주인공 광막,리플렉트 엣지,prism_edge,dev-battle-prism-v02,dist/js/battle-prism.js:L36,RPG.Data.CARDS,겹빛 모서리,dist/js/data.js:L323
+주인공 광막,크리스탈 월,bulwark,dev-battle-prism-v02,dist/js/battle-prism.js:L38,RPG.Data.CARDS,차곡 방벽,dist/js/data.js:L262
+주인공 광막,레이디언트 커버,prism_reserve,dev-battle-prism-v02,dist/js/battle-prism.js:L40,RPG.Data.CARDS,두꺼운 겹,dist/js/data.js:L322
+주인공 광막,프리즘 임팩트,shieldcast,dev-battle-prism-v02,dist/js/battle-prism.js:L46,RPG.Data.CARDS,방벽 투사,dist/js/data.js:L263
+주인공 광막,루미너스 리커버리,prism_guard,dev-battle-prism-v02,dist/js/battle-prism.js:L54,RPG.Data.CARDS,겹빛의 약속,dist/js/data.js:L84
+주인공 근력,임팩트 너클,strength_strike,dev-battle-strength-v02,dist/js/battle-strength.js:L24,RPG.Data.CARDS,짧은 강타,dist/js/data.js:L71
+주인공 근력,아이언 가드,strength_guard,dev-battle-strength-v02,dist/js/battle-strength.js:L25,RPG.Data.CARDS,굳힌 자세,dist/js/data.js:L73
+주인공 근력,리미트 브레이커,strength_drive,dev-battle-strength-v02,dist/js/battle-strength.js:L26,RPG.Data.CARDS,전력 돌파,dist/js/data.js:L72
+주인공 근력,래피드 크래시,strength_flurry,dev-battle-strength-v02,dist/js/battle-strength.js:L31,RPG.Data.CARDS,철근 연타,dist/js/data.js:L294
+주인공 근력,카운터 임팩트,strength_counter,dev-battle-strength-v02,dist/js/battle-strength.js:L33,RPG.Data.CARDS,반동 타격,dist/js/data.js:L296
+주인공 근력,블리츠 러시,strength_rush,dev-battle-strength-v02,dist/js/battle-strength.js:L35,RPG.Data.CARDS,가속 돌진,dist/js/data.js:L304
+주인공 근력,그라운드 제로,strength_fault,dev-battle-strength-v02,dist/js/battle-strength.js:L37,RPG.Data.CARDS,노면 파쇄,dist/js/data.js:L298
+주인공 근력,아머 브레이커,strength_crack,dev-battle-strength-v02,dist/js/battle-strength.js:L39,RPG.Data.CARDS,철갑 파단,dist/js/data.js:L300
+주인공 근력,포스 차징,strength_brace,dev-battle-strength-v02,dist/js/battle-strength.js:L41,RPG.Data.CARDS,하중 전환,dist/js/data.js:L302
+주인공 근력,기가 브레이크,strength_finish,dev-battle-strength-v02,dist/js/battle-strength.js:L43,RPG.Data.CARDS,철벽 관통,dist/js/data.js:L308
+주인공 근력,오버드라이브,strength_limit,dev-battle-strength-v02,dist/js/battle-strength.js:L51,RPG.Data.CARDS,출력 해방,dist/js/data.js:L306

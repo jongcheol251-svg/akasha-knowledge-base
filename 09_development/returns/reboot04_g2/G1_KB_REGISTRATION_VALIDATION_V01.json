@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "scope": "ATTACHMENT, TRANSCRIPT, SOURCE_BLOB_AND_REFERENCE_VERIFICATION",
+  "source_commit": "f292d627ea70ae76f23fef58af7dfd17489ce844",
+  "outer_handoff_sha256": "c2308188addd8d961f23ab53a249fa88866ef06b6f6c42031fe09df0cf3f4ad8",
+  "outer_handoff_crc": "PASS",
+  "original_approval_evidence": "G1-FINAL direct transcription; D01–D07 and D04-ADD recovered proposal excerpts and subsequent approval reports, with source limitations preserved",
+  "art_and_runtime_scope": "NO_GAME_CODE_CHANGE; NEW_RUNTIME_NOT_RUN",
+  "approved_relic_name_source_blob": "843821a8c912e1f02ddcfd5c24eae8db9bdca087",
+  "g1_source_verification": {
+    "status": "PASS",
+    "approval_base": "7e0744d1e37f546d26af4d095761fdcf2c05c136",
+    "decisions": 35,
+    "final_decisions": 3,
+    "originals": 14,
+    "excerpt_lines": 790,
+    "historical_base_blob_references": 31,
+    "tracked_open_ids": 36,
+    "test_status": "NOT_RUN",
+    "planned_tests": 152,
+    "spec_sha256": "cce14890075dc815e66a0f161a1ec396f37e852c3f962c609f299053af0e1d01",
+    "recovery_sha256": "ab523b7d9e057927bcef9c0b2100c47e16b4948317642ecf55653ab2cb390e73"
+  },
+  "immutable_source_files": {
+    "07_approvals/REBOOT_04_G_G1_D01_DAMAGE_BYPASS_APPROVED_V01.md": {
+      "git_blob": "f87852a6c6d35344529693693a766ad0c881f8f2",
+      "sha256": "eb938a5ff9b266c1e7623f213d5a812939e4d7d10e1c2b33fcfda00f7af9eff4",
+      "bytes": 2782
+    },
+    "07_approvals/REBOOT_04_G_G1_D02_CARD_COST_APPROVED_V01.md": {
+      "git_blob": "992677d14dcbea36cd9745a982d45269b9bd2bc5",
+      "sha256": "33e979907c3fe765bc235ce0dba96120ed53a5566f6ffb11b223b331a3c9cbb7",
+      "bytes": 4286
+    },
+    "07_approvals/REBOOT_04_G_G1_D03_STATUS_REACTION_APPROVED_V01.md": {
+      "git_blob": "15e2e9fe7651d19effcb60a13250acbf30870e4b",
+      "sha256": "cff85cadf50b2c14698844eddb80fba17929bcbe066f2440ba7807c2888e2d1d",
+      "bytes": 2552
+    },
+    "07_approvals/REBOOT_04_G_G1_D04_RISHA_DAMAGE_INTERCEPTION_APPROVED_V01.md": {
+      "git_blob": "a4d827a7f33d1323e206293dfb2e54dbd8edb210",
+      "sha256": "1efd94092191ed9e9b7dce261b43e6e0edbb0224adbe5cbba355a03fcf21630b",
+      "bytes": 3806
+    },
+    "07_approvals/REBOOT_04_G_G1_D04_STACK_KO_APPROVED_V01.md": {
+      "git_blob": "0c6354e483d91156e0f8a99dc0929e20e902cb1e",
+      "sha256": "f507ef2d95ca912c877752d0d05ac58fc44f67b43df52a2fea93ae60c17f60d6",
+      "bytes": 10533
+    },
+    "07_approvals/REBOOT_04_G_G1_D05_SETTLEMENT_ENEMY_APPROVED_V01.md": {
+      "git_blob": "8fd28eaa4724323ba24d1c1c08b0b09b51dd034d",
+      "sha256": "59596ab557a54e5a97db1125c3cfed3c04ffd96f1728d4f18516e595173fe868",
+      "bytes": 3596
+    },
+    "07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md": {
+      "git_blob": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "sha256": "79b38bb420f1b64d7d5ad499f0b80ed5b4ca283e85314de05b2987ac190e103c",
+      "bytes": 4273
+    },
+    "07_approvals/REBOOT_04_G_G1_D07_OPEN_ITEMS_APPROVED_V01.md": {
+      "git_blob": "9a1defdc7895d0d40548812cbfded97990c486e5",
+      "sha256": "a1585e38b5fbc0f730e439b9be318a47d22afff392c08c1353d3a544cd6578fd",
+      "bytes": 3732
+    },
+    "07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md": {
+      "git_blob": "a5d56eba116a469942bcba1670d4d74b7697fa37",
+      "sha256": "9ddf8d529fd27bc98c733422d21dbdb733f2b63f87c4b91dc61f7edb5d952184",
+      "bytes": 3418
+    },
+    "08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md": {
+      "git_blob": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "sha256": "cce14890075dc815e66a0f161a1ec396f37e852c3f962c609f299053af0e1d01",
+      "bytes": 55868
+    },
+    "09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip": {
+      "git_blob": "11501277646d1d7fd6c77298209c3e97b291f382",
+      "sha256": "ab523b7d9e057927bcef9c0b2100c47e16b4948317642ecf55653ab2cb390e73",
+      "bytes": 117803
+    },
+    "09_development/history/reboot04_g1/CHECKPOINT.txt": {
+      "git_blob": "e2eff2d42e94182dafb4f02c1ed426943eb4b581",
+      "sha256": "386674dd760a37943e8fe2fc5f5e213f190a5110e510365699c86e3a59dfce91",
+      "bytes": 442
+    },
+    "09_development/history/reboot04_g1/CHECKPOINT_APPROVED.txt": {
+      "git_blob": "ea889dee748c5c074fb0c9c308f712ff220e9bed",
+      "sha256": "f21ed2616798ee39e489384ef6762345bf9960c4e95af58af52d6ffa886637aa",
+      "bytes": 708
+    },
+    "09_development/history/reboot04_g1/README.md": {
+      "git_blob": "01c9005a040ef8be5e1c3681e99c5d7da8fcd3fd",
+      "sha256": "4573ec6a6df2eb113f90011a5955802576073a3283a3e92730022eaccd5a3256",
+      "bytes": 4415
+    },
+    "09_development/history/reboot04_g1/open_index.csv": {
+      "git_blob": "6fab58fad355df0d41c8e1cc5d3fd814a5cb543e",
+      "sha256": "b44cee869428507445aa3ceed80a77d5ee8e8a5cf157aecf4dbc5ce7787d9e86",
+      "bytes": 6194
+    },
+    "09_development/history/reboot04_g1/source_manifest.csv": {
+      "git_blob": "30f3af1a7793a001854dacf743890d83b9e0f147",
+      "sha256": "b4dcb7877057ed7691a1c3abc40366b1c84326e0a3b99d7189e68ba1e08af9d9",
+      "bytes": 1864
+    },
+    "09_development/history/reboot04_g1/test_index.csv": {
+      "git_blob": "495f89fca5a0f882286e413a28a93a5ef992611a",
+      "sha256": "675570063ef2c04003f4c3f4250ff28ab383e887ec2ae62aa378c38a11c4a754",
+      "bytes": 15892
+    }
+  },
+  "historical_pr5_reproduction": {
+    "commit": "931d25dbd00fd61bb23e11cc5cea646207b12852",
+    "status": "T04_FAIL_PRESERVED",
+    "tests": {
+      "KB-CLEAN-T01": "PASS",
+      "KB-CLEAN-T02": "PASS",
+      "KB-CLEAN-T03": "PASS",
+      "KB-CLEAN-T04": "FAIL",
+      "KB-CLEAN-T05": "PASS",
+      "KB-CLEAN-T06": "PASS",
+      "KB-CLEAN-T07": "PASS",
+      "KB-CLEAN-T08": "PASS",
+      "KB-CLEAN-T09": "PASS",
+      "KB-CLEAN-T10": "PASS",
+      "KB-CLEAN-T11": "PASS",
+      "KB-CLEAN-T12": "PASS"
+    }
+  }
+}
