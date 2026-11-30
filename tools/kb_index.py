@@ -144,6 +144,9 @@ def make_indexes():
     g1 = json.loads(read('CURRENT_KB_BASELINE.json')).get('combat_g1')
     if g1:
         registry['combat_g1'] = g1
+    g2_g3 = json.loads(read('CURRENT_KB_BASELINE.json')).get('g2_closeout_g3_analysis')
+    if g2_g3:
+        registry['g2_closeout_g3_analysis'] = g2_g3
     result = {}
     for live, name in [(True, 'MASTER_INDEX.md'), (False, 'HISTORICAL_INDEX.md')]:
         title = '현행 전체 색인' if live else '역사·대체·미결 색인'

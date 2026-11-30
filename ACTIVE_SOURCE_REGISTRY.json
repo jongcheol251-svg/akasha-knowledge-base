@@ -877,6 +877,16 @@
       "scope": "총감독 직접 전사 G1-FINAL-01~03, 통합 명세 채택 및 G1 기획 마감"
     },
     {
+      "path": "07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G2-D01/D02 직접 승인 전사 및 적용 범위"
+    },
+    {
+      "path": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "이번 요청의 총감독 통합 채택 승인과 G2 마감 기록"
+    },
+    {
       "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1030,6 +1040,16 @@
       "path": "08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G1-FINAL이 채택한 통합 명세. 원본의 당시 DRAFT 표기는 승인 오버레이 적용"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "총감독 최종 채택 명세. 원본의 DRAFT 표기에 최종 승인 오버레이 적용"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G3_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G2 마감 등록 및 G3 사전 기술 분석 범위와 고정 근거"
     },
     {
       "path": "08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md",
@@ -1265,6 +1285,51 @@
       "path": "09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md",
       "status": "ACTIVE",
       "scope": "G1 등록 검증 또는 G2 읽기 전용 기술 분석. 런타임 및 추가 기획 승인 별도"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G2_KB_REGISTRATION_VALIDATION_V01.json",
+      "status": "ACTIVE",
+      "scope": "G2 승인 등록의 원본 해시·현행/역사 러너 결과·보호 blob"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G2_STARTER_ELIGIBILITY_MAPPING_V01.csv",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_CHATGPT_HANDOFF_V01.md",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_LEGACY_RELIC_ID_INVENTORY_V01.csv",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_RELIC_ASSET_VALIDATION_V01.json",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_RELIC_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_RELIC_EFFECT_MAPPING_V01.csv",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_RELIC_MAPPING_V01.csv",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g3/G3_TECHNICAL_REVIEW_V01.md",
+      "status": "ACTIVE",
+      "scope": "G2 스타터 필터 또는 G3 원문·실물·엔진 정적 분석 반환. 실제 검수 NOT_RUN"
     },
     {
       "path": "10_asset_index/ASSETS.json",
@@ -1952,6 +2017,11 @@
       "scope": "G1 복구 원문·발췌·최종 승인·기준 blob 정적 검증"
     },
     {
+      "path": "tools/kb_g2.py",
+      "status": "ACTIVE",
+      "scope": "G2 채택·스타터 및 G3 정적 매핑 검증 도구"
+    },
+    {
       "path": "tools/kb_index.py",
       "status": "ACTIVE",
       "scope": "자료실 탐색·보존·재현을 담당하는 관리 파일"
@@ -2552,6 +2622,21 @@
       "approval": "07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md",
       "link_label": "등록표 v0.3",
       "referenced": "08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv"
+    },
+    {
+      "approval": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "link_label": "G2 통합 명세 v0.1",
+      "referenced": "08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md"
+    },
+    {
+      "approval": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "link_label": "첨부 체크포인트",
+      "referenced": "09_development/history/reboot04_g2_closeout/CHECKPOINT.md"
+    },
+    {
+      "approval": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "link_label": "G2-D01/D02 직접 승인 전사",
+      "referenced": "07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md"
     },
     {
       "approval": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
@@ -5896,5 +5981,27 @@
       "technical_review": "09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md",
       "planning_handoff": "09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md"
     }
+  },
+  "g2_closeout_g3_analysis": {
+    "final_approval": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+    "direct_decisions": "07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md",
+    "approval_provenance": "DIRECT_USER_MESSAGE_IN_CURRENT_TASK",
+    "g2_approval_status": "APPROVED",
+    "g2_planned_tests": 10,
+    "g1_planned_tests": 152,
+    "runtime_status": "NOT_RUN",
+    "g3_request": "08_roadmap/REBOOT_04_G_G3_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "analysis_routes": {
+      "starter_eligibility": "09_development/returns/reboot04_g3/G2_STARTER_ELIGIBILITY_MAPPING_V01.csv",
+      "relic_mapping": "09_development/returns/reboot04_g3/G3_RELIC_MAPPING_V01.csv",
+      "effect_mapping": "09_development/returns/reboot04_g3/G3_RELIC_EFFECT_MAPPING_V01.csv",
+      "asset_validation": "09_development/returns/reboot04_g3/G3_RELIC_ASSET_VALIDATION_V01.json",
+      "legacy_inventory": "09_development/returns/reboot04_g3/G3_LEGACY_RELIC_ID_INVENTORY_V01.csv",
+      "conflicts": "09_development/returns/reboot04_g3/G3_RELIC_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "planning_handoff": "09_development/returns/reboot04_g3/G3_CHATGPT_HANDOFF_V01.md",
+      "technical_review": "09_development/returns/reboot04_g3/G3_TECHNICAL_REVIEW_V01.md"
+    },
+    "registration_validation": "09_development/returns/reboot04_g3/G2_KB_REGISTRATION_VALIDATION_V01.json"
   }
 }

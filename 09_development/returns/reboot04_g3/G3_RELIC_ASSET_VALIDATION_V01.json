@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "revision": "d9d1313c86af671647d7223519c9e24e83a56a43",
+  "png_count": 109,
+  "png_bytes": 41203135,
+  "approved_sha256_matches": 109,
+  "manifest_count": 109,
+  "approved_catalog_blob": "843821a8c912e1f02ddcfd5c24eae8db9bdca087",
+  "asset_manifest_blob": "27cb86ffdc9a7ef0a06e068fd09cfae0b27e2fd2",
+  "png_crc_decode_rgba_1024_and_real_alpha_matches": 109,
+  "path_definition_filename_worktree_blob_agree": 109,
+  "missing": 0,
+  "extra": 0,
+  "duplicate": 0,
+  "prior_report": "10_asset_index/RELIC_ASSET_REPOSITORY_VALIDATION_V01.json",
+  "history_external_original_zip": "NOT_RUN",
+  "deployment_path_status": "NOT_RUN",
+  "runtime_render_status": "NOT_RUN"
+}

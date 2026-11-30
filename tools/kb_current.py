@@ -9,6 +9,7 @@ sys.dont_write_bytecode = True
 from kb_index import ROOT, ACTIVE, MANIFEST, make_indexes, read, rows
 from kb_relic_assets import DIRECTORY as RELIC_DIRECTORY, MANIFEST as RELIC_MANIFEST, audit_git
 from kb_g1 import ARCHIVE as G1_ARCHIVE, DECISION_PATHS, FINAL as G1_FINAL, SPEC as G1_SPEC, audit_g1
+from kb_g2 import DECISIONS as G2_DECISIONS, FILES as G3_FILES, FINAL as G2_FINAL, REQUEST as G3_REQUEST, SPEC as G2_SPEC, audit_g2, audit_g3
 
 INITIAL = '5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00'
 PROFILE = 'CURRENT_KB_BASELINE.json'
@@ -109,6 +110,20 @@ def audit():
                 g1_result = audit_g1()
             except (BadZipFile, IndexError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
                 errors.append('G1 sources: ' + str(error))
+    g2_result = g3_result = None
+    if G2_FINAL in tracked:
+        g2_profile = profile.get('g2_closeout_g3_analysis', {})
+        if (g2_profile.get('final_approval') != G2_FINAL or g2_profile.get('direct_decisions') != G2_DECISIONS
+                or g2_profile.get('specification') != G2_SPEC or g2_profile.get('g3_request') != G3_REQUEST
+                or g2_profile.get('analysis_routes') != G3_FILES
+                or not {G2_FINAL, G2_DECISIONS} <= approvals
+                or not {G2_FINAL, G2_DECISIONS, G2_SPEC, G3_REQUEST, *G3_FILES.values()} <= pins.keys()):
+            errors.append('G2 adoption or G3 analysis routes')
+        else:
+            try:
+                g2_result, g3_result = audit_g2(), audit_g3()
+            except (IndexError, KeyError, OSError, ValueError, subprocess.CalledProcessError) as error:
+                errors.append('G2/G3 sources: ' + str(error))
     ids = sorted(re.findall(r'^\|(G-OPEN-\d+)\|',read(g0),re.M))
     if ids!=profile['open_ids']:
         errors.append('open item IDs')
@@ -116,7 +131,8 @@ def audit():
         if (ROOT/path).read_bytes()!=content.encode():
             errors.append('index drift: '+path)
     return dict(source_commit=anchor, approval_count=len(approvals), protected_sources=len(pins),
-                relics=len(relics), relic_assets=asset_result, combat_g1=g1_result, open_ids=len(ids), errors=errors)
+                relics=len(relics), relic_assets=asset_result, combat_g1=g1_result, g2_closeout=g2_result,
+                g3_analysis=g3_result, open_ids=len(ids), errors=errors)
 
 
 if __name__=='__main__':

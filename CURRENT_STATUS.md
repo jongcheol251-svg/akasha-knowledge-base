@@ -1,9 +1,9 @@
-# 현재 상태 · REBOOT 04-G G2
+# 현재 상태 · REBOOT 04-G G3
 
-**기획**　04-C/D/E/F/R 승인 마감. G1-D01~D07 및 D04-ADD 35개 결정과 G1-FINAL 3개 결정으로 G1 공통 전투 기획을 마감했다. 능력 표시는 근력·중력·광막·화염이며 에이전트(AGENT), 오퍼레이터(OPERATOR), OPERATION을 구분한다. [G1 최종 승인](07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 통합 명세](08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md)
+**기획**　G1·G2 기획 마감. G2 통합 채택 및 D01/D02에 따라 루이는 천재 마공학자를 기본 선택 패시브로 사용하고, 승인 스타팅 정의는 일반 획득 후보 생성과 지급에서 제외한다. 기존 개별 승인 예외를 적용한다. [G2 최종 승인](07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md) · [세부 결정](07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md) · [채택 명세](08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md)
 
-**실행**　기준은 REBOOT 03.2 MONITOR v1.2다. REBOOT 04 구현 승인과 실제 실행은 별도이며, G1 신규 검수 152건과 G2 런타임은 NOT_RUN이다. [실제 실행 반환](09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md) · [G1 검수 목록](09_development/history/reboot04_g1/test_index.csv) · [유물 실물 자산 등록표](10_asset_index/RELIC_ASSET_MANIFEST_V01.csv)
+**실행**　기준은 REBOOT 03.2 MONITOR v1.2다. REBOOT 04 실제 구현은 G8 이후 별도 승인 대상이다. G1 검수 152건, G2-T01~10, G3 런타임은 NOT_RUN이다. [실제 실행 반환](09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md) · [G3 유물 PNG 정적 검증](09_development/returns/reboot04_g3/G3_RELIC_ASSET_VALIDATION_V01.json)
 
-**미결**　G1의 G-OPEN 36개 추적 상태를 유지한다. G2에서는 명시 무료 직접 사용의 할인 소비 경계, 승인 원문과 기존 엔진의 차이, 실제 배포·저장·선택 연결을 해당 근거에 따라 검토한다. [G1 이관표](09_development/history/reboot04_g1/open_index.csv) · [G2 사전 기술 분석](09_development/returns/reboot04_g2/G2_TECHNICAL_REVIEW_V01.md)
+**미결**　G-OPEN 36개 추적 상태를 유지한다. G3 유물 109종의 원문·자산·구 엔진 대조 결과를 등록했다. 구 유물 발견·밴·지참의 안전한 저장 정책 및 명시 무료 직접 사용 경계는 해당 승인 범위에서 계속 추적한다. [G-OPEN 원문](09_development/history/reboot04_g1/open_index.csv) · [G3 미결·충돌](09_development/returns/reboot04_g3/G3_RELIC_CONFLICTS_AND_OPEN_ITEMS_V01.csv)
 
-**재개**　ChatGPT는 G2 카드·패시브 승인 원문과 공통 판정을 대조한다. [재개 지시서](08_roadmap/RESUME.md) · [G2 기획 인수인계](09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md)
+**재개**　ChatGPT는 G3 기획 인수인계에서 R6 개별 근거, G1/G2 적용 범위, 구 저장 정책을 대조한다. [재개 지시서](08_roadmap/RESUME.md) · [G3 기획 인수인계](09_development/returns/reboot04_g3/G3_CHATGPT_HANDOFF_V01.md)

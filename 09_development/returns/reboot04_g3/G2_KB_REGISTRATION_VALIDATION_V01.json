@@ -1,0 +1,186 @@
+{
+  "status": "PASS",
+  "base_main_sha": "d9d1313c86af671647d7223519c9e24e83a56a43",
+  "approval_sources_commit": "4ac8b2b658c5f7ee071c1f9e14a4c9e57893ea2f",
+  "analysis_checkpoint_commit": "1f39f82240ed7873ab56c0fc2f31132b58d1b49e",
+  "attachment_sha256": "952183a70cc12431b6b39ac0af7fb744f225ccb9b5b1a79a8480f2e022c16cb0",
+  "attachment_crc": "PASS",
+  "approval_provenance": "이번 요청의 총감독 승인 메시지. 첨부 ZIP에는 별도 통합 최종 승인서 없음. 첨부 승인 대기 기록은 당시 바이트 보존.",
+  "inputs": {
+    "07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md": {
+      "sha256": "6086c38fdddb4d48b887e78d44b1b3cab4e04c7a65ab1f333e37d4a34c11afbd",
+      "git_blob": "948fabceac66fed2a087c032302886fcc6726f19",
+      "bytes": 4790
+    },
+    "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md": {
+      "sha256": "905e811c0f51333629247a5c766dac333196c39cdd30ae29a3232616e0b967a6",
+      "git_blob": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "bytes": 1696
+    },
+    "08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md": {
+      "sha256": "4ac6ec7ea15f6637f9c8247d5431d69ff7a0c4133ecb43a0c4525d801ea2120d",
+      "git_blob": "5e78427283e2f788a5bf189e1774de2b4a3616f4",
+      "bytes": 13273
+    },
+    "08_roadmap/REBOOT_04_G_G3_CODEX_PREANALYSIS_REQUEST_V01.md": {
+      "sha256": "a6c232c23da560d22556c051ad4daa95559fc00eed0403236b70e260f95a8725",
+      "git_blob": "113fb0c1f49a18972ad82c20c83656075bb13539",
+      "bytes": 11777
+    },
+    "09_development/history/reboot04_g2_closeout/CHECKPOINT.md": {
+      "sha256": "3d6a0d5326ebadd0aa07985c245c2db8672d264293daafc21025a76b08f3cd66",
+      "git_blob": "fd88ebaaa1b19253cc5a3d37385c10937c518e24",
+      "bytes": 942
+    },
+    "09_development/history/reboot04_g2_closeout/SHA256SUMS.txt": {
+      "sha256": "0d5d3d39b534002c4084755b089d295110267041251a4e5d861707765c586ab8",
+      "git_blob": "69f065b4c4478d2eaf5c3617ecac44b5c14f4f40",
+      "bytes": 338
+    }
+  },
+  "run_checkpoint_note": "현행 관리 파일을 stage한 뒤 이 검증 기록 자체를 고정하기 전에 실행. 자기 해시 순환 방지를 위해 최종 검증 기록은 이 체크포인트의 고정 blob 집계에 포함되지 않음. 최종 작업 커밋 검사도 별도로 실행.",
+  "runner_outputs": {
+    "kb_index_write": {
+      "exit": 0,
+      "sha256": "8becf57565c60ef39d84e4cb37c10208cada07763e585220d2de5d45450e4b03"
+    },
+    "kb_index_check": {
+      "exit": 0,
+      "sha256": "f69b7f9ce672d3d47036211e32af169919953138b5f5a8a4ac4c04ddf082cc6e",
+      "drift": []
+    },
+    "kb_current": {
+      "exit": 0,
+      "sha256": "694fc55505a9ddfd32dc8dfe14a12955d61f7a23781d93689478112e7bf71fa7",
+      "protected_blobs": 208,
+      "previous_protected_blobs": 193,
+      "approval_paths": 57,
+      "verification": {
+        "source_commit": "1f39f82240ed7873ab56c0fc2f31132b58d1b49e",
+        "approval_count": 57,
+        "protected_sources": 208,
+        "relics": 109,
+        "relic_assets": {
+          "revision": "1f39f82240ed7873ab56c0fc2f31132b58d1b49e",
+          "png_count": 109,
+          "png_bytes": 41203135,
+          "approved_sha256_matches": 109,
+          "manifest_count": 109
+        },
+        "combat_g1": {
+          "status": "PASS",
+          "approval_base": "7e0744d1e37f546d26af4d095761fdcf2c05c136",
+          "decisions": 35,
+          "final_decisions": 3,
+          "originals": 14,
+          "excerpt_lines": 790,
+          "historical_base_blob_references": 31,
+          "tracked_open_ids": 36,
+          "test_status": "NOT_RUN",
+          "planned_tests": 152,
+          "spec_sha256": "cce14890075dc815e66a0f161a1ec396f37e852c3f962c609f299053af0e1d01",
+          "recovery_sha256": "ab523b7d9e057927bcef9c0b2100c47e16b4948317642ecf55653ab2cb390e73"
+        },
+        "g2_closeout": {
+          "status": "PASS",
+          "decisions": 2,
+          "adopted_plans": 10,
+          "planned_tests": "NOT_RUN",
+          "fixed_blob_references": 18,
+          "card_variants": 584,
+          "passives": 24,
+          "default_passives_after_overlay": 6,
+          "starter_profiles": 10,
+          "starter_definitions": 45,
+          "starter_instances": 82
+        },
+        "g3_analysis": {
+          "status": "PASS",
+          "relics": 109,
+          "effect_rows": 145,
+          "legacy_relic_ids": 40,
+          "approved_asset_sha256_matches": 109,
+          "runtime_status": "NOT_RUN"
+        },
+        "open_ids": 17,
+        "errors": []
+      }
+    },
+    "kb_validate_fixed_pr5": {
+      "exit": 1,
+      "sha256": "e7c34338a1ed50710589977b16d4812f0c2f8c109fcd82886203e1b114cf0499",
+      "revision": "931d25dbd00fd61bb23e11cc5cea646207b12852",
+      "tests": {
+        "KB-CLEAN-T01": "PASS",
+        "KB-CLEAN-T02": "PASS",
+        "KB-CLEAN-T03": "PASS",
+        "KB-CLEAN-T04": "FAIL",
+        "KB-CLEAN-T05": "PASS",
+        "KB-CLEAN-T06": "PASS",
+        "KB-CLEAN-T07": "PASS",
+        "KB-CLEAN-T08": "PASS",
+        "KB-CLEAN-T09": "PASS",
+        "KB-CLEAN-T10": "PASS",
+        "KB-CLEAN-T11": "PASS",
+        "KB-CLEAN-T12": "PASS"
+      }
+    },
+    "kb_validate_fixed_pr5_references": {
+      "exit": 0,
+      "sha256": "91af0bb02328ad8f552ee0d357e8ce8a3cc0aba3c8b2dc93759b8c78fefdc13e",
+      "rows": 174
+    },
+    "kb_validate_previous_main_source_tree": {
+      "exit": 1,
+      "sha256": "2b4a4cc91cf7a677fb2ec8e95cabf59c4471cf3cf278ea3887aede5c4c373143",
+      "revision": "495c4c72274ba72762b047eaa5bf31f705323a54",
+      "tests": {
+        "KB-CLEAN-T01": "PASS",
+        "KB-CLEAN-T02": "PASS",
+        "KB-CLEAN-T03": "PASS",
+        "KB-CLEAN-T04": "FAIL",
+        "KB-CLEAN-T05": "PASS",
+        "KB-CLEAN-T06": "PASS",
+        "KB-CLEAN-T07": "PASS",
+        "KB-CLEAN-T08": "PASS",
+        "KB-CLEAN-T09": "FAIL",
+        "KB-CLEAN-T10": "PASS",
+        "KB-CLEAN-T11": "PASS",
+        "KB-CLEAN-T12": "FAIL"
+      }
+    },
+    "kb_validate_fixed_rules_on_working_checkpoint": {
+      "exit": 1,
+      "sha256": "a89cc0caebe111cc9c4ee09a1f802d308c553dda2f76b8ca2b1c7ec562b98c62",
+      "tests": {
+        "KB-CLEAN-T01": "PASS",
+        "KB-CLEAN-T02": "PASS",
+        "KB-CLEAN-T03": "PASS",
+        "KB-CLEAN-T04": "FAIL",
+        "KB-CLEAN-T05": "PASS",
+        "KB-CLEAN-T06": "PASS",
+        "KB-CLEAN-T07": "PASS",
+        "KB-CLEAN-T08": "PASS",
+        "KB-CLEAN-T09": "FAIL",
+        "KB-CLEAN-T10": "PASS",
+        "KB-CLEAN-T11": "PASS",
+        "KB-CLEAN-T12": "FAIL"
+      },
+      "existing_failures": "T04 이전 참조와 PR #6 PNG 후속 행; T09 고정 G1 재개 문자열; T12 PR #5 당시 신규 파일 범위 고정.",
+      "introduced_broken_links": 0
+    },
+    "kb_validate_working_references": {
+      "exit": 0,
+      "sha256": "91af0bb02328ad8f552ee0d357e8ce8a3cc0aba3c8b2dc93759b8c78fefdc13e",
+      "rows": 174,
+      "identical_to_fixed_pr5": true
+    }
+  },
+  "g1_runtime_cases_status": "NOT_RUN",
+  "g2_t01_t10_status": "NOT_RUN",
+  "g3_runtime_status": "NOT_RUN",
+  "preserved_failures": [
+    "KB-CLEAN-T04",
+    "ART-04_ORIGINAL"
+  ]
+}
