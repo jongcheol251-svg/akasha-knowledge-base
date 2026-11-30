@@ -4,13 +4,13 @@
 
 R6-4 명칭 최종 승인: 109종 중 표시명 변경27/유지82(M01/H02/C03 명시 유지), 중복0. [명칭 최종 승인](07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md) · [최신 자산 등록표 v0.2](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv). name_ko 외 모든 필드 불변. 기존 이미지/프롬프트/ID/파일명/효과 유지. 총감독 이미지 제작 진행 중(실제 수량 미확인), R6-D01~04 승인 및 실제 자산 검수 별도.
 
-R6-4 설명문 간소화 전체 승인: [18종 L1 승인](07_approvals/REBOOT_04_R_R6_COST_WORDING_APPROVED_V01.md), [최신 등록표 v0.3](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv), 109종 및 L1 이외 모든 데이터 유지. 총감독 이미지 제작 중(파일 수 미확인), R6-D01~04 및 R6-5 별도. **병행 작업: 04-G 공용 선택 UI 선행 설계** [상세 명세 v0.1](08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md) G-S01~07 검토 대기. 04-G 전체 진입/구현 승인 아님. 카드 전체 선택 전수 매핑 및 실제 UI/저장 기술 검수 미결, NOT_RUN.
+R6-4 설명문 간소화 전체 승인: [18종 L1 승인](07_approvals/REBOOT_04_R_R6_COST_WORDING_APPROVED_V01.md), [최신 등록표 v0.3](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv), 109종 및 L1 이외 모든 데이터 유지. 총감독 이미지 제작 중(파일 수 미확인), R6-D01~04 및 R6-5 별도. **병행 작업: 04-G 공용 선택 UI 선행 설계** [상세 명세 v0.1](08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md) G-S01~07 7/7 승인 완료. [공용 선택 UI 최종 승인](07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md). 04-G 전체 진입/구현 승인 아님. 카드 전체 선택 전수 매핑 및 실제 UI/저장 기술 검수 미결, NOT_RUN.
 
 | 구분 | 확인된 기준 |
 |---|---|
 | 실제 구현 반환 | REBOOT 03.2 — FAR LIGHT MONITOR v1.2 |
 | 최신 기획 승인 | 04-C/D/E/F 및 04-R R1~R5 마감, 신규 유물109종 승인. 구현 완료가 아니다. |
-| 재개 위치 | 04-R R6-4 자산화 / 04-G 공용 선택 UI 선행 검토 병행 |
+| 재개 위치 | 04-R R6-4 자산화 / 04-G 공용 선택 UI 선행 승인 완료 |
 | 카드 아트 제작 | Codex v1.2 보고: 고유 아트 299/299, 정적 매핑 584판본. 원본 규격 286/299, 보정 13/13 적합 보고 및 총감독 적용 승인 완료. 실제 연결 NOT_RUN. |
 | 검토 주체 | 총감독. 4단계 구현과 정식 배포는 별도 승인 대상이다. |
 
