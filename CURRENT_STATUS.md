@@ -4,6 +4,8 @@
 
 R6-4 명칭 최종 승인: 109종 중 표시명 변경27/유지82(M01/H02/C03 명시 유지), 중복0. [명칭 최종 승인](07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md) · [최신 자산 등록표 v0.2](08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv). name_ko 외 모든 필드 불변. 기존 이미지/프롬프트/ID/파일명/효과 유지. 총감독 이미지 제작 진행 중(실제 수량 미확인), R6-D01~04 승인 및 실제 자산 검수 별도.
 
+R6-4 추가 설명문 간소화: [비용 표현 검토안](08_roadmap/REBOOT_04_R_R6_COST_WORDING_SIMPLIFICATION_DRAFT_V01.md) 109종 대조, 18종 L1 개선 제안/91종 유지. 총감독 구체 문구 승인 대기. 기존 L2/L3·명칭·효과·자산 무변경; 최신 CSV v0.2 유지.
+
 | 구분 | 확인된 기준 |
 |---|---|
 | 실제 구현 반환 | REBOOT 03.2 — FAR LIGHT MONITOR v1.2 |
