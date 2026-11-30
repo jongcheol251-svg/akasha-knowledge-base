@@ -7136,7 +7136,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
     "source_sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
-    "derived_sha256": "9461654a43f483ac95ef160de13f95025dc08311f86990ade6cba83f13fb5ead",
+    "derived_sha256": "e19abe9aed4b2f1d360b386fd9ced38940240de4ba7f6b56ff63e4f35bc71bd8",
     "currency": "현행 열람본",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -7533,7 +7533,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "53115d2dae773ec5897ea2a6e2a4542dfd69930c969dfd606a7923b1dd461774",
+    "derived_sha256": "f6dc2b6ad3d024ba7e2ac768c24211f6bea63d2a942e5d8f73534dc2ea0eb52e",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",

@@ -105,3 +105,24 @@ UNRESOLVED 6개(표정 스키마 예시, 초상화 제안, 3단계 경계 제안
 ## 인계
 
 총감독 검토 후 ChatGPT는 [G1 재개 지시서](08_roadmap/RESUME.md)에서 공통 전투 명세를 재개한다. G-OPEN-01~17, 실제 런타임 검수, 외부 원본 재대조, 파일 단위 UNRESOLVED는 열려 있다. [향후 관리 및 재생성 방법](KB_MAINTENANCE.md)
+
+## 총감독 최종 승인 후속 · 2026-11-30 KST
+
+공식 D06에서 사용하는 EV 계산(§1~3), 누적 소모전 지표(§5), 반복 실험·기록 방법(§6)을 현행 검수 경로에 직접 연결했다. EVS 원문의 수치와 당시 시험·구 구현 이력은 그대로 보존한다. [작업별 조회](08_roadmap/TASK_CONTEXT_GUIDE.md) · [조항별 적용표](CLAUSE_OVERLAYS.md)
+
+첨부 `Relic.zip` 전송 요청은 실행 환경의 32 MiB 한도를 초과했다. 작업 디렉터리·공유 다운로드·라이브러리와 저장소 이력에서도 접근 가능한 ZIP 또는 개별 PNG를 찾지 못했다. 원본 이미지 승인서, 명칭·분류 승인서, 최종 통합 승인서 및 실물 감사 기록을 열람했다. 승인 등록표의 Git blob `843821a8c912e1f02ddcfd5c24eae8db9bdca087`를 확인했다. 아래는 이번 입력과 저장소 등록 검수의 결과이며, 당시 실물 감사 기록은 승인 원문에 남아 있다.
+
+| 검수 | 상태 | 이번 검수 증빙 |
+|---|---|---|
+| RELIC-REPO-T01 | BLOCKED | 첨부 전송 한도. 입력 ZIP의 SHA-256 및 CRC 미확인 |
+| RELIC-REPO-T02 | BLOCKED | 승인 CSV의 코드·ID·파일명은 확인. 입력 이미지와 비교 불가 |
+| RELIC-REPO-T03 | BLOCKED | 입력 PNG 109종 SHA-256 비교 불가 |
+| RELIC-REPO-T04 | BLOCKED | 해상도·RGBA·알파 실물 검사 불가 |
+| RELIC-REPO-T05 | BLOCKED | 입력 내 누락·중복·추가 여부 검사 불가 |
+| RELIC-REPO-T06 | BLOCKED | 예정 경로는 CSV에 있음. 실제 등록 0건 |
+| RELIC-REPO-T07 | BLOCKED | 신규 등록 PNG의 Git 객체 없음 |
+| RELIC-REPO-T08 | BLOCKED | 실제 등록 자산 0건. 현행 승인 자산 등록표 보류 |
+| RELIC-REPO-T09 | PASS | e788294 이후 D06 조회 및 관리 파일만 변경. 승인 원문·기존 이미지·게임 소스 변경 0건 |
+| RELIC-REPO-T10 | BLOCKED | 원격 신규 PNG 0건. 등록 후 무결성 검사 대기 |
+
+KB-CLEAN은 11 PASS / 1 FAIL(T04)이며 새로 깨진 상대 링크는 0건이다. 독립 검색 15/15, 기존 UNRESOLVED 6개, 역사 참조와 실물 미검증 기록을 보존한다. 자산 등록의 선행 조건 미충족으로 PR #5 병합 보류. 실제 이미지 연결과 런타임 검수는 NOT_RUN이다. [검수 증빙](CLEANUP_VALIDATION_RESULTS.json) · [최종 재개 지시서](08_roadmap/RESUME.md)
