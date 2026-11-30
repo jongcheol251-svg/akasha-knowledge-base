@@ -1,0 +1,2055 @@
+[
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 6,
+    "old_target": "approved_frontline/louis/LOUIS_V05_APPROVED.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 78,
+    "document_id": "KB11-0c4eba0cdfe65cb9",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/louis/LOUIS_V05_APPROVED.md",
+    "source_sha256": "ad33297148bad355c0abd7089b6ff3edd15ce8b1a5cb60094a35260e4ef9c701",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN",
+    "local_reading_copy": "02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md"
+  },
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 7,
+    "old_target": "approved_frontline/rubelia/RUBELIA_V04_APPROVED.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "02_characters/rubelia/RUBELIA_V04_APPROVED.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 80,
+    "document_id": "KB-019c39323cc0618b",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/rubelia/RUBELIA_V04_APPROVED.md",
+    "source_sha256": "97b71385090506fd79ee1243e005f6127e0452267ee7b4980263499930c02e1d",
+    "route": "02_characters/rubelia/RUBELIA_V04_APPROVED.md"
+  },
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 8,
+    "old_target": "approved_frontline/borden/BORDEN_V03_APPROVED.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "02_characters/borden/BORDEN_V03_APPROVED.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 77,
+    "document_id": "KB-7c64c7a4ef131ab0",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/borden/BORDEN_V03_APPROVED.md",
+    "source_sha256": "6da41ad4073b20ef113bd017041d568ab3b49bab62f1012a30ca9903a9199764",
+    "route": "02_characters/borden/BORDEN_V03_APPROVED.md"
+  },
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 9,
+    "old_target": "approved_frontline/sirius/SIRIUS_V05_APPROVED.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "02_characters/sirius/SIRIUS_V05_APPROVED.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 82,
+    "document_id": "KB-82b1b8317b638ee1",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/SIRIUS_V05_APPROVED.md",
+    "source_sha256": "612b61cae5732171ed6c6454838891891a8a25ebedec18fe4a1645a7a8c7bc83",
+    "route": "02_characters/sirius/SIRIUS_V05_APPROVED.md"
+  },
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 10,
+    "old_target": "approved_frontline/risha/RISHA_V08_APPROVED.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "02_characters/risha/RISHA_V08_APPROVED.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 79,
+    "document_id": "KB-dc400020fe10b9d8",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/risha/RISHA_V08_APPROVED.md",
+    "source_sha256": "adb63c0e1c269014b658c43842066587b3fb854fcac9e0272f934b6d53bd4ce1",
+    "route": "02_characters/risha/RISHA_V08_APPROVED.md"
+  },
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 11,
+    "old_target": "approved_frontline/baekha/BAEKHA_V03_APPROVED.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "02_characters/baekha/BAEKHA_V03_APPROVED.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 76,
+    "document_id": "KB-9123d2ea1f2e442f",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/baekha/BAEKHA_V03_APPROVED.md",
+    "source_sha256": "cd49885b5266a77f5153184bb4661bbb844a3c4f992bc51633cfdfed18e609d9",
+    "route": "02_characters/baekha/BAEKHA_V03_APPROVED.md"
+  },
+  {
+    "path": "02_characters/COMBAT_DESIGN.md",
+    "line": 27,
+    "old_target": "approved_frontline/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "02_characters/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 81,
+    "document_id": "KB-a27d9fa8dba39ac9",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/04_characters/approved_frontline/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md",
+    "source_sha256": "512326c31f66dc92b7cd106dd9fc22d25e368d099108031e28e21692b6400f94",
+    "route": "02_characters/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md",
+    "line": 116,
+    "old_target": "AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 87,
+    "document_id": "KB-93be9283b28d43c8",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "source_sha256": "33546191c884c7a5b85606c2e9c2ef62c63af657906bcd95a967ba1f31750574",
+    "route": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md",
+    "line": 122,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 85,
+    "document_id": "KB-72529205ddc9992c",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md",
+    "source_sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md",
+    "line": 128,
+    "old_target": "AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 88,
+    "document_id": "KB-1b8c46dfae7517bc",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "source_sha256": "b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904",
+    "route": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md",
+    "line": 128,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.3.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 86,
+    "document_id": "KB-2255d19c54a607b2",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.3.md",
+    "source_sha256": "7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md",
+    "line": 134,
+    "old_target": "AKASHA_EMBER_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 83,
+    "document_id": "KB-764f0b10108b82c1",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_EMBER_DESIGN_v0.1.md",
+    "source_sha256": "879b2234cc1a6a74a71dd523b02e71b8dec7340c7ce0684cf07e7ba7f3fa3082",
+    "route": "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md",
+    "line": 138,
+    "old_target": "AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 84,
+    "document_id": "KB-6040c661477d2413",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "source_sha256": "1704edcea07d75cac150740a21438ba0dd065022b9b7cef78912609e37bd2839",
+    "route": "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md",
+    "line": 113,
+    "old_target": "AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 90,
+    "document_id": "KB-93be9283b28d43c8",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "source_sha256": "33546191c884c7a5b85606c2e9c2ef62c63af657906bcd95a967ba1f31750574",
+    "route": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md",
+    "line": 124,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 89,
+    "document_id": "KB-72529205ddc9992c",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md",
+    "source_sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md",
+    "line": 99,
+    "old_target": "AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 94,
+    "document_id": "KB-93be9283b28d43c8",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "source_sha256": "33546191c884c7a5b85606c2e9c2ef62c63af657906bcd95a967ba1f31750574",
+    "route": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md",
+    "line": 112,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 93,
+    "document_id": "KB-72529205ddc9992c",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md",
+    "source_sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md",
+    "line": 120,
+    "old_target": "AKASHA_EMBER_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 91,
+    "document_id": "KB-764f0b10108b82c1",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_EMBER_DESIGN_v0.1.md",
+    "source_sha256": "879b2234cc1a6a74a71dd523b02e71b8dec7340c7ce0684cf07e7ba7f3fa3082",
+    "route": "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md",
+    "line": 124,
+    "old_target": "AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 92,
+    "document_id": "KB-6040c661477d2413",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "source_sha256": "1704edcea07d75cac150740a21438ba0dd065022b9b7cef78912609e37bd2839",
+    "route": "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md",
+    "line": 103,
+    "old_target": "AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 99,
+    "document_id": "KB-93be9283b28d43c8",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.2.md",
+    "source_sha256": "33546191c884c7a5b85606c2e9c2ef62c63af657906bcd95a967ba1f31750574",
+    "route": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md",
+    "line": 107,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 97,
+    "document_id": "KB-72529205ddc9992c",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md",
+    "source_sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md",
+    "line": 111,
+    "old_target": "AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 100,
+    "document_id": "KB-1b8c46dfae7517bc",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_STRENGTH_DESIGN_v0.3.md",
+    "source_sha256": "b83d23da5a7024495e8d33f78ce92c6663a968393aec334ad820b88a093e5904",
+    "route": "04_cards/design/AKASHA_STRENGTH_DESIGN_v0.3.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md",
+    "line": 111,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.3.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 98,
+    "document_id": "KB-2255d19c54a607b2",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.3.md",
+    "source_sha256": "7e04da93da7804de01fc030d8fc483a92fdc7a88f63840d315701925394b82b1",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.3.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md",
+    "line": 115,
+    "old_target": "AKASHA_EMBER_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 95,
+    "document_id": "KB-764f0b10108b82c1",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_EMBER_DESIGN_v0.1.md",
+    "source_sha256": "879b2234cc1a6a74a71dd523b02e71b8dec7340c7ce0684cf07e7ba7f3fa3082",
+    "route": "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md",
+    "line": 119,
+    "old_target": "AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 96,
+    "document_id": "KB-6040c661477d2413",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "source_sha256": "1704edcea07d75cac150740a21438ba0dd065022b9b7cef78912609e37bd2839",
+    "route": "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md",
+    "line": 122,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "file_status": "ACTIVE_DEPENDENCY",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 101,
+    "document_id": "KB-72529205ddc9992c",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md",
+    "source_sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md",
+    "line": 71,
+    "old_target": "AKASHA_PRISM_DESIGN_v0.2.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 104,
+    "document_id": "KB-72529205ddc9992c",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_PRISM_DESIGN_v0.2.md",
+    "source_sha256": "9775d097c2b0a331d4d30581f4128248bcd14c66098fb50dd388b1b1ab7f0894",
+    "route": "04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md",
+    "line": 91,
+    "old_target": "AKASHA_EMBER_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 102,
+    "document_id": "KB-764f0b10108b82c1",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_EMBER_DESIGN_v0.1.md",
+    "source_sha256": "879b2234cc1a6a74a71dd523b02e71b8dec7340c7ce0684cf07e7ba7f3fa3082",
+    "route": "04_cards/design/AKASHA_EMBER_DESIGN_v0.1.md"
+  },
+  {
+    "path": "03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md",
+    "line": 95,
+    "old_target": "AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "file_status": "HISTORICAL",
+    "kind": "EXACT_REPO_BYTES",
+    "candidates": [
+      "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 103,
+    "document_id": "KB-6040c661477d2413",
+    "source_location": "인수인계/핵심/1.3 체크포인트/AKASHA_MASTER_CHECKPOINT_v1.2_FAR_LIGHT.zip!/02_system/original/stage02_docs/AKASHA_GRAVITY_DESIGN_v0.1.md",
+    "source_sha256": "1704edcea07d75cac150740a21438ba0dd065022b9b7cef78912609e37bd2839",
+    "route": "04_cards/design/AKASHA_GRAVITY_DESIGN_v0.1.md"
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-default.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-hover.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-pressed.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/web-hero-interaction-selected.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-focus.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-disabled.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-modal-focus.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 63,
+    "old_target": "AKASHA_v0.7.5/interaction-touch-reduced-motion.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-power-systems.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-power-detail.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-registration-exploration.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-corridor-minimap.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-villain-yura-dialogue.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-tutorial-start.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-tutorial-card-selection.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/web-hero-tutorial-end-turn.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 64,
+    "old_target": "AKASHA_v0.7.5/offline-villain-quests.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 65,
+    "old_target": "AKASHA_v0.7.5/AKASHA_v0.7.5.html",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/1/AKASHA_v0.7.5.html"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 105,
+    "document_id": "KB-1ba3ec2bbab6836c",
+    "source_location": "인수인계/26.11.24/1/AKASHA_v0.7.5.html",
+    "source_sha256": "5bfd20de4a3f3a759550ecd94ce5329ac9425d9ce404dcee2d372e50b9822097",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md",
+    "line": 65,
+    "old_target": "AKASHA_v0.7.5/AKASHA_v0.7.5_source.zip",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/1/AKASHA_v0.7.5_source.zip"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 106,
+    "document_id": "KB-d3e2687cb9b8427c",
+    "source_location": "인수인계/26.11.24/1/AKASHA_v0.7.5_source.zip",
+    "source_sha256": "cd4406ab26881c5817f1bac1788082ab1763f2db7bb8e6c344a791ecdec189fa",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 66,
+    "old_target": "AKASHA_v0.7.6/web-month-boundary.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 66,
+    "old_target": "AKASHA_v0.7.6/offline-legacy-collector-win.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 92,
+    "old_target": "AKASHA_UPKEEP_CONTENT_REVIEW.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "09_development/history/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 124,
+    "document_id": "KB-4f038c10763c1c3b",
+    "source_location": "인수인계/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md",
+    "source_sha256": "4345c86aafccaa790372f74dc8a400e97aa9cf3bce98245ef67a774f7443798a",
+    "crosswalk_candidate": "09_development/history/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md"
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 97,
+    "old_target": "AKASHA_v0.7.6/AKASHA_v0.7.6.html",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/2/AKASHA_v0.7.6.html"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 125,
+    "document_id": "KB-4d7e7a5b9f6199fe",
+    "source_location": "인수인계/26.11.24/2/AKASHA_v0.7.6.html",
+    "source_sha256": "d0ef6899c58d9d19e088c08a21b625ff93eebfe64b621a21f6e147cbd1e4cf7f",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 97,
+    "old_target": "AKASHA_v0.7.6/AKASHA_v0.7.6_source.zip",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/2/AKASHA_v0.7.6_source.zip"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 126,
+    "document_id": "KB-34d579831055590e",
+    "source_location": "인수인계/26.11.24/2/AKASHA_v0.7.6_source.zip",
+    "source_sha256": "23ce657865dfdfdb7de33b82448facf9e1739da17658ca10c317147db453080e",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 97,
+    "old_target": "AKASHA_v0.7.6/akasha_prologue_v1_3_APPROVED.json",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "09_development/history/26.11.24/2/akasha_prologue_v1_3_APPROVED.json"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 127,
+    "document_id": "KB-e320d4013e5605b4",
+    "source_location": "인수인계/26.11.24/2/akasha_prologue_v1_3_APPROVED.json",
+    "source_sha256": "37564ebf70497c5330b8c32dad98a2a3922adf0e233d6d69236a1e169276785c",
+    "crosswalk_candidate": "09_development/history/26.11.24/2/akasha_prologue_v1_3_APPROVED.json"
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 98,
+    "old_target": "AKASHA_v0.7.6/web-hero-orientation-v1.3.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 98,
+    "old_target": "AKASHA_v0.7.6/web-hero-registration-exploration.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 98,
+    "old_target": "AKASHA_v0.7.6/web-hero-tutorial-start.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md",
+    "line": 98,
+    "old_target": "AKASHA_v0.7.6/offline-villain-quests.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 65,
+    "old_target": "AKASHA_v0.8.0/AKASHA_v0.8.0.html",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/3/AKASHA_v0.8.0.html"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 136,
+    "document_id": "KB-f20b8fa3ca25b43a",
+    "source_location": "인수인계/26.11.24/3/AKASHA_v0.8.0.html",
+    "source_sha256": "483ba2ab4d312f2a5b30686d3489f9a08442beff3f0dc13ac00ea3742e5c6b20",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 65,
+    "old_target": "AKASHA_v0.8.0/AKASHA_v0.8.0_source.zip",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/3/AKASHA_v0.8.0_source.zip"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 137,
+    "document_id": "KB-b4c685ef65e3e960",
+    "source_location": "인수인계/26.11.24/3/AKASHA_v0.8.0_source.zip",
+    "source_sha256": "3042b6b3e5dfe8d913c7c936a989e03fdefd7ad4fdbfcbf15f8dda29f2050bd1",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 66,
+    "old_target": "AKASHA_v0.8.0/AKASHA_BATTLE_NEXT_SPEC.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md",
+      "09_development/history/26.11.24/3/AKASHA_BATTLE_NEXT_SPEC.md",
+      "09_development/history/26.11.24/4/AKASHA_BATTLE_NEXT_SPEC.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 66,
+    "old_target": "AKASHA_v0.8.0/AKASHA_CARD_INPUT_02B.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md",
+      "09_development/history/26.11.24/3/AKASHA_CARD_INPUT_02B.md",
+      "09_development/history/26.11.24/4/AKASHA_CARD_INPUT_02B.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 67,
+    "old_target": "AKASHA_v0.8.0/web-mixed-session.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 67,
+    "old_target": "AKASHA_v0.8.0/web-leader-down.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 67,
+    "old_target": "AKASHA_v0.8.0/offline-front-defeat.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md",
+    "line": 67,
+    "old_target": "AKASHA_v0.8.0/web-hero-tutorial-start.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CARD_INPUT_02B.md",
+    "line": 95,
+    "old_target": "AKASHA_BALANCE_EVS.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 48,
+    "old_target": "AKASHA_v0.8.1/AKASHA_DESIGN_PRINCIPLES.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 48,
+    "old_target": "AKASHA_v0.8.1/AKASHA_BALANCE_EVS.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 48,
+    "old_target": "AKASHA_v0.8.1/AKASHA_COMBAT_RULEBOOK.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 48,
+    "old_target": "AKASHA_v0.8.1/AKASHA_CHARACTER_DESIGN.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 49,
+    "old_target": "AKASHA_v0.8.1/AKASHA_BATTLE_NEXT_SPEC.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_BATTLE_NEXT_SPEC.md",
+      "09_development/history/26.11.24/3/AKASHA_BATTLE_NEXT_SPEC.md",
+      "09_development/history/26.11.24/4/AKASHA_BATTLE_NEXT_SPEC.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 49,
+    "old_target": "AKASHA_v0.8.1/AKASHA_CARD_INPUT_02B.md",
+    "file_status": "HISTORICAL",
+    "kind": "NAME_CANDIDATE",
+    "candidates": [
+      "03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md",
+      "09_development/history/26.11.24/3/AKASHA_CARD_INPUT_02B.md",
+      "09_development/history/26.11.24/4/AKASHA_CARD_INPUT_02B.md"
+    ]
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 50,
+    "old_target": "AKASHA_v0.8.1/web-mixed-session.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 50,
+    "old_target": "AKASHA_v0.8.1/offline-mixed-session.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 50,
+    "old_target": "AKASHA_v0.8.1/web-hero-tutorial-start.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 51,
+    "old_target": "AKASHA_v0.8.1/AKASHA_v0.8.1.html",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.24/4/AKASHA_v0.8.1.html"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 149,
+    "document_id": "KB-51ba7acde679fa51",
+    "source_location": "인수인계/26.11.24/4/AKASHA_v0.8.1.html",
+    "source_sha256": "d0289a387e541b4c84960925a48cf0e4caf4f2870cefa602c996d1fc87769be6",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md",
+    "line": 51,
+    "old_target": "AKASHA_v0.8.1/AKASHA_v0.8.1_source.zip",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 18,
+    "old_target": "AKASHA_v0.8.9_ENEMY_CATALOG.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 38,
+    "old_target": "automatic.log",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 39,
+    "old_target": "browser-enemies.log",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 39,
+    "old_target": "web-conductor.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 39,
+    "old_target": "offline-lockdown.png",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 40,
+    "old_target": "browser-legacy.log",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 40,
+    "old_target": "browser-old-save.log",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 80,
+    "old_target": "AKASHA_v0.8.9_INTEGRITY.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 80,
+    "old_target": "AKASHA_v0.8.9.html",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.25/2/AKASHA_v0.8.9.html"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 154,
+    "document_id": "KB-195232dae740ab57",
+    "source_location": "인수인계/26.11.25/2/AKASHA_v0.8.9.html",
+    "source_sha256": "f8c4cc00b97e646421068e26e7fcd7831e97546c82716f5812fd57d3b78d182f",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md",
+    "line": 80,
+    "old_target": "AKASHA_v0.8.9_source.zip",
+    "file_status": "HISTORICAL",
+    "kind": "EXTERNAL_VERSION_INDEXED",
+    "candidates": [
+      "인수인계/26.11.25/2/AKASHA_v0.8.9_source.zip"
+    ],
+    "crosswalk": "09_development/KB_V11_BUILD_REPORT.md",
+    "crosswalk_line": 157,
+    "document_id": "KB-98c53fe1979c5792",
+    "source_location": "인수인계/26.11.25/2/AKASHA_v0.8.9_source.zip",
+    "source_sha256": "29e77e5c494e8e1f5502d4f732d468751d71fb9dcbe052fe93abf70abfda4180",
+    "route": "10_asset_index/ASSETS.json",
+    "physical_check": "NOT_RUN"
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 38,
+    "old_target": "balance/balance_manifest.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 38,
+    "old_target": "balance/test_decks.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 38,
+    "old_target": "balance/balance_summary.csv",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 39,
+    "old_target": "balance/battle_runs.jsonl",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 39,
+    "old_target": "balance/balance_presets.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 39,
+    "old_target": "balance/paired/paired_deltas.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 40,
+    "old_target": "balance/replays/deep_conductor-counter-12001.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 40,
+    "old_target": "balance/replays/deep_conductor-counter-12001-lab.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 47,
+    "old_target": "balance/colossus_policy_followup.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "path": "09_development/history/26.11.25/2/BALANCE_REPORT.md",
+    "line": 47,
+    "old_target": "balance/replays/pressure_colossus-match-12018.json",
+    "file_status": "HISTORICAL",
+    "kind": "UNKNOWN",
+    "candidates": []
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 17,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 18,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 19,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 20,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 21,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 22,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 23,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 24,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 25,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 26,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 27,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 28,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 29,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/baekha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/baekha/CURRENT_RULES.md",
+    "path": "02_characters/baekha/SOURCE_MAP.json",
+    "row": 30,
+    "derived_path": "02_characters/baekha/CURRENT_RULES.md",
+    "recorded_sha256": "323c8997aa0a6a5d27203990d9741ab7c8fb8add4b815782e86b936472b3751a",
+    "current_sha256": "22a6f1f1cefb41501a72844055863fe71c74a65cdde331b4f7a999a457f68997"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 14,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 15,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 16,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 17,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 18,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 19,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 20,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 21,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 22,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 23,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 24,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 25,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/borden/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/borden/CURRENT_RULES.md",
+    "path": "02_characters/borden/SOURCE_MAP.json",
+    "row": 26,
+    "derived_path": "02_characters/borden/CURRENT_RULES.md",
+    "recorded_sha256": "c932f4256259a1d4e04ae713dd1630c303eafde14c27d2c663669e83eae525a0",
+    "current_sha256": "4b5fa27898500d0e0e2a5e45a1bb04a19839122db2e80b95c78d7e3042c1d38b"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 21,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 22,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 23,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 24,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 25,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 26,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 27,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 28,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 29,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 30,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 31,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/louis/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/louis/CURRENT_RULES.md",
+    "path": "02_characters/louis/SOURCE_MAP.json",
+    "row": 32,
+    "derived_path": "02_characters/louis/CURRENT_RULES.md",
+    "recorded_sha256": "edd35f4a41c501c7fe78432bb8f77a4e9dda837cf8f466e4add759e02232be85",
+    "current_sha256": "4fdf7c67f6cb1163f45cf918dc66a33d1dbdd588e825e1bff9798ec7f9a69740"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 15,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 16,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 17,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 18,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 19,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 20,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 21,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 22,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 23,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 24,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 25,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 26,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/risha/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/risha/CURRENT_RULES.md",
+    "path": "02_characters/risha/SOURCE_MAP.json",
+    "row": 27,
+    "derived_path": "02_characters/risha/CURRENT_RULES.md",
+    "recorded_sha256": "3ad54486891dc38a87eeebf1f6f9fa27903eceed4c5f08750cdca385744526b1",
+    "current_sha256": "75612f3f4d54a383f0067297442cc11c4b1a5e6b866be82e3ba4c1d173b5f3e8"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 17,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 18,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 19,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 20,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 21,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 22,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 23,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 24,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 25,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 26,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 27,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/rubelia/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/rubelia/CURRENT_RULES.md",
+    "path": "02_characters/rubelia/SOURCE_MAP.json",
+    "row": 28,
+    "derived_path": "02_characters/rubelia/CURRENT_RULES.md",
+    "recorded_sha256": "c90ad4f0378553f29b80851565ab2b87e0a877da32160f780798f79cdd930afb",
+    "current_sha256": "7cf6e71e95f07c8a63861a5f8e3e8a74e35e820125b6c8a6290f8beda06e68aa"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 14,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 15,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 16,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 17,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 18,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 19,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 20,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 21,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 22,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 23,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 24,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  },
+  {
+    "kind": "HISTORICAL_DERIVED_HASH",
+    "file_status": "HISTORICAL",
+    "route": "02_characters/sirius/CURRENT_RULES.md",
+    "target_status": "ACTIVE_DEPENDENCY",
+    "verified_historical_ref": "4a15cae32c7ed7b49095ce0014c49ed24a9aadd9:02_characters/sirius/CURRENT_RULES.md",
+    "path": "02_characters/sirius/SOURCE_MAP.json",
+    "row": 25,
+    "derived_path": "02_characters/sirius/CURRENT_RULES.md",
+    "recorded_sha256": "6c67a7a7bb21d38629926768fc22ff9e3eadf206819ccf5b3ca575dc195c0270",
+    "current_sha256": "0a5361182fb00456d107fd208413576acc6169773fdc95e2baa0ecb7a50a1289"
+  }
+]

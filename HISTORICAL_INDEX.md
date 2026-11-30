@@ -1,0 +1,806 @@
+# 역사·대체·미결 색인
+
+원작·평가·당시 승인·반환 원문은 보존한다. 미결 자료의 승인 여부는 총감독 또는 ChatGPT가 검토한다.
+
+[전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
+
+## HISTORICAL (780)
+
+- [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
+- [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
+- [01_canon/original/리빌.pages.txt](<01_canon/original/리빌.pages.txt>) — 리빌.pdf 페이지별 텍스트
+- [01_canon/original/미먼.pages.txt](<01_canon/original/미먼.pages.txt>) — 미먼.pdf 페이지별 텍스트
+- [01_canon/original/반전세계.pages.txt](<01_canon/original/반전세계.pages.txt>) — 반전세계.pdf 페이지별 텍스트
+- [01_canon/original/수인.pages.txt](<01_canon/original/수인.pages.txt>) — 수인.pdf 페이지별 텍스트
+- [01_canon/original/스툴루손.pages.txt](<01_canon/original/스툴루손.pages.txt>) — 스툴루손.pdf 페이지별 텍스트
+- [01_canon/original/엘프.pages.txt](<01_canon/original/엘프.pages.txt>) — 엘프.pdf 페이지별 텍스트
+- [01_canon/original/용인.pages.txt](<01_canon/original/용인.pages.txt>) — 용인.pdf 페이지별 텍스트
+- [01_canon/original/인간.pages.txt](<01_canon/original/인간.pages.txt>) — 인간.pdf 페이지별 텍스트
+- [01_canon/original/티탄.pages.txt](<01_canon/original/티탄.pages.txt>) — 티탄.pdf 페이지별 텍스트
+- [01_canon/wiki/100.wiki.txt](<01_canon/wiki/100.wiki.txt>) — 별난 물질
+- [01_canon/wiki/101.wiki.txt](<01_canon/wiki/101.wiki.txt>) — 축지법
+- [01_canon/wiki/102.wiki.txt](<01_canon/wiki/102.wiki.txt>) — 버블 항행 항법
+- [01_canon/wiki/103.wiki.txt](<01_canon/wiki/103.wiki.txt>) — 워프
+- [01_canon/wiki/104.wiki.txt](<01_canon/wiki/104.wiki.txt>) — BRDS
+- [01_canon/wiki/105.wiki.txt](<01_canon/wiki/105.wiki.txt>) — 브라보 라이딩
+- [01_canon/wiki/106.wiki.txt](<01_canon/wiki/106.wiki.txt>) — 초공간로 관문 기술
+- [01_canon/wiki/107.wiki.txt](<01_canon/wiki/107.wiki.txt>) — 초공간로 항행 항법
+- [01_canon/wiki/108.wiki.txt](<01_canon/wiki/108.wiki.txt>) — 부양석
+- [01_canon/wiki/110.wiki.txt](<01_canon/wiki/110.wiki.txt>) — 클리포트 종합상사
+- [01_canon/wiki/115.wiki.txt](<01_canon/wiki/115.wiki.txt>) — 텔레즈마
+- [01_canon/wiki/116.wiki.txt](<01_canon/wiki/116.wiki.txt>) — 반전 물질
+- [01_canon/wiki/117.wiki.txt](<01_canon/wiki/117.wiki.txt>) — 파난 제국
+- [01_canon/wiki/118.wiki.txt](<01_canon/wiki/118.wiki.txt>) — 우주 통로
+- [01_canon/wiki/121.wiki.txt](<01_canon/wiki/121.wiki.txt>) — 초차원로 관문 기술
+- [01_canon/wiki/122.wiki.txt](<01_canon/wiki/122.wiki.txt>) — 차원 관문
+- [01_canon/wiki/123.wiki.txt](<01_canon/wiki/123.wiki.txt>) — 난쟁이
+- [01_canon/wiki/124.wiki.txt](<01_canon/wiki/124.wiki.txt>) — 드워프
+- [01_canon/wiki/125.wiki.txt](<01_canon/wiki/125.wiki.txt>) — 넬라누스 연합국
+- [01_canon/wiki/126.wiki.txt](<01_canon/wiki/126.wiki.txt>) — 나르팡간의 사냥꾼들
+- [01_canon/wiki/127.wiki.txt](<01_canon/wiki/127.wiki.txt>) — 나르팡간의 사냥꾼
+- [01_canon/wiki/128.wiki.txt](<01_canon/wiki/128.wiki.txt>) — 웜홀
+- [01_canon/wiki/129.wiki.txt](<01_canon/wiki/129.wiki.txt>) — 트라이퀘트러 순수 교단
+- [01_canon/wiki/13.wiki.txt](<01_canon/wiki/13.wiki.txt>) — 파난
+- [01_canon/wiki/130.wiki.txt](<01_canon/wiki/130.wiki.txt>) — 우주 갈고리
+- [01_canon/wiki/131.wiki.txt](<01_canon/wiki/131.wiki.txt>) — 천사
+- [01_canon/wiki/132.wiki.txt](<01_canon/wiki/132.wiki.txt>) — 반전 물질 생물
+- [01_canon/wiki/133.wiki.txt](<01_canon/wiki/133.wiki.txt>) — 노기온 공동체
+- [01_canon/wiki/134.wiki.txt](<01_canon/wiki/134.wiki.txt>) — 초능력
+- [01_canon/wiki/136.wiki.txt](<01_canon/wiki/136.wiki.txt>) — 반전계
+- [01_canon/wiki/137.wiki.txt](<01_canon/wiki/137.wiki.txt>) — 리빌 자유 무역 동맹
+- [01_canon/wiki/138.wiki.txt](<01_canon/wiki/138.wiki.txt>) — 선각자
+- [01_canon/wiki/139.wiki.txt](<01_canon/wiki/139.wiki.txt>) — 자귀뿌리
+- [01_canon/wiki/140.wiki.txt](<01_canon/wiki/140.wiki.txt>) — 스컬 스페이드
+- [01_canon/wiki/141.wiki.txt](<01_canon/wiki/141.wiki.txt>) — 미추홀 그룹
+- [01_canon/wiki/142.wiki.txt](<01_canon/wiki/142.wiki.txt>) — 미추홀 그룹 특수 품질 관리과
+- [01_canon/wiki/143.wiki.txt](<01_canon/wiki/143.wiki.txt>) — 리빌 민주 공화국
+- [01_canon/wiki/144.wiki.txt](<01_canon/wiki/144.wiki.txt>) — 철쭉의 교단
+- [01_canon/wiki/145.wiki.txt](<01_canon/wiki/145.wiki.txt>) — 인디아나 찰스
+- [01_canon/wiki/147.wiki.txt](<01_canon/wiki/147.wiki.txt>) — 아리온 우편 사업
+- [01_canon/wiki/148.wiki.txt](<01_canon/wiki/148.wiki.txt>) — 자유 대전
+- [01_canon/wiki/149.wiki.txt](<01_canon/wiki/149.wiki.txt>) — 백검
+- [01_canon/wiki/15.wiki.txt](<01_canon/wiki/15.wiki.txt>) — 문명의 고리
+- [01_canon/wiki/150.wiki.txt](<01_canon/wiki/150.wiki.txt>) — 단체
+- [01_canon/wiki/151.wiki.txt](<01_canon/wiki/151.wiki.txt>) — 경제
+- [01_canon/wiki/153.wiki.txt](<01_canon/wiki/153.wiki.txt>) — 넬라누스
+- [01_canon/wiki/155.wiki.txt](<01_canon/wiki/155.wiki.txt>) — R-12 패스트호크
+- [01_canon/wiki/156.wiki.txt](<01_canon/wiki/156.wiki.txt>) — 다이버즈
+- [01_canon/wiki/157.wiki.txt](<01_canon/wiki/157.wiki.txt>) — 신성술
+- [01_canon/wiki/158.wiki.txt](<01_canon/wiki/158.wiki.txt>) — 진
+- [01_canon/wiki/159.wiki.txt](<01_canon/wiki/159.wiki.txt>) — 진리협회
+- [01_canon/wiki/16.wiki.txt](<01_canon/wiki/16.wiki.txt>) — 반전 세계
+- [01_canon/wiki/160.wiki.txt](<01_canon/wiki/160.wiki.txt>) — 광배
+- [01_canon/wiki/161.wiki.txt](<01_canon/wiki/161.wiki.txt>) — 반전 물질 구조체
+- [01_canon/wiki/162.wiki.txt](<01_canon/wiki/162.wiki.txt>) — 마나 램프
+- [01_canon/wiki/163.wiki.txt](<01_canon/wiki/163.wiki.txt>) — 모순 억제
+- [01_canon/wiki/164.wiki.txt](<01_canon/wiki/164.wiki.txt>) — 위대한 시간선
+- [01_canon/wiki/167.wiki.txt](<01_canon/wiki/167.wiki.txt>) — 고대용
+- [01_canon/wiki/168.wiki.txt](<01_canon/wiki/168.wiki.txt>) — 비룡
+- [01_canon/wiki/169.wiki.txt](<01_canon/wiki/169.wiki.txt>) — 체인질링
+- [01_canon/wiki/17.wiki.txt](<01_canon/wiki/17.wiki.txt>) — 마정석
+- [01_canon/wiki/170.wiki.txt](<01_canon/wiki/170.wiki.txt>) — 흉물스러운 영혼들
+- [01_canon/wiki/171.wiki.txt](<01_canon/wiki/171.wiki.txt>) — 걷는 시체
+- [01_canon/wiki/172.wiki.txt](<01_canon/wiki/172.wiki.txt>) — 좀비
+- [01_canon/wiki/173.wiki.txt](<01_canon/wiki/173.wiki.txt>) — 신비학
+- [01_canon/wiki/174.wiki.txt](<01_canon/wiki/174.wiki.txt>) — 아이-비
+- [01_canon/wiki/175.wiki.txt](<01_canon/wiki/175.wiki.txt>) — 펠로메틴
+- [01_canon/wiki/176.wiki.txt](<01_canon/wiki/176.wiki.txt>) — 근원의 언어
+- [01_canon/wiki/177.wiki.txt](<01_canon/wiki/177.wiki.txt>) — 베어볼프 부대
+- [01_canon/wiki/178.wiki.txt](<01_canon/wiki/178.wiki.txt>) — 후마니타스
+- [01_canon/wiki/179.wiki.txt](<01_canon/wiki/179.wiki.txt>) — 브루트급 우주 구축함
+- [01_canon/wiki/18.wiki.txt](<01_canon/wiki/18.wiki.txt>) — 정령
+- [01_canon/wiki/180.wiki.txt](<01_canon/wiki/180.wiki.txt>) — 브루트급 우주 순양함
+- [01_canon/wiki/181.wiki.txt](<01_canon/wiki/181.wiki.txt>) — 컨베이어 항성계
+- [01_canon/wiki/182.wiki.txt](<01_canon/wiki/182.wiki.txt>) — 앙코르 행성계
+- [01_canon/wiki/183.wiki.txt](<01_canon/wiki/183.wiki.txt>) — 콜로서스
+- [01_canon/wiki/184.wiki.txt](<01_canon/wiki/184.wiki.txt>) — 무명사
+- [01_canon/wiki/185.wiki.txt](<01_canon/wiki/185.wiki.txt>) — 퓨리델 왕국
+- [01_canon/wiki/186.wiki.txt](<01_canon/wiki/186.wiki.txt>) — 안티 스피릿 합금
+- [01_canon/wiki/187.wiki.txt](<01_canon/wiki/187.wiki.txt>) — 영혼석
+- [01_canon/wiki/188.wiki.txt](<01_canon/wiki/188.wiki.txt>) — 안티 누멘
+- [01_canon/wiki/189.wiki.txt](<01_canon/wiki/189.wiki.txt>) — 몬테베르디 행성계
+- [01_canon/wiki/19.wiki.txt](<01_canon/wiki/19.wiki.txt>) — 이능
+- [01_canon/wiki/190.wiki.txt](<01_canon/wiki/190.wiki.txt>) — 무림
+- [01_canon/wiki/191.wiki.txt](<01_canon/wiki/191.wiki.txt>) — 오리콘
+- [01_canon/wiki/192.wiki.txt](<01_canon/wiki/192.wiki.txt>) — 아다만틴
+- [01_canon/wiki/193.wiki.txt](<01_canon/wiki/193.wiki.txt>) — 미스랄
+- [01_canon/wiki/194.wiki.txt](<01_canon/wiki/194.wiki.txt>) — 다이달로스 마동 갑주
+- [01_canon/wiki/195.wiki.txt](<01_canon/wiki/195.wiki.txt>) — 볼가 행성계
+- [01_canon/wiki/196.wiki.txt](<01_canon/wiki/196.wiki.txt>) — 라프라첼 사회주의 연방
+- [01_canon/wiki/197.wiki.txt](<01_canon/wiki/197.wiki.txt>) — 가르드 온라인
+- [01_canon/wiki/198.wiki.txt](<01_canon/wiki/198.wiki.txt>) — 용인
+- [01_canon/wiki/199.wiki.txt](<01_canon/wiki/199.wiki.txt>) — 엘프
+- [01_canon/wiki/2.wiki.txt](<01_canon/wiki/2.wiki.txt>) — 대문
+- [01_canon/wiki/200.wiki.txt](<01_canon/wiki/200.wiki.txt>) — 틈새
+- [01_canon/wiki/201.wiki.txt](<01_canon/wiki/201.wiki.txt>) — 수인
+- [01_canon/wiki/202.wiki.txt](<01_canon/wiki/202.wiki.txt>) — 비앙토스 행성계
+- [01_canon/wiki/203.wiki.txt](<01_canon/wiki/203.wiki.txt>) — 수액 순례
+- [01_canon/wiki/204.wiki.txt](<01_canon/wiki/204.wiki.txt>) — 협정 세계시
+- [01_canon/wiki/205.wiki.txt](<01_canon/wiki/205.wiki.txt>) — 에고
+- [01_canon/wiki/206.wiki.txt](<01_canon/wiki/206.wiki.txt>) — 퓨리델
+- [01_canon/wiki/207.wiki.txt](<01_canon/wiki/207.wiki.txt>) — 블래스터 과두정
+- [01_canon/wiki/208.wiki.txt](<01_canon/wiki/208.wiki.txt>) — 블래스터
+- [01_canon/wiki/209.wiki.txt](<01_canon/wiki/209.wiki.txt>) — 딜리어스 왕국
+- [01_canon/wiki/21.wiki.txt](<01_canon/wiki/21.wiki.txt>) — 유니그랄텐 왕국
+- [01_canon/wiki/210.wiki.txt](<01_canon/wiki/210.wiki.txt>) — 화연성
+- [01_canon/wiki/211.wiki.txt](<01_canon/wiki/211.wiki.txt>) — 지즈
+- [01_canon/wiki/212.wiki.txt](<01_canon/wiki/212.wiki.txt>) — 원천석
+- [01_canon/wiki/213.wiki.txt](<01_canon/wiki/213.wiki.txt>) — 사이나이트
+- [01_canon/wiki/214.wiki.txt](<01_canon/wiki/214.wiki.txt>) — 사쿠라 별 왕국
+- [01_canon/wiki/215.wiki.txt](<01_canon/wiki/215.wiki.txt>) — 사쿠라 제도
+- [01_canon/wiki/217.wiki.txt](<01_canon/wiki/217.wiki.txt>) — 흡혈귀
+- [01_canon/wiki/218.wiki.txt](<01_canon/wiki/218.wiki.txt>) — 뱀파이어
+- [01_canon/wiki/219.wiki.txt](<01_canon/wiki/219.wiki.txt>) — 쿠 람카 공동체
+- [01_canon/wiki/22.wiki.txt](<01_canon/wiki/22.wiki.txt>) — 유니그랄텐 사회주의 공화국
+- [01_canon/wiki/220.wiki.txt](<01_canon/wiki/220.wiki.txt>) — 쿠람카 공동체
+- [01_canon/wiki/221.wiki.txt](<01_canon/wiki/221.wiki.txt>) — 쿠람카
+- [01_canon/wiki/222.wiki.txt](<01_canon/wiki/222.wiki.txt>) — 윈드테일 공방
+- [01_canon/wiki/223.wiki.txt](<01_canon/wiki/223.wiki.txt>) — 슬라임
+- [01_canon/wiki/224.wiki.txt](<01_canon/wiki/224.wiki.txt>) — 짜라투스트라 성계
+- [01_canon/wiki/225.wiki.txt](<01_canon/wiki/225.wiki.txt>) — 짜라투스트라 사건
+- [01_canon/wiki/226.wiki.txt](<01_canon/wiki/226.wiki.txt>) — 구울
+- [01_canon/wiki/227.wiki.txt](<01_canon/wiki/227.wiki.txt>) — 모험가 동맹
+- [01_canon/wiki/228.wiki.txt](<01_canon/wiki/228.wiki.txt>) — 은하 의회
+- [01_canon/wiki/229.wiki.txt](<01_canon/wiki/229.wiki.txt>) — 은하 회의
+- [01_canon/wiki/23.wiki.txt](<01_canon/wiki/23.wiki.txt>) — 보일 기사 연합국
+- [01_canon/wiki/230.wiki.txt](<01_canon/wiki/230.wiki.txt>) — 리바이어선
+- [01_canon/wiki/231.wiki.txt](<01_canon/wiki/231.wiki.txt>) — 강철의 수도사
+- [01_canon/wiki/232.wiki.txt](<01_canon/wiki/232.wiki.txt>) — 사쿠라
+- [01_canon/wiki/233.wiki.txt](<01_canon/wiki/233.wiki.txt>) — 인간
+- [01_canon/wiki/235.wiki.txt](<01_canon/wiki/235.wiki.txt>) — 로랑도 마법 교육 대학
+- [01_canon/wiki/236.wiki.txt](<01_canon/wiki/236.wiki.txt>) — 우천 도장
+- [01_canon/wiki/237.wiki.txt](<01_canon/wiki/237.wiki.txt>) — 수염용
+- [01_canon/wiki/238.wiki.txt](<01_canon/wiki/238.wiki.txt>) — 운룡
+- [01_canon/wiki/239.wiki.txt](<01_canon/wiki/239.wiki.txt>) — 세계수
+- [01_canon/wiki/240.wiki.txt](<01_canon/wiki/240.wiki.txt>) — 실피에타 구축함
+- [01_canon/wiki/241.wiki.txt](<01_canon/wiki/241.wiki.txt>) — 아르고급 우주 모함
+- [01_canon/wiki/242.wiki.txt](<01_canon/wiki/242.wiki.txt>) — 야수 연맹
+- [01_canon/wiki/243.wiki.txt](<01_canon/wiki/243.wiki.txt>) — 아르쉬베르 행성계
+- [01_canon/wiki/244.wiki.txt](<01_canon/wiki/244.wiki.txt>) — 아우르네스 행성계
+- [01_canon/wiki/245.wiki.txt](<01_canon/wiki/245.wiki.txt>) — 아이리스 행성계
+- [01_canon/wiki/246.wiki.txt](<01_canon/wiki/246.wiki.txt>) — 아델 문화 박물관
+- [01_canon/wiki/247.wiki.txt](<01_canon/wiki/247.wiki.txt>) — 은하 보존단
+- [01_canon/wiki/248.wiki.txt](<01_canon/wiki/248.wiki.txt>) — 고블린
+- [01_canon/wiki/249.wiki.txt](<01_canon/wiki/249.wiki.txt>) — 바스커빌 분견대
+- [01_canon/wiki/25.wiki.txt](<01_canon/wiki/25.wiki.txt>) — 보일
+- [01_canon/wiki/250.wiki.txt](<01_canon/wiki/250.wiki.txt>) — 마리아나 왕국
+- [01_canon/wiki/251.wiki.txt](<01_canon/wiki/251.wiki.txt>) — 팽배수
+- [01_canon/wiki/252.wiki.txt](<01_canon/wiki/252.wiki.txt>) — 결계술
+- [01_canon/wiki/253.wiki.txt](<01_canon/wiki/253.wiki.txt>) — 용암 거인
+- [01_canon/wiki/254.wiki.txt](<01_canon/wiki/254.wiki.txt>) — 마란
+- [01_canon/wiki/255.wiki.txt](<01_canon/wiki/255.wiki.txt>) — 움타리아 행성계
+- [01_canon/wiki/256.wiki.txt](<01_canon/wiki/256.wiki.txt>) — 유살리스 제국
+- [01_canon/wiki/257.wiki.txt](<01_canon/wiki/257.wiki.txt>) — 로랑도
+- [01_canon/wiki/258.wiki.txt](<01_canon/wiki/258.wiki.txt>) — 후미니타스
+- [01_canon/wiki/259.wiki.txt](<01_canon/wiki/259.wiki.txt>) — 선인
+- [01_canon/wiki/26.wiki.txt](<01_canon/wiki/26.wiki.txt>) — 미먼
+- [01_canon/wiki/260.wiki.txt](<01_canon/wiki/260.wiki.txt>) — 선도교
+- [01_canon/wiki/261.wiki.txt](<01_canon/wiki/261.wiki.txt>) — 태양제국
+- [01_canon/wiki/262.wiki.txt](<01_canon/wiki/262.wiki.txt>) — 네크로아 스캐럽
+- [01_canon/wiki/263.wiki.txt](<01_canon/wiki/263.wiki.txt>) — 아델
+- [01_canon/wiki/264.wiki.txt](<01_canon/wiki/264.wiki.txt>) — 모험가
+- [01_canon/wiki/266.wiki.txt](<01_canon/wiki/266.wiki.txt>) — 우주 항해
+- [01_canon/wiki/267.wiki.txt](<01_canon/wiki/267.wiki.txt>) — 우주전
+- [01_canon/wiki/269.wiki.txt](<01_canon/wiki/269.wiki.txt>) — 군사
+- [01_canon/wiki/270.wiki.txt](<01_canon/wiki/270.wiki.txt>) — 골렘
+- [01_canon/wiki/271.wiki.txt](<01_canon/wiki/271.wiki.txt>) — 보행 병기
+- [01_canon/wiki/272.wiki.txt](<01_canon/wiki/272.wiki.txt>) — 중재관
+- [01_canon/wiki/273.wiki.txt](<01_canon/wiki/273.wiki.txt>) — 우주법
+- [01_canon/wiki/274.wiki.txt](<01_canon/wiki/274.wiki.txt>) — 피레아 행성계
+- [01_canon/wiki/275.wiki.txt](<01_canon/wiki/275.wiki.txt>) — 텐구
+- [01_canon/wiki/276.wiki.txt](<01_canon/wiki/276.wiki.txt>) — 아디브 행성계
+- [01_canon/wiki/277.wiki.txt](<01_canon/wiki/277.wiki.txt>) — 카자치야 행성계
+- [01_canon/wiki/278.wiki.txt](<01_canon/wiki/278.wiki.txt>) — 거인
+- [01_canon/wiki/279.wiki.txt](<01_canon/wiki/279.wiki.txt>) — 트롤레 왕국
+- [01_canon/wiki/280.wiki.txt](<01_canon/wiki/280.wiki.txt>) — 트롤
+- [01_canon/wiki/281.wiki.txt](<01_canon/wiki/281.wiki.txt>) — 요정
+- [01_canon/wiki/282.wiki.txt](<01_canon/wiki/282.wiki.txt>) — 아마란스
+- [01_canon/wiki/283.wiki.txt](<01_canon/wiki/283.wiki.txt>) — 엘로힘
+- [01_canon/wiki/284.wiki.txt](<01_canon/wiki/284.wiki.txt>) — 갈까마귀 전투기
+- [01_canon/wiki/285.wiki.txt](<01_canon/wiki/285.wiki.txt>) — 상어 보안 특무대
+- [01_canon/wiki/286.wiki.txt](<01_canon/wiki/286.wiki.txt>) — 상어 특수부대
+- [01_canon/wiki/287.wiki.txt](<01_canon/wiki/287.wiki.txt>) — 유프리스
+- [01_canon/wiki/288.wiki.txt](<01_canon/wiki/288.wiki.txt>) — 흑마도 제국
+- [01_canon/wiki/289.wiki.txt](<01_canon/wiki/289.wiki.txt>) — 뿔토끼
+- [01_canon/wiki/290.wiki.txt](<01_canon/wiki/290.wiki.txt>) — 두정갑 강화 동력복
+- [01_canon/wiki/291.wiki.txt](<01_canon/wiki/291.wiki.txt>) — 아수라
+- [01_canon/wiki/292.wiki.txt](<01_canon/wiki/292.wiki.txt>) — 프란츠 샤버
+- [01_canon/wiki/293.wiki.txt](<01_canon/wiki/293.wiki.txt>) — 칼레아코 비틀
+- [01_canon/wiki/294.wiki.txt](<01_canon/wiki/294.wiki.txt>) — 로샬로프 제국
+- [01_canon/wiki/295.wiki.txt](<01_canon/wiki/295.wiki.txt>) — 세이렌
+- [01_canon/wiki/296.wiki.txt](<01_canon/wiki/296.wiki.txt>) — 기술
+- [01_canon/wiki/298.wiki.txt](<01_canon/wiki/298.wiki.txt>) — 두뇌 복제
+- [01_canon/wiki/299.wiki.txt](<01_canon/wiki/299.wiki.txt>) — 방어 장벽
+- [01_canon/wiki/300.wiki.txt](<01_canon/wiki/300.wiki.txt>) — 차원파
+- [01_canon/wiki/301.wiki.txt](<01_canon/wiki/301.wiki.txt>) — 차원파 감지 기술
+- [01_canon/wiki/302.wiki.txt](<01_canon/wiki/302.wiki.txt>) — 타임 패러독스
+- [01_canon/wiki/303.wiki.txt](<01_canon/wiki/303.wiki.txt>) — 보존 수면
+- [01_canon/wiki/305.wiki.txt](<01_canon/wiki/305.wiki.txt>) — 반전세계학
+- [01_canon/wiki/306.wiki.txt](<01_canon/wiki/306.wiki.txt>) — 우주 항행
+- [01_canon/wiki/307.wiki.txt](<01_canon/wiki/307.wiki.txt>) — 하이퍼레인
+- [01_canon/wiki/308.wiki.txt](<01_canon/wiki/308.wiki.txt>) — 마케
+- [01_canon/wiki/309.wiki.txt](<01_canon/wiki/309.wiki.txt>) — 강화 동력복
+- [01_canon/wiki/310.wiki.txt](<01_canon/wiki/310.wiki.txt>) — 반전 물질 공학
+- [01_canon/wiki/311.wiki.txt](<01_canon/wiki/311.wiki.txt>) — 마도 공학
+- [01_canon/wiki/312.wiki.txt](<01_canon/wiki/312.wiki.txt>) — 갑사
+- [01_canon/wiki/313.wiki.txt](<01_canon/wiki/313.wiki.txt>) — 마법 지팡이
+- [01_canon/wiki/314.wiki.txt](<01_canon/wiki/314.wiki.txt>) — 만디브리움
+- [01_canon/wiki/315.wiki.txt](<01_canon/wiki/315.wiki.txt>) — 방어막
+- [01_canon/wiki/316.wiki.txt](<01_canon/wiki/316.wiki.txt>) — 파울 막시밀리안 스루치나
+- [01_canon/wiki/317.wiki.txt](<01_canon/wiki/317.wiki.txt>) — 굴란드르 본 차임
+- [01_canon/wiki/318.wiki.txt](<01_canon/wiki/318.wiki.txt>) — 다글리람
+- [01_canon/wiki/319.wiki.txt](<01_canon/wiki/319.wiki.txt>) — 이반
+- [01_canon/wiki/320.wiki.txt](<01_canon/wiki/320.wiki.txt>) — 정보 수송
+- [01_canon/wiki/321.wiki.txt](<01_canon/wiki/321.wiki.txt>) — 전자 두뇌
+- [01_canon/wiki/322.wiki.txt](<01_canon/wiki/322.wiki.txt>) — 아녹
+- [01_canon/wiki/323.wiki.txt](<01_canon/wiki/323.wiki.txt>) — 정령 신앙
+- [01_canon/wiki/324.wiki.txt](<01_canon/wiki/324.wiki.txt>) — 초광속 통신
+- [01_canon/wiki/325.wiki.txt](<01_canon/wiki/325.wiki.txt>) — 피 신앙
+- [01_canon/wiki/327.wiki.txt](<01_canon/wiki/327.wiki.txt>) — 리치
+- [01_canon/wiki/328.wiki.txt](<01_canon/wiki/328.wiki.txt>) — 궤도 폭격
+- [01_canon/wiki/329.wiki.txt](<01_canon/wiki/329.wiki.txt>) — 송싱 행성계
+- [01_canon/wiki/330.wiki.txt](<01_canon/wiki/330.wiki.txt>) — 치우
+- [01_canon/wiki/331.wiki.txt](<01_canon/wiki/331.wiki.txt>) — 주쑤 행성계
+- [01_canon/wiki/332.wiki.txt](<01_canon/wiki/332.wiki.txt>) — 소환술사 카드 게임
+- [01_canon/wiki/333.wiki.txt](<01_canon/wiki/333.wiki.txt>) — 놀
+- [01_canon/wiki/335.wiki.txt](<01_canon/wiki/335.wiki.txt>) — 역사
+- [01_canon/wiki/338.wiki.txt](<01_canon/wiki/338.wiki.txt>) — 멸망
+- [01_canon/wiki/339.wiki.txt](<01_canon/wiki/339.wiki.txt>) — 어룡
+- [01_canon/wiki/340.wiki.txt](<01_canon/wiki/340.wiki.txt>) — 이능 차단
+- [01_canon/wiki/341.wiki.txt](<01_canon/wiki/341.wiki.txt>) — 아카르 칸국
+- [01_canon/wiki/342.wiki.txt](<01_canon/wiki/342.wiki.txt>) — 사브로스
+- [01_canon/wiki/343.wiki.txt](<01_canon/wiki/343.wiki.txt>) — 황금 가지 왕국
+- [01_canon/wiki/344.wiki.txt](<01_canon/wiki/344.wiki.txt>) — 네소스 행성계
+- [01_canon/wiki/345.wiki.txt](<01_canon/wiki/345.wiki.txt>) — 폴라노 연맹
+- [01_canon/wiki/346.wiki.txt](<01_canon/wiki/346.wiki.txt>) — 공양의 전투
+- [01_canon/wiki/347.wiki.txt](<01_canon/wiki/347.wiki.txt>) — 현율
+- [01_canon/wiki/348.wiki.txt](<01_canon/wiki/348.wiki.txt>) — 이능 공학
+- [01_canon/wiki/349.wiki.txt](<01_canon/wiki/349.wiki.txt>) — 폴라노 제국
+- [01_canon/wiki/35.wiki.txt](<01_canon/wiki/35.wiki.txt>) — 드레이크
+- [01_canon/wiki/350.wiki.txt](<01_canon/wiki/350.wiki.txt>) — 브랑티아 마법 사관
+- [01_canon/wiki/351.wiki.txt](<01_canon/wiki/351.wiki.txt>) — 유니그랄텐 검은 탄환 사수대
+- [01_canon/wiki/352.wiki.txt](<01_canon/wiki/352.wiki.txt>) — 변경 우주
+- [01_canon/wiki/353.wiki.txt](<01_canon/wiki/353.wiki.txt>) — 성배 기사단
+- [01_canon/wiki/354.wiki.txt](<01_canon/wiki/354.wiki.txt>) — 문화
+- [01_canon/wiki/356.wiki.txt](<01_canon/wiki/356.wiki.txt>) — 칸 더 블러드비어러
+- [01_canon/wiki/357.wiki.txt](<01_canon/wiki/357.wiki.txt>) — 고르기스 신앙
+- [01_canon/wiki/358.wiki.txt](<01_canon/wiki/358.wiki.txt>) — 쿼리오투스 행성계
+- [01_canon/wiki/359.wiki.txt](<01_canon/wiki/359.wiki.txt>) — 모래벌레
+- [01_canon/wiki/360.wiki.txt](<01_canon/wiki/360.wiki.txt>) — 샌드윔
+- [01_canon/wiki/361.wiki.txt](<01_canon/wiki/361.wiki.txt>) — 에헤카틀
+- [01_canon/wiki/362.wiki.txt](<01_canon/wiki/362.wiki.txt>) — 파충인류
+- [01_canon/wiki/363.wiki.txt](<01_canon/wiki/363.wiki.txt>) — 래비터
+- [01_canon/wiki/364.wiki.txt](<01_canon/wiki/364.wiki.txt>) — 구름 가스
+- [01_canon/wiki/365.wiki.txt](<01_canon/wiki/365.wiki.txt>) — 테라포밍
+- [01_canon/wiki/366.wiki.txt](<01_canon/wiki/366.wiki.txt>) — 파난 신성 우주 제국
+- [01_canon/wiki/367.wiki.txt](<01_canon/wiki/367.wiki.txt>) — 그리폰
+- [01_canon/wiki/368.wiki.txt](<01_canon/wiki/368.wiki.txt>) — 야테베오
+- [01_canon/wiki/369.wiki.txt](<01_canon/wiki/369.wiki.txt>) — 반딧불 벌
+- [01_canon/wiki/37.wiki.txt](<01_canon/wiki/37.wiki.txt>) — 유니그랄텐
+- [01_canon/wiki/370.wiki.txt](<01_canon/wiki/370.wiki.txt>) — 칼날 거미
+- [01_canon/wiki/371.wiki.txt](<01_canon/wiki/371.wiki.txt>) — 해츨러
+- [01_canon/wiki/372.wiki.txt](<01_canon/wiki/372.wiki.txt>) — 황제 게
+- [01_canon/wiki/373.wiki.txt](<01_canon/wiki/373.wiki.txt>) — 텔레그리아스 그레이
+- [01_canon/wiki/374.wiki.txt](<01_canon/wiki/374.wiki.txt>) — 늑대 상어
+- [01_canon/wiki/375.wiki.txt](<01_canon/wiki/375.wiki.txt>) — 가야
+- [01_canon/wiki/376.wiki.txt](<01_canon/wiki/376.wiki.txt>) — 프로토버스 신드롬
+- [01_canon/wiki/380.wiki.txt](<01_canon/wiki/380.wiki.txt>) — 성계
+- [01_canon/wiki/382.wiki.txt](<01_canon/wiki/382.wiki.txt>) — 하디아 성계
+- [01_canon/wiki/385.wiki.txt](<01_canon/wiki/385.wiki.txt>) — 아키르누스 행성계
+- [01_canon/wiki/387.wiki.txt](<01_canon/wiki/387.wiki.txt>) — 모험가 뉴스 네트워크
+- [01_canon/wiki/388.wiki.txt](<01_canon/wiki/388.wiki.txt>) — ANN
+- [01_canon/wiki/389.wiki.txt](<01_canon/wiki/389.wiki.txt>) — 내우주 문학 협회
+- [01_canon/wiki/39.wiki.txt](<01_canon/wiki/39.wiki.txt>) — 리빌
+- [01_canon/wiki/390.wiki.txt](<01_canon/wiki/390.wiki.txt>) — 코카트리스
+- [01_canon/wiki/391.wiki.txt](<01_canon/wiki/391.wiki.txt>) — 실반 성계
+- [01_canon/wiki/397.wiki.txt](<01_canon/wiki/397.wiki.txt>) — 굿 맨 컴퍼니
+- [01_canon/wiki/400.wiki.txt](<01_canon/wiki/400.wiki.txt>) — 프론타이르 행성계
+- [01_canon/wiki/401.wiki.txt](<01_canon/wiki/401.wiki.txt>) — 브랑티아
+- [01_canon/wiki/403.wiki.txt](<01_canon/wiki/403.wiki.txt>) — 로스먼 마틴
+- [01_canon/wiki/405.wiki.txt](<01_canon/wiki/405.wiki.txt>) — 두정갑
+- [01_canon/wiki/407.wiki.txt](<01_canon/wiki/407.wiki.txt>) — 소환술사 월드 챔피언쉽
+- [01_canon/wiki/41.wiki.txt](<01_canon/wiki/41.wiki.txt>) — 진리 협회
+- [01_canon/wiki/410.wiki.txt](<01_canon/wiki/410.wiki.txt>) — 종교
+- [01_canon/wiki/411.wiki.txt](<01_canon/wiki/411.wiki.txt>) — 마리아나 크라켄
+- [01_canon/wiki/412.wiki.txt](<01_canon/wiki/412.wiki.txt>) — 코랄트론
+- [01_canon/wiki/413.wiki.txt](<01_canon/wiki/413.wiki.txt>) — 사가
+- [01_canon/wiki/414.wiki.txt](<01_canon/wiki/414.wiki.txt>) — 코볼트
+- [01_canon/wiki/415.wiki.txt](<01_canon/wiki/415.wiki.txt>) — 유니그랄텐 패권국
+- [01_canon/wiki/416.wiki.txt](<01_canon/wiki/416.wiki.txt>) — 귀황국
+- [01_canon/wiki/418.wiki.txt](<01_canon/wiki/418.wiki.txt>) — 플로터
+- [01_canon/wiki/419.wiki.txt](<01_canon/wiki/419.wiki.txt>) — 그레이
+- [01_canon/wiki/420.wiki.txt](<01_canon/wiki/420.wiki.txt>) — 보일 기사 연맹
+- [01_canon/wiki/421.wiki.txt](<01_canon/wiki/421.wiki.txt>) — 아이즈반
+- [01_canon/wiki/424.wiki.txt](<01_canon/wiki/424.wiki.txt>) — 상어 특전부대
+- [01_canon/wiki/425.wiki.txt](<01_canon/wiki/425.wiki.txt>) — 파텔루스급 우주 구축함
+- [01_canon/wiki/426.wiki.txt](<01_canon/wiki/426.wiki.txt>) — 역사 관련 문서 목록
+- [01_canon/wiki/427.wiki.txt](<01_canon/wiki/427.wiki.txt>) — 아즈하르 술탄국
+- [01_canon/wiki/428.wiki.txt](<01_canon/wiki/428.wiki.txt>) — 컨스텔레이션
+- [01_canon/wiki/429.wiki.txt](<01_canon/wiki/429.wiki.txt>) — 솔라리움 행성계
+- [01_canon/wiki/43.wiki.txt](<01_canon/wiki/43.wiki.txt>) — 국가
+- [01_canon/wiki/430.wiki.txt](<01_canon/wiki/430.wiki.txt>) — 귀 황국
+- [01_canon/wiki/431.wiki.txt](<01_canon/wiki/431.wiki.txt>) — 무림맹
+- [01_canon/wiki/432.wiki.txt](<01_canon/wiki/432.wiki.txt>) — 우천 세가
+- [01_canon/wiki/433.wiki.txt](<01_canon/wiki/433.wiki.txt>) — 현자의 눈
+- [01_canon/wiki/434.wiki.txt](<01_canon/wiki/434.wiki.txt>) — 리빌 자유 민주주의 공화국
+- [01_canon/wiki/436.wiki.txt](<01_canon/wiki/436.wiki.txt>) — 즈하우저
+- [01_canon/wiki/437.wiki.txt](<01_canon/wiki/437.wiki.txt>) — 무툴루스 분쟁
+- [01_canon/wiki/439.wiki.txt](<01_canon/wiki/439.wiki.txt>) — 연대표
+- [01_canon/wiki/44.wiki.txt](<01_canon/wiki/44.wiki.txt>) — 키린 코노챠 제국
+- [01_canon/wiki/440.wiki.txt](<01_canon/wiki/440.wiki.txt>) — 두번째 자아
+- [01_canon/wiki/441.wiki.txt](<01_canon/wiki/441.wiki.txt>) — 아이슬레이프
+- [01_canon/wiki/449.wiki.txt](<01_canon/wiki/449.wiki.txt>) — 무툴루스 성계
+- [01_canon/wiki/45.wiki.txt](<01_canon/wiki/45.wiki.txt>) — 아카샤 은하계
+- [01_canon/wiki/451.wiki.txt](<01_canon/wiki/451.wiki.txt>) — 테스트
+- [01_canon/wiki/452.wiki.txt](<01_canon/wiki/452.wiki.txt>) — 미라
+- [01_canon/wiki/453.wiki.txt](<01_canon/wiki/453.wiki.txt>) — 동전풍뎅이
+- [01_canon/wiki/454.wiki.txt](<01_canon/wiki/454.wiki.txt>) — 태양 제국
+- [01_canon/wiki/455.wiki.txt](<01_canon/wiki/455.wiki.txt>) — 태양신교
+- [01_canon/wiki/457.wiki.txt](<01_canon/wiki/457.wiki.txt>) — 악마
+- [01_canon/wiki/46.wiki.txt](<01_canon/wiki/46.wiki.txt>) — 아카샤 은하
+- [01_canon/wiki/461.wiki.txt](<01_canon/wiki/461.wiki.txt>) — 가야군
+- [01_canon/wiki/464.wiki.txt](<01_canon/wiki/464.wiki.txt>) — 바니타스 행성계
+- [01_canon/wiki/466.wiki.txt](<01_canon/wiki/466.wiki.txt>) — 스툴루손 왕국
+- [01_canon/wiki/468.wiki.txt](<01_canon/wiki/468.wiki.txt>) — 스툴루손 왕국군
+- [01_canon/wiki/47.wiki.txt](<01_canon/wiki/47.wiki.txt>) — 티탄
+- [01_canon/wiki/475.wiki.txt](<01_canon/wiki/475.wiki.txt>) — 땅요정
+- [01_canon/wiki/476.wiki.txt](<01_canon/wiki/476.wiki.txt>) — 레프러콘 은행
+- [01_canon/wiki/477.wiki.txt](<01_canon/wiki/477.wiki.txt>) — 와이번
+- [01_canon/wiki/478.wiki.txt](<01_canon/wiki/478.wiki.txt>) — 드래곤
+- [01_canon/wiki/479.wiki.txt](<01_canon/wiki/479.wiki.txt>) — 고대룡
+- [01_canon/wiki/48.wiki.txt](<01_canon/wiki/48.wiki.txt>) — 리빌 자유 무역 연맹
+- [01_canon/wiki/480.wiki.txt](<01_canon/wiki/480.wiki.txt>) — 큐버스
+- [01_canon/wiki/481.wiki.txt](<01_canon/wiki/481.wiki.txt>) — 크로복클
+- [01_canon/wiki/482.wiki.txt](<01_canon/wiki/482.wiki.txt>) — 레르니안 히드라
+- [01_canon/wiki/483.wiki.txt](<01_canon/wiki/483.wiki.txt>) — 히드라
+- [01_canon/wiki/485.wiki.txt](<01_canon/wiki/485.wiki.txt>) — 리빌군
+- [01_canon/wiki/487.wiki.txt](<01_canon/wiki/487.wiki.txt>) — 리빌 자유민주주의 공화국
+- [01_canon/wiki/488.wiki.txt](<01_canon/wiki/488.wiki.txt>) — 텔레리움
+- [01_canon/wiki/49.wiki.txt](<01_canon/wiki/49.wiki.txt>) — 샹젤리제 가문
+- [01_canon/wiki/490.wiki.txt](<01_canon/wiki/490.wiki.txt>) — 무한 탐사 주식회사
+- [01_canon/wiki/491.wiki.txt](<01_canon/wiki/491.wiki.txt>) — 오만 성계
+- [01_canon/wiki/492.wiki.txt](<01_canon/wiki/492.wiki.txt>) — 루시우스 성계
+- [01_canon/wiki/493.wiki.txt](<01_canon/wiki/493.wiki.txt>) — 카이사르 행성
+- [01_canon/wiki/494.wiki.txt](<01_canon/wiki/494.wiki.txt>) — 로비고 성계
+- [01_canon/wiki/495.wiki.txt](<01_canon/wiki/495.wiki.txt>) — 헤토스 행성
+- [01_canon/wiki/496.wiki.txt](<01_canon/wiki/496.wiki.txt>) — 야쿠티아 행성계
+- [01_canon/wiki/497.wiki.txt](<01_canon/wiki/497.wiki.txt>) — 라디오사 성계
+- [01_canon/wiki/498.wiki.txt](<01_canon/wiki/498.wiki.txt>) — 무툴루스 행성
+- [01_canon/wiki/499.wiki.txt](<01_canon/wiki/499.wiki.txt>) — 보일 기사단
+- [01_canon/wiki/50.wiki.txt](<01_canon/wiki/50.wiki.txt>) — 로얄 글로브 경매회
+- [01_canon/wiki/502.wiki.txt](<01_canon/wiki/502.wiki.txt>) — 나하트 행성계
+- [01_canon/wiki/503.wiki.txt](<01_canon/wiki/503.wiki.txt>) — 코스테 행성계
+- [01_canon/wiki/504.wiki.txt](<01_canon/wiki/504.wiki.txt>) — 아이즈반 행성계
+- [01_canon/wiki/506.wiki.txt](<01_canon/wiki/506.wiki.txt>) — 보브와르 성계
+- [01_canon/wiki/507.wiki.txt](<01_canon/wiki/507.wiki.txt>) — 적하 성계
+- [01_canon/wiki/508.wiki.txt](<01_canon/wiki/508.wiki.txt>) — 신령 성계
+- [01_canon/wiki/509.wiki.txt](<01_canon/wiki/509.wiki.txt>) — 뉴 앤젤레스 행성계
+- [01_canon/wiki/51.wiki.txt](<01_canon/wiki/51.wiki.txt>) — 유한회사 명암
+- [01_canon/wiki/510.wiki.txt](<01_canon/wiki/510.wiki.txt>) — 하이디 성계
+- [01_canon/wiki/511.wiki.txt](<01_canon/wiki/511.wiki.txt>) — 브랑티아 성 왕국
+- [01_canon/wiki/512.wiki.txt](<01_canon/wiki/512.wiki.txt>) — 유니그랄텐 패권정
+- [01_canon/wiki/513.wiki.txt](<01_canon/wiki/513.wiki.txt>) — 미에츠 성계
+- [01_canon/wiki/514.wiki.txt](<01_canon/wiki/514.wiki.txt>) — 볼크 행성계
+- [01_canon/wiki/516.wiki.txt](<01_canon/wiki/516.wiki.txt>) — 정령왕의 분노
+- [01_canon/wiki/517.wiki.txt](<01_canon/wiki/517.wiki.txt>) — 파난 제국군
+- [01_canon/wiki/518.wiki.txt](<01_canon/wiki/518.wiki.txt>) — 리빌 연방군
+- [01_canon/wiki/519.wiki.txt](<01_canon/wiki/519.wiki.txt>) — 가야/가야군
+- [01_canon/wiki/52.wiki.txt](<01_canon/wiki/52.wiki.txt>) — 올림푸스 첨단 전투 체계 연구 프로젝트
+- [01_canon/wiki/520.wiki.txt](<01_canon/wiki/520.wiki.txt>) — 아르스 행성
+- [01_canon/wiki/521.wiki.txt](<01_canon/wiki/521.wiki.txt>) — 로스먼
+- [01_canon/wiki/522.wiki.txt](<01_canon/wiki/522.wiki.txt>) — 귀 황국군
+- [01_canon/wiki/523.wiki.txt](<01_canon/wiki/523.wiki.txt>) — 아르카디아
+- [01_canon/wiki/524.wiki.txt](<01_canon/wiki/524.wiki.txt>) — 자원
+- [01_canon/wiki/526.wiki.txt](<01_canon/wiki/526.wiki.txt>) — 루아나 행성
+- [01_canon/wiki/527.wiki.txt](<01_canon/wiki/527.wiki.txt>) — 루아나 나무 버섯
+- [01_canon/wiki/528.wiki.txt](<01_canon/wiki/528.wiki.txt>) — 유니그랄텐 국방군
+- [01_canon/wiki/529.wiki.txt](<01_canon/wiki/529.wiki.txt>) — 보알랫 행성
+- [01_canon/wiki/53.wiki.txt](<01_canon/wiki/53.wiki.txt>) — 올림푸스 체계
+- [01_canon/wiki/530.wiki.txt](<01_canon/wiki/530.wiki.txt>) — 피오네 행성
+- [01_canon/wiki/531.wiki.txt](<01_canon/wiki/531.wiki.txt>) — 윌리엄 제이든 시디스
+- [01_canon/wiki/532.wiki.txt](<01_canon/wiki/532.wiki.txt>) — 레일러
+- [01_canon/wiki/535.wiki.txt](<01_canon/wiki/535.wiki.txt>) — 리빌 항공 우주국
+- [01_canon/wiki/536.wiki.txt](<01_canon/wiki/536.wiki.txt>) — 센티랄 행성계
+- [01_canon/wiki/537.wiki.txt](<01_canon/wiki/537.wiki.txt>) — 스컬 다이버즈
+- [01_canon/wiki/538.wiki.txt](<01_canon/wiki/538.wiki.txt>) — 늑대인간
+- [01_canon/wiki/54.wiki.txt](<01_canon/wiki/54.wiki.txt>) — 고향 행성계
+- [01_canon/wiki/541.wiki.txt](<01_canon/wiki/541.wiki.txt>) — 글루나크
+- [01_canon/wiki/542.wiki.txt](<01_canon/wiki/542.wiki.txt>) — 콜 암스
+- [01_canon/wiki/543.wiki.txt](<01_canon/wiki/543.wiki.txt>) — 가고일
+- [01_canon/wiki/544.wiki.txt](<01_canon/wiki/544.wiki.txt>) — 헤이젤
+- [01_canon/wiki/545.wiki.txt](<01_canon/wiki/545.wiki.txt>) — 축퇴로
+- [01_canon/wiki/546.wiki.txt](<01_canon/wiki/546.wiki.txt>) — 파난 황제교
+- [01_canon/wiki/547.wiki.txt](<01_canon/wiki/547.wiki.txt>) — 성
+- [01_canon/wiki/548.wiki.txt](<01_canon/wiki/548.wiki.txt>) — 공허 신
+- [01_canon/wiki/549.wiki.txt](<01_canon/wiki/549.wiki.txt>) — 태평성왕
+- [01_canon/wiki/55.wiki.txt](<01_canon/wiki/55.wiki.txt>) — 고향 행성
+- [01_canon/wiki/550.wiki.txt](<01_canon/wiki/550.wiki.txt>) — 리베티아 스툴루손
+- [01_canon/wiki/551.wiki.txt](<01_canon/wiki/551.wiki.txt>) — 칼바스 행성
+- [01_canon/wiki/552.wiki.txt](<01_canon/wiki/552.wiki.txt>) — 개방
+- [01_canon/wiki/553.wiki.txt](<01_canon/wiki/553.wiki.txt>) — 하오문
+- [01_canon/wiki/554.wiki.txt](<01_canon/wiki/554.wiki.txt>) — 13일단
+- [01_canon/wiki/555.wiki.txt](<01_canon/wiki/555.wiki.txt>) — 신의 창
+- [01_canon/wiki/556.wiki.txt](<01_canon/wiki/556.wiki.txt>) — 당가
+- [01_canon/wiki/557.wiki.txt](<01_canon/wiki/557.wiki.txt>) — 마교
+- [01_canon/wiki/558.wiki.txt](<01_canon/wiki/558.wiki.txt>) — 스페이스크래프트
+- [01_canon/wiki/56.wiki.txt](<01_canon/wiki/56.wiki.txt>) — 행성 지도국 연맹
+- [01_canon/wiki/560.wiki.txt](<01_canon/wiki/560.wiki.txt>) — 구미호
+- [01_canon/wiki/561.wiki.txt](<01_canon/wiki/561.wiki.txt>) — 백연
+- [01_canon/wiki/562.wiki.txt](<01_canon/wiki/562.wiki.txt>) — 행성
+- [01_canon/wiki/563.wiki.txt](<01_canon/wiki/563.wiki.txt>) — 켄타우로스
+- [01_canon/wiki/564.wiki.txt](<01_canon/wiki/564.wiki.txt>) — 그렘린
+- [01_canon/wiki/565.wiki.txt](<01_canon/wiki/565.wiki.txt>) — 알루카드 사교회
+- [01_canon/wiki/566.wiki.txt](<01_canon/wiki/566.wiki.txt>) — 운명 문고
+- [01_canon/wiki/567.wiki.txt](<01_canon/wiki/567.wiki.txt>) — 항성술 학회
+- [01_canon/wiki/568.wiki.txt](<01_canon/wiki/568.wiki.txt>) — 오크
+- [01_canon/wiki/569.wiki.txt](<01_canon/wiki/569.wiki.txt>) — 정령술
+- [01_canon/wiki/57.wiki.txt](<01_canon/wiki/57.wiki.txt>) — 인간형 장갑 기계 체계
+- [01_canon/wiki/570.wiki.txt](<01_canon/wiki/570.wiki.txt>) — 아발론 시스템
+- [01_canon/wiki/571.wiki.txt](<01_canon/wiki/571.wiki.txt>) — 얼라이즈드
+- [01_canon/wiki/572.wiki.txt](<01_canon/wiki/572.wiki.txt>) — 임프
+- [01_canon/wiki/573.wiki.txt](<01_canon/wiki/573.wiki.txt>) — 정령화 마법
+- [01_canon/wiki/574.wiki.txt](<01_canon/wiki/574.wiki.txt>) — 반전세계
+- [01_canon/wiki/575.wiki.txt](<01_canon/wiki/575.wiki.txt>) — 번역 보주
+- [01_canon/wiki/576.wiki.txt](<01_canon/wiki/576.wiki.txt>) — 범언어 번역기
+- [01_canon/wiki/577.wiki.txt](<01_canon/wiki/577.wiki.txt>) — 아스트랄계
+- [01_canon/wiki/578.wiki.txt](<01_canon/wiki/578.wiki.txt>) — 유니그랄텐 정교회
+- [01_canon/wiki/579.wiki.txt](<01_canon/wiki/579.wiki.txt>) — 이능 각인
+- [01_canon/wiki/58.wiki.txt](<01_canon/wiki/58.wiki.txt>) — 인간형 장갑 기계
+- [01_canon/wiki/580.wiki.txt](<01_canon/wiki/580.wiki.txt>) — 홈월드
+- [01_canon/wiki/581.wiki.txt](<01_canon/wiki/581.wiki.txt>) — 엔터프라이즈급 우주 모함
+- [01_canon/wiki/582.wiki.txt](<01_canon/wiki/582.wiki.txt>) — 도깨비
+- [01_canon/wiki/585.wiki.txt](<01_canon/wiki/585.wiki.txt>) — 블러드팩 컴퍼니
+- [01_canon/wiki/586.wiki.txt](<01_canon/wiki/586.wiki.txt>) — 검은 영주
+- [01_canon/wiki/587.wiki.txt](<01_canon/wiki/587.wiki.txt>) — 제국부
+- [01_canon/wiki/588.wiki.txt](<01_canon/wiki/588.wiki.txt>) — 제승전
+- [01_canon/wiki/59.wiki.txt](<01_canon/wiki/59.wiki.txt>) — 올림푸스 첨단 전투 체계
+- [01_canon/wiki/590.wiki.txt](<01_canon/wiki/590.wiki.txt>) — 암흑 성도 교회
+- [01_canon/wiki/60.wiki.txt](<01_canon/wiki/60.wiki.txt>) — 올림푸스 프로젝트
+- [01_canon/wiki/600.wiki.txt](<01_canon/wiki/600.wiki.txt>) — 반딫불 벌
+- [01_canon/wiki/61.wiki.txt](<01_canon/wiki/61.wiki.txt>) — HAM
+- [01_canon/wiki/611.wiki.txt](<01_canon/wiki/611.wiki.txt>) — 솔라리스 행성계
+- [01_canon/wiki/62.wiki.txt](<01_canon/wiki/62.wiki.txt>) — 나이야 대 공동체
+- [01_canon/wiki/627.wiki.txt](<01_canon/wiki/627.wiki.txt>) — 모험가 연맹
+- [01_canon/wiki/628.wiki.txt](<01_canon/wiki/628.wiki.txt>) — 플로란
+- [01_canon/wiki/629.wiki.txt](<01_canon/wiki/629.wiki.txt>) — 동물
+- [01_canon/wiki/63.wiki.txt](<01_canon/wiki/63.wiki.txt>) — 무공
+- [01_canon/wiki/630.wiki.txt](<01_canon/wiki/630.wiki.txt>) — 통일물리론
+- [01_canon/wiki/631.wiki.txt](<01_canon/wiki/631.wiki.txt>) — 벨루인
+- [01_canon/wiki/633.wiki.txt](<01_canon/wiki/633.wiki.txt>) — 하프 큐버스
+- [01_canon/wiki/634.wiki.txt](<01_canon/wiki/634.wiki.txt>) — 프레반
+- [01_canon/wiki/635.wiki.txt](<01_canon/wiki/635.wiki.txt>) — 아키츠 공화국
+- [01_canon/wiki/636.wiki.txt](<01_canon/wiki/636.wiki.txt>) — 초광속 통신망
+- [01_canon/wiki/637.wiki.txt](<01_canon/wiki/637.wiki.txt>) — BearBear
+- [01_canon/wiki/639.wiki.txt](<01_canon/wiki/639.wiki.txt>) — 모험가 정보공유 '페리쿨룸'
+- [01_canon/wiki/64.wiki.txt](<01_canon/wiki/64.wiki.txt>) — 핀셋 전투 공조 체계
+- [01_canon/wiki/640.wiki.txt](<01_canon/wiki/640.wiki.txt>) — 모험가 SNS '알피'
+- [01_canon/wiki/641.wiki.txt](<01_canon/wiki/641.wiki.txt>) — ZNIA
+- [01_canon/wiki/642.wiki.txt](<01_canon/wiki/642.wiki.txt>) — 적수은
+- [01_canon/wiki/643.wiki.txt](<01_canon/wiki/643.wiki.txt>) — 용의 자식
+- [01_canon/wiki/644.wiki.txt](<01_canon/wiki/644.wiki.txt>) — DEADCOL
+- [01_canon/wiki/645.wiki.txt](<01_canon/wiki/645.wiki.txt>) — 아이토시스
+- [01_canon/wiki/646.wiki.txt](<01_canon/wiki/646.wiki.txt>) — 우주모함 상아
+- [01_canon/wiki/647.wiki.txt](<01_canon/wiki/647.wiki.txt>) — 가르간투아
+- [01_canon/wiki/648.wiki.txt](<01_canon/wiki/648.wiki.txt>) — 오숀
+- [01_canon/wiki/649.wiki.txt](<01_canon/wiki/649.wiki.txt>) — 이나다
+- [01_canon/wiki/65.wiki.txt](<01_canon/wiki/65.wiki.txt>) — 핀셋 화력 지원 체계
+- [01_canon/wiki/650.wiki.txt](<01_canon/wiki/650.wiki.txt>) — 오카와라
+- [01_canon/wiki/651.wiki.txt](<01_canon/wiki/651.wiki.txt>) — 벨루인 행성
+- [01_canon/wiki/652.wiki.txt](<01_canon/wiki/652.wiki.txt>) — 사우루시온
+- [01_canon/wiki/653.wiki.txt](<01_canon/wiki/653.wiki.txt>) — 로토루
+- [01_canon/wiki/654.wiki.txt](<01_canon/wiki/654.wiki.txt>) — 헤겔 학회
+- [01_canon/wiki/655.wiki.txt](<01_canon/wiki/655.wiki.txt>) — 버카루 그룹
+- [01_canon/wiki/656.wiki.txt](<01_canon/wiki/656.wiki.txt>) — 드베르그 조합 연맹
+- [01_canon/wiki/657.wiki.txt](<01_canon/wiki/657.wiki.txt>) — 스키테스
+- [01_canon/wiki/658.wiki.txt](<01_canon/wiki/658.wiki.txt>) — 다브니아
+- [01_canon/wiki/659.wiki.txt](<01_canon/wiki/659.wiki.txt>) — 다크 엘프
+- [01_canon/wiki/66.wiki.txt](<01_canon/wiki/66.wiki.txt>) — 하데스 전쟁
+- [01_canon/wiki/660.wiki.txt](<01_canon/wiki/660.wiki.txt>) — 고대 엘프
+- [01_canon/wiki/661.wiki.txt](<01_canon/wiki/661.wiki.txt>) — 원시 엘프
+- [01_canon/wiki/662.wiki.txt](<01_canon/wiki/662.wiki.txt>) — 남바야
+- [01_canon/wiki/663.wiki.txt](<01_canon/wiki/663.wiki.txt>) — 마왕
+- [01_canon/wiki/664.wiki.txt](<01_canon/wiki/664.wiki.txt>) — 힘의 혈투
+- [01_canon/wiki/665.wiki.txt](<01_canon/wiki/665.wiki.txt>) — 그다니아
+- [01_canon/wiki/666.wiki.txt](<01_canon/wiki/666.wiki.txt>) — 전자 폭탄
+- [01_canon/wiki/67.wiki.txt](<01_canon/wiki/67.wiki.txt>) — 레코드 행성계
+- [01_canon/wiki/670.wiki.txt](<01_canon/wiki/670.wiki.txt>) — 아자드
+- [01_canon/wiki/671.wiki.txt](<01_canon/wiki/671.wiki.txt>) — 엔티티 기업 동맹
+- [01_canon/wiki/672.wiki.txt](<01_canon/wiki/672.wiki.txt>) — 피에드라타
+- [01_canon/wiki/673.wiki.txt](<01_canon/wiki/673.wiki.txt>) — 브랑티아 왕국
+- [01_canon/wiki/674.wiki.txt](<01_canon/wiki/674.wiki.txt>) — 상아호
+- [01_canon/wiki/675.wiki.txt](<01_canon/wiki/675.wiki.txt>) — 토쿠즈샤르 카간국
+- [01_canon/wiki/676.wiki.txt](<01_canon/wiki/676.wiki.txt>) — 아카르 칸 국
+- [01_canon/wiki/678.wiki.txt](<01_canon/wiki/678.wiki.txt>) — 갈벤테렌토
+- [01_canon/wiki/679.wiki.txt](<01_canon/wiki/679.wiki.txt>) — 바니타스 성계
+- [01_canon/wiki/68.wiki.txt](<01_canon/wiki/68.wiki.txt>) — 스툴루손
+- [01_canon/wiki/680.wiki.txt](<01_canon/wiki/680.wiki.txt>) — 우주함
+- [01_canon/wiki/681.wiki.txt](<01_canon/wiki/681.wiki.txt>) — 우주선
+- [01_canon/wiki/682.wiki.txt](<01_canon/wiki/682.wiki.txt>) — 아틀란티스 공화국
+- [01_canon/wiki/683.wiki.txt](<01_canon/wiki/683.wiki.txt>) — 움티리아
+- [01_canon/wiki/684.wiki.txt](<01_canon/wiki/684.wiki.txt>) — 더 코어
+- [01_canon/wiki/685.wiki.txt](<01_canon/wiki/685.wiki.txt>) — 긴급조정국
+- [01_canon/wiki/686.wiki.txt](<01_canon/wiki/686.wiki.txt>) — 네소스 성계
+- [01_canon/wiki/687.wiki.txt](<01_canon/wiki/687.wiki.txt>) — 은하 표준시
+- [01_canon/wiki/688.wiki.txt](<01_canon/wiki/688.wiki.txt>) — 코어
+- [01_canon/wiki/689.wiki.txt](<01_canon/wiki/689.wiki.txt>) — 알피
+- [01_canon/wiki/69.wiki.txt](<01_canon/wiki/69.wiki.txt>) — 스파크 드라이브
+- [01_canon/wiki/690.wiki.txt](<01_canon/wiki/690.wiki.txt>) — 페리쿨룸
+- [01_canon/wiki/691.wiki.txt](<01_canon/wiki/691.wiki.txt>) — 이능 통신
+- [01_canon/wiki/692.wiki.txt](<01_canon/wiki/692.wiki.txt>) — 통신 변환기
+- [01_canon/wiki/693.wiki.txt](<01_canon/wiki/693.wiki.txt>) — 영항력
+- [01_canon/wiki/694.wiki.txt](<01_canon/wiki/694.wiki.txt>) — 국제여단
+- [01_canon/wiki/695.wiki.txt](<01_canon/wiki/695.wiki.txt>) — 반전 생물
+- [01_canon/wiki/697.wiki.txt](<01_canon/wiki/697.wiki.txt>) — 나이야
+- [01_canon/wiki/698.wiki.txt](<01_canon/wiki/698.wiki.txt>) — 러프 독립국
+- [01_canon/wiki/699.wiki.txt](<01_canon/wiki/699.wiki.txt>) — 베어베어
+- [01_canon/wiki/70.wiki.txt](<01_canon/wiki/70.wiki.txt>) — 스피릿
+- [01_canon/wiki/700.wiki.txt](<01_canon/wiki/700.wiki.txt>) — 러프
+- [01_canon/wiki/701.wiki.txt](<01_canon/wiki/701.wiki.txt>) — 별빛거인
+- [01_canon/wiki/704.wiki.txt](<01_canon/wiki/704.wiki.txt>) — 컨베이어 행성계
+- [01_canon/wiki/706.wiki.txt](<01_canon/wiki/706.wiki.txt>) — 라이미온 항성계
+- [01_canon/wiki/71.wiki.txt](<01_canon/wiki/71.wiki.txt>) — 영혼술
+- [01_canon/wiki/73.wiki.txt](<01_canon/wiki/73.wiki.txt>) — 즈하우저 총통국
+- [01_canon/wiki/75.wiki.txt](<01_canon/wiki/75.wiki.txt>) — 흑마법
+- [01_canon/wiki/76.wiki.txt](<01_canon/wiki/76.wiki.txt>) — 영혼술사
+- [01_canon/wiki/77.wiki.txt](<01_canon/wiki/77.wiki.txt>) — 마법 체계
+- [01_canon/wiki/78.wiki.txt](<01_canon/wiki/78.wiki.txt>) — 마법
+- [01_canon/wiki/79.wiki.txt](<01_canon/wiki/79.wiki.txt>) — 마법사
+- [01_canon/wiki/80.wiki.txt](<01_canon/wiki/80.wiki.txt>) — 아스터 술탄국
+- [01_canon/wiki/81.wiki.txt](<01_canon/wiki/81.wiki.txt>) — 아즈하르
+- [01_canon/wiki/82.wiki.txt](<01_canon/wiki/82.wiki.txt>) — 아스터
+- [01_canon/wiki/83.wiki.txt](<01_canon/wiki/83.wiki.txt>) — 보호자 빛 교단
+- [01_canon/wiki/84.wiki.txt](<01_canon/wiki/84.wiki.txt>) — 서리 늑대
+- [01_canon/wiki/85.wiki.txt](<01_canon/wiki/85.wiki.txt>) — 단풍과 나무
+- [01_canon/wiki/86.wiki.txt](<01_canon/wiki/86.wiki.txt>) — 서리늑대
+- [01_canon/wiki/87.wiki.txt](<01_canon/wiki/87.wiki.txt>) — 영사 고양이
+- [01_canon/wiki/88.wiki.txt](<01_canon/wiki/88.wiki.txt>) — 검은 안개 벌레
+- [01_canon/wiki/89.wiki.txt](<01_canon/wiki/89.wiki.txt>) — 크라릴리즈
+- [01_canon/wiki/90.wiki.txt](<01_canon/wiki/90.wiki.txt>) — 광속사
+- [01_canon/wiki/91.wiki.txt](<01_canon/wiki/91.wiki.txt>) — 리빌 공화국
+- [01_canon/wiki/92.wiki.txt](<01_canon/wiki/92.wiki.txt>) — 카다히븐조이 전갈
+- [01_canon/wiki/93.wiki.txt](<01_canon/wiki/93.wiki.txt>) — 현실계
+- [01_canon/wiki/94.wiki.txt](<01_canon/wiki/94.wiki.txt>) — 내우주
+- [01_canon/wiki/95.wiki.txt](<01_canon/wiki/95.wiki.txt>) — 외우주
+- [01_canon/wiki/96.wiki.txt](<01_canon/wiki/96.wiki.txt>) — 신백국
+- [01_canon/wiki/97.wiki.txt](<01_canon/wiki/97.wiki.txt>) — 폴라리스 왕국
+- [01_canon/wiki/98.wiki.txt](<01_canon/wiki/98.wiki.txt>) — 폴라리스
+- [01_canon/wiki/99.wiki.txt](<01_canon/wiki/99.wiki.txt>) — 거품 항행 항법
+- [02_characters/approved_operator/APPROVAL_HISTORY.md](<02_characters/approved_operator/APPROVAL_HISTORY.md>) — 승인 이력
+- [02_characters/approved_operator/BASELINE_OPERATOR_DESIGN_START.md](<02_characters/approved_operator/BASELINE_OPERATOR_DESIGN_START.md>) — 오퍼레이터 설계 착수 — 승인 공통 규칙과 후속 안건
+- [02_characters/approved_operator/SHA256SUMS.json](<02_characters/approved_operator/SHA256SUMS.json>) — SHA256SUMS.json
+- [02_characters/approved_operator/VALIDATION.md](<02_characters/approved_operator/VALIDATION.md>) — 검증 결과
+- [02_characters/baekha/LORE_FULL.md](<02_characters/baekha/LORE_FULL.md>) — 백하 · 원작 서사와 게임 기획
+- [02_characters/baekha/MANIFEST_SHA256.tsv](<02_characters/baekha/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [02_characters/baekha/SOURCE_MAP.json](<02_characters/baekha/SOURCE_MAP.json>) — 백하 절별 출처
+- [02_characters/baekha/TRPG_SHEET_REDACTED.md](<02_characters/baekha/TRPG_SHEET_REDACTED.md>) — 백하 · 원작 TRPG 시트
+- [02_characters/borden/LORE_FULL.md](<02_characters/borden/LORE_FULL.md>) — 보든 · 원작 서사와 게임 기획
+- [02_characters/borden/MANIFEST_SHA256.tsv](<02_characters/borden/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [02_characters/borden/SOURCE_MAP.json](<02_characters/borden/SOURCE_MAP.json>) — 보든 절별 출처
+- [02_characters/borden/TRPG_SHEET_REDACTED.md](<02_characters/borden/TRPG_SHEET_REDACTED.md>) — 보든 · 원작 TRPG 시트
+- [02_characters/louis/LORE_FULL.md](<02_characters/louis/LORE_FULL.md>) — 루이 · 원작 서사와 게임 기획
+- [02_characters/louis/MANIFEST_SHA256.tsv](<02_characters/louis/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [02_characters/louis/SOURCE_MAP.json](<02_characters/louis/SOURCE_MAP.json>) — 루이 절별 출처
+- [02_characters/louis/TRPG_SHEET_REDACTED.md](<02_characters/louis/TRPG_SHEET_REDACTED.md>) — 루이 · 원작 TRPG 시트
+- [02_characters/risha/LORE_FULL.md](<02_characters/risha/LORE_FULL.md>) — 리샤 · 원작 서사와 게임 기획
+- [02_characters/risha/MANIFEST_SHA256.tsv](<02_characters/risha/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [02_characters/risha/SOURCE_MAP.json](<02_characters/risha/SOURCE_MAP.json>) — 리샤 절별 출처
+- [02_characters/risha/TRPG_SHEET_REDACTED.md](<02_characters/risha/TRPG_SHEET_REDACTED.md>) — 리샤 · 원작 TRPG 시트
+- [02_characters/rubelia/LORE_FULL.md](<02_characters/rubelia/LORE_FULL.md>) — 루벨리아 · 원작 서사와 게임 기획
+- [02_characters/rubelia/MANIFEST_SHA256.tsv](<02_characters/rubelia/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [02_characters/rubelia/SOURCE_MAP.json](<02_characters/rubelia/SOURCE_MAP.json>) — 루벨리아 절별 출처
+- [02_characters/rubelia/TRPG_SHEET_REDACTED.md](<02_characters/rubelia/TRPG_SHEET_REDACTED.md>) — 루벨리아 · 원작 TRPG 시트
+- [02_characters/sirius/LORE_FULL.md](<02_characters/sirius/LORE_FULL.md>) — 시리우스 · 원작 서사와 게임 기획
+- [02_characters/sirius/MANIFEST_SHA256.tsv](<02_characters/sirius/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [02_characters/sirius/SOURCE_MAP.json](<02_characters/sirius/SOURCE_MAP.json>) — 시리우스 절별 출처
+- [02_characters/sirius/TRPG_SHEET_REDACTED.md](<02_characters/sirius/TRPG_SHEET_REDACTED.md>) — 시리우스 · 원작 TRPG 시트
+- [03_systems/OPERATOR_DESIGN_START.md](<03_systems/OPERATOR_DESIGN_START.md>) — 오퍼레이터 설계 착수 — 승인 공통 규칙과 후속 안건
+- [03_systems/original/00_README.md](<03_systems/original/00_README.md>) — AKASHA PROJECT — 모험가 리부트 개발 착수 패키지 v1.0
+- [03_systems/original/02_CODEX_IMPLEMENTATION.md](<03_systems/original/02_CODEX_IMPLEMENTATION.md>) — Codex 개발 착수 지시서 — AKASHA PROJECT 모험가 리부트 v1.0
+- [03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md](<03_systems/original/03_AUDIT_AND_OPEN_ITEMS.md>) — 검산·미결 사항·스크립트 요청 규격 — AKASHA PROJECT v1.0
+- [03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(1).md](<03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(1).md>) — AKASHA PROJECT — 모험가 리부트 통합 인수인계서
+- [03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(2).md](<03_systems/original/AKASHA_NEW_CHAT_HANDOFF_REBOOT_2026-11-25(2).md>) — AKASHA PROJECT 모험가 리부트 — 1단계 저장 및 상태 규격
+- [03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md](<03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md>) — AKASHA PROJECT — 전투 효과 가치 기준 (EVS)
+- [03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md](<03_systems/original/stage02_docs/AKASHA_CARD_INPUT_02B.md>) — AKASHA PROJECT · 02-B 카드 설계 입력 양식
+- [03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md](<03_systems/original/stage02_docs/AKASHA_CHARACTER_DESIGN.md>) — AKASHA PROJECT — 캐릭터 및 초능력 설계 기준
+- [03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md](<03_systems/original/stage02_docs/AKASHA_DESIGN_PRINCIPLES.md>) — AKASHA PROJECT — 핵심 설계 원칙
+- [03_systems/original/stage02_docs/AKASHA_RELIC_DESIGN_v0.1.md](<03_systems/original/stage02_docs/AKASHA_RELIC_DESIGN_v0.1.md>) — AKASHA PROJECT — 유물 공식 설계서 v0.1
+- [03_systems/original/stage02_docs/AKASHA_RELIC_INPUT_02B.md](<03_systems/original/stage02_docs/AKASHA_RELIC_INPUT_02B.md>) — AKASHA PROJECT 유물 설계 입력 양식
+- [03_systems/original/stage02_docs/CHARACTERS.md](<03_systems/original/stage02_docs/CHARACTERS.md>) — 인물 설정과 말투
+- [03_systems/original/stage02_docs/DESIGN.md](<03_systems/original/stage02_docs/DESIGN.md>) — 경계도시 : NEON OATH 초기 설계와 요구사항 검토
+- [03_systems/original/stage02_docs/EXPANSION.md](<03_systems/original/stage02_docs/EXPANSION.md>) — 실행과 콘텐츠 확장 가이드
+- [03_systems/original/stage02_docs/REVISION-0.2.md](<03_systems/original/stage02_docs/REVISION-0.2.md>) — v0.2 — 1일차 플레이 피드백 반영
+- [03_systems/original/stage02_docs/REVISION-0.3.1.md](<03_systems/original/stage02_docs/REVISION-0.3.1.md>) — 하늘도시 : AKASHA PROJECT v0.3.1
+- [03_systems/original/stage02_docs/REVISION-0.3.md](<03_systems/original/stage02_docs/REVISION-0.3.md>) — 하늘도시 · v0.3 도시 탐사
+- [03_systems/original/stage02_docs/REVISION-0.4.md](<03_systems/original/stage02_docs/REVISION-0.4.md>) — 하늘도시 v0.4 · 초근력 전투 기준
+- [03_systems/original/stage02_docs/REVISION-0.5.1.md](<03_systems/original/stage02_docs/REVISION-0.5.1.md>) — 하늘도시 v0.5.1 · 카드 밸런스 및 UI 변경 보고서
+- [03_systems/original/stage02_docs/REVISION-0.5.md](<03_systems/original/stage02_docs/REVISION-0.5.md>) — 하늘도시 v0.5 · 전술 세트 성장과 초근력 카드
+- [03_systems/original/stage02_docs/REVISION-0.6.1.md](<03_systems/original/stage02_docs/REVISION-0.6.1.md>) — 하늘도시 · AKASHA PROJECT v0.6.1
+- [03_systems/original/stage02_docs/REVISION-0.6.2.md](<03_systems/original/stage02_docs/REVISION-0.6.2.md>) — 하늘도시 · AKASHA PROJECT v0.6.2
+- [03_systems/original/stage02_docs/REVISION-0.6.3.md](<03_systems/original/stage02_docs/REVISION-0.6.3.md>) — 하늘도시 · AKASHA PROJECT v0.6.3
+- [03_systems/original/stage02_docs/REVISION-0.6.4.md](<03_systems/original/stage02_docs/REVISION-0.6.4.md>) — 하늘도시 · AKASHA PROJECT v0.6.4
+- [03_systems/original/stage02_docs/REVISION-0.6.5.md](<03_systems/original/stage02_docs/REVISION-0.6.5.md>) — 하늘도시 · AKASHA PROJECT v0.6.5
+- [03_systems/original/stage02_docs/REVISION-0.6.6.md](<03_systems/original/stage02_docs/REVISION-0.6.6.md>) — 하늘도시 · AKASHA PROJECT v0.6.6
+- [03_systems/original/stage02_docs/REVISION-0.6.7.md](<03_systems/original/stage02_docs/REVISION-0.6.7.md>) — 하늘도시 · AKASHA PROJECT v0.6.7
+- [03_systems/original/stage02_docs/REVISION-0.6.8.md](<03_systems/original/stage02_docs/REVISION-0.6.8.md>) — 하늘도시 · AKASHA PROJECT v0.6.8
+- [03_systems/original/stage02_docs/REVISION-0.6.md](<03_systems/original/stage02_docs/REVISION-0.6.md>) — 하늘도시 · AKASHA PROJECT v0.6
+- [03_systems/original/stage02_docs/VALIDATION.md](<03_systems/original/stage02_docs/VALIDATION.md>) — 검증 기록
+- [03_systems/original/stage02_docs/adventure/SCRIPT_REQUESTS.md](<03_systems/original/stage02_docs/adventure/SCRIPT_REQUESTS.md>) — AKASHA PROJECT 모험가 리부트 — 기획 담당 ChatGPT 원고 요구서
+- [03_systems/original/stage02_docs/adventure/STAGE01_SAVE_SPEC.md](<03_systems/original/stage02_docs/adventure/STAGE01_SAVE_SPEC.md>) — AKASHA PROJECT 모험가 리부트 — 1단계 저장 및 상태 규격
+- [03_systems/original/stage02_docs/adventure/STAGE02_DECISIONS.md](<03_systems/original/stage02_docs/adventure/STAGE02_DECISIONS.md>) — 2단계 통합 명세 반영 및 미결 항목
+- [03_systems/original/stage02_docs/adventure/STAGE02_SAVE_SPEC.md](<03_systems/original/stage02_docs/adventure/STAGE02_SAVE_SPEC.md>) — AKASHA PROJECT 모험가 리부트 — 2단계 상태·저장 명세
+- [03_systems/original/stage02_docs/enemies-v1.0/AKASHA_BATTLE_BALANCE_TEST_PLAN_v1.0.md](<03_systems/original/stage02_docs/enemies-v1.0/AKASHA_BATTLE_BALANCE_TEST_PLAN_v1.0.md>) — AKASHA PROJECT — 전투 시뮬레이터 및 밸런스 검증 명세 v1.0
+- [03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md](<03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — 02-B-4 적 콘텐츠 구현 지시서
+- [03_systems/original/stage02_docs/enemies-v1.0/README.md](<03_systems/original/stage02_docs/enemies-v1.0/README.md>) — AKASHA PROJECT — 02-B-4 적 콘텐츠 전달 패키지 v1.0
+- [03_systems/original/stage02_docs/story/CANON.md](<03_systems/original/stage02_docs/story/CANON.md>) — AKASHA PROJECT 신규 개발 기준
+- [03_systems/original/stage02_docs/story/CHARACTERS.md](<03_systems/original/stage02_docs/story/CHARACTERS.md>) — 확정 인물과 공개 정보
+- [03_systems/original/stage02_docs/story/CONTENT_REQUEST.md](<03_systems/original/stage02_docs/story/CONTENT_REQUEST.md>) — ChatGPT 원고 인수 목록
+- [03_systems/original/stage02_docs/story/CONTENT_SPEC.md](<03_systems/original/stage02_docs/story/CONTENT_SPEC.md>) — ChatGPT 전달용 콘텐츠 규격 v1
+- [03_systems/original/stage02_docs/story/DECISIONS_NEEDED.md](<03_systems/original/stage02_docs/story/DECISIONS_NEEDED.md>) — 추가 승인과 원고가 필요한 사항
+- [03_systems/original/stage02_docs/story/IMPLEMENTATION_REPORT.md](<03_systems/original/stage02_docs/story/IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT v0.6.10 콘텐츠 구조 구현 보고
+- [03_systems/original/stage02_docs/story/LEGACY_INVENTORY.md](<03_systems/original/stage02_docs/story/LEGACY_INVENTORY.md>) — 기존 콘텐츠 위치와 호출 목록
+- [03_systems/original/stage02_docs/story/RELEASE-0.7.0.md](<03_systems/original/stage02_docs/story/RELEASE-0.7.0.md>) — AKASHA PROJECT v0.7.0 구현 보고
+- [03_systems/original/stage02_docs/story/RELEASE-0.7.1.md](<03_systems/original/stage02_docs/story/RELEASE-0.7.1.md>) — AKASHA PROJECT v0.7.1 — 대화 출력 및 입력 처리
+- [03_systems/original/stage02_docs/story/RELEASE-0.7.2.md](<03_systems/original/stage02_docs/story/RELEASE-0.7.2.md>) — AKASHA PROJECT v0.7.2 — 탐색 화면과 지도
+- [03_systems/original/stage02_docs/story/STORY_ARCS.md](<03_systems/original/stage02_docs/story/STORY_ARCS.md>) — 두 스토리 트랙의 개발 상태
+- [03_systems/original/stage02_docs/story/WIKI_REVIEW.md](<03_systems/original/stage02_docs/story/WIKI_REVIEW.md>) — 원작 XML 확인 기록
+- [03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_CHANGELOG.md](<03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_CHANGELOG.md>) — 프롤로그 v1.2 사용자 컨펌 문구 변경 이력
+- [03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_CHARACTERS.md](<03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_CHARACTERS.md>) — 신규 프롤로그 v1.1 — 등장인물 설정 및 ID
+- [03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_HANDOFF.md](<03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_HANDOFF.md>) — AKASHA PROJECT 프롤로그 v1.2 — Codex 전달용 구현 명세
+- [03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_REVIEW.md](<03_systems/original/stage02_docs/story/prologue-v1.2-source/akasha_prologue_v1_2_REVIEW.md>) — AKASHA PROJECT 프롤로그 v1.2 — 사용자 수정안 반영 검수본
+- [04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md](<04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md>) — AKASHA PROJECT — 변형계 · 편광막 공식 설계서 v0.2
+- [04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md](<04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md>) — AKASHA PROJECT — 강화계 · 초근력 공식 설계서 v0.2
+- [05_scenarios/approved/operator_expressions/COUNTS.json](<05_scenarios/approved/operator_expressions/COUNTS.json>) — COUNTS.json
+- [05_scenarios/approved/operator_expressions/EXPRESSION_ASSIGNMENTS.json](<05_scenarios/approved/operator_expressions/EXPRESSION_ASSIGNMENTS.json>) — EXPRESSION_ASSIGNMENTS.json
+- [05_scenarios/approved/operator_expressions/OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json](<05_scenarios/approved/operator_expressions/OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json>) — OPERATOR_DIALOGUE_WITH_EXPRESSIONS.json
+- [05_scenarios/approved/operator_expressions/OPERATOR_EXPRESSION_REVIEW.md](<05_scenarios/approved/operator_expressions/OPERATOR_EXPRESSION_REVIEW.md>) — 오퍼레이터 대사별 표정 배정 v1.0 — 연출 검토 대기
+- [05_scenarios/approved/operator_expressions/PORTRAIT_REGISTRY.json](<05_scenarios/approved/operator_expressions/PORTRAIT_REGISTRY.json>) — PORTRAIT_REGISTRY.json
+- [05_scenarios/approved/operator_expressions/SHA256SUMS.json](<05_scenarios/approved/operator_expressions/SHA256SUMS.json>) — SHA256SUMS.json
+- [05_scenarios/approved/operator_expressions/SOURCE_SHA256.json](<05_scenarios/approved/operator_expressions/SOURCE_SHA256.json>) — SOURCE_SHA256.json
+- [05_scenarios/approved/operator_expressions/START_HERE.md](<05_scenarios/approved/operator_expressions/START_HERE.md>) — AKASHA PROJECT — 오퍼레이터 표정 배정 v1.0
+- [05_scenarios/approved/operator_expressions/VALIDATION.md](<05_scenarios/approved/operator_expressions/VALIDATION.md>) — 검증 결과
+- [05_scenarios/approved/operator_expressions/characters/baekha.json](<05_scenarios/approved/operator_expressions/characters/baekha.json>) — baekha.json
+- [05_scenarios/approved/operator_expressions/characters/baekha.tsv](<05_scenarios/approved/operator_expressions/characters/baekha.tsv>) — baekha.tsv
+- [05_scenarios/approved/operator_expressions/characters/borden.json](<05_scenarios/approved/operator_expressions/characters/borden.json>) — borden.json
+- [05_scenarios/approved/operator_expressions/characters/borden.tsv](<05_scenarios/approved/operator_expressions/characters/borden.tsv>) — borden.tsv
+- [05_scenarios/approved/operator_expressions/characters/louis.json](<05_scenarios/approved/operator_expressions/characters/louis.json>) — louis.json
+- [05_scenarios/approved/operator_expressions/characters/louis.tsv](<05_scenarios/approved/operator_expressions/characters/louis.tsv>) — louis.tsv
+- [05_scenarios/approved/operator_expressions/characters/risha.json](<05_scenarios/approved/operator_expressions/characters/risha.json>) — risha.json
+- [05_scenarios/approved/operator_expressions/characters/risha.tsv](<05_scenarios/approved/operator_expressions/characters/risha.tsv>) — risha.tsv
+- [05_scenarios/approved/operator_expressions/characters/rubelia.json](<05_scenarios/approved/operator_expressions/characters/rubelia.json>) — rubelia.json
+- [05_scenarios/approved/operator_expressions/characters/rubelia.tsv](<05_scenarios/approved/operator_expressions/characters/rubelia.tsv>) — rubelia.tsv
+- [05_scenarios/approved/operator_expressions/characters/sirius.json](<05_scenarios/approved/operator_expressions/characters/sirius.json>) — sirius.json
+- [05_scenarios/approved/operator_expressions/characters/sirius.tsv](<05_scenarios/approved/operator_expressions/characters/sirius.tsv>) — sirius.tsv
+- [05_scenarios/approved/prologue_original/CHECKS.md](<05_scenarios/approved/prologue_original/CHECKS.md>) — 이번 패키지 자체 검사
+- [05_scenarios/approved/prologue_original/README.md](<05_scenarios/approved/prologue_original/README.md>) — AKASHA PROJECT — 먼빛이 닿는 곳 / 3단계 전달 패키지 v1.0
+- [05_scenarios/approved/prologue_original/STAGE03_CODEX.md](<05_scenarios/approved/prologue_original/STAGE03_CODEX.md>) — AKASHA PROJECT — 3단계 개발 착수 지시안 v1.0
+- [06_art_ui/PORTRAIT_REGISTRY_V12.json](<06_art_ui/PORTRAIT_REGISTRY_V12.json>) — PORTRAIT_REGISTRY_V12.json
+- [06_art_ui/branding/FAR_LIGHT_MONITOR_V11_SPEC.md](<06_art_ui/branding/FAR_LIGHT_MONITOR_V11_SPEC.md>) — FAR LIGHT MONITOR v1.1 — 승인 공통 UI 요약 (실제 구현: 03.1)
+- [06_art_ui/portraits/louis/curious.png](<06_art_ui/portraits/louis/curious.png>) — 루이 curious 초상화
+- [07_approvals/APPROVAL_LOG.md](<07_approvals/APPROVAL_LOG.md>) — 승인 및 변경 이력 (대화 순서, 재구성)
+- [07_approvals/APPROVAL_LOG_V13.md](<07_approvals/APPROVAL_LOG_V13.md>) — 추가 승인 기록 v1.3 (기존 로그 보존)
+- [07_approvals/BACKUP_VALIDATION.md](<07_approvals/BACKUP_VALIDATION.md>) — v1.1 백업 검증 범위
+- [07_approvals/CODEX_SYNC_LOG.md](<07_approvals/CODEX_SYNC_LOG.md>) — Codex 동기화 상태
+- [07_approvals/CURRENT_STATUS_V11.md](<07_approvals/CURRENT_STATUS_V11.md>) — v1.1 현재 상태 및 다음 작업
+- [07_approvals/CURRENT_STATUS_V12.md](<07_approvals/CURRENT_STATUS_V12.md>) — v1.2 현재 상태 (최우선 상태 인덱스)
+- [07_approvals/CURRENT_STATUS_V13.md](<07_approvals/CURRENT_STATUS_V13.md>) — 현재 상태 v1.3 — 상태 구분 필수
+- [07_approvals/CURRENT_STATUS_V14.md](<07_approvals/CURRENT_STATUS_V14.md>) — CURRENT STATUS v1.4 — 2026-11-27 KST
+- [07_approvals/HANDOFF_V13.md](<07_approvals/HANDOFF_V13.md>) — 창작 담당자 인수인계 v1.3
+- [07_approvals/PHASE_D_4A_INITIAL_REVIEW.md](<07_approvals/PHASE_D_4A_INITIAL_REVIEW.md>) — REBOOT 04 · 4-A 공통 전투 규칙 초기 검토 (기획용, 신규 승인 아님)
+- [07_approvals/PHASE_D_ENTRY.md](<07_approvals/PHASE_D_ENTRY.md>) — 리부트 4단계 진입 기록
+- [07_approvals/SCRIPT_TRACKER.md](<07_approvals/SCRIPT_TRACKER.md>) — Codex 원고 요청 추적
+- [07_approvals/VALIDATION_V12.md](<07_approvals/VALIDATION_V12.md>) — v1.2 통합 자료 검증
+- [07_approvals/VALIDATION_V13.md](<07_approvals/VALIDATION_V13.md>) — v1.3 검증 범위
+- [07_approvals/approved_directives/REBOOT_03_1_DIRECTIVE.md](<07_approvals/approved_directives/REBOOT_03_1_DIRECTIVE.md>) — AKASHA PROJECT
+- [07_approvals/approved_directives/REBOOT_03_2_DIRECTIVE.md](<07_approvals/approved_directives/REBOOT_03_2_DIRECTIVE.md>) — AKASHA PROJECT
+- [07_approvals/history/v1.0/00_management/APPROVAL_LOG.md](<07_approvals/history/v1.0/00_management/APPROVAL_LOG.md>) — 승인 및 변경 이력 (대화 순서, 재구성)
+- [07_approvals/history/v1.0/00_management/BACKUP_VALIDATION.md](<07_approvals/history/v1.0/00_management/BACKUP_VALIDATION.md>) — 백업 검증
+- [07_approvals/history/v1.0/00_management/CODEX_SYNC_LOG.md](<07_approvals/history/v1.0/00_management/CODEX_SYNC_LOG.md>) — Codex 동기화 상태
+- [07_approvals/history/v1.0/00_management/CONTENT_REGISTRY.md](<07_approvals/history/v1.0/00_management/CONTENT_REGISTRY.md>) — 콘텐츠 레지스트리
+- [07_approvals/history/v1.0/00_management/OPEN_ITEMS.md](<07_approvals/history/v1.0/00_management/OPEN_ITEMS.md>) — 미결 사항
+- [07_approvals/history/v1.0/04_characters/COMBAT_DESIGN.md](<07_approvals/history/v1.0/04_characters/COMBAT_DESIGN.md>) — 초기 동료 6인 전투 설계 — 최신 방향 v0.2 (개별 카드 미확정)
+- [07_approvals/history/v1.0/MANIFEST_SHA256.tsv](<07_approvals/history/v1.0/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [07_approvals/history/v1.0/START_HERE.md](<07_approvals/history/v1.0/START_HERE.md>) — AKASHA PROJECT — MASTER CHECKPOINT v1.0
+- [07_approvals/history/v1.1/MANIFEST_SHA256.tsv](<07_approvals/history/v1.1/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [07_approvals/history/v1.1/START_HERE.md](<07_approvals/history/v1.1/START_HERE.md>) — AKASHA PROJECT — MASTER CHECKPOINT v1.1
+- [07_approvals/history/v1.2/MANIFEST_SHA256.tsv](<07_approvals/history/v1.2/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [07_approvals/history/v1.2/START_HERE.md](<07_approvals/history/v1.2/START_HERE.md>) — AKASHA PROJECT — 먼빛의 항로 / FAR LIGHT
+- [07_approvals/history/v1.3/MANIFEST_SHA256.tsv](<07_approvals/history/v1.3/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [07_approvals/history/v1.3/START_HERE.md](<07_approvals/history/v1.3/START_HERE.md>) — AKASHA PROJECT — 먼빛의 항로 / FAR LIGHT
+- [08_roadmap/HANDOFF_V15_REBOOT_04_C.md](<08_roadmap/HANDOFF_V15_REBOOT_04_C.md>) — AKASHA PROJECT — 창작 담당자 인수인계 명령서
+- [08_roadmap/HANDOFF_V16_REBOOT_04_E.md](<08_roadmap/HANDOFF_V16_REBOOT_04_E.md>) — AKASHA PROJECT — 먼빛의 항로 / FAR LIGHT
+- [08_roadmap/HANDOFF_V17_REBOOT_04_R_REVIEW.md](<08_roadmap/HANDOFF_V17_REBOOT_04_R_REVIEW.md>) — AKASHA PROJECT — 먼빛의 항로 / FAR LIGHT
+- [08_roadmap/REBOOT_04_C_CARD_ART_MILESTONE_20261128.md](<08_roadmap/REBOOT_04_C_CARD_ART_MILESTONE_20261128.md>) — REBOOT 04-C — 카드 아트 제작 완료 및 후속 작업 기록
+- [08_roadmap/REBOOT_04_E_E5_DIALOGUE_EXPRESSION_REVIEW_DRAFT_V01.md](<08_roadmap/REBOOT_04_E_E5_DIALOGUE_EXPRESSION_REVIEW_DRAFT_V01.md>) — REBOOT 04-E E5 — 통신 원고 전수 표정 검토 제안 v0.1
+- [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V01.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V01.md>) — FAR LIGHT 신규 유물 통합 독립 평가 자료 v0.1
+- [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V01.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V01.md>) — FAR LIGHT 통합 독립 평가 지시문 v0.1
+- [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md>) — FAR LIGHT 통합 독립 평가 지시문 v0.2 — FINAL
+- [08_roadmap/REBOOT_04_R_R2_RELIC_CATALOG_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R2_RELIC_CATALOG_DRAFT_V01.md>) — REBOOT 04-R R2 — 범용 개인·파티 공유 유물 창작안 v0.1
+- [08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_A_BLIND.md](<08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_A_BLIND.md>) — AKASHA PROJECT — 먼빛의 항로 (FAR LIGHT)
+- [08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_B_COMPARE.md](<08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_B_COMPARE.md>) — AKASHA PROJECT — R2 추가 독립 평가 B
+- [08_roadmap/REBOOT_04_R_R2_ROUND2_SYNTHESIS_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R2_ROUND2_SYNTHESIS_DRAFT_V01.md>) — REBOOT 04-R R2 — 2차 독립 비교평가 종합 및 최종 마감 제안 v0.1
+- [08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md>) — REBOOT 04-R R6-3 — 유물 109종 효과 설명문 정합성 검토안 v0.1
+- [09_development/CODEX_CONTENT_DELTA.md](<09_development/CODEX_CONTENT_DELTA.md>) — Codex 동기화 준비 메모 — 체크포인트 (착수 지시 아님)
+- [09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md](<09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md>) — CODEX IMPLEMENTATION DIRECTIVE — FAR LIGHT v1.2
+- [09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md](<09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md>) — REBOOT 03.2 — TYPOGRAPHY & PLANET INTRODUCTION
+- [09_development/checkpoint/MANIFEST_SHA256.tsv](<09_development/checkpoint/MANIFEST_SHA256.tsv>) — MANIFEST_SHA256.tsv
+- [09_development/checkpoint/START_HERE.md](<09_development/checkpoint/START_HERE.md>) — AKASHA PROJECT — 먼빛의 항로 / FAR LIGHT
+- [09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md](<09_development/history/26.11.24/1/AKASHA_CODEX_01A_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT · 단계 01-A 구현 보고서
+- [09_development/history/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md](<09_development/history/26.11.24/1/AKASHA_UPKEEP_CONTENT_REVIEW.md>) — AKASHA PROJECT · 단계 01-B용 유지비 콘텐츠 검토
+- [09_development/history/26.11.24/10/AKASHA_CODEX_02B_COMMON_CARD_IMPLEMENTATION_REQUEST.md](<09_development/history/26.11.24/10/AKASHA_CODEX_02B_COMMON_CARD_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — 02-B 공용 카드 구현 지시서
+- [09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md](<09_development/history/26.11.24/2/AKASHA_CODEX_01B_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT · 단계 01-B 구현 보고서
+- [09_development/history/26.11.24/2/akasha_prologue_v1_3_APPROVED.json](<09_development/history/26.11.24/2/akasha_prologue_v1_3_APPROVED.json>) — akasha_prologue_v1_3_APPROVED.json
+- [09_development/history/26.11.24/3/AKASHA_BATTLE_NEXT_SPEC.md](<09_development/history/26.11.24/3/AKASHA_BATTLE_NEXT_SPEC.md>) — AKASHA PROJECT · 신규 전투 엔진 및 데이터 구조 명세
+- [09_development/history/26.11.24/3/AKASHA_CARD_INPUT_02B.md](<09_development/history/26.11.24/3/AKASHA_CARD_INPUT_02B.md>) — AKASHA PROJECT · 02-B 카드 설계 입력 양식
+- [09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md](<09_development/history/26.11.24/3/AKASHA_CODEX_02A_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT · 단계 02-A 구현 보고서
+- [09_development/history/26.11.24/4/AKASHA_BATTLE_NEXT_SPEC.md](<09_development/history/26.11.24/4/AKASHA_BATTLE_NEXT_SPEC.md>) — AKASHA PROJECT · 신규 전투 엔진 및 데이터 구조 명세
+- [09_development/history/26.11.24/4/AKASHA_CARD_INPUT_02B.md](<09_development/history/26.11.24/4/AKASHA_CARD_INPUT_02B.md>) — AKASHA PROJECT · 02-B 카드 설계 입력 양식
+- [09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md](<09_development/history/26.11.24/4/AKASHA_CODEX_02B_COMMON_RULES_REPORT.md>) — AKASHA PROJECT · 단계 02-B 공통 전투 규칙 구현 보고서
+- [09_development/history/26.11.24/5/AKASHA_CODEX_02B_STRENGTH_IMPLEMENTATION_REQUEST.md](<09_development/history/26.11.24/5/AKASHA_CODEX_02B_STRENGTH_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — Codex 작업 지시서: 초근력 v0.2 구현
+- [09_development/history/26.11.24/6/AKASHA_CODEX_02B_PRISM_IMPLEMENTATION_REQUEST.md](<09_development/history/26.11.24/6/AKASHA_CODEX_02B_PRISM_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — Codex 작업 지시서: 편광막 v0.2 구현
+- [09_development/history/26.11.24/7/AKASHA_CODEX_02B_GROWTH_EXPANSION_REQUEST.md](<09_development/history/26.11.24/7/AKASHA_CODEX_02B_GROWTH_EXPANSION_REQUEST.md>) — AKASHA PROJECT — 02-B 초근력·편광막 지속 강화 카드 추가 구현 지시서
+- [09_development/history/26.11.24/8/AKASHA_CODEX_02B_EMBER_IMPLEMENTATION_REQUEST.md](<09_development/history/26.11.24/8/AKASHA_CODEX_02B_EMBER_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — 02-B 발현계 잔화 구현 지시서
+- [09_development/history/26.11.24/9/AKASHA_CODEX_02B_GRAVITY_IMPLEMENTATION_REQUEST.md](<09_development/history/26.11.24/9/AKASHA_CODEX_02B_GRAVITY_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — 02-B 조작계 중력매듭 구현 지시서
+- [09_development/history/26.11.25/1/AKASHA_CODEX_02B_RELIC_IMPLEMENTATION_REQUEST.md](<09_development/history/26.11.25/1/AKASHA_CODEX_02B_RELIC_IMPLEMENTATION_REQUEST.md>) — AKASHA PROJECT — 02-B 유물 구현 지시서
+- [09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md](<09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT v0.8.9 — 02-B-4 기능 구현 보고서
+- [09_development/history/26.11.25/2/BALANCE_REPORT.md](<09_development/history/26.11.25/2/BALANCE_REPORT.md>) — AKASHA PROJECT v0.8.9 — 1차 전투 밸런스 실측
+- [09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md](<09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md>) — 하늘도시 · AKASHA PROJECT v0.8.10 전투 밸런스 추가 검증
+- [09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt](<09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt>) — AKASHA_REBOOT_00_BROWSER_LOG.txt
+- [09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md](<09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md>) — AKASHA PROJECT 모험가 리부트 — 단계별 구현 및 검수 계획
+- [09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md](<09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md>) — AKASHA PROJECT 모험가 리부트 — 기획 담당 ChatGPT 원고 요구서
+- [09_development/original/AKASHA_REBOOT_00_TEST_LOG.txt](<09_development/original/AKASHA_REBOOT_00_TEST_LOG.txt>) — AKASHA_REBOOT_00_TEST_LOG.txt
+- [09_development/original/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md](<09_development/original/AKASHA_REBOOT_01_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT 모험가 리부트 — 1단계 구현 결과
+- [09_development/original/AKASHA_REBOOT_01_SHA256.json](<09_development/original/AKASHA_REBOOT_01_SHA256.json>) — AKASHA_REBOOT_01_SHA256.json
+- [09_development/original/AKASHA_REBOOT_02_AUTOMATIC.txt](<09_development/original/AKASHA_REBOOT_02_AUTOMATIC.txt>) — AKASHA_REBOOT_02_AUTOMATIC.txt
+- [09_development/original/AKASHA_REBOOT_02_BROWSER.txt](<09_development/original/AKASHA_REBOOT_02_BROWSER.txt>) — AKASHA_REBOOT_02_BROWSER.txt
+- [09_development/original/AKASHA_REBOOT_02_FACILITIES.csv](<09_development/original/AKASHA_REBOOT_02_FACILITIES.csv>) — AKASHA_REBOOT_02_FACILITIES.csv
+- [09_development/original/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md](<09_development/original/AKASHA_REBOOT_02_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT 모험가 리부트 — 2단계 구현 결과
+- [09_development/original/AKASHA_REBOOT_02_LEGACY_TESTS.txt](<09_development/original/AKASHA_REBOOT_02_LEGACY_TESTS.txt>) — AKASHA_REBOOT_02_LEGACY_TESTS.txt
+- [09_development/original/AKASHA_REBOOT_02_SHA256.json](<09_development/original/AKASHA_REBOOT_02_SHA256.json>) — AKASHA_REBOOT_02_SHA256.json
+- [09_development/original/SCRIPT_REQUESTS(1).md](<09_development/original/SCRIPT_REQUESTS(1).md>) — AKASHA PROJECT 모험가 리부트 — 기획 담당 ChatGPT 원고 요구서
+- [09_development/original/SCRIPT_REQUESTS.md](<09_development/original/SCRIPT_REQUESTS.md>) — AKASHA PROJECT 모험가 리부트 — 기획 담당 ChatGPT 원고 요구서
+- [09_development/original/STAGE02_SAVE_SPEC.md](<09_development/original/STAGE02_SAVE_SPEC.md>) — AKASHA PROJECT 모험가 리부트 — 2단계 상태·저장 명세
+- [09_development/rebuild/AKASHA_CHECKPOINT_v1.3_REBUILD.py](<09_development/rebuild/AKASHA_CHECKPOINT_v1.3_REBUILD.py>) — AKASHA_CHECKPOINT_v1.3_REBUILD.py
+- [09_development/rebuild/AKASHA_CHECKPOINT_v1.4_REBUILD.py](<09_development/rebuild/AKASHA_CHECKPOINT_v1.4_REBUILD.py>) — AKASHA_CHECKPOINT_v1.4_REBUILD.py
+- [09_development/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt](<09_development/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt>) — AKASHA_REBOOT_03_AUTOMATIC.txt
+- [09_development/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt](<09_development/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt>) — AKASHA_REBOOT_03_BROWSER.txt
+- [09_development/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json](<09_development/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json>) — AKASHA_REBOOT_03_INTEGRITY.json
+- [09_development/returns/reboot03/AKASHA_REBOOT_03_LEGACY_TESTS.txt](<09_development/returns/reboot03/AKASHA_REBOOT_03_LEGACY_TESTS.txt>) — AKASHA_REBOOT_03_LEGACY_TESTS.txt
+- [09_development/returns/reboot03/FAR_LIGHT_03_SAVE_REGISTERED.json](<09_development/returns/reboot03/FAR_LIGHT_03_SAVE_REGISTERED.json>) — FAR_LIGHT_03_SAVE_REGISTERED.json
+- [09_development/returns/reboot03/STAGE03_OPEN_ITEMS.md](<09_development/returns/reboot03/STAGE03_OPEN_ITEMS.md>) — FAR LIGHT 3단계 미결 사항
+- [09_development/returns/reboot03/STAGE03_SAVE_SPEC.md](<09_development/returns/reboot03/STAGE03_SAVE_SPEC.md>) — FAR LIGHT 3단계 저장 명세
+- [09_development/returns/reboot03/STAGE03_SCRIPT_REQUESTS.md](<09_development/returns/reboot03/STAGE03_SCRIPT_REQUESTS.md>) — FAR LIGHT 3단계 추가 원고·리소스 요청
+- [09_development/returns/reboot03_1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md](<09_development/returns/reboot03_1/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md>) — 먼빛의 항로 · REBOOT 03.1 구현 및 검수 보고서
+- [09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_BROWSER.txt](<09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_BROWSER.txt>) — FAR_LIGHT_MONITOR_V11_BROWSER.txt
+- [09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json](<09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_INTEGRITY.json>) — FAR_LIGHT_MONITOR_V11_INTEGRITY.json
+- [09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt](<09_development/returns/reboot03_1/FAR_LIGHT_MONITOR_V11_REGRESSION.txt>) — FAR_LIGHT_MONITOR_V11_REGRESSION.txt
+- [09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_BROWSER.txt](<09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_BROWSER.txt>) — FAR_LIGHT_TITLE_V10_BROWSER.txt
+- [09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_INTEGRITY.json](<09_development/returns/reboot03_title/FAR_LIGHT_TITLE_V10_INTEGRITY.json>) — FAR_LIGHT_TITLE_V10_INTEGRITY.json
+- [10_asset_index/catalog/00_안내.md](<10_asset_index/catalog/00_안내.md>) — 00_안내 상세 색인
+- [10_asset_index/catalog/01_canon.md](<10_asset_index/catalog/01_canon.md>) — 01_canon 상세 색인
+- [10_asset_index/catalog/02_characters.md](<10_asset_index/catalog/02_characters.md>) — 02_characters 상세 색인
+- [10_asset_index/catalog/03_systems.md](<10_asset_index/catalog/03_systems.md>) — 03_systems 상세 색인
+- [10_asset_index/catalog/04_cards.md](<10_asset_index/catalog/04_cards.md>) — 04_cards 상세 색인
+- [10_asset_index/catalog/05_scenarios.md](<10_asset_index/catalog/05_scenarios.md>) — 05_scenarios 상세 색인
+- [10_asset_index/catalog/06_art_ui.md](<10_asset_index/catalog/06_art_ui.md>) — 06_art_ui 상세 색인
+- [10_asset_index/catalog/07_approvals.md](<10_asset_index/catalog/07_approvals.md>) — 07_approvals 상세 색인
+- [10_asset_index/catalog/08_roadmap.md](<10_asset_index/catalog/08_roadmap.md>) — 08_roadmap 상세 색인
+- [10_asset_index/catalog/09_development.md](<10_asset_index/catalog/09_development.md>) — 09_development 상세 색인
+- [10_asset_index/catalog/10_asset_index.md](<10_asset_index/catalog/10_asset_index.md>) — 10_asset_index 상세 색인
+
+## SUPERSEDED (3)
+
+- [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01.csv>) — REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V01
+- [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02.csv>) — REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V02
+- [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03.csv>) — REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_DRAFT_V03
+
+## REDUNDANT (0)
+
+
+## UNRESOLVED (6)
+
+- [02_characters/approved_operator/EXPRESSION_SCHEMA_EXAMPLE_PROPOSED.json](<02_characters/approved_operator/EXPRESSION_SCHEMA_EXAMPLE_PROPOSED.json>) — EXPRESSION_SCHEMA_EXAMPLE_PROPOSED.json
+- [02_characters/approved_operator/PORTRAIT_EXPRESSION_PROPOSAL.md](<02_characters/approved_operator/PORTRAIT_EXPRESSION_PROPOSAL.md>) — 표정 리소스 및 대사 확장 제안 v0.1 — 미승인
+- [05_scenarios/approved/prologue_original/STAGE03_DECISION_PROPOSALS.md](<05_scenarios/approved/prologue_original/STAGE03_DECISION_PROPOSALS.md>) — 3단계 구현 경계 규칙 — 총감독 승인 대기
+- [05_scenarios/approved/prologue_original/bindings.json](<05_scenarios/approved/prologue_original/bindings.json>) — bindings.json
+- [06_art_ui/branding/THEME_TOKENS.proposed.json](<06_art_ui/branding/THEME_TOKENS.proposed.json>) — THEME_TOKENS.proposed.json
+- [09_development/drafts/CREW_MEETING_AND_DIALOGUE.md](<09_development/drafts/CREW_MEETING_AND_DIALOGUE.md>) — 초기 동료 첫 만남 및 대화 예시 보존
