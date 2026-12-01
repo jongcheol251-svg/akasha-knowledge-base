@@ -538,4 +538,6 @@
 
 ## 66. 2026-12-01 EN-7E 통합 자산 요구 및 제작 계획
 
-- 총감독 후속 진행 허가 및 제작 부담 언급. [7E](EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md), [66 정의 요구표](EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md). 66 정의/319 슬롯 재검산, BASE66/BLINK25/HIT66/KO66/MECH96(R51/L36/U8), P0 157, MINI66 크롭 후보, 기존 자산 대조 후 ICON/OVL 확정, 신규 교란2 그림 후보. 파일럿6→일반→엘리트/보스+권속→QC, 정체/배분/눈/기술 HOLD 보존. EN7E 작성 완료·총감독 승인 대기, EN8 승인 후 프롬프트 및 총감독 생성. ART_NOT_GENERATED/NOT_RUN, main c870c825876b8770db957d1e1d66e24f0cc3b409/공식 원문/코드/자산 불변, G4 이후 엔진 순서 유지.
+- 총감독 후속 진행 허가 및 제작 부담 언급. [7E](EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md), [66 정의 요구표](EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md). 66 정의/319 슬롯 재검산, BASE66/BLINK26/HIT66/KO66/MECH95(R51/L36/U8), P0 158, MINI66 크롭 후보, 기존 자산 대조 후 ICON/OVL 확정, 신규 교란2 그림 후보. 파일럿6→일반→엘리트/보스+권속→QC, 정체/배분/눈/기술 HOLD 보존. EN7E 작성 완료·총감독 승인 대기, EN8 승인 후 프롬프트 및 총감독 생성. ART_NOT_GENERATED/NOT_RUN, main c870c825876b8770db957d1e1d66e24f0cc3b409/공식 원문/코드/자산 불변, G4 이후 엔진 순서 유지.
+
+- §66 집계 정정: 66행 실제 변형 목록 검산에서 BLINK26(루아나10/헤이븐리지1/칭허15), MECH95(R51/L36/U8), P0 158 확인. 최초 종합 문서의 일부 수기 집계(25/96/157) 정정, 총319 및 정의별 요구 불변.

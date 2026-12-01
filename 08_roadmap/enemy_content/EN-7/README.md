@@ -16,4 +16,4 @@
 
 - [7D 칭허](EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md) 114 포트레잇 슬롯, MINI22 크롭 후보. 전체 319 슬롯/66 BASE 대상(기본51+권속15). 감금 비KO/탈출/공유 MASKED 정보 은폐, 규약 및 흉조 UI 분리, 명명/정체 미결 보존. 실제 생성 없음. 다음 7E.
 
-- 7E 전체319 재검산, BASE66/BLINK25/HIT66/KO66/MECH96(R51/L36/U8), P0 157·MINI66 크롭, 기존 자산 대조 후 ICON/OVL 수 확정. 실제 생성 없음. EN8 승인 후 착수.
+- 7E 전체319 재검산, BASE66/BLINK26/HIT66/KO66/MECH95(R51/L36/U8), P0 158·MINI66 크롭, 기존 자산 대조 후 ICON/OVL 수 확정. 실제 생성 없음. EN8 승인 후 착수.
