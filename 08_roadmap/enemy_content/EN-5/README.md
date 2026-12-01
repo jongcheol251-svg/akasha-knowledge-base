@@ -9,7 +9,7 @@
 | EN-5C | [칭허 신규1 및 전투 구성](EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA, NOT_RUN |
 | EN-5D | [루아나 신규 보스3 및 권속2](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md) | 3/3 초안; [고유 규칙 V02](EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md) 및 [큰물주머니 V03](L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md) 우선, NOT_RUN |
 | EN-5E | [헤이븐리지 신규 보스1 및 권속1](EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md) · [총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | 1/1 IDEA, NOT_RUN |
-| EN-5F-1 | [칭허 도술사](EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md) | 1/4 IDEA, NOT_RUN |
+| EN-5F-1 | [칭허 도술사](EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md) · [조기 흉조 V02](Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md) | 1/4 IDEA, NOT_RUN |
 | EN-5F 후속 및 종합 | 칭허 신규 보스3, 필요한 권속, 전체 종합 | NEXT |
 
 - A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스5/8 초안(권속 신규3). B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
@@ -30,4 +30,6 @@
 
 - [큰물주머니 V03 직접 방향](L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md): 호흡0 KO, 최대8·수위 drain1/2/3→2/2/3→2/3/4 시험, 1AP 자기 호흡8, 기본 드로우 감소 삭제, 보스 한정 강제 KO·경고/정산 기술 검수. [5E 끊임없는 생산](EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md): HP180·슬롯3·생산 잔재 HP22/A7, 매 정상 행동 무제한 생산 q1→2→3(고정1 대조), 만석 다음 정상 행동 전원 희생/합산 광역24, 버프/일반 공격 없음. H5E-T01~06/L-B05-V3-T01~05 NOT_RUN. 다음 5F 칭허4.
 
-- [도술사 총감독 방향/5F-1](EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md): 고정 단계별 불이익 필수 선택, 파티 공통·보상 없음. Q-B05 대체 후보 HP190, 3적 단계마다 저주, 1단계 드로우-1/시작 간접4/약화99, 2단계 첫 양수 카드 비용+1/종료 AP당3/손패당2, 3단계 이후 누적 시작 피해 및 첫 공격/비공격 완료 피해 고정 메뉴. 주기·수치·누적 및 반복 메뉴 IDEA, Q5F1-T01~06 NOT_RUN. 다음 Q-B01/03/04.
+- [도술사 총감독 방향/5F-1](EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md): 고정 단계별 불이익 필수 선택, 파티 공통·보상 없음. Q-B05 대체 후보 HP190, V02 우선(2턴 첫 흉조·이후 3턴마다), 1단계 드로우-1/시작 간접4/약화99, 2단계 첫 양수 카드 비용+1/종료 AP당3/손패당2, 3단계 이후 누적 시작 피해 및 첫 공격/비공격 완료 피해 고정 메뉴. 주기·수치·누적 및 반복 메뉴 IDEA, Q5F1-T01~06 NOT_RUN. 다음 Q-B01/03/04.
+
+- [도술사 V02 총감독 방향](Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md): 개전 적1 보호2/B12 1회 시험, 이후 A12→A14→AoE7+전체 무방비1, 흉조 플레이어 2/5/8/11...턴 시작 전 별도 선택. 기존 고정 메뉴/누적·파티 공통·보상 없음 유지. Q5F1-V2-T01~04 NOT_RUN. 다음 Q-B01/03/04.
