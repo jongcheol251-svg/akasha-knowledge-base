@@ -26,3 +26,8 @@ human, humanoid, anthro, biped, person, clothing, armor, saddle, mechanical part
 - P0 BLINK: BASE 그대로 눈꺼풀만 닫는 눈 영역 inpaint; 눈 이외 변화 불허, 수면 아님. HIT: 같은 개체의 짧은 움찔/눈 찡그림·머리 소폭 후퇴, 위치/체형/뿔/줄무늬 유지. Image2Image 낮은 Strength 0.2~0.35/Noise 0~0.1 후보, 실제 모델에 맞게 조정. https://docs.novelai.net/en/image/inpaint/ , https://docs.novelai.net/en/image/controltools/ . 모델별 Precise Reference 지원 차이, https://docs.novelai.net/en/image/precisereference/ .
 - P1 KO 전투 불능(사망 단정/유혈 없음); R CHARGE 뿔 낮추고 앞발 고름; STAGGER 실제 적격 완막 후 앞발 미끄러짐·뿔 기울어 균형 상실, B3 예고. 일반 HIT와 구별, 스턴/파손 없음. MINI BASE 크롭 우선, 아이콘 별도.
 - QC 기준: 단일 수평 삽뿔 및 위치·형태, 4발·두 눈(가려진 반대눈 해부학적 정상), 측면 줄무늬·색·기관 일관성, 전신 크롭 여백, 작은 크기 식별, 아군 스타일·알파 가장자리·기준선. 파일명 후보 L-N02__base__v01.png. 원본/후처리 구분. 생성 및 승인 이력은 실제 제출 이후 기록. 코드·main·공식 원문 및 자산 변경 없음. 전체 KB 해시/기술 검수 NOT_RUN.
+
+## 2026-12-01 실제 이미지 제출 및 1차 QC
+- 총감독 사용 모델 NovelAI V5 Full 확인. BASE.png/BLINK.png/CHARGE.png/HIT.png/STAGGER.png/KO.png 6종 실제 제출, GENERATED / QC_REVIEWED / DIRECTOR_APPROVAL_PENDING. 실제 파일 6개 1024x1024 RGBA 확인, 알파 합성 시 미리보기의 이전 자세 잔상은 나타나지 않음. 실제 자산 GitHub 업로드/엔진 연결 없음.
+- BASE: 단일 수평 골질 삽뿔, 낮은 네발 체형, 갈색 피부·황토 줄무늬, 픽셀아트 채택 후보. BLINK/HIT 동일성 우수, CHARGE 준비 표현 및 STAGGER 미끄러짐 적절. 5종 통과 권장(총감독 승인 아님). KO는 고개 숙임/어두운 얼굴에 그쳐 전투 불능·부상 가시성 약함, 재수정 권장. STAGGER/KO 하단 접지 위치 BASE와 다름, 최종 UI 앵커 EN9 확인. 기존 아군 실물 화풍 대조 및 실제 실행 NOT_RUN.
+- 총감독 요청: 이후 답변은 적 간략 개요와 복사용 프롬프트 위주로 간결하게. KO는 네발로 주저앉고 부상 표현, 사망 확정 아님. 실제 seed/세부 생성 설정 미제공. 승인 0/6, 실제 생성 제출 6/6. 공식 원본/main/엔진/자산 변경 없음.
