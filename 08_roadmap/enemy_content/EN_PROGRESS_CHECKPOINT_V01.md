@@ -546,3 +546,7 @@
 ## 67. 2026-12-01 EN-7 연구 마감 및 EN-8 새 채팅 인수인계
 
 - 총감독 “좋다! 그리고 네 채팅이 제법 진행되었을 듯 하니. 지금은 여기서 마감하고 이미지 생성을 위한 채팅을 새로 파겠다. 이를 위한 인수인계서를 작성하라.” 직전 승인 대기 맥락상 EN-7 연구 마감 승인으로 해석. [7 마감](EN-7/EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md) DIRECTOR_APPROVED_RESEARCH_CLOSURE, [EN8 인수인계](EN8_IMAGE_PRODUCTION_HANDOFF_V01.md). 51+15/66 BASE/319 슬롯(26 BLINK, 95 MECH, P0 158), 미결·HOLD 보존. 실제 생성0/프롬프트 미착수, ART_NOT_GENERATED/NOT_RUN. EN8 NEXT, L-N02 삽뿔 BASE NovelAI 프롬프트부터; 파일럿 6개 후 단계적 제작. 개별 아트/정체·수치/배치·기술/최종 수량 승인 아님. 총감독 생성·선택, ChatGPT 프롬프트/QC/기록. G4 이후 엔진 순서/적 콘텐츠 우선, main c870c825876b8770db957d1e1d66e24f0cc3b409/공식 원문/코드/자산 불변.
+
+## 68. 2026-12-01 EN-8 착수 / L-N02 BASE 프롬프트 V01
+
+- 총감독 새 채팅 EN-8 착수 지시. 재개 HEAD 3f364b3869d58fbe2449f1c37b95f3556df620cc 확인, §67 이후 추가 기록 없음. [L-N02 제작 카드 V01](EN-8/L_N02_BASE_PROMPT_V01.md) PROMPT_DRAFT, 커밋 761ccfd0f4bf151067c915d0269c95dd67c4ed0b. 4A/7A/7B/7E 기준, 단일 수평 삽뿔·네발·흙갈색·황토 줄무늬·눈2, 6 슬롯(P0 BASE/BLINK/HIT). 긍정/negative·설정 후보·QC·파생 지침 작성. 실제 모델 및 아군 PNG 실물 미확인(등록표 1024x1024 RGBA 확인), V5/V4.5 공식 기능 확인, 세부 색/구도/설정 후보. ART_NOT_GENERATED/QC_NOT_RUN/BASE_APPROVAL_PENDING. 다음 총감독 모델/참조 제공 및 BASE 생성·선택, 실물 QC 및 승인 이후 파생. 실제 생성0/승인0, 기존 기믹/코드/자산/main 변경 없음. 전체 KB 검수 및 엔진 시험 NOT_RUN.
