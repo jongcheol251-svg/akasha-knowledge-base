@@ -9,8 +9,9 @@
 | EN-0 | [감사 단계별 색인](EN-0/README.md) · [스냅샷 목록 JSON](EN-0/DOCUMENT_MANIFEST_V01.json) | A~H 원본 15개를 단계별 조회 |
 | EN-1 | [행성별 기획 홈](EN-1/README.md) · [스냅샷 목록 JSON](EN-1/DOCUMENT_MANIFEST_V01.json) | A~D 연구 자료 5개 + 역사 워크시트 1개 |
 | EN-2 | [기존 적 재설계 홈](EN-2/README.md) | 일반·엘리트·보스·권속 및 종합 검토 |
-| EN-3 | [기존 기믹 개선 홈](EN-3/README.md) · [스냅샷 목록 JSON](EN-3/DOCUMENT_MANIFEST_V01.json) | 일반13·엘리트5·보스7·권속10 연구 초안 및 3E 통합·P0/P1·기술 요청서·스냅샷 준비 완료; 총감독 종합 마감 대기 |
-| 이후 EN-4~10 | [단계 및 재개](EN_PROGRESS_CHECKPOINT_V01.md) | 개별 정체·기믹, 신규 적, 조우, 외형, 최종 승인 |
+| EN-3 | [기존 기믹 개선 홈](EN-3/README.md) · [스냅샷 목록 JSON](EN-3/DOCUMENT_MANIFEST_V01.json) | 일반13·엘리트5·보스7·권속10 연구 초안 및 3E 통합·P0/P1·기술 요청서·스냅샷 준비 완료; 총감독 종합 마감 승인; 기술 반환 별도 |
+| EN-4 | [신규 일반 적 창작 홈](EN-4/README.md) | 루아나 5/14 초안, 다음 헤이븐리지4; 총감독 신규 채택 별도 |
+| 이후 EN-5~10 | [단계 및 재개](EN_PROGRESS_CHECKPOINT_V01.md) | 개별 정체·기믹, 신규 적, 조우, 외형, 최종 승인 |
 
 ## 관리 원칙
 - 기존 EN-0 및 초기 워크시트의 상대경로와 blob은 보존. 신규 단계 산출물만 단계 폴더에 배치. 문서 ID/파일명 중복 및 본문 복제 금지.
