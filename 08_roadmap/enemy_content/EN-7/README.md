@@ -1,0 +1,13 @@
+# EN-7 — 정체성 및 외형 연구
+
+[EN-6 마감](../EN-6/EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md)
+
+| 단계 | 상태 |
+|---|---|
+| EN-7A [공통 시각 자산 규격](EN7A_VISUAL_ASSET_STANDARD_V01.md) | 문서 제안 기록 |
+| EN-7B [루아나 상세 설계](EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md) | 17+권속6 설계 후보·총감독 검토 |
+| EN-7C 헤이븐리지 | NEXT |
+| EN-7D 칭허 | PLANNED |
+| EN-7E 통합 요구표/승인 | PLANNED |
+
+- 51 기본 정의/권속15 연구 정의, A 배분 후보·기믹 승인 유지. 루아나 58 포트레잇 슬롯 후보(레이어/파생 포함), MINI 23 크롭 후보, ICON/OVL/교란 그림 별도. 이미지 생성 및 실제 자산 없음. 정식 명칭/구도/배치·수치/엔진 개발 별도. 적 콘텐츠 우선/G4 이후 엔진 개발 유지.
