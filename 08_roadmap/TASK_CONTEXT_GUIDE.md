@@ -64,3 +64,9 @@
 [시스템 구 조항·검수 범위](../CLAUSE_OVERLAYS.md) · [공식 D01~D06 원문 §D](../09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md) · [기본 시스템 명세](../03_systems/original/01_SYSTEM_SPEC.md) · [이벤트 전용 확장 의향](../08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md)
 
 D06의 EV 계산·실전 시뮬레이션 지표는 [전투 효과 가치 기준 §1~3·5~6](../03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md)과 [공식 검수 §D](../09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md)를 함께 읽는다. 적용 범위는 [D06 조항별 적용표](../CLAUSE_OVERLAYS.md)에서 확인한다.
+
+## 전투 문서의 이전 참조 경로
+
+- 동료 전투 설계의 이전 상대경로에서 인용한 승인 판본은 [루벨리아](../02_characters/rubelia/RUBELIA_V04_APPROVED.md) · [보든](../02_characters/borden/BORDEN_V03_APPROVED.md) · [시리우스](../02_characters/sirius/SIRIUS_V05_APPROVED.md) · [리샤](../02_characters/risha/RISHA_V08_APPROVED.md) · [백하](../02_characters/baekha/BAEKHA_V03_APPROVED.md) · [시리우스 추가 승인](../02_characters/sirius/AKASHA_SIRIUS_V05_APPROVAL_ADDENDUM.md)에서 읽는다.
+- 루이스 V05는 [저장소 열람본](../02_characters/louis/LOUIS_V05_APPROVED_REDACTED.md)과 [외부 원본 자산 색인](../10_asset_index/ASSETS.json)이 있다. 열람본은 일부 내용을 가린 판본이며, 외부 원본의 실물 검수는 NOT_RUN이다.
+- 전투 시스템 원문의 이전 카드 경로는 [근력 v0.2](../04_cards/design/AKASHA_STRENGTH_DESIGN_v0.2.md) · [광막 v0.2](../04_cards/design/AKASHA_PRISM_DESIGN_v0.2.md)에서 읽는다. 후속 승인 범위는 [조항별 적용표](../CLAUSE_OVERLAYS.md)를 함께 확인한다.

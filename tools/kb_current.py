@@ -7,6 +7,7 @@ import sys
 
 sys.dont_write_bytecode = True
 from kb_index import ROOT, ACTIVE, MANIFEST, make_indexes, read, rows
+from kb_validate import audit_navigation, audit_references
 from kb_relic_assets import DIRECTORY as RELIC_DIRECTORY, MANIFEST as RELIC_MANIFEST, audit_git
 from kb_g1 import ARCHIVE as G1_ARCHIVE, DECISION_PATHS, FINAL as G1_FINAL, SPEC as G1_SPEC, audit_g1
 from kb_g2 import DECISIONS as G2_DECISIONS, FILES as G3_FILES, FINAL as G2_FINAL, REQUEST as G3_REQUEST, SPEC as G2_SPEC, audit_g2, audit_g3
@@ -17,20 +18,100 @@ from kb_g4 import (
 
 INITIAL = '5a1f3faba221e1d50092f7cb8fd1e7030ef7fd00'
 PROFILE = 'CURRENT_KB_BASELINE.json'
+EN_DIRECTORY = '08_roadmap/enemy_content/'
+EN_MANIFEST = EN_DIRECTORY + 'EN_FILE_CLASSIFICATION.csv'
+EN_CLASSES = {'NAVIGATION', 'SNAPSHOT', 'RESEARCH', 'DIRECTOR_RECORD', 'HISTORICAL'}
 
 
 def git(*args):
     return subprocess.check_output(['git', *args], cwd=ROOT)
 
 
+def tracked_paths():
+    return set(git('ls-files', '-z').decode().split('\0')) - {''}
+
+
+def classifications():
+    return {row['path']: row['classification'] for row in rows(MANIFEST)}
+
+
+def audit_en(tracked):
+    errors = []
+    if not tracked:
+        return dict(registered=0, snapshot_documents=0, errors=errors)
+    if EN_MANIFEST not in tracked or not (ROOT/EN_MANIFEST).is_file():
+        return dict(registered=0, snapshot_documents=0, errors=['missing EN file classification'])
+    manifest = rows(EN_MANIFEST)
+    if any(not row.get('path') or not row.get('classification') for row in manifest):
+        return dict(registered=0, snapshot_documents=0, errors=['invalid EN classification row'])
+    status = {EN_DIRECTORY + row['path']: row['classification'] for row in manifest}
+    errors.extend('unregistered EN file: ' + path for path in sorted(tracked - status.keys()))
+    errors.extend('EN classification without tracked file: ' + path for path in sorted(status.keys() - tracked))
+    if len(manifest) != len(status):
+        errors.append('duplicate EN classification path')
+    errors.extend('invalid EN classification: ' + path for path, kind in sorted(status.items()) if kind not in EN_CLASSES)
+    if status.get(EN_MANIFEST) != 'NAVIGATION':
+        errors.append('EN classification file must be registered as navigation')
+
+    ids = {}
+    snapshot_documents = 0
+    for path in sorted(tracked):
+        if not (ROOT/path).is_file():
+            errors.append('missing EN file: ' + path)
+            continue
+        if path.endswith('.md'):
+            for document_id in re.findall(r'^- 문서 ID:\s*(\S+)', read(path), re.M):
+                if document_id in ids:
+                    errors.append(f'duplicate EN document ID: {document_id}: {ids[document_id]}, {path}')
+                ids[document_id] = path
+        if status.get(path) != 'SNAPSHOT':
+            continue
+        try:
+            documents = json.loads(read(path))['documents']
+        except (KeyError, TypeError, ValueError):
+            errors.append('invalid EN snapshot: ' + path)
+            continue
+        if not isinstance(documents, list) or not documents:
+            errors.append('empty or invalid EN snapshot: ' + path)
+            continue
+        for document in documents:
+            try:
+                target, commit, blob = (document[key] for key in ('path', 'snapshot_commit', 'blob'))
+            except (KeyError, TypeError):
+                errors.append('invalid EN snapshot entry: ' + path)
+                continue
+            snapshot_documents += 1
+            if (not all(isinstance(value, str) for value in (target, commit, blob))
+                    or target not in tracked or not re.fullmatch(r'[a-f0-9]{40}', commit)
+                    or not re.fullmatch(r'[a-f0-9]{40}', blob)):
+                errors.append(f'invalid EN snapshot source: {path} -> {target}')
+                continue
+            try:
+                actual = git('rev-parse', '--verify', '--quiet', f'{commit}:{target}').decode().strip()
+            except subprocess.CalledProcessError:
+                actual = None
+            if actual != blob:
+                errors.append(f'EN snapshot blob mismatch: {path} -> {target}')
+    return dict(registered=len(status), snapshot_documents=snapshot_documents, errors=errors)
+
+
 def audit():
     profile = json.loads(read(PROFILE))
     errors = []
-    tracked = set(git('ls-files','-z').decode().rstrip('\0').split('\0'))
+    tracked = tracked_paths()
+    en_paths = {path for path in tracked if path.startswith(EN_DIRECTORY)}
     manifest = rows(MANIFEST)
     status = {v['path']:v['classification'] for v in manifest}
-    if tracked != set(status) or len(manifest)!=len(status):
+    if tracked - en_paths != set(status) or len(manifest)!=len(status):
         errors.append('manifest coverage')
+        errors.extend('unregistered KB file: ' + path for path in sorted(tracked - en_paths - status.keys()))
+        errors.extend('KB classification outside scope: ' + path for path in sorted(status.keys() - (tracked - en_paths)))
+    en_result = audit_en(en_paths)
+    errors.extend(en_result['errors'])
+    navigation_result = audit_navigation()
+    errors.extend(navigation_result['errors'])
+    reference_result = audit_references(tracked, status)
+    errors.extend(reference_result['errors'])
     anchor = profile['source_commit']
     if not re.fullmatch('[a-f0-9]{40}',anchor):
         raise ValueError('source_commit must pin a full commit')
@@ -151,7 +232,8 @@ def audit():
     return dict(source_commit=anchor, approval_count=len(approvals), protected_sources=len(pins),
                 relics=len(relics), relic_assets=asset_result, combat_g1=g1_result, g2_closeout=g2_result,
                 g3_analysis=g3_result, g3_closeout=g3_approval_result, g4_analysis=g4_result,
-                open_ids=len(ids), errors=errors)
+                open_ids=len(ids), en=en_result, navigation=navigation_result,
+                references=reference_result, errors=errors)
 
 
 if __name__=='__main__':
