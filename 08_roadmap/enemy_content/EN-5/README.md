@@ -7,11 +7,11 @@
 | EN-5A | [루아나 신규 엘리트2 및 6개 전투 비교](EN5A_LUANA_ELITE_ENCOUNTERS_V01.md) | 2/2 초안; [V02](EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md), [수막 기믹 총감독 채택](L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md), NOT_RUN |
 | EN-5B | [헤이븐리지 신규1 및 전투 구성](EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA; [장기전 성장 V02](H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md) 우선, NOT_RUN |
 | EN-5C | [칭허 신규1 및 전투 구성](EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA, NOT_RUN |
-| EN-5D | [루아나 신규 보스3 및 권속2](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md) | 3/3 초안; [고유 규칙 V02](EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md) 우선, NOT_RUN |
-| EN-5E | 헤이븐리지 신규 보스1 — [생산장치 총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | NEXT |
-| EN-5F 및 종합 | 칭허 신규 보스4, 필요한 권속, 전체 종합 | PLANNED |
+| EN-5D | [루아나 신규 보스3 및 권속2](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md) | 3/3 초안; [고유 규칙 V02](EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md) 및 [큰물주머니 V03](L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md) 우선, NOT_RUN |
+| EN-5E | [헤이븐리지 신규 보스1 및 권속1](EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md) · [총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | 1/1 IDEA, NOT_RUN |
+| EN-5F 및 종합 | 칭허 신규 보스4, 필요한 권속, 전체 종합 | NEXT |
 
-- A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스3/8 초안(권속 신규2). B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
+- A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스4/8 초안(권속 신규3). B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
 - 전투의 전술 경험 중심, 단일 강적/다역할 3~4체/동일 정의 복수 및 엘리트급 일반 집단 비교. 정의/인스턴스/조우 수 별도. 5A EC5-L01~06 중 L01 EC4-L04 구체화(중복 고유 조우로 계산하지 않음), 5개 추가 비교 ID. 모든 배치/실행 NOT_RUN. 
 - EN-6 실제 조우/밸런스·기술 검수, EN-7~10 외형/NovelAI/자산/승인. main 및 공식 원본/코드/자산 불변.
 
@@ -26,3 +26,5 @@
 - 5D [루아나 보스3](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md): 거암뿔 HP120 돌진/완막 결과·HP50% 연타·격화, 뿌리 어미 HP176 생장 억제·수액주머니28/포자봉오리24 개전 권속·영구 기능 제거, 큰물주머니 HP190 방호 파괴 조기 방출/축적·노출. T 기반 개별 성장, BC5-L01~06, L-B01/02/05-T 및 L5D-T01~04 NOT_RUN. 다음 5E 생산장치, 지시 보존.
 
 - [총감독 보스 고유 규칙 방향 및 장르 교차 벤치마킹 BX01~09](EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md), [5D V02 재설계](EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md): 거암뿔 구역/이동·엄폐 공격 제한, 뿌리 어미 씨앗 번식/성숙 교란2·권속 역할 재설계, 큰물주머니 개인 호흡·수위/기본 드로우. V01 역사, BR01~07 설계 게이트/BR-L01~06 검수. 보스 전용 신규 룰/명령/카드 훅 후보, 실제 NOT_RUN. 기존 보스7 종합 검토, 엘리트9 이후 보완(시점 미확정). 다음 5E 생산장치 직접 지시 유지.
+
+- [큰물주머니 V03 직접 방향](L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md): 호흡0 KO, 최대8·수위 drain1/2/3→2/2/3→2/3/4 시험, 1AP 자기 호흡8, 기본 드로우 감소 삭제, 보스 한정 강제 KO·경고/정산 기술 검수. [5E 끊임없는 생산](EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md): HP180·슬롯3·생산 잔재 HP22/A7, 매 정상 행동 무제한 생산 q1→2→3(고정1 대조), 만석 다음 정상 행동 전원 희생/합산 광역24, 버프/일반 공격 없음. H5E-T01~06/L-B05-V3-T01~05 NOT_RUN. 다음 5F 칭허4.
