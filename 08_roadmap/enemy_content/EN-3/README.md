@@ -5,8 +5,8 @@
 | 단계 | 자료 | 상태 |
 |---|---|---|
 | EN-3A | [일반13 기믹 개선](EN3A_NORMAL_MECHANIC_REDESIGN_V01.md) | 13/13 IDEA, 승인 대기 |
-| EN-3B | 엘리트5, [EL04 집중 붕괴](../EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md) 우선 비교 | 다음 |
-| EN-3C | 기존 보스7 | 예정 |
+| EN-3B | [엘리트5 기믹 개선 및 EL04 B2](EN3B_ELITE_MECHANIC_REDESIGN_V01.md) · [EL04 총감독 제안 원본](../EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md) | 5/5 IDEA, 승인 대기 |
+| EN-3C | 기존 보스7 | 다음 |
 | EN-3D | 기존 권속·부위10 | 예정 |
 | EN-3E | 35정의 통합·실제 사건/정산/카드·유물·지원 상호작용 및 승인 후보 | 예정 |
 
