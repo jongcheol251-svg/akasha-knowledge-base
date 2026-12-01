@@ -1,0 +1,94 @@
+{
+  "schema": "EN-NAV-01",
+  "scope": "EN working branch only; research snapshot, not approval registry",
+  "main_at_snapshot": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "source_snapshot": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+  "terminology": "AGENT=에이전트; OPERATOR=오퍼레이터",
+  "runtime": "NOT_RUN",
+  "stage_status": "RESEARCH_OUTPUTS_READY; DIRECTOR_FINAL_REVIEW_PENDING; TECHNICAL_RETURN_PENDING",
+  "documents": [
+    {
+      "stage": "EN-3A",
+      "path": "08_roadmap/enemy_content/EN-3/EN3A_NORMAL_MECHANIC_REDESIGN_V01.md",
+      "scope": "일반13 개별 연구",
+      "status": "IDEA",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "e8d0371b055743e6d8aa6d1af11162a62a0f20e0",
+      "lines": 148
+    },
+    {
+      "stage": "EN-3B",
+      "path": "08_roadmap/enemy_content/EN-3/EN3B_ELITE_MECHANIC_REDESIGN_V01.md",
+      "scope": "엘리트5 개별 연구/EL04 B2",
+      "status": "IDEA; EL01 역사",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "12f0ba82718ccd7cff4982499305a23641c7f7d4",
+      "lines": 106
+    },
+    {
+      "stage": "EN-3B",
+      "path": "08_roadmap/enemy_content/EN-3/EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md",
+      "scope": "EL01 총감독 방향",
+      "status": "DIRECTOR_SPECIFIED; 상세 IDEA",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "4b14c4fd67471bf901c0158587d5275a049e1ff2",
+      "lines": 51
+    },
+    {
+      "stage": "EN-3C",
+      "path": "08_roadmap/enemy_content/EN-3/EN3C_BOSS_MECHANIC_REDESIGN_V01.md",
+      "scope": "보스7",
+      "status": "IDEA",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "5c6f069a90f65dbbe6516f4ad1a60ec485226db2",
+      "lines": 73
+    },
+    {
+      "stage": "EN-3D",
+      "path": "08_roadmap/enemy_content/EN-3/EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md",
+      "scope": "권속·부위10",
+      "status": "IDEA/UNRESOLVED",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "1a46ede5c9941914bd9de24b43f9138e70a82ed0",
+      "lines": 105
+    },
+    {
+      "stage": "EN-3E",
+      "path": "08_roadmap/enemy_content/EN-3/EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md",
+      "scope": "35정의 1차 통합/IE01~12",
+      "status": "DIRECTOR_APPROVED_DIRECTION; 세부 IDEA",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "9dde6b2482b930c9fcc7210fc79828aba18a43f0",
+      "lines": 120
+    },
+    {
+      "stage": "EN-3E",
+      "path": "08_roadmap/enemy_content/EN-3/EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md",
+      "scope": "P0 원문대조5/P0-T01~12",
+      "status": "IDEA/UNRESOLVED",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "7ec8bdc7f9494ddf1fe4b4e11c9181b91fd1f6dc",
+      "lines": 109
+    },
+    {
+      "stage": "EN-3E",
+      "path": "08_roadmap/enemy_content/EN-3/EN3E_P1_FINAL_RECOMMENDATIONS_V01.md",
+      "scope": "35정의 권장 A23/B10/D1/U1",
+      "status": "REVIEW_READY",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "a2444dc0fe750de97692535660dc7b0c1ed9bb64",
+      "lines": 106
+    },
+    {
+      "stage": "EN-3E",
+      "path": "08_roadmap/enemy_content/EN-3/EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md",
+      "scope": "EN-T01~10 기술 반환 요청",
+      "status": "REQUEST_DRAFT",
+      "snapshot_commit": "66a3a9289af0a9a0245e87ef6dd56674c8ef9b38",
+      "blob": "ea9d3423e5c182164c264f3d276db36bf3155809",
+      "lines": 30
+    }
+  ],
+  "line_count_convention": "split newline; includes trailing empty line if terminal LF",
+  "note": "Original approval and EN-2 director request stay in source paths. Manifest covers nine EN-3 research documents, not all linked sources. Blob readback; no independent full KB SHA-256 check."
+}
