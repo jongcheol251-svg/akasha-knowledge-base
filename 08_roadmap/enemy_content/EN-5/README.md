@@ -5,7 +5,7 @@
 | 단계 | 계획 및 자료 | 상태 |
 |---|---|---|
 | EN-5A | [루아나 신규 엘리트2 및 6개 전투 비교](EN5A_LUANA_ELITE_ENCOUNTERS_V01.md) | 2/2 초안; [V02](EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md), [수막 기믹 총감독 채택](L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md), NOT_RUN |
-| EN-5B | [헤이븐리지 신규1 및 전투 구성](EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA, NOT_RUN |
+| EN-5B | [헤이븐리지 신규1 및 전투 구성](EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA; [장기전 성장 V02](H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md) 우선, NOT_RUN |
 | EN-5C | 칭허 Q-E03 신규1 및 전투 구성 | NEXT |
 | EN-5 후속 | 신규 보스8(루아나3/헤이븐리지1/칭허4) 및 필요한 권속, 전체 종합 | PLANNED |
 
@@ -15,4 +15,6 @@
 
 - V02: 묵각 숲지기 무제한 예정 회복12 및 지역 짐승류 변동 편성(후보표, 지역/풀/확률 미승인), 수막 등지기 이중 수막 및 후속 공세 분기 후보. V01 역사 보존. L5A-V2-T01~08 계획, 실제 NOT_RUN. 수막 V02 기믹 채택.
 
-- 5B 정비 지휘기 HP88, 정비팩3, 실제 수리 H14 중 잔여 예산에 따라 다음 A8×2에 타격별 P0~3, 소진 A10/연타. EC5-H01~06 6 비교 ID(H05 EC4-H-04 구체화), H5B-T01~08 계획, NOT_RUN. 다음 EN-5C.
+- 5B V01 역사: 정비팩3/소진 구조. V02 우선, HP88·반복 정비, 3적 행동 단계마다 출력 등급+1, 수리 예산14+2k, 다음 (8+k+P)×2, P=미사용 예산/4 내림. EC5-H01~06 6 비교 ID(H05 EC4-H-04 구체화), H5B-T01~08 계획, NOT_RUN. 다음 EN-5C.
+
+- [총감독 엘리트·보스 장기전 위협 성장 방향](EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md) — DIRECTOR_SPECIFIED_DESIGN_DIRECTION. H-E03 V02 개편, EN-5C/보스8/종합 및 EN-6 지연 악용 검수 적용. 기존 승인 기믹 임의 변경 금지. H5B-V2-T01~06, NOT_RUN. 다음 EN-5C.
