@@ -8,7 +8,7 @@
 | EN-3B | [엘리트5 기믹 개선 및 EL04 B2](EN3B_ELITE_MECHANIC_REDESIGN_V01.md) · [EL01 총감독 변경 V02 (최신 우선)](EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md) · [EL04 총감독 제안 원본](../EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md) | 5/5 연구, EL01 방향 직접 지정/세부 후보 |
 | EN-3C | [보스7 기믹 개선](EN3C_BOSS_MECHANIC_REDESIGN_V01.md) | 7/7 연구 초안, 변경안 IDEA, 검수 NOT_RUN |
 | EN-3D | [권속·부위10 기믹 개선](EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md) | 10/10 연구, 계승6/비교3/미결1, NOT_RUN |
-| EN-3E | [35정의 통합·사건 자격·승인 후보 1차](EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md) | 35/35 통합, IE01~12 계획, P0 원문·기술 확인 및 총감독 검토 남음 |
+| EN-3E | [35정의 통합 V01](EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md) · [P0 핵심 사건 계약](EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md) | 통합 방향 총감독 승인, P0 5/5 원문 검토·추천, P1 및 기술/세부 승인 대기, NOT_RUN |
 
 - 세부 A~E는 탐색용. 기존 REBOOT/EN 공식 순서 변경 없음. 기존 명시 확정과 역사 시험값 보존, 미승인 비교 대안 분리. 총감독 최신 명칭 V02 우선. 에이전트/오퍼레이터, 일반27/엘리트9/보스15, 권속 자유.
 - 기존 0D~G 및 G1~4/F5 검수 계획/미결 유지. 모든 실행 NOT_RUN. 개별 명세의 기술 검토 및 총감독 승인 전 본편 main/코드/자산/공식 색인 변경 금지. 단계 종료 후 스냅샷 manifest.
