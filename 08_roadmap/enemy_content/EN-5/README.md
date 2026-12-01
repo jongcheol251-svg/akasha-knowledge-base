@@ -7,18 +7,20 @@
 | EN-5A | [루아나 신규 엘리트2 및 6개 전투 비교](EN5A_LUANA_ELITE_ENCOUNTERS_V01.md) | 2/2 초안; [V02](EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md), [수막 기믹 총감독 채택](L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md), NOT_RUN |
 | EN-5B | [헤이븐리지 신규1 및 전투 구성](EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA; [장기전 성장 V02](H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md) 우선, NOT_RUN |
 | EN-5C | [칭허 신규1 및 전투 구성](EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA, NOT_RUN |
-| EN-5D | 루아나 신규 보스3 및 권속 | NEXT |
-| EN-5E | 헤이븐리지 신규 보스1 — [생산장치 총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | PLANNED |
+| EN-5D | [루아나 신규 보스3 및 권속2](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md) | 3/3 IDEA, NOT_RUN |
+| EN-5E | 헤이븐리지 신규 보스1 — [생산장치 총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | NEXT |
 | EN-5F 및 종합 | 칭허 신규 보스4, 필요한 권속, 전체 종합 | PLANNED |
 
-- A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스0/8. B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
+- A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스3/8 초안(권속 신규2). B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
 - 전투의 전술 경험 중심, 단일 강적/다역할 3~4체/동일 정의 복수 및 엘리트급 일반 집단 비교. 정의/인스턴스/조우 수 별도. 5A EC5-L01~06 중 L01 EC4-L04 구체화(중복 고유 조우로 계산하지 않음), 5개 추가 비교 ID. 모든 배치/실행 NOT_RUN. 
 - EN-6 실제 조우/밸런스·기술 검수, EN-7~10 외형/NovelAI/자산/승인. main 및 공식 원본/코드/자산 불변.
 
 - V02: 묵각 숲지기 무제한 예정 회복12 및 지역 짐승류 변동 편성(후보표, 지역/풀/확률 미승인), 수막 등지기 이중 수막 및 후속 공세 분기 후보. V01 역사 보존. L5A-V2-T01~08 계획, 실제 NOT_RUN. 수막 V02 기믹 채택.
 
-- 5B V01 역사: 정비팩3/소진 구조. V02 우선, HP88·반복 정비, 3적 행동 단계마다 출력 등급+1, 수리 예산14+2k, 다음 (8+k+P)×2, P=미사용 예산/4 내림. EC5-H01~06 6 비교 ID(H05 EC4-H-04 구체화), H5B-T01~08 계획, NOT_RUN. EN-5C 완료; 다음 EN-5D.
+- 5B V01 역사: 정비팩3/소진 구조. V02 우선, HP88·반복 정비, 3적 행동 단계마다 출력 등급+1, 수리 예산14+2k, 다음 (8+k+P)×2, P=미사용 예산/4 내림. EC5-H01~06 6 비교 ID(H05 EC4-H-04 구체화), H5B-T01~08 계획, NOT_RUN. EN-5C 완료; EN-5D 완료; 다음 EN-5E.
 
-- [총감독 엘리트·보스 장기전 위협 성장 방향](EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md) — DIRECTOR_SPECIFIED_DESIGN_DIRECTION. H-E03 V02 개편, EN-5C/보스8/종합 및 EN-6 지연 악용 검수 적용. 기존 승인 기믹 임의 변경 금지. H5B-V2-T01~06, NOT_RUN. EN-5C 완료; 다음 EN-5D.
+- [총감독 엘리트·보스 장기전 위협 성장 방향](EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md) — DIRECTOR_SPECIFIED_DESIGN_DIRECTION. H-E03 V02 개편, EN-5C/보스8/종합 및 EN-6 지연 악용 검수 적용. 기존 승인 기믹 임의 변경 금지. H5B-V2-T01~06, NOT_RUN. EN-5C 완료; EN-5D 완료; 다음 EN-5E.
 
-- 5C 긴갈기 사냥대장 HP86, B7 공개 선봉/후속 지정→A(10+k), 선봉 실제 공격HP 양수 및 정상 완료→후속 첫타+4+k, k=floor(정상 적 단계/2), 무한 반복. EC5-Q01~06, Q02/05 연결 기존 조우, 새4 비교, Q5C-T01~06 NOT_RUN. [헤이븐리지 생산장치 직접 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) 보존, 매 턴 무제한 생산·포화 전원 자폭, 버프/직접 일반 공격 없음. H-B05 신규 슬롯 대체 후보, 지역/수치/기술 미정. 5D 다음.
+- 5C 긴갈기 사냥대장 HP86, B7 공개 선봉/후속 지정→A(10+k), 선봉 실제 공격HP 양수 및 정상 완료→후속 첫타+4+k, k=floor(정상 적 단계/2), 무한 반복. EC5-Q01~06, Q02/05 연결 기존 조우, 새4 비교, Q5C-T01~06 NOT_RUN. [헤이븐리지 생산장치 직접 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) 보존, 매 턴 무제한 생산·포화 전원 자폭, 버프/직접 일반 공격 없음. H-B05 신규 슬롯 대체 후보, 지역/수치/기술 미정. 5D 완료; 다음 5E.
+
+- 5D [루아나 보스3](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md): 거암뿔 HP120 돌진/완막 결과·HP50% 연타·격화, 뿌리 어미 HP176 생장 억제·수액주머니28/포자봉오리24 개전 권속·영구 기능 제거, 큰물주머니 HP190 방호 파괴 조기 방출/축적·노출. T 기반 개별 성장, BC5-L01~06, L-B01/02/05-T 및 L5D-T01~04 NOT_RUN. 다음 5E 생산장치, 지시 보존.
