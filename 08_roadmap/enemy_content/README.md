@@ -7,8 +7,9 @@
 |---|---|---|
 | 작업 기준 | [최초 지시 복구](EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt) · [인수인계](EN_CHATGPT_HANDOFF_V01.md) | 원문 및 역사 기록(최신 오버레이 우선) |
 | EN-0 | [감사 단계별 색인](EN-0/README.md) · [스냅샷 목록 JSON](EN-0/DOCUMENT_MANIFEST_V01.json) | A~H 원본 15개를 단계별 조회 |
-| EN-1 | [행성별 기획 홈](EN-1/README.md) | A 생태/환경, B 배분, C 보스/벤치마크, D 인카운터 |
-| 이후 EN-2~10 | [단계 및 재개](EN_PROGRESS_CHECKPOINT_V01.md) | 개별 정체·기믹, 신규 적, 조우, 외형, 최종 승인 |
+| EN-1 | [행성별 기획 홈](EN-1/README.md) · [스냅샷 목록 JSON](EN-1/DOCUMENT_MANIFEST_V01.json) | A~D 연구 자료 5개 + 역사 워크시트 1개 |
+| EN-2 | [기존 적 재설계 홈](EN-2/README.md) | 일반·엘리트·보스·권속 및 종합 검토 |
+| 이후 EN-3~10 | [단계 및 재개](EN_PROGRESS_CHECKPOINT_V01.md) | 개별 정체·기믹, 신규 적, 조우, 외형, 최종 승인 |
 
 ## 관리 원칙
 - 기존 EN-0 및 초기 워크시트의 상대경로와 blob은 보존. 신규 단계 산출물만 단계 폴더에 배치. 문서 ID/파일명 중복 및 본문 복제 금지.
