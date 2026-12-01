@@ -12,8 +12,9 @@
 | EN-5F-1 | [칭허 도술사](EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md) · [조기 흉조 V02](Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md) | 1/4 IDEA, NOT_RUN |
 | EN-5F-2 | [칭허 신규 보스3](EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md) · [감금/추격 V02](Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md) · 권속2 | 3/3 IDEA, NOT_RUN |
 | EN-5G | [전체15 보스 고유 규칙 종합](EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md) · [추격 보상 동일 승인](Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md) | 문서 검토 완료, 보완 후보 IDEA/NOT_RUN |
-| EN-5H | [엘리트9 고유 규칙 심화](EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md) · [총감독 승인 및 피드백 V02](EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md) | 미지적5 승인, 수정동반2 채택, 직접추가1, 정비1 재검토, NOT_RUN |
-| EN-5 후속 | 정비 V03 및 변경 시험안 검토·연구 종합 마감 | NEXT |
+| EN-5H | [엘리트9 고유 규칙 심화](EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md) · [총감독 승인 및 피드백 V02](EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md) | 기믹9/9 승인·직접 방향 반영, [정비 V03 마감 채택](EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md), NOT_RUN |
+| EN-5 마감 | [총감독 연구 마감](EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md) · [스냅샷 목록](DOCUMENT_MANIFEST_V01.json) | DIRECTOR_APPROVED_RESEARCH_CLOSURE · NOT_RUN |
+| EN-6 | 조우·밸런스 및 기술 검수 | NEXT / 미착수 |
 
 - A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스8/8 초안(권속 신규5). B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
 - 전투의 전술 경험 중심, 단일 강적/다역할 3~4체/동일 정의 복수 및 엘리트급 일반 집단 비교. 정의/인스턴스/조우 수 별도. 5A EC5-L01~06 중 L01 EC4-L04 구체화(중복 고유 조우로 계산하지 않음), 5개 추가 비교 ID. 모든 배치/실행 NOT_RUN. 
@@ -46,3 +47,5 @@
 - [EN5H 엘리트9](EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md): 허물갈이 반대 피해 내성 해제, 묵각 피난 대상/본체 선타격, 정비 회로 두 카드 순서 차단, 성난 바위뿔 광란 시간+1/포화 추가 최대2타, EL04 반복 해소 창 비교(B2 우선), 긴갈기 공동 표적 마지막 공격자. 수막 V03·아이언 이터 직접 방향·숨을 참는 것 확정 핵심 보존. EH-T01~11 NOT_RUN, 개별 심화 채택 및 EN-5 마감 전. 수량 불변.
 
 - [5H V02 총감독 승인/피드백](EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md): 미지적5(허물갈이/수막/숨/바위뿔/긴갈기) 기믹 승인, 묵각 피난 턴 지속(본체 공격으로 해제 없음), 아이언 이터 허용비율 확대 시 근력1 시험, EL04 반복 해소 채택/교란 2단계 주기(AoE3+점착물→A8+봉쇄) 시험, 정비 회로 순서 폐기/가동 중단 정비 V03 후보(지정 장비 다음 정상 행동 대신 회복14+2k, 원래 슬롯 유지, 본체 공격10+k/12+k, 단독 자기 정비, 무한·성장). 신규 정비 및 세부 변경 수치 검토 대기, EH-T 갱신 NOT_RUN. 다음 EN-5 마감 전 검토.
+
+- **최신 우선 상태:** [EN-5 총감독 연구 마감](EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md) 및 [마감 직전 스냅샷](DOCUMENT_MANIFEST_V01.json). 위의 역사적 진행/후속 대기/미채택 표기는 당시 기록이며 최신 계약은 마감 문서 §2~3 우선. 정비 V03 채택, 엘리트9 기믹 방향 확정, 보스15 연구 종합 완료, BG-B01~05 비교 미채택. 51 기본 적 + 권속15 연구 정의(최종 자유). 실제 기술/밸런스 NOT_RUN, EN-6 NEXT.
