@@ -1,0 +1,74 @@
+{
+  "schema": "EN-NAV-01",
+  "scope": "EN planning branch only; navigation metadata, not approval registry",
+  "main_at_snapshot": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "source_snapshot": "f5486009926c915708ed69627c4b03f42282b3b7",
+  "terminology": "AGENT=에이전트; OPERATOR=오퍼레이터",
+  "runtime": "NOT_RUN",
+  "naming_overlay": "EN2E_ENEMY_NAMING_CANDIDATES_V01.csv (IDEA; previous names historical, engine IDs unchanged)",
+  "documents": [
+    {
+      "stage": "EN-2A",
+      "path": "08_roadmap/enemy_content/EN-2/EN2A_NORMAL_IDENTITY_REDESIGN_V01.md",
+      "scope": "일반13 정체·명칭",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "56ffeefebac4602fae7aa8677bf5b5d87df7c903",
+      "lines": 205
+    },
+    {
+      "stage": "EN-2B",
+      "path": "08_roadmap/enemy_content/EN-2/EN2B_ELITE_IDENTITY_REDESIGN_V01.md",
+      "scope": "엘리트5 정체·명칭/S28~31",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "bd25eab1e045dab407dbd058973b5eebda789fc6",
+      "lines": 100
+    },
+    {
+      "stage": "EN-2B",
+      "path": "08_roadmap/enemy_content/EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md",
+      "scope": "총감독 제안/집중 붕괴 A/B/C/추가검수8",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "15fde9dcaff156705f98ea16488cb8728be3824f",
+      "lines": 51
+    },
+    {
+      "stage": "EN-2C",
+      "path": "08_roadmap/enemy_content/EN-2/EN2C_BOSS_IDENTITY_REDESIGN_V01.md",
+      "scope": "보스7 정체·명칭/S32~34",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "78c684c1c3918bee0cd6db394074cb41dc06cf2f",
+      "lines": 136
+    },
+    {
+      "stage": "EN-2D",
+      "path": "08_roadmap/enemy_content/EN-2/EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md",
+      "scope": "권속10/최신 명명 지시 원문",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "89bf9611b40680a81b575078a46c45429f5fbdba",
+      "lines": 124
+    },
+    {
+      "stage": "EN-2E",
+      "path": "08_roadmap/enemy_content/EN-2/EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md",
+      "scope": "35개 명칭·정체 종합/NAME01~06",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "1cbb57c34cd732500f6cbe5befdb5d612f66400b",
+      "lines": 110
+    },
+    {
+      "stage": "EN-2E",
+      "path": "08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V01.csv",
+      "scope": "35개 명칭 후보 조회용, 공식 매핑 아님",
+      "status": "IDEA",
+      "snapshot_commit": "f5486009926c915708ed69627c4b03f42282b3b7",
+      "blob": "ccb60f4d7e8acbd94c96ea6279b61d5048d6b524",
+      "lines": 37
+    }
+  ]
+}
