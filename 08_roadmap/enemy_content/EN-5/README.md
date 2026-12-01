@@ -11,7 +11,8 @@
 | EN-5E | [헤이븐리지 신규 보스1 및 권속1](EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md) · [총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | 1/1 IDEA, NOT_RUN |
 | EN-5F-1 | [칭허 도술사](EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md) · [조기 흉조 V02](Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md) | 1/4 IDEA, NOT_RUN |
 | EN-5F-2 | [칭허 신규 보스3](EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md) · [감금/추격 V02](Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md) · 권속2 | 3/3 IDEA, NOT_RUN |
-| EN-5 종합 | 전체15 보스 고유 규칙·중복·직접 지시·기술 검토 및 보완 | NEXT |
+| EN-5G | [전체15 보스 고유 규칙 종합](EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md) · [추격 보상 동일 승인](Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md) | 문서 검토 완료, 보완 후보 IDEA/NOT_RUN |
+| EN-5 후속 | 엘리트9 고유 기믹 심화 및 연구 종합 마감 | NEXT |
 
 - A 기준 기존 엘리트5+신규4=9, 보스7+8=15, 권속 자유. 5A/B/C 엘리트4/4 초안, 보스8/8 초안(권속 신규5). B/C 배분·대체·정체·수치/조우·등급·정산 미승인.
 - 전투의 전술 경험 중심, 단일 강적/다역할 3~4체/동일 정의 복수 및 엘리트급 일반 집단 비교. 정의/인스턴스/조우 수 별도. 5A EC5-L01~06 중 L01 EC4-L04 구체화(중복 고유 조우로 계산하지 않음), 5개 추가 비교 ID. 모든 배치/실행 NOT_RUN. 
@@ -38,3 +39,5 @@
 - [5F-2 칭허 보스3](EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md): 검보를 훔치는 자125(마지막 카드 압류/반환), 산길의 추격자180(공동 거리18·비KO 특별 승리 및 정산 별도 승인), 안개 속의 그림자165(실제 분신18×2/후반3·비공개 표적 식별 및 갱신). 신규 권속1, BC5-Q03~06, Q5F2-T01~06 NOT_RUN. 신규8/8, 전체15 지문 종합 및 엘리트9 후속 심화 대기. 창작 초안 완료≠EN-5 마감.
 
 - [Q-B01/Q-B03 V02](Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md) 총감독 방향: 속박의 집행자125·수동 감옥 HP28+4k·아군1 감금/파괴 구출, 생존1인 감금 금지, 비KO/교착 예외 및 재지급 금지 후보. 산길의 추격자180·거리24·공동 1AP+3 최대2, 접근3~5/거리별 공격 및 실제HP12 견제 접근-1, 처치/탈출/혼합 비용 비교·동일 기본 보상 후보 HOLD. 신규 권속5, 전체15 연구 정의. V01 역사, Q5F2-V2-T01~06 NOT_RUN, 다음 보스 종합.
+
+- [추격 동일 보상 V03](Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md) DIRECTOR_APPROVED_REWARD_PARITY, 동일 조우 기본 보상/진행·정산1회, 실제 KO 요구 효과 구별, 비KO 성공 기술 HOLD. [5G 보스15 종합](EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md) 15지문·중복/직접 방향·BG-B01~05 장기전 보완 후보(미채택), BG-T01~11 기술/밸런스 우선순위, NOT_RUN. 다음 엘리트9 고유 기믹 심화 및 총감독 연구 마감. EN-5 미마감.
