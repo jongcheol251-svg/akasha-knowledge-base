@@ -7,7 +7,7 @@
 | EN-5A | [루아나 신규 엘리트2 및 6개 전투 비교](EN5A_LUANA_ELITE_ENCOUNTERS_V01.md) | 2/2 초안; [V02](EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md), [수막 기믹 총감독 채택](L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md), NOT_RUN |
 | EN-5B | [헤이븐리지 신규1 및 전투 구성](EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA; [장기전 성장 V02](H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md) 우선, NOT_RUN |
 | EN-5C | [칭허 신규1 및 전투 구성](EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md) | 1/1 IDEA, NOT_RUN |
-| EN-5D | [루아나 신규 보스3 및 권속2](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md) | 3/3 IDEA, NOT_RUN |
+| EN-5D | [루아나 신규 보스3 및 권속2](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md) | 3/3 초안; [고유 규칙 V02](EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md) 우선, NOT_RUN |
 | EN-5E | 헤이븐리지 신규 보스1 — [생산장치 총감독 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) | NEXT |
 | EN-5F 및 종합 | 칭허 신규 보스4, 필요한 권속, 전체 종합 | PLANNED |
 
@@ -24,3 +24,5 @@
 - 5C 긴갈기 사냥대장 HP86, B7 공개 선봉/후속 지정→A(10+k), 선봉 실제 공격HP 양수 및 정상 완료→후속 첫타+4+k, k=floor(정상 적 단계/2), 무한 반복. EC5-Q01~06, Q02/05 연결 기존 조우, 새4 비교, Q5C-T01~06 NOT_RUN. [헤이븐리지 생산장치 직접 방향](H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md) 보존, 매 턴 무제한 생산·포화 전원 자폭, 버프/직접 일반 공격 없음. H-B05 신규 슬롯 대체 후보, 지역/수치/기술 미정. 5D 완료; 다음 5E.
 
 - 5D [루아나 보스3](EN5D_LUANA_BOSS_ENCOUNTERS_V01.md): 거암뿔 HP120 돌진/완막 결과·HP50% 연타·격화, 뿌리 어미 HP176 생장 억제·수액주머니28/포자봉오리24 개전 권속·영구 기능 제거, 큰물주머니 HP190 방호 파괴 조기 방출/축적·노출. T 기반 개별 성장, BC5-L01~06, L-B01/02/05-T 및 L5D-T01~04 NOT_RUN. 다음 5E 생산장치, 지시 보존.
+
+- [총감독 보스 고유 규칙 방향 및 장르 교차 벤치마킹 BX01~09](EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md), [5D V02 재설계](EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md): 거암뿔 구역/이동·엄폐 공격 제한, 뿌리 어미 씨앗 번식/성숙 교란2·권속 역할 재설계, 큰물주머니 개인 호흡·수위/기본 드로우. V01 역사, BR01~07 설계 게이트/BR-L01~06 검수. 보스 전용 신규 룰/명령/카드 훅 후보, 실제 NOT_RUN. 기존 보스7 종합 검토, 엘리트9 이후 보완(시점 미확정). 다음 5E 생산장치 직접 지시 유지.
