@@ -541,3 +541,8 @@
 - 총감독 후속 진행 허가 및 제작 부담 언급. [7E](EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md), [66 정의 요구표](EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md). 66 정의/319 슬롯 재검산, BASE66/BLINK26/HIT66/KO66/MECH95(R51/L36/U8), P0 158, MINI66 크롭 후보, 기존 자산 대조 후 ICON/OVL 확정, 신규 교란2 그림 후보. 파일럿6→일반→엘리트/보스+권속→QC, 정체/배분/눈/기술 HOLD 보존. EN7E 작성 완료·총감독 승인 대기, EN8 승인 후 프롬프트 및 총감독 생성. ART_NOT_GENERATED/NOT_RUN, main c870c825876b8770db957d1e1d66e24f0cc3b409/공식 원문/코드/자산 불변, G4 이후 엔진 순서 유지.
 
 - §66 집계 정정: 66행 실제 변형 목록 검산에서 BLINK26(루아나10/헤이븐리지1/칭허15), MECH95(R51/L36/U8), P0 158 확인. 최초 종합 문서의 일부 수기 집계(25/96/157) 정정, 총319 및 정의별 요구 불변.
+
+
+## 67. 2026-12-01 EN-7 연구 마감 및 EN-8 새 채팅 인수인계
+
+- 총감독 “좋다! 그리고 네 채팅이 제법 진행되었을 듯 하니. 지금은 여기서 마감하고 이미지 생성을 위한 채팅을 새로 파겠다. 이를 위한 인수인계서를 작성하라.” 직전 승인 대기 맥락상 EN-7 연구 마감 승인으로 해석. [7 마감](EN-7/EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md) DIRECTOR_APPROVED_RESEARCH_CLOSURE, [EN8 인수인계](EN8_IMAGE_PRODUCTION_HANDOFF_V01.md). 51+15/66 BASE/319 슬롯(26 BLINK, 95 MECH, P0 158), 미결·HOLD 보존. 실제 생성0/프롬프트 미착수, ART_NOT_GENERATED/NOT_RUN. EN8 NEXT, L-N02 삽뿔 BASE NovelAI 프롬프트부터; 파일럿 6개 후 단계적 제작. 개별 아트/정체·수치/배치·기술/최종 수량 승인 아님. 총감독 생성·선택, ChatGPT 프롬프트/QC/기록. G4 이후 엔진 순서/적 콘텐츠 우선, main c870c825876b8770db957d1e1d66e24f0cc3b409/공식 원문/코드/자산 불변.
