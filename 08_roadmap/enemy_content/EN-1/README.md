@@ -6,8 +6,8 @@
 |---|---|---|
 | EN-1A | [세 행성 생태·환경·전투 방향](EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md) | 12지역·36행 IDEA 작성 완료, 개별 승인 대기 |
 | EN-1B | [행성별 배분 비교 및 51개 구성 슬롯](EN1B_PLANET_ALLOCATION_ROSTER_V01.md) | 3개 비교안·기존25/신규26 슬롯 IDEA 작성 완료 |
-| EN-1C | [초기 보스 워크시트](../EN1_BOSS_CONCEPT_WORKSHEET_V01.md) 및 신규 비교·벤치마크 | 다음 연구 |
-| EN-1D | 층/조우/에이전트 역할 및 지역 연결 | 예정 |
+| EN-1C | [성공작 벤치마크](EN1C_BENCHMARK_RESEARCH_V01.md) · [보스15 공략 연구](EN1C_BOSS_EXPERIENCE_MATRIX_V01.md) · [초기 워크시트](../EN1_BOSS_CONCEPT_WORKSHEET_V01.md) | 6작품·8원리·15슬롯 IDEA 완료 |
+| EN-1D | 층/조우/에이전트 역할 및 지역 연결 | 다음 연구 |
 
 - 기존 워크시트의 12권속/총63 고정 해석은 최신 총감독 결정(체크포인트 §10/17) 우선. 초기 인수인계 원문 미확보는 §8 복구 기록 참조. 워크시트 원본 경로 유지.
 - 일반27/엘리트9/보스15=51, 권속 자유. 현재 개별 적 배치·세계관·기믹/수치 미승인, 실제 실행 NOT_RUN. 현행 명칭 에이전트/오퍼레이터.
