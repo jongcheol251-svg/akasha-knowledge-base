@@ -550,3 +550,7 @@
 ## 68. 2026-12-01 EN-8 착수 / L-N02 BASE 프롬프트 V01
 
 - 총감독 새 채팅 EN-8 착수 지시. 재개 HEAD 3f364b3869d58fbe2449f1c37b95f3556df620cc 확인, §67 이후 추가 기록 없음. [L-N02 제작 카드 V01](EN-8/L_N02_BASE_PROMPT_V01.md) PROMPT_DRAFT, 커밋 761ccfd0f4bf151067c915d0269c95dd67c4ed0b. 4A/7A/7B/7E 기준, 단일 수평 삽뿔·네발·흙갈색·황토 줄무늬·눈2, 6 슬롯(P0 BASE/BLINK/HIT). 긍정/negative·설정 후보·QC·파생 지침 작성. 실제 모델 및 아군 PNG 실물 미확인(등록표 1024x1024 RGBA 확인), V5/V4.5 공식 기능 확인, 세부 색/구도/설정 후보. ART_NOT_GENERATED/QC_NOT_RUN/BASE_APPROVAL_PENDING. 다음 총감독 모델/참조 제공 및 BASE 생성·선택, 실물 QC 및 승인 이후 파생. 실제 생성0/승인0, 기존 기믹/코드/자산/main 변경 없음. 전체 KB 검수 및 엔진 시험 NOT_RUN.
+
+## 69. EN-8 파일럿 01 제작 완료 보고 / 파일럿 02 착수
+- [L-N02](EN-8/L_N02_BASE_PROMPT_V01.md) 6종 제출·1차 QC(5종 통과 권장, KO 보완) 후 총감독 “제작 완료. 다음으로 넘어간다.” 제작 완료 보고 및 진행 승인. 수정 KO 미제출/재검수 미실행, 개별 최종 승인 및 실제 자산 연결 별도. V5 Full 및 픽셀아트 기준, 간결한 개요+프롬프트 응답.
+- [L-N03 BASE V01](EN-8/L_N03_BASE_PROMPT_V01.md) PROMPT_DRAFT, ART_NOT_GENERATED/QC_NOT_RUN. 4A/7B/7E 근거, 접시형 회녹 갑각·아이보리 테두리·복부·짧은 다리, FOLD/OPEN 후속. 다음 BASE 총감독 생성 및 검수. main/코드/공식 원문/자산 변경 없음.
