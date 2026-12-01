@@ -6,11 +6,11 @@
 |---|---|---|
 | EN-3A | [일반13 기믹 개선](EN3A_NORMAL_MECHANIC_REDESIGN_V01.md) | 13/13 IDEA, 승인 대기 |
 | EN-3B | [엘리트5 기믹 개선 및 EL04 B2](EN3B_ELITE_MECHANIC_REDESIGN_V01.md) · [EL01 총감독 변경 V02 (최신 우선)](EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md) · [EL04 총감독 제안 원본](../EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md) | 5/5 연구, EL01 방향 직접 지정/세부 후보 |
-| EN-3C | 기존 보스7 | 다음 |
-| EN-3D | 기존 권속·부위10 | 예정 |
+| EN-3C | [보스7 기믹 개선](EN3C_BOSS_MECHANIC_REDESIGN_V01.md) | 7/7 연구 초안, 변경안 IDEA, 검수 NOT_RUN |
+| EN-3D | 기존 권속·부위10 | 다음 |
 | EN-3E | 35정의 통합·실제 사건/정산/카드·유물·지원 상호작용 및 승인 후보 | 예정 |
 
 - 세부 A~E는 탐색용. 기존 REBOOT/EN 공식 순서 변경 없음. 기존 명시 확정과 역사 시험값 보존, 미승인 비교 대안 분리. 총감독 최신 명칭 V02 우선. 에이전트/오퍼레이터, 일반27/엘리트9/보스15, 권속 자유.
 - 기존 0D~G 및 G1~4/F5 검수 계획/미결 유지. 모든 실행 NOT_RUN. 개별 명세의 기술 검토 및 총감독 승인 전 본편 main/코드/자산/공식 색인 변경 금지. 단계 종료 후 스냅샷 manifest.
 
-- EL01 아이언 이터의 최신 기획 기믹은 [총감독 피해 허용 한계 변경 V02](EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md) 우선. 기존 장갑 효과 및 3B V01 §2는 역사 비교로만 보존; 신규와 중복 금지. 세부 정수/턴 경계/피해 범위는 검토 후보, 본편 승인·구현 별도. EN-3C 다음 유지.
+- EL01 아이언 이터의 최신 기획 기믹은 [총감독 피해 허용 한계 변경 V02](EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md) 우선. 기존 장갑 효과 및 3B V01 §2는 역사 비교로 보존한다. 세부 정수/턴 경계/피해 범위는 검토 후보이며 본편 승인·구현은 별도다.
