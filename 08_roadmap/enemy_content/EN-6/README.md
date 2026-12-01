@@ -5,10 +5,12 @@
 | 단계 | 상태 |
 |---|---|
 | EN-6A [기준 및 우선 검수](EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md) · [83 연구 ID 레지스트리](EN6A_ENCOUNTER_REGISTRY_V01.md) | 문서 연구 작성, NOT_RUN |
-| EN-6B 루아나 조우 | NEXT |
-| EN-6C 헤이븐리지 조우 | PLANNED |
+| EN-6B [루아나 조우](EN6B_LUANA_ENCOUNTER_DESIGN_V01.md) | 28 ID 문서 분류, NOT_RUN |
+| EN-6C 헤이븐리지 조우 | NEXT |
 | EN-6D 칭허 조우 | PLANNED |
-| EN-6E 기술 검수·재현 및 반환 대조 | PLANNED |
-| EN-6F 종합 및 마감 | PLANNED |
+| EN-6E 검수 명세·재현 조건 작성(실제 실행/반환 엔진 이후) | PLANNED |
+| EN-6F 기획 종합 및 연구 마감 | PLANNED |
 
 - 총감독 기믹 마감 승인 보존. 모든 실제 테스트 NOT_RUN. 기존76 ID+기존 보스7 fixture 후보(실제 고유 조우 수 아님), 51 기본 정의·권속15 연구 정의 불변. 정식 배치/등급/보상/수치/엔진 변경 없음. Codex 실제 전송 없음.
+
+- [총감독 적 콘텐츠 우선/엔진 후속](EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md): CE/EN-6T 병행 신설 보류, G4 이후 기존 순서 유지, EN-6 정적 설계 및 검수 명세·EN-7~10 기존 제작 순서 우선. 실제 테스트/기술·최종 밸런스는 엔진 이후. 루아나28 ID(지역별8/7/6/7) 분류, 신규 정의/ID 없음. 다음 6C.
