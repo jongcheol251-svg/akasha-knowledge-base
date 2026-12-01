@@ -1,0 +1,64 @@
+{
+  "schema": "EN-NAV-01",
+  "scope": "EN working branch only; navigation metadata, not approval registry",
+  "main_at_snapshot": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "source_snapshot": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+  "terminology": "AGENT=에이전트; OPERATOR=오퍼레이터",
+  "runtime": "NOT_RUN",
+  "documents": [
+    {
+      "stage": "EN-1A",
+      "path": "08_roadmap/enemy_content/EN-1/EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md",
+      "scope": "12지역/36 연구 후보",
+      "status": "IDEA",
+      "snapshot_commit": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+      "blob": "c60e6d36cd4b23d23e22f353020625adceac659f",
+      "lines": 163
+    },
+    {
+      "stage": "EN-1B",
+      "path": "08_roadmap/enemy_content/EN-1/EN1B_PLANET_ALLOCATION_ROSTER_V01.md",
+      "scope": "배분 A/B/C 및 51 슬롯",
+      "status": "IDEA",
+      "snapshot_commit": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+      "blob": "5b1e534e197aad8f4a5355209c8b861985003a5f",
+      "lines": 135
+    },
+    {
+      "stage": "EN-1C",
+      "path": "08_roadmap/enemy_content/EN-1/EN1C_BENCHMARK_RESEARCH_V01.md",
+      "scope": "6작품/S01~22/BP01~08",
+      "status": "RESEARCH",
+      "snapshot_commit": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+      "blob": "ec85f93bfbb0df0f6f9331388b98544180fcf304",
+      "lines": 106
+    },
+    {
+      "stage": "EN-1C",
+      "path": "08_roadmap/enemy_content/EN-1/EN1C_BOSS_EXPERIENCE_MATRIX_V01.md",
+      "scope": "15 보스/BMT01~05",
+      "status": "IDEA",
+      "snapshot_commit": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+      "blob": "301a8b724a86d2a9810b68d5cb33399d5e82a13c",
+      "lines": 206
+    },
+    {
+      "stage": "EN-1D",
+      "path": "08_roadmap/enemy_content/EN-1/EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md",
+      "scope": "12지역/51슬롯/15학습/18조우/S23~27/ED01~06",
+      "status": "IDEA",
+      "snapshot_commit": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+      "blob": "1fb5b97321de864edb857a7ef1fd94970b49ce9d",
+      "lines": 131
+    },
+    {
+      "stage": "EN-1C",
+      "path": "08_roadmap/enemy_content/EN1_BOSS_CONCEPT_WORKSHEET_V01.md",
+      "scope": "초기 15경험 슬롯; 최신 오버레이 우선",
+      "status": "HISTORICAL_IDEA",
+      "snapshot_commit": "ef1844a2aaeb8a250661d06ca9491ac149b6213a",
+      "blob": "e2883a59c92d5f5accdd76921bdcf47429c001ad",
+      "lines": 70
+    }
+  ]
+}
