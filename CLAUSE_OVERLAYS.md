@@ -77,3 +77,12 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | [G6-D01/D02 A](07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md) · [최종 채택](07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md) | 신규 실제 음원·추가 VFX 채택은 별도 후속. E5, F4/F5·TFX, 수치·프레임·로그·광원·텍스트/파형 유지. | 이전 [G6 반환](09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md)의 선택안 중 A를 적용. 음향·VFX는 판정/RNG와 독립. 포트레잇126/UI7 로컬 일치와 실제 배포 분리 |
 | 적 포트레잇 직접 지시 §1~3 | 적 UI에 **1024×1024 원본을 수용하는 공간** 필수. 정사각 원본 비율과 적 정보·입력의 공존을 G5/G6과 연결 | G6-ENEMY-T01~03 채택 NOT_RUN. 제작 중 원본과 트리거·지속·우선·복귀·KO/저장 세부는 연구/승인 대기. 설명용 예시 제외 및 아군 F4 자동 전용 없음 |
 | [G6 채택 명세](08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md) · [G7 기술 분석](09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md) | G6-PLAN-01~08과 추가 적3 채택, 신규 저장 G7-T01~12는 제안. G1-D06/F5/G3-D01/G4-D02/G5 B안 유지 | 구 캠페인·개발 fixture·신규 규칙 저장 분리. Q18/C06·설정·재생·동시 탭 및 저장 경계 기술 이관. 36행·공식 검수·원본 ART-04/역사 실패 보존 |
+
+## G7 최종 승인과 G8 직접 서체 지시
+
+| 후속 근거 | 현행 적용 | 보존·검수 |
+|---|---|---|
+| [G7 직접 승인](07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md) · [통합 명세](08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md) §1, §6 | G7 기술 반환과 G7-T01~12 채택. 위 G6/G7 도입 행의 G7 제안 표기를 채택 상태로 오버레이 | 반환 원문·과거 기준과 실패 보존. 승인된 계획의 신규 런타임 NOT_RUN |
+| [G1-D06](07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md) · G7 §2~5 | 독립 RNG·안전 저장·필수 선택·재생·거래·통신, 구 캠페인 보존, 자동1·수동10 및 현재 32,768 UTF-8 정식 경계 유지 | 구 개발 UTF-16과 구40/신109 분리, 새 한도·스키마·백엔드는 미확정. 실제 접근 장애/용량 결격으로 확인될 때 G7-POLICY-01/02. G7-T01~12 |
+| [G8 서체 직접 지시](07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md) · [자산 표](09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv) | 기존 승인 역할·굵기로 Chakra Petch, IBM Plex Sans KR, D2Coding, Noto Serif KR 실제 적용은 REBOOT 04 필수. G6/G7 서체 일부 확보·후속 문구는 해당 시점 이력에서만 사용 | 공식 TTF7 및 OFL4 확보와 SHA-256 고정. 자체 웹/오프라인, 실제 글리프·모바일 가독성 및 G6-PLAN-05는 구현 승인 이후의 04 완료 필수. 05/06 이관 없음 |
+| [G8 요청](08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md) · [지시서 초안](09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md) | G8 준비와 별도 실제 구현 승인 분리. 04 전투/결과 계약, 05 실제 캠페인·경제 정산, 06 확장 유지 | 기존 첨부 승인 원문·효과·수치·대사·자산·사용자 저장 보호. 적 예시 제외. 적 원본 수용 공간과 전환 연구 상태 유지 |

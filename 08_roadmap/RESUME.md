@@ -1,6 +1,6 @@
-# 새 세션 재개 · REBOOT 04-G G7
+# 새 세션 재개 · REBOOT 04-G G8
 
-1. [작업 규칙](../AGENTS.md) → [프로젝트 기준](../CORE_CONTEXT.md) → [현재 상태](../CURRENT_STATUS.md) → [빠른 색인](../QUICK_INDEX.md) → [현행 출처](../ACTIVE_SOURCE_REGISTRY.json)을 확인한다.
-2. [G6 최종 승인](../07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md), [직접 지시](../07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md), [채택 명세](REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md) §2~7, [오버레이](../CLAUSE_OVERLAYS.md)를 연다.
-3. [G7 요청](REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md), [G7 기술 반환](../09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md), [ChatGPT 인수인계](../09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md), [작업별 출처](TASK_CONTEXT_GUIDE.md#g7-저장회귀-검수)를 대조한다. 자동1·수동10, 새 저장/호환/재생 및 RNG 정합성, 과거 실패와 G7-T01~12 제안을 확인한다.
-4. [실행 기준](../09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md)은 REBOOT 03.2 MONITOR v1.2다. G7 실제 실행 NOT_RUN이며, G7 최종 채택 → G8 통합 → 실제 구현 별도 승인 순서다.
+1. [작업 규칙](../AGENTS.md) → [프로젝트 기준](../CORE_CONTEXT.md) → [현재 상태](../CURRENT_STATUS.md) → [빠른 색인](../QUICK_INDEX.md) → [현행 출처](../ACTIVE_SOURCE_REGISTRY.json).
+2. [G7 최종 승인](../07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 저장/회귀 명세](REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md) · [조항별 오버레이](../CLAUSE_OVERLAYS.md) · [G7 등록 검증](../09_development/returns/reboot04_g8/G7_KB_REGISTRATION_VALIDATION_V01.json). 자동1·수동10, 구 저장 격리, 독립 RNG, 필수 선택, 롤백·공개 커서·통신 종료와 G7-T01~12를 확인한다.
+3. [G8 요청](REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md) · [ChatGPT 기획 인수인계](../09_development/returns/reboot04_g8/G8_CHATGPT_HANDOFF_V01.md) · [Codex 최종 구현 지시서 초안](../09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md) · [요구사항 추적](../09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv). 11개 작업 단위와 검수 상태를 검토한다.
+4. [서체 직접 지시](../07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md)와 G6-PLAN-05는 REBOOT 04 필수. 서체 원본 증빙·해시는 [자산 표](../09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv). 적 1024×1024 원본 수용 공간도 필수. 적 전환·미확인 원본 및 조건부 경합은 [미결 표](../09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv)를 적용한다. 실행 기준은 REBOOT 03.2 MONITOR v1.2, 신규 실행 NOT_RUN. G8 최종 채택·실제 구현·main 병합에 각각 해당하는 총감독 승인을 확인한다.
