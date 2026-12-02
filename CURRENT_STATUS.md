@@ -1,9 +1,9 @@
-# 현재 상태 · REBOOT 04 실제 구현
+# 현재 상태 · REBOOT 04 후속 실제 구현
 
-**기획**　G8-FINAL-01~03 승인 및 PR #13 병합으로 G0~G8 기획 마감. 별도 개발 실행본의 구현·빌드·검수 착수 승인. [총감독 승인](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md)
+**기획**　G8-FINAL-01~03 유지. 총감독 FB-R04-01~04 승인. FB-R04-05~08은 별도 상세 기획만 등록했으며 제작/구현 대기다. [승인](07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) · [후속 지시](09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md) · [상세 기획 목록](08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md)
 
-**실행**　보존 기준 REBOOT 03.2 MONITOR v1.2. 별도 REBOOT 04 개발 후보 실행 중 일부 결과 확인. G6-PLAN-05 PASS, Node 회귀265건·브라우저3환경 실행. 적 1024×1024 원본 수용 공간을 확인했다. [구현·검수 보고](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [실제 실행 상태](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv)
+**실행**　PR #14 후보를 분리 보존한 후속 개발 후보. 적 중앙 상단, AGENT 2×2, 후열, 카드 조회와 전장 패널 드롭, 실제 루이 지원, 공용 카드24/48판본을 확인했다. Node269 및 Chrome3환경 재검수, G6-PLAN-05 PASS. [구현·검수](09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md)
 
-**미결**　W02~W08 일부와 W10 전체 규격의 통합 구현·검수가 남아 있다. W11 완료 차단. 승인 카드·유물·지원·저장·재생의 전체 동작과 검수 증빙이 필요하다. 적 원본과 전환은 제작·연구 중, 예시 제외. 정책이 필요한 실제 경합은 [미결 표](09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv) 조건을 따른다.
+**미결**　보충 12건 PASS3/PARTIAL8/BLOCKED1. W02~W08·W10은 잔여 승인 기능과 검수 미완료, W11 BLOCKED. 적 1024×1024 수용 공간 유지, 새 전환 연구 중 및 예시 제외. [구현 단위](09_development/returns/reboot04_followup/WORKSTREAM_FOLLOWUP.csv) · [공식 검수 대응](09_development/returns/reboot04_followup/OFFICIAL_ACCEPTANCE_FOLLOWUP.csv)
 
-**재개**　[재개](08_roadmap/RESUME.md)에서 구현 범위와 테스트 증거를 확인한다. 최종 릴리스, 새 PR main 병합, REBOOT 05 착수는 별도 승인이다.
+**재개**　[재개](08_roadmap/RESUME.md)에서 실제 실행과 남은 구현을 확인한다. PR #14 및 후속의 main 병합, 릴리스·REBOOT 05는 별도 승인이다.
