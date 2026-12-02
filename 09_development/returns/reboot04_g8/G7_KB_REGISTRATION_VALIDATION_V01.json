@@ -1,0 +1,1043 @@
+{
+  "base_commit": "c6faa11885d5a44e7c6bca48cf3a5b4e2e6e0713",
+  "archive": {
+    "name": "AKASHA_G7_CLOSEOUT_G8_PREANALYSIS_V01.zip",
+    "sha256": "21bc05b8d3bf0090cb778199a45b11dc2633da06d66c4099816a1b0f87d52dbb",
+    "crc": "PASS"
+  },
+  "checksums": [
+    {
+      "manifest": "G7_CLOSEOUT_SHA256SUMS_V01.txt",
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "sha256": "a03b495a20ccfc4c223104f21bbb6ff365a2fdca307a896597bfac4851213a52"
+    },
+    {
+      "manifest": "G7_CLOSEOUT_SHA256SUMS_V01.txt",
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "sha256": "55cd85a8cd36e13e1a5aa234553e6ace71746f446a336cd483a52fbdb7e4f01c"
+    },
+    {
+      "manifest": "G7_CLOSEOUT_SHA256SUMS_V01.txt",
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "sha256": "ef0f1132129b61f40b4d78f64963c287868d1bfc1d80a5f09004703ff0c7b38e"
+    },
+    {
+      "manifest": "G7_CLOSEOUT_SHA256SUMS_V01.txt",
+      "member": "G7_CLOSEOUT_CHECKPOINT_V01.md",
+      "sha256": "7e7e50a799b3a8bb14bfa03c259984f8dde1a6f70fc50bc8b7b542e78ef75238"
+    }
+  ],
+  "fixed_references": [
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 72,
+      "path": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+      "cited": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+      "actual": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 73,
+      "path": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+      "cited": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+      "actual": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 74,
+      "path": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+      "cited": "b079e5470e6f85758ac858df12c94852bfae25b6",
+      "actual": "b079e5470e6f85758ac858df12c94852bfae25b6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 75,
+      "path": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+      "cited": "56e9374977578eb97cd6b4782707f86cb748ed68",
+      "actual": "56e9374977578eb97cd6b4782707f86cb748ed68",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 76,
+      "path": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+      "cited": "880f528238fe3c8218e31b4706abc9184f2edb36",
+      "actual": "880f528238fe3c8218e31b4706abc9184f2edb36",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 77,
+      "path": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
+      "cited": "ad8cbccea44c1f9c031e40305e631140b824f194",
+      "actual": "ad8cbccea44c1f9c031e40305e631140b824f194",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 78,
+      "path": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "cited": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+      "actual": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 79,
+      "path": "07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md",
+      "cited": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "actual": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 81,
+      "path": "07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md",
+      "cited": "d918347c6f0c3f02159b766f175466d57feb8508",
+      "actual": "d918347c6f0c3f02159b766f175466d57feb8508",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 82,
+      "path": "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "cited": "82df746c8cd66c5fa6e9bc91f8057a447a6ef1e9",
+      "actual": "82df746c8cd66c5fa6e9bc91f8057a447a6ef1e9",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 83,
+      "path": "09_development/history/reboot04_g1/test_index.csv",
+      "cited": "495f89fca5a0f882286e413a28a93a5ef992611a",
+      "actual": "495f89fca5a0f882286e413a28a93a5ef992611a",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 84,
+      "path": "09_development/history/reboot04_g1/open_index.csv",
+      "cited": "6fab58fad355df0d41c8e1cc5d3fd814a5cb543e",
+      "actual": "6fab58fad355df0d41c8e1cc5d3fd814a5cb543e",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "line": 85,
+      "path": "09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md",
+      "cited": "f7d2fc05e76f2d1b3f3d956002333cb0ff42e01e",
+      "actual": "f7d2fc05e76f2d1b3f3d956002333cb0ff42e01e",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 18,
+      "path": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+      "cited": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+      "actual": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 19,
+      "path": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+      "cited": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+      "actual": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 20,
+      "path": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+      "cited": "b079e5470e6f85758ac858df12c94852bfae25b6",
+      "actual": "b079e5470e6f85758ac858df12c94852bfae25b6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 21,
+      "path": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+      "cited": "56e9374977578eb97cd6b4782707f86cb748ed68",
+      "actual": "56e9374977578eb97cd6b4782707f86cb748ed68",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 22,
+      "path": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+      "cited": "880f528238fe3c8218e31b4706abc9184f2edb36",
+      "actual": "880f528238fe3c8218e31b4706abc9184f2edb36",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 23,
+      "path": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
+      "cited": "ad8cbccea44c1f9c031e40305e631140b824f194",
+      "actual": "ad8cbccea44c1f9c031e40305e631140b824f194",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "line": 24,
+      "path": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "cited": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+      "actual": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 50,
+      "path": "07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "a5d56eba116a469942bcba1670d4d74b7697fa37",
+      "actual": "a5d56eba116a469942bcba1670d4d74b7697fa37",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 51,
+      "path": "08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md",
+      "cited": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "actual": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 52,
+      "path": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "actual": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 53,
+      "path": "08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md",
+      "cited": "5e78427283e2f788a5bf189e1774de2b4a3616f4",
+      "actual": "5e78427283e2f788a5bf189e1774de2b4a3616f4",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 54,
+      "path": "07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "actual": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 55,
+      "path": "08_roadmap/REBOOT_04_G_G3_RELIC_INTEGRATION_DRAFT_V01.md",
+      "cited": "0a5d86b5a5f24b34d8c3fd4c6f40f8f6e92884ab",
+      "actual": "0a5d86b5a5f24b34d8c3fd4c6f40f8f6e92884ab",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 56,
+      "path": "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "2e6bcbe17fb0e66a2629e98259b153d4ef9fc0e5",
+      "actual": "2e6bcbe17fb0e66a2629e98259b153d4ef9fc0e5",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 57,
+      "path": "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "cited": "f1a258fbe6ee038b319088cd61d12c4ecaa5fa43",
+      "actual": "f1a258fbe6ee038b319088cd61d12c4ecaa5fa43",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 58,
+      "path": "07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "4319f08bacce3fab3ffc11afae34b500eece0720",
+      "actual": "4319f08bacce3fab3ffc11afae34b500eece0720",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 59,
+      "path": "08_roadmap/REBOOT_04_G_G5_UI_INPUT_INTEGRATION_DRAFT_V01.md",
+      "cited": "96417ab744a9d13008d7abc1c50ff164f5e3335a",
+      "actual": "96417ab744a9d13008d7abc1c50ff164f5e3335a",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 60,
+      "path": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "86b3f16829d1b6230a5326cf4a226f884b2cbb9d",
+      "actual": "86b3f16829d1b6230a5326cf4a226f884b2cbb9d",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 61,
+      "path": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+      "cited": "655b73f419798756c72ede0519b15136e633a7a0",
+      "actual": "655b73f419798756c72ede0519b15136e633a7a0",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 62,
+      "path": "08_roadmap/REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv",
+      "cited": "4ec004ce283d56ec8a232f46698eb23bad924dc6",
+      "actual": "4ec004ce283d56ec8a232f46698eb23bad924dc6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 63,
+      "path": "08_roadmap/REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01.md",
+      "cited": "01a5f9f7758ad498fba81648ecfb4918cb97ec00",
+      "actual": "01a5f9f7758ad498fba81648ecfb4918cb97ec00",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 64,
+      "path": "CORE_CONTEXT.md",
+      "cited": "5683546c3d3343e64c6f7b5905ae7808c5599040",
+      "actual": "5683546c3d3343e64c6f7b5905ae7808c5599040",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 65,
+      "path": "AGENTS.md",
+      "cited": "cfb7748a466c5aa8a7729a797ef67f8114d2eb9f",
+      "actual": "cfb7748a466c5aa8a7729a797ef67f8114d2eb9f",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 66,
+      "path": "KB_MAINTENANCE.md",
+      "cited": "bcf796391a906654c75b58e2751dc8c297d2bad8",
+      "actual": "bcf796391a906654c75b58e2751dc8c297d2bad8",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 67,
+      "path": "ACTIVE_SOURCE_REGISTRY.json",
+      "cited": "a4d10448550c88c7108b6d898d085312540004ab",
+      "actual": "a4d10448550c88c7108b6d898d085312540004ab",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 68,
+      "path": "CLAUSE_OVERLAYS.md",
+      "cited": "4b8f0a7c8fe1c1c857ff7af16df093590857917f",
+      "actual": "4b8f0a7c8fe1c1c857ff7af16df093590857917f",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 69,
+      "path": "09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md",
+      "cited": "f7d2fc05e76f2d1b3f3d956002333cb0ff42e01e",
+      "actual": "f7d2fc05e76f2d1b3f3d956002333cb0ff42e01e",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 70,
+      "path": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+      "cited": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+      "actual": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 71,
+      "path": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+      "cited": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+      "actual": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 72,
+      "path": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+      "cited": "b079e5470e6f85758ac858df12c94852bfae25b6",
+      "actual": "b079e5470e6f85758ac858df12c94852bfae25b6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 73,
+      "path": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+      "cited": "56e9374977578eb97cd6b4782707f86cb748ed68",
+      "actual": "56e9374977578eb97cd6b4782707f86cb748ed68",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 74,
+      "path": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+      "cited": "880f528238fe3c8218e31b4706abc9184f2edb36",
+      "actual": "880f528238fe3c8218e31b4706abc9184f2edb36",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 75,
+      "path": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
+      "cited": "ad8cbccea44c1f9c031e40305e631140b824f194",
+      "actual": "ad8cbccea44c1f9c031e40305e631140b824f194",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 76,
+      "path": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "cited": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+      "actual": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+      "status": "PASS"
+    }
+  ],
+  "sources": {
+    "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md": {
+      "member": "REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "sha256": "a03b495a20ccfc4c223104f21bbb6ff365a2fdca307a896597bfac4851213a52",
+      "git_blob": "12525ee812a1e3e200351b6464d2aac5fe3cd2ab",
+      "bytes": 15523
+    },
+    "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md": {
+      "member": "REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "sha256": "55cd85a8cd36e13e1a5aa234553e6ace71746f446a336cd483a52fbdb7e4f01c",
+      "git_blob": "f79553132e6ba368369d77fc8648b8d7e863dc41",
+      "bytes": 2829
+    },
+    "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md": {
+      "member": "REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "sha256": "ef0f1132129b61f40b4d78f64963c287868d1bfc1d80a5f09004703ff0c7b38e",
+      "git_blob": "c27e36559feaa51211160535bb197d379dd9f6ae",
+      "bytes": 15923
+    },
+    "09_development/history/reboot04_g7_closeout/G7_CLOSEOUT_CHECKPOINT_V01.md": {
+      "member": "G7_CLOSEOUT_CHECKPOINT_V01.md",
+      "sha256": "7e7e50a799b3a8bb14bfa03c259984f8dde1a6f70fc50bc8b7b542e78ef75238",
+      "git_blob": "0f138a078896d982cd709339332acdd66aa721a1",
+      "bytes": 2549
+    },
+    "09_development/history/reboot04_g7_closeout/G7_CLOSEOUT_SHA256SUMS_V01.txt": {
+      "member": "G7_CLOSEOUT_SHA256SUMS_V01.txt",
+      "sha256": "01f0018b499567c5bb84f5b2568c0f8db774030a01192d3296fa42e634189635",
+      "git_blob": "e0e6ef7755c4dd733465655178eab20ac6cb4302",
+      "bytes": 441
+    }
+  },
+  "closeout_approval_commit": "518270bc733062721167b4df7ae88b62f99b85f6",
+  "direct_font_requirement_commit": "1b8d3ac94f1175483f5521705bb3014b3301ff6c",
+  "g8_workstream_source_commit": "50140f360b9b1f773bee842874591e01d0f9ee36",
+  "source_checkpoint": "50140f360b9b1f773bee842874591e01d0f9ee36",
+  "previous_approved_profile_commit": "d2e00c2b7dd5ca7ce25bba56f7ba7a14b13c2713",
+  "baseline_source_validation": {
+    "baseline": "c6faa11885d5a44e7c6bca48cf3a5b4e2e6e0713",
+    "archive_sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+    "offline_html_sha256": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+    "archive_crc": "PASS",
+    "archive_members": 222,
+    "integrity_path": "09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_INTEGRITY.json",
+    "integrity_blob": "383eaa4d0d8e01750fb71c0336f9e55ce6f4a642",
+    "manifest_member": "dist/far-light/manifest.json",
+    "manifest_sha256": "357689e30c242eea69138c501c55079ac1f7a8cd055a1e106962ca535a43ce34",
+    "verified_changed_and_added_manifest_members": {
+      "FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+      "docs/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md": "5f3c896be0cdf0d7680ecb723375fa392072309b0cd33640eede372cca0b76b1",
+      "tests/far-planets.test.cjs": "1a16d6e8f4af8c43c7096c45093925ba1dadf66239be18c041a7a2686b6c7e14",
+      "tests/far-typography-browser.cjs": "dda08c840a45d2bb0ccf290d5c69b1fcb1238d15ddc9e94db4bee3b4a1c4dc45",
+      "dist/far-light/monitor-v1.2.json": "2031f1a61d294fc979e05985707a922ee38ba9e2e96d435c7ea7da4c35970532",
+      "dist/far-light/fonts/LICENSE.txt": "b04538c9abec39a3db75108cf0af0fd9c77032fe8aa2cf38345b4d250e98e38e",
+      "dist/far-light/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+      "dist/far-light/fonts/SOURCE.json": "80dc528a3c6a9b7dd5748a3db3a558e12eda886c3b4121f50dddccaa70289626",
+      "docs/approvals/AKASHA_FAR_LIGHT_CODEX_HANDOFF_2026-11-27.md": "792b8156620f32d3c0da3e86250738c9c48a316ec29fd8cd601eac686065380c",
+      "docs/approvals/AKASHA_REBOOT_03_1_IMPLEMENTATION_REPORT_MONITOR_V11.md": "bacd0100ebdd2f7519a22a6c236881d1fb2e474fc1f68767a7ea750d5e11d1ff",
+      "docs/approvals/FAR_LIGHT_MONITOR_V11_INTEGRITY.json": "863f3409840ede3ffe00d0ad480684f5a2a93c34c126c7a82400a3722d21862b",
+      "docs/approvals/REBOOT_03_1_DIRECTIVE.md": "89632208c1f68d93d8e9927ba91025118f95769a241c37af29d363c0917e8090",
+      "docs/approvals/REBOOT_03_2_DIRECTIVE.md": "c113a1140848def9d6af43b1242117479de94fa157873514d36e71c1f6cbe592",
+      "tests/fixtures/far-pre-v12-saves.json": "c697bbf90111337084fb2dc2f3382ea23d1ef269b2f81dedccfefffa781e20cb",
+      "dist/far-light.css": "fafed27ee90aa2f1dc3d4b6ecf189e86e101bcf57e979acb152b4f9857220ce6",
+      "dist/js/far-app.js": "0bd3c6835aae0f8396bb0319414bcafcda45efbd142847838b1cc01009ba3200",
+      "dist/js/far-content.js": "3a39b1e625987500f8f6a78ba4fcc9e053ac455ebe12e5ccade2077f57b33829",
+      "dist/js/far-story.js": "e10264754caedf8b75d6a03b2cf28e4c238cb024ff7ee1c1e2f1361038ea6c9f",
+      "scripts/far-light-build.py": "8c863c3c85ad678263946c3244197e619ab7da8aa7e53feb4467c90c77185185",
+      "tests/far-monitor-browser.cjs": "e24ad4f6225ff86a8d0bae32558aa96922ecb8f06cb7beb5336576364e212d97",
+      "tests/far-stage03-browser.cjs": "d5e9058c3d3fb99d38142564b5e0c6b6c03921f964b650e3f5074bc9162bb5f3",
+      "tests/far-title-browser.cjs": "6cf54702108f1bca6f95854ef7b13dcbd27f55d4b5a21c885b4f7f31e0a0442e"
+    },
+    "manifest_json_top_keys": [
+      "schemaVersion",
+      "approved",
+      "supportingFiles",
+      "notes"
+    ],
+    "manifest_asset_path_literals": [
+      "prologue.approved.json"
+    ],
+    "manifest_asset_path_literals_missing": [],
+    "runtime_status": "NOT_RUN",
+    "manifest_bound_files": {
+      "CHECKS.md": {
+        "expected": "a9cb96e0173f145a05c53bfb731b6053f83a4886e47e26ee11b6be296b137ba9",
+        "present": {},
+        "matching": []
+      },
+      "README.md": {
+        "expected": "6a83df27753b40f5f498928b27c6f989e580acb49c28200dffb7b0a54cc6357a",
+        "present": {
+          "far-light-stage03.2/docs/enemies-v1.0/README.md": "6073cd855979a60918cc038b13db98cf58c3f1cc93dfd2f49e68ec715fbf40c8",
+          "far-light-stage03.2/README.md": "4f82ed67e15b8b1338e10c524831f84ba1232b594d507c810f09cb2948d50ef9",
+          "far-light-stage03.2/tests/README.md": "43fe851798e2e67e18d3aef492f251bf4978916285d67041149385e84abe311a"
+        },
+        "matching": []
+      },
+      "STAGE03_CODEX.md": {
+        "expected": "d5bba748af418e697b188f14fc0f81b72fe78952057ee3a84863c7b2852b8b18",
+        "present": {},
+        "matching": []
+      },
+      "STAGE03_DECISION_PROPOSALS.md": {
+        "expected": "156af2a1d58bc5010f8a7641f4ad226eb41aaca3912aa6f5e97b774f2960f73f",
+        "present": {},
+        "matching": []
+      },
+      "bindings.json": {
+        "expected": "b113ec5b8d674e861afea3550d00ed47036b706c2978221f036646ceea8ef967",
+        "present": {
+          "far-light-stage03.2/dist/far-light/bindings.json": "b113ec5b8d674e861afea3550d00ed47036b706c2978221f036646ceea8ef967"
+        },
+        "matching": [
+          "far-light-stage03.2/dist/far-light/bindings.json"
+        ]
+      },
+      "portraits/aaron.png": {
+        "expected": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+        "present": {
+          "far-light-stage03.2/dist/far-light/portraits/aaron.png": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5"
+        },
+        "matching": [
+          "far-light-stage03.2/dist/far-light/portraits/aaron.png"
+        ]
+      },
+      "portraits/linea.png": {
+        "expected": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+        "present": {
+          "far-light-stage03.2/dist/far-light/portraits/linea.png": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113"
+        },
+        "matching": [
+          "far-light-stage03.2/dist/far-light/portraits/linea.png"
+        ]
+      },
+      "portraits/reference_triptych.png": {
+        "expected": "fbfacf0b7cb76662bcdf9b69e0ded369c6e9aa28e08e8da984c76355c5f5f58c",
+        "present": {},
+        "matching": []
+      },
+      "portraits/xiaoyan.png": {
+        "expected": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+        "present": {
+          "far-light-stage03.2/dist/far-light/portraits/xiaoyan.png": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64"
+        },
+        "matching": [
+          "far-light-stage03.2/dist/far-light/portraits/xiaoyan.png"
+        ]
+      },
+      "prologue.approved.json": {
+        "expected": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+        "present": {
+          "far-light-stage03.2/dist/far-light/prologue.approved.json": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e"
+        },
+        "matching": [
+          "far-light-stage03.2/dist/far-light/prologue.approved.json"
+        ]
+      },
+      "prologue.readable.md": {
+        "expected": "6d894d07d1b2a2dbe75260ec214d3473e5b94511ea8dd1e4cc0ead28a390a347",
+        "present": {},
+        "matching": []
+      },
+      "speakers.json": {
+        "expected": "9d6d733b4a0e7e58c4dfdd8b6bfcdfed781c083da3586b86a7eef3c2fb28ab5e",
+        "present": {
+          "far-light-stage03.2/dist/far-light/speakers.json": "9d6d733b4a0e7e58c4dfdd8b6bfcdfed781c083da3586b86a7eef3c2fb28ab5e"
+        },
+        "matching": [
+          "far-light-stage03.2/dist/far-light/speakers.json"
+        ]
+      }
+    },
+    "manifest_bound_files_verified": 6,
+    "card_reference_commit": "974432bc5c30bc91eb771f356ace435944cb3ea1",
+    "card_reference_index": "06_art_ui/card_art_reference/INDEX.json",
+    "card_reference_index_blob": "a537fb1e98447a13407294ce9b4ff6f84e3cd222",
+    "card_reference_index_entries_verified": 299
+  },
+  "font_acquisition": {
+    "stage": "REBOOT 04",
+    "test": "G6-PLAN-05",
+    "installation_and_runtime": "NOT_RUN",
+    "original_file_count": 7,
+    "license_count": 4,
+    "source_manifest_sha256": "ada3107b99e9991b7abc411e50cfa3a5fec9d609f45050690f43c29241fe3c8b",
+    "files": [
+      {
+        "family_key": "chakra-petch",
+        "filename": "ChakraPetch-Regular.ttf",
+        "role": "전술 수치·영문 제목, 피해700",
+        "distribution_commit": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+        "source_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/chakrapetch/ChakraPetch-Regular.ttf",
+        "sha256": "98fcd638baa5c81ff0316b7538ce330ee3b23b1302726de3526d5933a8ecf986",
+        "bytes": 78488,
+        "font": {
+          "family": "Chakra Petch",
+          "subfamily": "Regular",
+          "version": "Version 1.000; ttfautohint (v1.6)",
+          "weight": 400,
+          "axes": {}
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/chakrapetch/OFL.txt",
+        "license_sha256": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56",
+        "license": "OFL-1.1"
+      },
+      {
+        "family_key": "chakra-petch",
+        "filename": "ChakraPetch-Bold.ttf",
+        "role": "전술 수치·영문 제목, 피해700",
+        "distribution_commit": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+        "source_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/chakrapetch/ChakraPetch-Bold.ttf",
+        "sha256": "65fbf76d95651697275e19db4d717c0e95a789ddd3476478b05292104db278a0",
+        "bytes": 78384,
+        "font": {
+          "family": "Chakra Petch",
+          "subfamily": "Bold",
+          "version": "Version 1.000; ttfautohint (v1.6)",
+          "weight": 700,
+          "axes": {}
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/chakrapetch/OFL.txt",
+        "license_sha256": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56",
+        "license": "OFL-1.1"
+      },
+      {
+        "family_key": "ibm-plex-sans-kr",
+        "filename": "IBMPlexSansKR-Regular.ttf",
+        "role": "일반 UI 및 대사400/이름600",
+        "distribution_commit": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+        "source_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/ibmplexsanskr/IBMPlexSansKR-Regular.ttf",
+        "sha256": "53750379270312368cf7641901f43a98dd892e3d9d5798cf25cdc245c85c71c0",
+        "bytes": 2797100,
+        "font": {
+          "family": "IBM Plex Sans KR",
+          "subfamily": "Regular",
+          "version": "Version 1.001",
+          "weight": 400,
+          "axes": {}
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/ibmplexsanskr/OFL.txt",
+        "license_sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+        "license": "OFL-1.1"
+      },
+      {
+        "family_key": "ibm-plex-sans-kr",
+        "filename": "IBMPlexSansKR-SemiBold.ttf",
+        "role": "일반 UI 및 대사400/이름600",
+        "distribution_commit": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+        "source_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/ibmplexsanskr/IBMPlexSansKR-SemiBold.ttf",
+        "sha256": "823c1956adf56c27c06b062725dfce23f266e4fd1366290f2957c8407482a817",
+        "bytes": 2854744,
+        "font": {
+          "family": "IBM Plex Sans KR",
+          "subfamily": "SemiBold",
+          "version": "Version 1.001",
+          "weight": 600,
+          "axes": {}
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/ibmplexsanskr/OFL.txt",
+        "license_sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+        "license": "OFL-1.1"
+      },
+      {
+        "family_key": "noto-serif-kr",
+        "filename": "NotoSerifKR[wght].ttf",
+        "role": "장 제목600/주요 독백500",
+        "distribution_commit": "38f49ace70adb7c6cfa5953562eba3fd59a01cb7",
+        "source_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/notoserifkr/NotoSerifKR%5Bwght%5D.ttf",
+        "sha256": "11f8d5de6f1b79195efba3828aaa2ec95c1178f5ae976fb23c8d53250a9938f3",
+        "bytes": 23795420,
+        "font": {
+          "family": "Noto Serif KR",
+          "subfamily": "ExtraLight",
+          "version": "Version 2.003-H1;hotconv 1.1.1;makeotfexe 2.6.0",
+          "weight": 200,
+          "axes": {
+            "wght": [
+              200.0,
+              200.0,
+              900.0
+            ]
+          }
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/notoserifkr/OFL.txt",
+        "license_sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+        "license": "OFL-1.1"
+      },
+      {
+        "family_key": "d2coding",
+        "filename": "D2Coding-Ver1.4.0-20261003.ttf",
+        "role": "전술 로그 및 시스템",
+        "distribution_commit": "b0dc372e28d7abdba7f3cba854855ceffbd490a8",
+        "source_url": "https://github.com/naver/d2-coding-font/releases/download/VER1.4.0/D2Coding-Ver1.4.0-20261003.zip",
+        "archive_member": "D2Coding/D2Coding-Ver1.4.0-20261003.ttf",
+        "archive_sha256": "17e2da5e2879006eb725b87943f7988736ef8b6c9f8b84bc8e3bdbcb8dd46744",
+        "sha256": "d5f2b6bf5b1826cfbf3734c70582f0cd42ea2e1d6c2636ae681b612bc9c5682f",
+        "bytes": 4119796,
+        "font": {
+          "family": "D2Coding",
+          "subfamily": "Regular",
+          "version": "Version 1.4.0; Build 20261003",
+          "weight": 400,
+          "axes": {}
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/naver/d2-coding-font/b0dc372e28d7abdba7f3cba854855ceffbd490a8/OFL.txt",
+        "license_sha256": "1807e8dec4d65f474cbf9be39f5e2254ecb81702babc320749e272ea66ffcc69",
+        "license": "OFL-1.1"
+      },
+      {
+        "family_key": "d2coding",
+        "filename": "D2CodingBold-Ver1.4.0-20261003.ttf",
+        "role": "전술 로그 및 시스템",
+        "distribution_commit": "b0dc372e28d7abdba7f3cba854855ceffbd490a8",
+        "source_url": "https://github.com/naver/d2-coding-font/releases/download/VER1.4.0/D2Coding-Ver1.4.0-20261003.zip",
+        "archive_member": "D2Coding/D2CodingBold-Ver1.4.0-20261003.ttf",
+        "archive_sha256": "17e2da5e2879006eb725b87943f7988736ef8b6c9f8b84bc8e3bdbcb8dd46744",
+        "sha256": "14a0cfa4d96fbd976bc4b1a6ef81e51df353a1689d5273ebcd908c857a4f2752",
+        "bytes": 4343276,
+        "font": {
+          "family": "D2Coding",
+          "subfamily": "Bold",
+          "version": "Version 1.4.0; Build 20261003",
+          "weight": 700,
+          "axes": {}
+        },
+        "license_filename": "OFL.txt",
+        "license_url": "https://raw.githubusercontent.com/naver/d2-coding-font/b0dc372e28d7abdba7f3cba854855ceffbd490a8/OFL.txt",
+        "license_sha256": "1807e8dec4d65f474cbf9be39f5e2254ecb81702babc320749e272ea66ffcc69",
+        "license": "OFL-1.1"
+      }
+    ]
+  },
+  "matrices": {
+    "g0_source_paths": 46,
+    "current_approval_paths": 67,
+    "prior_return_files": 64,
+    "coverage_input_paths": 174,
+    "coverage_rows": 781,
+    "explicit_reference_audit": {
+      "explicit_occurrences": 12298,
+      "head_pin_matches": 11999,
+      "line_locations_checked": 1753,
+      "pinned_external_branch_json_pointers_verified": 299,
+      "row_locations_checked": 3232
+    },
+    "coverage_anomaly_rows": 0,
+    "asset_rows": 555,
+    "asset_state_counts": {
+      "REHASHED_LOCAL_ORIGINAL": 432,
+      "REHASHED_KB_ORIGINAL": 109,
+      "ACQUIRED_ORIGINAL_HASH_PINNED": 7,
+      "REQUIRED_1024x1024_ORIGINAL_RATIO": 1,
+      "NO_APPROVED_SOURCE_OR_TRIGGER": 1,
+      "EXCLUDED_EXPLANATORY_ONLY": 1,
+      "NEW_AUDIO_DEFERRED": 1,
+      "NEW_FX_DEFERRED": 1,
+      "ORIGINAL_UNCONFIRMED": 2
+    },
+    "asset_scope_counts": {
+      "CARD_ART": 299,
+      "RELIC": 109,
+      "PORTRAIT": 126,
+      "COMPANION_UI": 7,
+      "REQUIRED_REBOOT04_FONT": 7,
+      "REQUIRED_UI_SPACE": 1,
+      "DIRECTOR_RESEARCH": 1,
+      "EXCLUDED": 1,
+      "ADOPTED_A": 2,
+      "CONDITIONAL_ORIGINAL": 1,
+      "DEFERRED_CONTENT": 1
+    },
+    "regression_rows": 803,
+    "regression_suite_counts": {
+      "G1_ORIGINAL_152": 152,
+      "G2": 10,
+      "G3": 8,
+      "G4": 6,
+      "G5": 12,
+      "G6": 8,
+      "G6-ENEMY": 3,
+      "G7": 12,
+      "SEL": 10,
+      "DRAG": 7,
+      "F5": 10,
+      "R1": 7,
+      "R3": 8,
+      "R6": 10,
+      "ADD": 4,
+      "R5": 8,
+      "D/LOUIS": 15,
+      "D/RUBELIA": 21,
+      "D/BORDEN": 19,
+      "D/SIRIUS": 22,
+      "D/RISHA": 19,
+      "D/BAEKHA": 22,
+      "E6": 6,
+      "F6": 6,
+      "TFX": 12,
+      "R2": 10,
+      "R4": 11,
+      "R5-ADD": 5,
+      "E2": 1,
+      "E4": 1,
+      "PROJECT_ACCEPTANCE": 27,
+      "ART_CARD": 10,
+      "ART_RELIC": 8,
+      "RELIC_REPOSITORY": 10,
+      "MONITOR_V12_HISTORY": 48,
+      "MONITOR_V12_RAW_LOG": 250,
+      "HISTORICAL_DIAGNOSTIC": 5
+    },
+    "open_rows": 109,
+    "g_open_original_count": 36,
+    "requirements": 2762
+  },
+  "kb_validation": {
+    "results": {
+      "current_index": {
+        "command": "python -B tools/kb_index.py",
+        "exit_code": 0,
+        "result": "drift []"
+      },
+      "current_profile": {
+        "command": "python -B tools/kb_current.py",
+        "exit_code": 0,
+        "result": {
+          "source_commit": "50140f360b9b1f773bee842874591e01d0f9ee36",
+          "approval_count": 67,
+          "protected_sources": 305,
+          "relics": 109,
+          "relic_assets": {
+            "revision": "50140f360b9b1f773bee842874591e01d0f9ee36",
+            "png_count": 109,
+            "png_bytes": 41203135,
+            "approved_sha256_matches": 109,
+            "manifest_count": 109
+          },
+          "combat_g1": {
+            "status": "PASS",
+            "approval_base": "7e0744d1e37f546d26af4d095761fdcf2c05c136",
+            "decisions": 35,
+            "final_decisions": 3,
+            "originals": 14,
+            "excerpt_lines": 790,
+            "historical_base_blob_references": 31,
+            "tracked_open_ids": 36,
+            "test_status": "NOT_RUN",
+            "planned_tests": 152,
+            "spec_sha256": "cce14890075dc815e66a0f161a1ec396f37e852c3f962c609f299053af0e1d01",
+            "recovery_sha256": "ab523b7d9e057927bcef9c0b2100c47e16b4948317642ecf55653ab2cb390e73"
+          },
+          "g2_closeout": {
+            "status": "PASS",
+            "decisions": 2,
+            "adopted_plans": 10,
+            "planned_tests": "NOT_RUN",
+            "fixed_blob_references": 18,
+            "card_variants": 584,
+            "passives": 24,
+            "default_passives_after_overlay": 6,
+            "starter_profiles": 10,
+            "starter_definitions": 45,
+            "starter_instances": 82
+          },
+          "g3_analysis": {
+            "status": "PASS",
+            "relics": 109,
+            "effect_rows": 145,
+            "legacy_relic_ids": 40,
+            "approved_asset_sha256_matches": 109,
+            "runtime_status": "NOT_RUN"
+          },
+          "g3_closeout": {
+            "status": "PASS",
+            "decision": "G3-D01:B",
+            "historical_merge": "e18cd20609bac4eebc51025a870e05a5971a44de",
+            "source_members": 8,
+            "approved_references": 35,
+            "adopted_plans": 8,
+            "planned_tests": "NOT_RUN"
+          },
+          "g4_analysis": {
+            "status": "PASS",
+            "formation_rows": 17,
+            "abilities": 12,
+            "dialogue": 294,
+            "dialogue_conditions": 18,
+            "expression_changes": 36,
+            "expression_unchanged": 258,
+            "event_priorities": 19,
+            "relics": 109,
+            "relic_effect_links": 145,
+            "e5_frames": 126,
+            "matched_e5_original_hashes": 42,
+            "remaining_e5_original_bytes": 84,
+            "runtime_status": "NOT_RUN"
+          },
+          "open_ids": 17,
+          "errors": []
+        }
+      },
+      "fixed_cleanup_pr5": {
+        "command": "python -B tools/kb_validate.py",
+        "exit_code": 1,
+        "result": {
+          "test_statuses": {
+            "KB-CLEAN-T01": "PASS",
+            "KB-CLEAN-T02": "PASS",
+            "KB-CLEAN-T03": "PASS",
+            "KB-CLEAN-T04": "FAIL",
+            "KB-CLEAN-T05": "PASS",
+            "KB-CLEAN-T06": "PASS",
+            "KB-CLEAN-T07": "PASS",
+            "KB-CLEAN-T08": "PASS",
+            "KB-CLEAN-T09": "PASS",
+            "KB-CLEAN-T10": "PASS",
+            "KB-CLEAN-T11": "PASS",
+            "KB-CLEAN-T12": "PASS"
+          },
+          "failures": [
+            {
+              "id": "KB-CLEAN-T04",
+              "status": "FAIL"
+            }
+          ]
+        }
+      },
+      "prior_main_cleanup": {
+        "command": "python -B tools/kb_validate.py",
+        "exit_code": 1,
+        "result": {
+          "test_statuses": {
+            "KB-CLEAN-T01": "PASS",
+            "KB-CLEAN-T02": "PASS",
+            "KB-CLEAN-T03": "PASS",
+            "KB-CLEAN-T04": "FAIL",
+            "KB-CLEAN-T05": "PASS",
+            "KB-CLEAN-T06": "PASS",
+            "KB-CLEAN-T07": "PASS",
+            "KB-CLEAN-T08": "PASS",
+            "KB-CLEAN-T09": "FAIL",
+            "KB-CLEAN-T10": "PASS",
+            "KB-CLEAN-T11": "PASS",
+            "KB-CLEAN-T12": "FAIL"
+          },
+          "failures": [
+            {
+              "id": "KB-CLEAN-T04",
+              "status": "FAIL"
+            },
+            {
+              "id": "KB-CLEAN-T09",
+              "status": "FAIL"
+            },
+            {
+              "id": "KB-CLEAN-T12",
+              "status": "FAIL"
+            }
+          ]
+        }
+      },
+      "branch_cleanup_diagnostics": {
+        "command": "python -B tools/kb_validate.py",
+        "exit_code": 1,
+        "result": {
+          "test_statuses": {
+            "KB-CLEAN-T01": "PASS",
+            "KB-CLEAN-T02": "PASS",
+            "KB-CLEAN-T03": "PASS",
+            "KB-CLEAN-T04": "FAIL",
+            "KB-CLEAN-T05": "PASS",
+            "KB-CLEAN-T06": "PASS",
+            "KB-CLEAN-T07": "PASS",
+            "KB-CLEAN-T08": "PASS",
+            "KB-CLEAN-T09": "FAIL",
+            "KB-CLEAN-T10": "PASS",
+            "KB-CLEAN-T11": "PASS",
+            "KB-CLEAN-T12": "FAIL"
+          },
+          "failures": [
+            {
+              "id": "KB-CLEAN-T04",
+              "status": "FAIL"
+            },
+            {
+              "id": "KB-CLEAN-T09",
+              "status": "FAIL"
+            },
+            {
+              "id": "KB-CLEAN-T12",
+              "status": "FAIL"
+            }
+          ]
+        }
+      }
+    },
+    "reference_diagnosis": {
+      "command": "python -B tools/kb_validate.py --references",
+      "prior_exit_code": 0,
+      "branch_exit_code": 0,
+      "identical_rows": 174,
+      "new_broken_historical_links": 0,
+      "new_markdown_links_checked": 104
+    },
+    "git_fsck": {
+      "command": "git fsck --connectivity-only --no-dangling",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  "historical_failures": {
+    "T04": "고정 정리 PR부터 상대 참조 이력 실패, 174행 동일",
+    "T09": "직전 main과 동일한 당시 G1 재개 기대 문구",
+    "T12": "고정 정리 PR 이후 신설 경로에 대한 기준 차이",
+    "ART04": "원본13 FAIL과 승인 보정13 정적 적합",
+    "E5": "검토 필요8 및 실재생 NOT_RUN",
+    "GIF": "기존 사본 해시 차이",
+    "browser_menu_zoom": "NOT_RUN"
+  },
+  "custody": {
+    "old_approval_text_effect_number_dialogue_asset_or_game_code_changed": 0,
+    "user_saves_accessed_or_changed": 0,
+    "enemy_example_files_added": 0,
+    "game_build_or_runtime_runs": 0,
+    "main_merge_performed": false,
+    "final_management_and_remote_tree_evidence": "자체 참조 방지를 위해 PR/최종 반환에서 관리 커밋과 원격 HEAD/tree 확인",
+    "current_profile_validation_snapshot": "관리 반영 및 검증 증빙 등록 전의 체크포인트. 최종 관리 커밋 동일 검증은 PR에서 확인."
+  }
+}
