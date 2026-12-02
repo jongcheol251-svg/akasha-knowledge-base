@@ -1,0 +1,41 @@
+{
+  "capture_root": "개발 반환 폴더의 screenshots",
+  "browser": "158.0.8127.37",
+  "screenshots": [
+    {
+      "file": "offline-battle.png",
+      "sha256": "ebb6f6b2bb9c35eb637599b45eaa298c1dfc8856000d12dacff6d5e43a352295",
+      "bytes": 192120
+    },
+    {
+      "file": "offline-save.png",
+      "sha256": "c808c0e7086c1dd0eb7c4f8295bf8059b049fdd73ccc6c1d84052a7a8026ce2a",
+      "bytes": 81659
+    },
+    {
+      "file": "web-desktop-battle.png",
+      "sha256": "a5717debdd78533b51a869ad27570673d4fd5cebde66119d657e5221121404ea",
+      "bytes": 210757
+    },
+    {
+      "file": "web-desktop-save.png",
+      "sha256": "ca598dce8d674b20bb38689609d3ef5a903aceff57f060f82b153a6df6d627fd",
+      "bytes": 98971
+    },
+    {
+      "file": "web-mobile-battle.png",
+      "sha256": "fae0b350b37cf466cb9763c497d389ae6989987b3510e1f8e4ddf4fd21325e71",
+      "bytes": 66072
+    },
+    {
+      "file": "web-mobile-save.png",
+      "sha256": "83eb56cb23a6e9dd65193ee48ea6d0c895470683dd221de39d48dbffd7c9db66",
+      "bytes": 46585
+    },
+    {
+      "file": "web-mobile-zoom200.png",
+      "sha256": "f6ef7a31a9629dd5209a6fa8c5edba95e3254e8637da00a309907cfbecc53d54",
+      "bytes": 17928
+    }
+  ]
+}

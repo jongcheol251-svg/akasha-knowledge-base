@@ -1,0 +1,127 @@
+{
+  "registration": {
+    "package": "AKASHA_REBOOT_04_IMPLEMENTATION_APPROVED_V01.zip",
+    "package_sha256": "a519aabf1928132600bf117ce8c772e15d6f9c44253cbef1eac01bb6ce3f7ea6",
+    "zip_crc": "PASS",
+    "baseline": "f210de5ec8c2a8bdf9d882ef7a189f35e2643b80",
+    "checksum_list": {
+      "REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md": "07574c8e5e53c6b77f18e7fe2327f721bd9022d021c45a28b15ccb0d5d5af5b0",
+      "REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md": "58665c45f5f904a48f97b4876533c61a5cd426de9ae99466cd6583044ae89d07",
+      "G8_CLOSEOUT_IMPLEMENTATION_CHECKPOINT_V01.md": "887e4ce123362b833e7b853b35dda2d291e095e2c828b4d13612d0b001cc16f0"
+    },
+    "baseline_git_pins": {
+      "CORE_CONTEXT.md": "5683546c3d3343e64c6f7b5905ae7808c5599040",
+      "CURRENT_STATUS.md": "c65689571986ef2d626b87347a232cfbe12311de",
+      "08_roadmap/RESUME.md": "721a1046bf951061909d5160b2e990e247e556ad",
+      "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md": "5001b3c0a14f49449c6d97ac84472632c4a3a56d",
+      "09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md": "11c1aa8ad3343ca439d811dea9de25a3b6278e1e",
+      "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv": "f37d4c009bd5c665eb7d1653485368d4e39bdb98",
+      "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv": "0286a681a7a3c284208e6bc6860c74ebffe49080",
+      "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv": "4b1fad730fdd4f26c244ceb90fd10378a230dcff",
+      "09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv": "66381dbdc5286c27490d7b439af71e79a83f642d",
+      "09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv": "d160794e5bb3217c90658e7afd124dc7d20374b6",
+      "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv": "3e1b9ab7fdc7a12f48d1710d7afb30570fae547e",
+      "09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md": "74aec32634afda89ae33944e5bdf4d5e92da8754",
+      "09_development/returns/reboot04_g8/G7_KB_REGISTRATION_VALIDATION_V01.json": "9ebd91c677aaa2e3bc978b9eb8c8d72b6816fb6d"
+    },
+    "members": {
+      "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md": "07574c8e5e53c6b77f18e7fe2327f721bd9022d021c45a28b15ccb0d5d5af5b0",
+      "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md": "58665c45f5f904a48f97b4876533c61a5cd426de9ae99466cd6583044ae89d07",
+      "09_development/history/reboot04_g8_closeout/G8_CLOSEOUT_IMPLEMENTATION_CHECKPOINT_V01.md": "887e4ce123362b833e7b853b35dda2d291e095e2c828b4d13612d0b001cc16f0",
+      "09_development/history/reboot04_g8_closeout/G8_IMPLEMENTATION_SHA256SUMS_V01.txt": "7e3451d8a3dc7ea725927b87a09571e6108ecb5a37e52d5d692bc320028d818d"
+    }
+  },
+  "baseline": {
+    "archive_sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+    "archive_members": 222,
+    "crc": "PASS",
+    "offline_rebuilt_sha256": "4845f12a520410d69b5363e40436430ee97fd7beadd02a54c1098ea45fef8b27",
+    "offline_reproduced": true,
+    "manifest": {
+      "CHECKS.md": {
+        "expected": "a9cb96e0173f145a05c53bfb731b6053f83a4886e47e26ee11b6be296b137ba9",
+        "status": "NOT_PACKAGED",
+        "candidates": []
+      },
+      "README.md": {
+        "expected": "6a83df27753b40f5f498928b27c6f989e580acb49c28200dffb7b0a54cc6357a",
+        "status": "PRESENT_DIFFERS",
+        "candidates": [
+          "far-light-stage03.2/docs/enemies-v1.0/README.md",
+          "far-light-stage03.2/README.md",
+          "far-light-stage03.2/tests/README.md"
+        ]
+      },
+      "STAGE03_CODEX.md": {
+        "expected": "d5bba748af418e697b188f14fc0f81b72fe78952057ee3a84863c7b2852b8b18",
+        "status": "NOT_PACKAGED",
+        "candidates": []
+      },
+      "STAGE03_DECISION_PROPOSALS.md": {
+        "expected": "156af2a1d58bc5010f8a7641f4ad226eb41aaca3912aa6f5e97b774f2960f73f",
+        "status": "NOT_PACKAGED",
+        "candidates": []
+      },
+      "bindings.json": {
+        "expected": "b113ec5b8d674e861afea3550d00ed47036b706c2978221f036646ceea8ef967",
+        "status": "MATCH",
+        "candidates": [
+          "far-light-stage03.2/dist/far-light/bindings.json"
+        ]
+      },
+      "portraits/aaron.png": {
+        "expected": "bd28a813c8e4f8fd6eb9a5d81e746320ff8220022f6524a7d1ba34b5d3f94eb5",
+        "status": "MATCH",
+        "candidates": [
+          "far-light-stage03.2/dist/far-light/portraits/aaron.png"
+        ]
+      },
+      "portraits/linea.png": {
+        "expected": "efe704a64d40c5624971148245c0619f2671c363c49b5f142f96201c1eb27113",
+        "status": "MATCH",
+        "candidates": [
+          "far-light-stage03.2/dist/far-light/portraits/linea.png"
+        ]
+      },
+      "portraits/reference_triptych.png": {
+        "expected": "fbfacf0b7cb76662bcdf9b69e0ded369c6e9aa28e08e8da984c76355c5f5f58c",
+        "status": "NOT_PACKAGED",
+        "candidates": []
+      },
+      "portraits/xiaoyan.png": {
+        "expected": "bd801de65040ae20183073e8281415696d0e533d0e550a88516adc32f8333d64",
+        "status": "MATCH",
+        "candidates": [
+          "far-light-stage03.2/dist/far-light/portraits/xiaoyan.png"
+        ]
+      },
+      "prologue.approved.json": {
+        "expected": "c7ab74f92c64cee9b330c6ec831aaac6351953fb51b49d752f9ebef14083da1e",
+        "status": "MATCH",
+        "candidates": [
+          "far-light-stage03.2/dist/far-light/prologue.approved.json"
+        ]
+      },
+      "prologue.readable.md": {
+        "expected": "6d894d07d1b2a2dbe75260ec214d3473e5b94511ea8dd1e4cc0ead28a390a347",
+        "status": "NOT_PACKAGED",
+        "candidates": []
+      },
+      "speakers.json": {
+        "expected": "9d6d733b4a0e7e58c4dfdd8b6bfcdfed781c083da3586b86a7eef3c2fb28ab5e",
+        "status": "MATCH",
+        "candidates": [
+          "far-light-stage03.2/dist/far-light/speakers.json"
+        ]
+      }
+    },
+    "command": "python -B scripts/far-light-build.py",
+    "build_output": "FAR_LIGHT_REBOOT_03_2_MONITOR_V12_DEVELOPMENT.html 10790141 AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip 222"
+  },
+  "independent_source_commit": "55573f14b87743b9ea78ce9001b5a08a15d480f0",
+  "archive_source_build_sha256": {
+    "FAR_LIGHT_REBOOT_04_DEVELOPMENT.html": "cb7c058d17cfb59f3a0f516fd87084cf9a2131ba0839691225ebccd53f001668",
+    "AKASHA_REBOOT_04_IMPLEMENTATION_SOURCE.zip": "3ae47ae4a9e4eff0fda5b40a455df502d621718e7b872bd3c934e184a84b6ede"
+  },
+  "historical_checks": "T04, T09, T12, ART-04, E5 preserve; new KB diagnostics in final PR"
+}

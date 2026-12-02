@@ -1,0 +1,81 @@
+:root {
+  --r04-ui: "IBM Plex Sans KR", "Noto Serif KR", sans-serif;
+  --r04-serif: "Noto Serif KR", "IBM Plex Sans KR", serif;
+  --r04-tactical: "Chakra Petch", "IBM Plex Sans KR", "Noto Serif KR", sans-serif;
+  --r04-system: "D2Coding", "IBM Plex Sans KR", "Noto Serif KR", monospace;
+}
+body, .title-menu, .title-button, .monitor-body, .dock, #far-menu {
+  font-family: var(--r04-ui);
+  font-weight: 400;
+}
+.monitor-body h1, .monitor-body .line.narration { font-family: var(--r04-serif); font-weight: 600; }
+.monitor-body .line.narration { font-weight: 500; }
+.monitor-body .line.speech { font-family: var(--r04-ui); font-weight: 400; }
+.monitor-body .speaker, .r04-name { font-family: var(--r04-ui); font-weight: 600; }
+.monitor-body .line.system, .slot-number, .monitor-footer, .room-indicator, #far-status {
+  font-family: var(--r04-system);
+  font-weight: 400;
+}
+.monitor-header, .r04-heading, .r04-number { font-family: var(--r04-tactical); font-weight: 400; }
+.r04-damage { font-family: var(--r04-tactical); font-weight: 700; }
+body .monitor-body, body #far-menu, body .r04-battle { font-synthesis: none; }
+
+.r04-battle {
+  width: min(1120px, 100%); min-width: 0; margin: 0 auto; padding: .8rem;
+  color: #e2e7e9; font-family: var(--r04-ui); font-size: 1rem; overflow-wrap: anywhere;
+}
+.r04-battle *, .r04-save-menu * { box-sizing: border-box; }
+.r04-battle h1, .r04-battle h2, .r04-battle h3, .r04-battle p { margin: 0; }
+.r04-battle h2 { margin-block-end: .35rem; font-size: .93rem; color: #a2c6db; }
+.r04-battle h3 { font-size: .91rem; }
+.r04-header { border-block-end: 2px solid #83aec9; align-items: baseline; padding: .5rem 0; }
+.r04-header h1 { font-family: var(--r04-serif); font-weight: 600; margin: 0; }
+.r04-heading { font-size: 1.4rem; color: #e8c88a; }
+.r04-operation {
+  display: flex; gap: .7rem; align-items: baseline; margin-block: .7rem;
+  padding: .4rem .6rem; border: 1px solid #547187; background: #132435;
+}
+.r04-operation h2 { margin: 0; font-family: var(--r04-tactical); }
+.r04-operation p { font-size: .875rem; }
+.r04-arena { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr) minmax(0, 1fr); gap: .7rem; }
+.r04-enemies, .r04-party, .r04-log { padding: .55rem; border: 1px solid #4f6374; background: #101e2c; min-width: 0; }
+.r04-enemy, .r04-agent { border: 1px solid #4f6374; padding: .45rem; min-width: 0; }
+.r04-enemy-portrait {
+  display: block; aspect-ratio: 1; width: min(100%, 128px); margin: .35rem 0;
+  background-color: #101922; border: 1px solid #536b7b;
+}
+.r04-intent { color: #efd396; }
+.r04-agent[data-selected=true] { border-color: #e8c88a; }
+.r04-battle [data-eligible=true] { outline: 2px solid #90d7ab; outline-offset: -2px; }
+.r04-party-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .4rem; }
+.r04-empty-agent { min-height: 2rem; border: 1px dashed #425463; }
+.r04-log, .r04-save-menu { font-family: var(--r04-system); }
+.r04-log ol { padding-inline-start: 1.4rem; margin: 0 0 .4rem; font-size: .87rem; }
+.r04-arena button, .r04-target-picker button, .r04-save-menu button, .r04-slots button { min-height: 44px; }
+.r04-battle button:focus-visible, .r04-save-menu button:focus-visible { outline: 2px solid #a6e3ff; outline-offset: 1px; }
+.r04-notice { min-height: 1.6rem; color: #f0d49d; }
+.r04-notice:not(:empty) { margin-block: .55rem; }
+.r04-target-picker { display: flex; gap: .5rem; align-items: center; padding-block: .3rem; }
+.r04-slots { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: .35rem; }
+.r04-slot { min-height: clamp(44px,12vw,80px); border: 1px solid #526c88; background: #101e2c; min-width: 0; }
+.r04-slot button { width: 100%; height: 100%; padding: .23rem; white-space: normal; }
+.r04-card button { display: grid; grid-template-columns: minmax(0,1fr) auto; align-content: start; gap: .2rem; font-size: .9rem; }
+.r04-card button[aria-pressed=true] { border-color: #90d7ab; }
+.r04-card img { grid-column: 1/-1; width: 100%; height: clamp(32px,7vw,80px); object-fit: cover; }
+.r04-save-menu { width: min(600px,calc(100% - 2rem)); max-height: 90vh; }
+.r04-save-menu::backdrop { background: #06101bd9; }
+.r04-save-row { display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; padding-block: .25rem; }
+.r04-save-row span { min-width: 6em; }
+.r04-save-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-block: .5rem; }
+@media (max-width: 700px) {
+  .r04-arena { grid-template-columns: minmax(0,.85fr) minmax(0,1.2fr); gap: .4rem; }
+  .r04-log { grid-column: 1/-1; }
+  .r04-battle { padding: .45rem; }
+  .r04-slots { gap: .22rem; }
+  .r04-slot button { font-size: .79rem; }
+  .r04-card button { display: flex; flex-wrap: wrap; align-content: flex-start; }
+  .r04-card button .r04-name { line-height: 1.25; flex: 1 0 100%; }
+  .r04-header { min-height: 0; }
+}
+
+.r04-neutral-drop { padding: .4rem; margin-block-start: .45rem; border: 1px dashed #83aec9; font-size: .8rem; }
