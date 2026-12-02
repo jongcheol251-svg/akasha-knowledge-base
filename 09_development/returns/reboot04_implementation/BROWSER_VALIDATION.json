@@ -1,0 +1,807 @@
+{
+  "browser": "158.0.8127.37",
+  "reports": {
+    "web": {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "touch": false,
+      "command": "node tests/reboot04-browser.cjs",
+      "seed": 241202,
+      "checks": {
+        "enemySpace": {
+          "width": 128,
+          "height": 128,
+          "documentWidth": 1440,
+          "viewport": 1440,
+          "source": [
+            "1024",
+            "1024"
+          ]
+        },
+        "targeted": {
+          "hp": 18,
+          "energy": 2
+        },
+        "neutralDrop": "PASS",
+        "fonts": {
+          "a": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Regular",
+                "isCustomFont": true,
+                "glyphCount": 19
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "FAR LIGHT 123 × + −"
+            }
+          },
+          "b": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Bold",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "700",
+              "text": "12 × 2"
+            }
+          },
+          "c": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR",
+                "postScriptName": "IBMPlexSansKR-Regular",
+                "isCustomFont": true,
+                "glyphCount": 16
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "한글 전술 단말기 ±×+−→…"
+            }
+          },
+          "d": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR SemiBold",
+                "postScriptName": "IBMPlexSansKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 5
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "600",
+              "text": "체력 보호"
+            }
+          },
+          "e": {
+            "fonts": [
+              {
+                "familyName": "D2Coding",
+                "postScriptName": "D2Coding",
+                "isCustomFont": true,
+                "glyphCount": 13
+              }
+            ],
+            "css": {
+              "family": "D2Coding, \"IBM Plex Sans KR\", \"Noto Serif KR\", monospace",
+              "weight": "400",
+              "text": "로그 001 ±×+−→…"
+            }
+          },
+          "f": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-Medium",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "500",
+              "text": "白河 淸明劍 한글 독백"
+            }
+          },
+          "g": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 17
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "600",
+              "text": "航路 장 제목 FAR LIGHT"
+            }
+          }
+        },
+        "fontRoles": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true,
+          "e": true,
+          "f": true,
+          "g": true
+        },
+        "missingGlyphFallbacks": {},
+        "typographyLayout": [
+          {
+            "text": "고정 사격수",
+            "width": 283,
+            "scrollWidth": 283,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "주인공",
+            "width": 202,
+            "scrollWidth": 202,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "검증 에이전트",
+            "width": 202,
+            "scrollWidth": 202,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "공격 적중 6",
+            "width": 248,
+            "scrollWidth": 248,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "체력 감소 6",
+            "width": 248,
+            "scrollWidth": 248,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "카드 사용",
+            "width": 248,
+            "scrollWidth": 248,
+            "height": 23,
+            "scrollHeight": 23,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "드로우",
+            "width": 248,
+            "scrollWidth": 248,
+            "height": 23,
+            "scrollHeight": 23,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "엄호1",
+            "width": 210,
+            "scrollWidth": 210,
+            "height": 114,
+            "scrollHeight": 114,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "견제 사격1",
+            "width": 210,
+            "scrollWidth": 210,
+            "height": 114,
+            "scrollHeight": 114,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "강타2",
+            "width": 210,
+            "scrollWidth": 210,
+            "height": 114,
+            "scrollHeight": 114,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "긴급 엄폐0",
+            "width": 210,
+            "scrollWidth": 210,
+            "height": 114,
+            "scrollHeight": 114,
+            "contrast": 12.47129657931606
+          }
+        ],
+        "fontLoadResources": [
+          {
+            "path": "/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-Regular.ttf",
+            "ms": 61.5,
+            "bodyBytes": 2797100
+          },
+          {
+            "path": "/reboot04/fonts/noto-serif-kr/NotoSerifKR[wght].ttf",
+            "ms": 115.70000004768372,
+            "bodyBytes": 23795420
+          },
+          {
+            "path": "/reboot04/fonts/chakra-petch/ChakraPetch-Regular.ttf",
+            "ms": 116.39999997615814,
+            "bodyBytes": 78488
+          },
+          {
+            "path": "/reboot04/fonts/chakra-petch/ChakraPetch-Bold.ttf",
+            "ms": 137.10000002384186,
+            "bodyBytes": 78384
+          },
+          {
+            "path": "/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-SemiBold.ttf",
+            "ms": 204.19999998807907,
+            "bodyBytes": 2854744
+          },
+          {
+            "path": "/reboot04/fonts/d2coding/D2CodingBold-Ver1.4.0-20261003.ttf",
+            "ms": 240.70000004768372,
+            "bodyBytes": 4343276
+          },
+          {
+            "path": "/reboot04/fonts/d2coding/D2Coding-Ver1.4.0-20261003.ttf",
+            "ms": 226.89999997615814,
+            "bodyBytes": 4119796
+          }
+        ],
+        "staleSecondTab": "PASS",
+        "cursorResumeAndSkip": "PASS",
+        "saveSlots": "PASS",
+        "externalRequests": []
+      },
+      "errors": [],
+      "failed": [],
+      "status": "PASS",
+      "requestCount": 91
+    },
+    "mobile": {
+      "viewport": {
+        "width": 320,
+        "height": 800
+      },
+      "touch": true,
+      "command": "node tests/reboot04-browser.cjs",
+      "seed": 241202,
+      "checks": {
+        "enemySpace": {
+          "width": 79.796875,
+          "height": 79.796875,
+          "documentWidth": 320,
+          "viewport": 320,
+          "source": [
+            "1024",
+            "1024"
+          ]
+        },
+        "targeted": {
+          "hp": 18,
+          "energy": 2
+        },
+        "touchDirect": "PASS",
+        "fonts": {
+          "a": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Regular",
+                "isCustomFont": true,
+                "glyphCount": 19
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "FAR LIGHT 123 × + −"
+            }
+          },
+          "b": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Bold",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "700",
+              "text": "12 × 2"
+            }
+          },
+          "c": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR",
+                "postScriptName": "IBMPlexSansKR-Regular",
+                "isCustomFont": true,
+                "glyphCount": 16
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "한글 전술 단말기 ±×+−→…"
+            }
+          },
+          "d": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR SemiBold",
+                "postScriptName": "IBMPlexSansKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 5
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "600",
+              "text": "체력 보호"
+            }
+          },
+          "e": {
+            "fonts": [
+              {
+                "familyName": "D2Coding",
+                "postScriptName": "D2Coding",
+                "isCustomFont": true,
+                "glyphCount": 13
+              }
+            ],
+            "css": {
+              "family": "D2Coding, \"IBM Plex Sans KR\", \"Noto Serif KR\", monospace",
+              "weight": "400",
+              "text": "로그 001 ±×+−→…"
+            }
+          },
+          "f": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-Medium",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "500",
+              "text": "白河 淸明劍 한글 독백"
+            }
+          },
+          "g": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 17
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "600",
+              "text": "航路 장 제목 FAR LIGHT"
+            }
+          }
+        },
+        "fontRoles": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true,
+          "e": true,
+          "f": true,
+          "g": true
+        },
+        "missingGlyphFallbacks": {},
+        "typographyLayout": [
+          {
+            "text": "고정 사격수",
+            "width": 80,
+            "scrollWidth": 80,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "주인공",
+            "width": 52,
+            "scrollWidth": 52,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "검증 에이전트",
+            "width": 52,
+            "scrollWidth": 52,
+            "height": 48,
+            "scrollHeight": 48,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "공격 적중 6",
+            "width": 244,
+            "scrollWidth": 244,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "체력 감소 6",
+            "width": 244,
+            "scrollWidth": 244,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "카드 사용",
+            "width": 244,
+            "scrollWidth": 244,
+            "height": 23,
+            "scrollHeight": 23,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "드로우",
+            "width": 244,
+            "scrollWidth": 244,
+            "height": 23,
+            "scrollHeight": 23,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "엄호1",
+            "width": 50,
+            "scrollWidth": 50,
+            "height": 98,
+            "scrollHeight": 98,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "견제 사격1",
+            "width": 50,
+            "scrollWidth": 50,
+            "height": 98,
+            "scrollHeight": 98,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "강타2",
+            "width": 50,
+            "scrollWidth": 50,
+            "height": 98,
+            "scrollHeight": 98,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "긴급 엄폐0",
+            "width": 50,
+            "scrollWidth": 50,
+            "height": 98,
+            "scrollHeight": 98,
+            "contrast": 12.47129657931606
+          }
+        ],
+        "fontLoadResources": [
+          {
+            "path": "/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-Regular.ttf",
+            "ms": 67.69999998807907,
+            "bodyBytes": 2797100
+          },
+          {
+            "path": "/reboot04/fonts/noto-serif-kr/NotoSerifKR[wght].ttf",
+            "ms": 123.70000004768372,
+            "bodyBytes": 23795420
+          },
+          {
+            "path": "/reboot04/fonts/chakra-petch/ChakraPetch-Regular.ttf",
+            "ms": 105.19999998807907,
+            "bodyBytes": 78488
+          },
+          {
+            "path": "/reboot04/fonts/chakra-petch/ChakraPetch-Bold.ttf",
+            "ms": 124.39999997615814,
+            "bodyBytes": 78384
+          },
+          {
+            "path": "/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-SemiBold.ttf",
+            "ms": 197.4000000357628,
+            "bodyBytes": 2854744
+          },
+          {
+            "path": "/reboot04/fonts/d2coding/D2CodingBold-Ver1.4.0-20261003.ttf",
+            "ms": 200.10000002384186,
+            "bodyBytes": 4343276
+          },
+          {
+            "path": "/reboot04/fonts/d2coding/D2Coding-Ver1.4.0-20261003.ttf",
+            "ms": 217.79999995231628,
+            "bodyBytes": 4119796
+          }
+        ],
+        "staleSecondTab": "PASS",
+        "cursorResumeAndSkip": "PASS",
+        "saveSlots": "PASS",
+        "zoom200": {
+          "scale": 2,
+          "width": 160,
+          "layoutWidth": 320
+        },
+        "externalRequests": []
+      },
+      "errors": [],
+      "failed": [],
+      "status": "PASS",
+      "requestCount": 91
+    },
+    "offline": {
+      "viewport": {
+        "width": 1080,
+        "height": 900
+      },
+      "touch": false,
+      "command": "node tests/reboot04-browser.cjs",
+      "seed": 241202,
+      "checks": {
+        "enemySpace": {
+          "width": 128,
+          "height": 128,
+          "documentWidth": 1080,
+          "viewport": 1080,
+          "source": [
+            "1024",
+            "1024"
+          ]
+        },
+        "targeted": {
+          "hp": 18,
+          "energy": 2
+        },
+        "neutralDrop": "PASS",
+        "fonts": {
+          "a": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Regular",
+                "isCustomFont": true,
+                "glyphCount": 19
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "FAR LIGHT 123 × + −"
+            }
+          },
+          "b": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Bold",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "700",
+              "text": "12 × 2"
+            }
+          },
+          "c": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR",
+                "postScriptName": "IBMPlexSansKR-Regular",
+                "isCustomFont": true,
+                "glyphCount": 16
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "한글 전술 단말기 ±×+−→…"
+            }
+          },
+          "d": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR SemiBold",
+                "postScriptName": "IBMPlexSansKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 5
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "600",
+              "text": "체력 보호"
+            }
+          },
+          "e": {
+            "fonts": [
+              {
+                "familyName": "D2Coding",
+                "postScriptName": "D2Coding",
+                "isCustomFont": true,
+                "glyphCount": 13
+              }
+            ],
+            "css": {
+              "family": "D2Coding, \"IBM Plex Sans KR\", \"Noto Serif KR\", monospace",
+              "weight": "400",
+              "text": "로그 001 ±×+−→…"
+            }
+          },
+          "f": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-Medium",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "500",
+              "text": "白河 淸明劍 한글 독백"
+            }
+          },
+          "g": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 17
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "600",
+              "text": "航路 장 제목 FAR LIGHT"
+            }
+          }
+        },
+        "fontRoles": {
+          "a": true,
+          "b": true,
+          "c": true,
+          "d": true,
+          "e": true,
+          "f": true,
+          "g": true
+        },
+        "missingGlyphFallbacks": {},
+        "typographyLayout": [
+          {
+            "text": "고정 사격수",
+            "width": 265,
+            "scrollWidth": 265,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "주인공",
+            "width": 189,
+            "scrollWidth": 189,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "검증 에이전트",
+            "width": 189,
+            "scrollWidth": 189,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "공격 적중 6",
+            "width": 232,
+            "scrollWidth": 232,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "체력 감소 6",
+            "width": 232,
+            "scrollWidth": 232,
+            "height": 24,
+            "scrollHeight": 24,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "카드 사용",
+            "width": 232,
+            "scrollWidth": 232,
+            "height": 23,
+            "scrollHeight": 23,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "드로우",
+            "width": 232,
+            "scrollWidth": 232,
+            "height": 23,
+            "scrollHeight": 23,
+            "contrast": 13.536376714437809
+          },
+          {
+            "text": "엄호1",
+            "width": 198,
+            "scrollWidth": 198,
+            "height": 110,
+            "scrollHeight": 110,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "견제 사격1",
+            "width": 198,
+            "scrollWidth": 198,
+            "height": 110,
+            "scrollHeight": 110,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "강타2",
+            "width": 198,
+            "scrollWidth": 198,
+            "height": 110,
+            "scrollHeight": 110,
+            "contrast": 12.47129657931606
+          },
+          {
+            "text": "긴급 엄폐0",
+            "width": 198,
+            "scrollWidth": 198,
+            "height": 110,
+            "scrollHeight": 110,
+            "contrast": 12.47129657931606
+          }
+        ],
+        "fontLoadResources": [],
+        "saveSlots": "PASS",
+        "externalRequests": []
+      },
+      "errors": [],
+      "failed": [],
+      "status": "PASS",
+      "requestCount": 1
+    }
+  },
+  "allScenarios": true
+}

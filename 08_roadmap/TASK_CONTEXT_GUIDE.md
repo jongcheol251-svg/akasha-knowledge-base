@@ -90,3 +90,8 @@ D06의 EV 계산·실전 시뮬레이션 지표는 [전투 효과 가치 기준 
 - [출처 감사](../09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv) · [요구사항 추적표](../09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv) · [구현 단위](../09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv) · [데이터·ID 계약](../09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md)
 - [자산·배포](../09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv) · [검수 추적](../09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv) · [미결·이관](../09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv) · [구현 초안](../09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md) · [ChatGPT 인수인계](../09_development/returns/reboot04_g8/G8_CHATGPT_HANDOFF_V01.md)
 - G7-T01~12 채택, 신규 검수 NOT_RUN. 공식 서체4종과 G6-PLAN-05는 REBOOT 04 필수. 실제 구현과 main 병합은 별도 승인.
+
+## REBOOT 04 실제 구현
+
+- [G8 최종 승인](../07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [구현 지시](../09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [패키지·기준 검증](../09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json)
+- [개발 검수 보고](../09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](../09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](../09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv) · [실행 안내](../09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md)

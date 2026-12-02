@@ -86,3 +86,10 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | [G1-D06](07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md) · G7 §2~5 | 독립 RNG·안전 저장·필수 선택·재생·거래·통신, 구 캠페인 보존, 자동1·수동10 및 현재 32,768 UTF-8 정식 경계 유지 | 구 개발 UTF-16과 구40/신109 분리, 새 한도·스키마·백엔드는 미확정. 실제 접근 장애/용량 결격으로 확인될 때 G7-POLICY-01/02. G7-T01~12 |
 | [G8 서체 직접 지시](07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md) · [자산 표](09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv) | 기존 승인 역할·굵기로 Chakra Petch, IBM Plex Sans KR, D2Coding, Noto Serif KR 실제 적용은 REBOOT 04 필수. G6/G7 서체 일부 확보·후속 문구는 해당 시점 이력에서만 사용 | 공식 TTF7 및 OFL4 확보와 SHA-256 고정. 자체 웹/오프라인, 실제 글리프·모바일 가독성 및 G6-PLAN-05는 구현 승인 이후의 04 완료 필수. 05/06 이관 없음 |
 | [G8 요청](08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md) · [지시서 초안](09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md) | G8 준비와 별도 실제 구현 승인 분리. 04 전투/결과 계약, 05 실제 캠페인·경제 정산, 06 확장 유지 | 기존 첨부 승인 원문·효과·수치·대사·자산·사용자 저장 보호. 적 예시 제외. 적 원본 수용 공간과 전환 연구 상태 유지 |
+
+## G8 최종 채택과 REBOOT 04 실제 구현
+
+| 후속 근거 | 현행 적용 | 보호와 검수 |
+|---|---|---|
+| [G8-FINAL-01~03](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) §1~2 · [실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) | G0~G8 기획 마감. 앞의 G8 초안 검토 대기·실제 구현 승인 대기를 채택·구현 승인으로 오버레이 | 기존 초안과 산출물의 원래 DRAFT/DESIGN_REVIEW_ONLY/NOT_RUN 기록과 정책 보존. PR #13 승인/병합은 신규 PR에 적용하지 않는다 |
+| [실제 검수 결과](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [W01~W11 실측](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) | 기준 MONITOR 보호 및 별도 개발 후보. 공식 서체4종 실장·G6-PLAN-05 후보 PASS, 적 1024×1024 원본 공간 확인 | W02~W08 일부 및 W10 통합 미완료, W11 완료 차단. 적 예시 제외 및 전환 연구 대기. 실제 출시와 REBOOT 05 별도 승인 |

@@ -1,6 +1,6 @@
 {
-  "source_commit": "254cf54c8cca10212006b29f41cada2a7acdc77e",
-  "previous_approved_profile_commit": "d2e00c2b7dd5ca7ce25bba56f7ba7a14b13c2713",
+  "source_commit": "2a23914e5bf60c471ed7946f3052e4120379f6a0",
+  "previous_approved_profile_commit": "6f31617c00e3c2e20e7b9f785d73204d4b5104f5",
   "source_selectors": {
     "07_approvals/CONSISTENCY": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
     "07_approvals/C_ASSET": "07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md",
@@ -61,7 +61,9 @@
     "07_approvals/G_G7_FINAL": "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/G_G8_FONT_SCOPE": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
     "08_roadmap/G_G7_SAVE_REGRESSION": "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
-    "08_roadmap/G_G8_CODEX": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md"
+    "08_roadmap/G_G8_CODEX": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "07_approvals/G_G8_FINAL_IMPLEMENTATION": "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md",
+    "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md"
   },
   "protected_blobs": {
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md": "5c5e27d09f15ec0015a14a96d11518091711c070",
@@ -369,7 +371,32 @@
     "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv": "f37d4c009bd5c665eb7d1653485368d4e39bdb98",
     "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv": "4b1fad730fdd4f26c244ceb90fd10378a230dcff",
     "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv": "0286a681a7a3c284208e6bc6860c74ebffe49080",
-    "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv": "3e1b9ab7fdc7a12f48d1710d7afb30570fae547e"
+    "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv": "3e1b9ab7fdc7a12f48d1710d7afb30570fae547e",
+    "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md": "a79ef28ff51aa62f013e2e165a4e1b22b2a9543c",
+    "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md": "5098f678b9664a9812638e638141d22dabbdbf62",
+    "09_development/history/reboot04_g8_closeout/G8_CLOSEOUT_IMPLEMENTATION_CHECKPOINT_V01.md": "6548c644434f5e68c961840ee4bfc50c54c3d3ff",
+    "09_development/history/reboot04_g8_closeout/G8_IMPLEMENTATION_SHA256SUMS_V01.txt": "991c1f0996a99537efcf270b199a68df493e829c",
+    "09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv": "a0832102d1cce9c004113deb7afec2f39a617a5c",
+    "09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json": "09f1253bb57b8479a5b6935327cd93fe8e1092b9",
+    "09_development/returns/reboot04_implementation/BASELINE_AND_REBOOT04_REGRESSION.txt": "7f8ac07418763f896f544451e7a46ac0f0464bb9",
+    "09_development/returns/reboot04_implementation/BROWSER_VALIDATION.json": "dfbbe833e8274afe6f5b14967a27176153cef502",
+    "09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md": "be23c47accd64e6bae249f39b62dfd5c891126c3",
+    "09_development/returns/reboot04_implementation/INTEGRITY.json": "1f39aa722e1798daae902c591d1f0100573d1e53",
+    "09_development/returns/reboot04_implementation/SAVE_CAPACITY_DEVELOPMENT.json": "cc962a6a8994ea2f9b6a5af0bff37ee892af2b48",
+    "09_development/returns/reboot04_implementation/SCREEN_EVIDENCE_MANIFEST.json": "7206823da4d80fde5926b5feaca2d31cb75f06f7",
+    "09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv": "71d5cb9e135ddbae16cd342ddda982365b38564e",
+    "09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md": "a9e9b233ad41c57aca17d652c4a05cb0d3d9f879",
+    "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-battle.js": "17a2bb86b477b9088eb3853fb7aca3652e933e0c",
+    "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-rules.js": "1f0ce5076f5097225b9944a7db687737db2c36b0",
+    "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-transaction.js": "36b9898c02408b3d5aea6dfd2cc5146c94fe9b29",
+    "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-ui.js": "42ce0816c63a823fe12754444401b37a59c3ded1",
+    "09_development/returns/reboot04_implementation/source_delta/dist/reboot04.css": "d5793167b31e233c0a71eec337dea82b586c7b43",
+    "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-build.py": "c0697f8ab282d89b232efb0609bfa4806ca550cc",
+    "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-package.py": "bd280a0fd4a86c46d20dfa41573e557e93ff95fb",
+    "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-stage.py": "3f1ef133be77bd01c758cbd252bad4af8dbc18a9",
+    "09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs": "cfe9644d4da63b50c2d2e0aec603a729a9a798ae",
+    "09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs": "ddb8fbe4d5d1f5060ea6cc9d6d3b645c24cc8351",
+    "09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs": "4174ce1473f6032fdfd21d450eba30b11a07e304"
   },
   "current_approval_paths": [
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md",
@@ -419,6 +446,7 @@
     "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md",
@@ -732,5 +760,22 @@
     "g8_state": "DRAFT_PENDING_DIRECTOR_REVIEW",
     "implementation_state": "SEPARATE_APPROVAL_REQUIRED",
     "new_runtime": "NOT_RUN"
+  },
+  "reboot04_implementation": {
+    "final_approval": "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md",
+    "implementation_directive": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "implementation_checkpoint": "09_development/history/reboot04_g8_closeout/G8_CLOSEOUT_IMPLEMENTATION_CHECKPOINT_V01.md",
+    "workstreams": "09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv",
+    "runtime_evidence": "09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md",
+    "artifact_integrity": "09_development/returns/reboot04_implementation/INTEGRITY.json",
+    "execution_trace": "09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv",
+    "source_delta_runbook": "09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md",
+    "planning_state": "G0_G8_ADOPTED_CLOSED",
+    "historical_baseline": "REBOOT_03_2_MONITOR_V12",
+    "implementation_state": "PARTIAL_DEVELOPMENT_CANDIDATE",
+    "font_stage": "REBOOT 04",
+    "font_completion_case": "G6-PLAN-05",
+    "font_candidate_result": "PASS",
+    "release_state": "PENDING_NOT_COMPLETE"
   }
 }

@@ -1,6 +1,6 @@
 # 현행 빠른 색인
 
-- [현재 단계](CURRENT_STATUS.md) · [G8 재개](08_roadmap/RESUME.md) · [작업별 원문](08_roadmap/TASK_CONTEXT_GUIDE.md)
+- [현재 단계](CURRENT_STATUS.md) · [REBOOT 04 재개](08_roadmap/RESUME.md) · [작업별 원문](08_roadmap/TASK_CONTEXT_GUIDE.md)
 - [G1 최종 승인](07_approvals/REBOOT_04_G_G1_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 통합 명세](08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md) · [G2 기획 인수인계](09_development/returns/reboot04_g2/G2_CHATGPT_HANDOFF_V01.md)
 - [G2 최종 승인](07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 명세](08_roadmap/REBOOT_04_G_G2_CARD_PASSIVE_INTEGRATION_DRAFT_V01.md) · [스타터 정의 필터](09_development/returns/reboot04_g3/G2_STARTER_ELIGIBILITY_MAPPING_V01.csv)
 - [G2 승인 등록 검증](09_development/returns/reboot04_g3/G2_KB_REGISTRATION_VALIDATION_V01.json)
@@ -30,3 +30,5 @@
 [링크·SOURCE_MAP 판본별 대조](CURRENT_REFERENCE_MAP.json) · [현행 승인 기준](CURRENT_KB_BASELINE.json)
 
 [D06 EVS 원문](03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md) · [현행 적용 범위](CLAUSE_OVERLAYS.md)
+
+- [G8 최종 승인](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [REBOOT 04 실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [구현·검수 보고](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv)

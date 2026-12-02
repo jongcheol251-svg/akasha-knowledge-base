@@ -1,0 +1,12 @@
+workstream,status,implemented_tested,pending_or_boundary,evidence
+W01,PASS,MONITOR ZIP/HTML/222 원래 구성원과 별도 소스 보존. 공식 프롤로그 일치·오프라인 기준 재빌드 동일. 고정 인용13·구 저장260 재조회.,승인 manifest 보조5 미포함 및 동명 README 차이는 기준 이력.,APPROVED_PACKET_AND_BASELINE_VALIDATION.json
+W02,PARTIAL,개발 규칙세트에서 기본·강화 카드 비용/피해/일반 방어·부분 상태·턴 종료·승패를 실제 기존 엔진에 연결.,"G1 후속 조항 전체, 피해 전담·연쇄/KO·설치·적별 예외 전수 미연결.",BASELINE_AND_REBOOT04_REGRESSION.txt
+W03,PARTIAL,"분리 RNG/표현, 확정·롤백·stale 응답·필수선택 직렬화와 누적4096 계약 단위 검수, 전투 seed 재현.","모든 개별 효과·하위 큐의 누적 예산과 권위 요청 연결, 탐사/보상/통신 전수 통합 미완료.",BASELINE_AND_REBOOT04_REGRESSION.txt
+W04,PARTIAL,승인 카드299/584·패시브24·스타터45 원문 파생 등록. 8개 공용 카드·16판본이 개발 편성에서 사용 가능.,잔여 정의/판본·패시브·기믹10·적35/시험 특성 등 전체 효과와 대상·자격은 엔진/공식 검수 미완료.,BASELINE_AND_REBOOT04_REGRESSION.txt
+W05,PARTIAL,"신109/145 분리 카탈로그, S05 마지막 카드, S06 필수 Cr20/HP5와 S18 적격 후보 경계의 단위 실행.",실제 신109 효과 훅·획득·지참·밴·상점·S18 부모/자식의 통합 거래 미완료. 구40 자동 이전 없음.,BASELINE_AND_REBOOT04_REGRESSION.txt
+W06,PARTIAL,"지원12/편성17/원고294/사건23 등록과 전문 SHA 확인. OP11 무료0→0·유료1→0, 통신 전문 보존·귀환 거래 종료 단위 실행.",지원 전체 실제 능력/연동·통신 우선19 및 안면 재생이 전투·탐사 흐름에서 전체 실행되지 않음.,BASELINE_AND_REBOOT04_REGRESSION.txt
+W07,PARTIAL,"실제 마우스·터치 입력, 명시 대상·중립 드롭, 2×2 AGENT와 15슬롯 및 선택 취소의 개발 경로.",공용 선택의 CARD/OPTION과 위젯10·어검방진·전체 키보드 경합 및 승인 조합 검증 필요.,BROWSER_VALIDATION.json
+W08,PARTIAL,"카드299·유물109·포트레잇126·UI7 무손실 배포용 스테이징, 적 1024×1024 원본 비율과 정보·대상 입력 실화면 검수.",포트레잇·표정·VFX·지원 자산 전수 트리거 재생 미완료. 적 포트레잇 전환 연구 상태와 G6-A/A 유지.,BROWSER_VALIDATION.json
+W09,PASS,"공식 TTF7/OFL4 적용. 실브라우저에서 4종/역할·굵기·한글/한자/영문/전술 숫자·기호, 320px/200%, 무통신 오프라인을 검수.",현재 개발 실행본 및 검수 샘플에서 G6-PLAN-05 PASS. 통합 코드 갱신 시 회귀 재실행.,BROWSER_VALIDATION.json
+W10,PARTIAL,"구 fixture260 복원·신 키 격리, 자동1/수동10, stale 탭, UTF-8 경계와 32시드 실측, 확정 재생 공개 커서 복원 및 스킵.",전체 신규 진행(다층·4 AGENT·지원·장문 통신·거래) 실측과 실제 권위 정산/손상/예외 전수 미완료.,SAVE_CAPACITY_DEVELOPMENT.json
+W11,BLOCKED,"개발 소스 ZIP 및 HTML 생성/CRC 확인, Node265 PASS 및 웹/모바일/오프라인 3환경 PASS.",W02~W08·W10 필수 범위가 남아 REBOOT 04 구현 완료/릴리스 후보 승인 요건을 충족하지 않음.,INTEGRITY.json
