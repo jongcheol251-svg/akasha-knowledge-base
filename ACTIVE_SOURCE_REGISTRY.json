@@ -907,6 +907,16 @@
       "scope": "총감독 직접 승인 원문 및 G4 최종 채택"
     },
     {
+      "path": "07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "총감독 G5 직접 승인 및 최종 채택 원문"
+    },
+    {
+      "path": "07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "총감독 G5 직접 승인 및 최종 채택 원문"
+    },
+    {
       "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1090,6 +1100,16 @@
       "path": "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G4 채택 명세 또는 G5 승인된 분석 요청 원문"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G5_UI_INPUT_INTEGRATION_DRAFT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "채택된 G5 상세 명세 및 승인된 G6 분석 요청"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "채택된 G5 상세 명세 및 승인된 G6 분석 요청"
     },
     {
       "path": "08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md",
@@ -1485,6 +1505,81 @@
       "path": "09_development/returns/reboot04_g5/G5_VALIDATION_PLAN_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G5_KB_REGISTRATION_VALIDATION_V01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_ASSET_STATIC_VALIDATION_V01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_CARD_ASSET_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_CARD_VARIANT_ASSET_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_CHATGPT_HANDOFF_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_COMPANION_UI_ASSET_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_FONT_AUDIO_LICENSE_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_MISSING_ORIGINALS_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_OTHER_ASSET_INVENTORY_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_PORTRAIT_FRAME_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_PRESENTATION_EVENT_CONTRACT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_RELIC_ASSET_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
     },
     {
       "path": "10_asset_index/ASSETS.json",
@@ -6232,5 +6327,60 @@
     "g_open_36": "D02_A_POLICY_APPROVED_G7_TECHNICAL",
     "g_open_17": "FIELD_SOURCE_UNCONFIRMED",
     "portrait_originals_missing_g6": 84
+  },
+  "g5_closeout_g6_analysis": {
+    "final_approval": "07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md",
+    "direct_decision": "07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G5_UI_INPUT_INTEGRATION_DRAFT_V01.md",
+    "request": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "g5_status": "APPROVED",
+    "g5_d01": "B",
+    "g5_dec_01": "RESOLVED_BY_G5_D01",
+    "g5_planned_tests": 8,
+    "g5_supplemental_tests": [
+      "G5-T02-B01",
+      "G5-T02-B02",
+      "G5-T02-B03",
+      "G5-T07-B01"
+    ],
+    "runtime_status": "NOT_RUN",
+    "g6_status": "STATIC_PREANALYSIS_READY_FOR_DESIGN_REVIEW",
+    "registration": "09_development/returns/reboot04_g6/G5_KB_REGISTRATION_VALIDATION_V01.json",
+    "analysis_routes": {
+      "asset_static_validation": "09_development/returns/reboot04_g6/G6_ASSET_STATIC_VALIDATION_V01.json",
+      "card_asset_mapping": "09_development/returns/reboot04_g6/G6_CARD_ASSET_MAPPING_V01.csv",
+      "card_variant_asset_mapping": "09_development/returns/reboot04_g6/G6_CARD_VARIANT_ASSET_MAPPING_V01.csv",
+      "chatgpt_handoff": "09_development/returns/reboot04_g6/G6_CHATGPT_HANDOFF_V01.md",
+      "companion_ui_asset_mapping": "09_development/returns/reboot04_g6/G6_COMPANION_UI_ASSET_MAPPING_V01.csv",
+      "conflicts_and_open_items": "09_development/returns/reboot04_g6/G6_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "font_audio_license_mapping": "09_development/returns/reboot04_g6/G6_FONT_AUDIO_LICENSE_MAPPING_V01.csv",
+      "missing_originals": "09_development/returns/reboot04_g6/G6_MISSING_ORIGINALS_V01.csv",
+      "other_asset_inventory": "09_development/returns/reboot04_g6/G6_OTHER_ASSET_INVENTORY_V01.csv",
+      "portrait_frame_mapping": "09_development/returns/reboot04_g6/G6_PORTRAIT_FRAME_MAPPING_V01.csv",
+      "presentation_event_contract": "09_development/returns/reboot04_g6/G6_PRESENTATION_EVENT_CONTRACT_V01.md",
+      "relic_asset_mapping": "09_development/returns/reboot04_g6/G6_RELIC_ASSET_MAPPING_V01.csv",
+      "technical_review": "09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md",
+      "validation_plan": "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md"
+    },
+    "counts": {
+      "card_art": 299,
+      "card_variants": 584,
+      "relics": 109,
+      "portrait_frames_local_verified": 126,
+      "portrait_g4_main_exact": 42,
+      "portrait_recovered_locally": 84,
+      "portrait_local_missing": 0,
+      "companion_ui_local_verified": 7,
+      "companion_ui_main_proposed_paths": 0,
+      "approved_font_families": 4,
+      "approved_font_releases_pinned": 0
+    },
+    "conditional_ids": [
+      "G5-COND-01",
+      "G5-COND-02",
+      "G-OPEN-02",
+      "G4-COND-01",
+      "G-OPEN-17"
+    ]
   }
 }

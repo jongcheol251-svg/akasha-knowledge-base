@@ -145,7 +145,8 @@ def make_indexes():
     if g1:
         registry['combat_g1'] = g1
     profile = json.loads(read('CURRENT_KB_BASELINE.json'))
-    for key in ('g2_closeout_g3_analysis', 'g3_closeout_g4_analysis', 'g4_closeout_g5_analysis'):
+    for key in ('g2_closeout_g3_analysis', 'g3_closeout_g4_analysis', 'g4_closeout_g5_analysis',
+                'g5_closeout_g6_analysis'):
         if key in profile:
             registry[key] = profile[key]
     result = {}
