@@ -1,0 +1,482 @@
+{
+  "base_main": "cc3d1f33852f5ef465e5a4808df97cb2eab4e596",
+  "archive_inputs": {
+    "AKASHA_REBOOT_03_2_SOURCE_MONITOR_V12.zip": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+    "REBOOT_04_E_E5_PORTRAIT_ASSET_AUDIT.zip": "a986eab392216d0ec532bab0125b4787ecf2f548fbb9dad58b0f3c4e64c05a8e",
+    "Relic.zip": "c4105a48ddf605597a01a039789b41ad391b18d935699910c0fde65077db025f"
+  },
+  "local_reference_roots": {
+    "portrait_card_and_ui": "USERPROFILE/Desktop/인수인계/핵심/포트레잇",
+    "card_correction_audit": "PROJECT/outputs/REBOOT_04_C_AUDIT_v1.2",
+    "legacy_assets": "PROJECT/far-light-v12-input",
+    "card_git_tree_commit": "974432bc5c30bc91eb771f356ace435944cb3ea1",
+    "card_git_tree_index_blob": "a537fb1e98447a13407294ce9b4ff6f84e3cd222"
+  },
+  "static_checks": {
+    "card": {
+      "effective_hash_png_decode_and_format_pass": 299,
+      "original_hashes_matched": 299,
+      "original_ART04_PASS": 286,
+      "original_ART04_FAIL_retained": 13,
+      "approved_replacements_pass": 13,
+      "paired_variants": 285,
+      "single_variants": 14,
+      "variants": 584,
+      "ruleset_id_pairs": 128,
+      "legacy_collisions": 17,
+      "undefined_card_ids": 171,
+      "undefined_passive_ids_historical": 24,
+      "exact_or_rgba_duplicate_assets": 0
+    },
+    "relic": {
+      "verified_tree_zip_and_original_folder": 109,
+      "bytes": 41203135,
+      "ownership_counts": {
+        "PERSONAL": 89,
+        "PARTY": 20
+      },
+      "effects": 145,
+      "legacy_definitions_independent": 40,
+      "zip_crc": "PASS",
+      "byte_and_rgba_dupes": 0,
+      "historical_archive_sha256_match": "PASS"
+    },
+    "portrait": {
+      "submissions_read": 130,
+      "duplicate_bytes": 4,
+      "unique_frames_verified": 126,
+      "prior_main_exact": 42,
+      "previously_missing_now_verified_locally": 84,
+      "unlocated": 0,
+      "active_frames": 124,
+      "preserved_frames": 2,
+      "pairs": 60,
+      "single_no_blink": 6,
+      "audit_pair_pass": 52,
+      "audit_pairs_review_preserved": 8,
+      "audit_review_pairs_static_preview": "루이 6쌍 차이는 루이/볼트 두 눈 부위. 루벨리아/시리우스 Wound 각 1쌍은 눈 중심. 8쌍 정지 대조; G6 실제 깜박임 NOT_RUN.",
+      "dialogue_ids_verified": 294,
+      "updated_expressions": 36,
+      "unchanged_expressions": 258,
+      "louis_curious_reassigned": 15,
+      "louis_eureka": 3
+    },
+    "companion_ui": {
+      "local_sha256_git_object_identity_spec_verified": 7,
+      "approved_repo_paths_present": 0,
+      "companions_without_chibi": [
+        "borden",
+        "sirius"
+      ]
+    },
+    "inventory": {
+      "LEGACY_ASSET_MANIFEST": 10,
+      "LEGACY_STATIC_REGISTRY": 42,
+      "MONITOR_V12": 11,
+      "CANDIDATE_OR_GAP": 5
+    },
+    "font": {
+      "approved_families": 4,
+      "approved_release_packages_pinned": 0,
+      "local_system_candidate": "Noto Serif KR",
+      "local_version": "Version 2.02;241114204556;non-release",
+      "local_sha256": "88bb5b81bccef54628e030c269fa803b0f4935e58b347ad1ee21ca8829540a33",
+      "local_axis": [
+        200.0,
+        200.0,
+        900.0
+      ],
+      "sample_glyphs_present": "한글白河淸明劍±×+→−…A0123456789",
+      "runtime_rendering": "NOT_RUN"
+    },
+    "audio": {
+      "archive_members": 222,
+      "dist_text_sources_scanned": 49,
+      "audio_media_files": [],
+      "audio_code_or_inline_hits": [],
+      "selected_New_E5_assets": 0
+    },
+    "portraits_paired_static_metrics": [
+      {
+        "pair_key": "baekha/angry",
+        "static_difference_bbox": "97/282/728/1022",
+        "different_pixels": 48433,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/concerned",
+        "static_difference_bbox": "97/164/899/1024",
+        "different_pixels": 50085,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/curious",
+        "static_difference_bbox": "91/155/728/1024",
+        "different_pixels": 56834,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/embarrassed",
+        "static_difference_bbox": "97/164/728/1024",
+        "different_pixels": 57934,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/happy",
+        "static_difference_bbox": "97/271/728/1022",
+        "different_pixels": 57384,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/neutral",
+        "static_difference_bbox": "88/91/918/1021",
+        "different_pixels": 53529,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/sad",
+        "static_difference_bbox": "97/294/780/1022",
+        "different_pixels": 57308,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/sly_smile",
+        "static_difference_bbox": "95/155/728/1024",
+        "different_pixels": 57839,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/surprised",
+        "static_difference_bbox": "97/155/728/1021",
+        "different_pixels": 62180,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "baekha/wound",
+        "static_difference_bbox": "155/67/905/1021",
+        "different_pixels": 43768,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/angry",
+        "static_difference_bbox": "95/127/955/1024",
+        "different_pixels": 29996,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/broadcast_grin",
+        "static_difference_bbox": "96/125/938/1020",
+        "different_pixels": 30536,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/concerned",
+        "static_difference_bbox": "76/132/951/1024",
+        "different_pixels": 31112,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/curious",
+        "static_difference_bbox": "93/132/951/956",
+        "different_pixels": 31688,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/embarrassed",
+        "static_difference_bbox": "96/136/951/1015",
+        "different_pixels": 37268,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/happy",
+        "static_difference_bbox": "93/125/951/990",
+        "different_pixels": 31564,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/neutral",
+        "static_difference_bbox": "96/121/932/1000",
+        "different_pixels": 32811,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/sad",
+        "static_difference_bbox": "95/126/953/944",
+        "different_pixels": 29306,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/surprised",
+        "static_difference_bbox": "110/127/953/1000",
+        "different_pixels": 34736,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "borden/wound",
+        "static_difference_bbox": "169/180/877/1018",
+        "different_pixels": 33351,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "louis/angry",
+        "static_difference_bbox": "112/55/936/1024",
+        "different_pixels": 86194,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "louis/concerned",
+        "static_difference_bbox": "112/71/958/1024",
+        "different_pixels": 75529,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "louis/curious",
+        "static_difference_bbox": "112/55/935/1024",
+        "different_pixels": 91368,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "louis/embarrassed",
+        "static_difference_bbox": "112/71/943/1009",
+        "different_pixels": 82992,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "louis/eureka",
+        "static_difference_bbox": "112/69/961/1016",
+        "different_pixels": 58139,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "louis/happy",
+        "static_difference_bbox": "105/35/965/1016",
+        "different_pixels": 49722,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "louis/neutral",
+        "static_difference_bbox": "112/55/950/1024",
+        "different_pixels": 58983,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "louis/sad",
+        "static_difference_bbox": "112/51/943/1016",
+        "different_pixels": 77993,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "louis/surprised",
+        "static_difference_bbox": "112/61/937/1024",
+        "different_pixels": 86249,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "louis/wound",
+        "static_difference_bbox": "208/57/889/1002",
+        "different_pixels": 49744,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/angry",
+        "static_difference_bbox": "2/56/1024/1020",
+        "different_pixels": 63753,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/concerned",
+        "static_difference_bbox": "2/76/1000/985",
+        "different_pixels": 64587,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/curious",
+        "static_difference_bbox": "2/100/1016/970",
+        "different_pixels": 65623,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/determined",
+        "static_difference_bbox": "1/72/1012/1024",
+        "different_pixels": 64686,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/embarrassed",
+        "static_difference_bbox": "2/90/1004/1022",
+        "different_pixels": 66119,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/happy",
+        "static_difference_bbox": "2/72/1005/932",
+        "different_pixels": 32819,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/neutral",
+        "static_difference_bbox": "2/55/1016/1023",
+        "different_pixels": 71848,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/sad",
+        "static_difference_bbox": "1/72/1021/1020",
+        "different_pixels": 70568,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/surprised",
+        "static_difference_bbox": "2/72/1024/1020",
+        "different_pixels": 73741,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "risha/wound",
+        "static_difference_bbox": "9/68/997/1017",
+        "different_pixels": 77176,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/angry",
+        "static_difference_bbox": "17/46/993/1001",
+        "different_pixels": 58555,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/concerned",
+        "static_difference_bbox": "17/54/1008/1001",
+        "different_pixels": 61480,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/curious",
+        "static_difference_bbox": "17/25/993/1014",
+        "different_pixels": 66399,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/embarrassed",
+        "static_difference_bbox": "17/20/1008/1013",
+        "different_pixels": 66450,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/gentle_smile",
+        "static_difference_bbox": "17/108/1008/993",
+        "different_pixels": 66570,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/happy",
+        "static_difference_bbox": "17/51/993/1014",
+        "different_pixels": 57775,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/neutral",
+        "static_difference_bbox": "15/27/1008/1014",
+        "different_pixels": 67452,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/sad",
+        "static_difference_bbox": "17/20/993/1014",
+        "different_pixels": 63299,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/surprised",
+        "static_difference_bbox": "17/20/995/1014",
+        "different_pixels": 65602,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "rubelia/wound",
+        "static_difference_bbox": "79/20/1004/994",
+        "different_pixels": 65718,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      },
+      {
+        "pair_key": "sirius/angry",
+        "static_difference_bbox": "132/66/935/1024",
+        "different_pixels": 42364,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/concerned",
+        "static_difference_bbox": "338/232/935/1024",
+        "different_pixels": 36545,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/curious",
+        "static_difference_bbox": "187/52/935/1024",
+        "different_pixels": 54848,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/embarrassed",
+        "static_difference_bbox": "276/215/860/746",
+        "different_pixels": 45458,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/happy",
+        "static_difference_bbox": "277/67/703/552",
+        "different_pixels": 41008,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/neutral",
+        "static_difference_bbox": "61/62/957/991",
+        "different_pixels": 38787,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/sad",
+        "static_difference_bbox": "92/67/702/1003",
+        "different_pixels": 44714,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/sales_pitch",
+        "static_difference_bbox": "132/72/657/805",
+        "different_pixels": 20153,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/surprised",
+        "static_difference_bbox": "89/217/670/1007",
+        "different_pixels": 41791,
+        "historical_audit_status": "PASS"
+      },
+      {
+        "pair_key": "sirius/wound",
+        "static_difference_bbox": "97/131/956/980",
+        "different_pixels": 39988,
+        "historical_audit_status": "REVIEW_REQUIRED"
+      }
+    ]
+  },
+  "runtime_status": "NOT_RUN",
+  "build_or_game_assets_changed": 0,
+  "method": [
+    "git ls-tree -r --full-tree -z; Git blob SHA-1 from immutable raw bytes",
+    "Python 3 -B, zipfile CRC + hashlib SHA-256; Pillow Image.verify + load + per-pixel alpha and RGBA hash",
+    "G2/G5 definition key + variant; G3 code + effect ID; E5 dialogue ID and original audit manifest SHA; F4 pairs static diff via Pillow, no animation timer",
+    "Windows local font folders read-only, Noto SFNT name/fvar/cmap format 12 inspection; upstream metadata/license documentation only",
+    "MONITOR ZIP search of native audio member extensions and dist JS/HTML/CSS AudioContext/new Audio/data:audio and audio extension references"
+  ],
+  "report_counts": {
+    "G6_CARD_ASSET_MAPPING_V01.csv": 299,
+    "G6_CARD_VARIANT_ASSET_MAPPING_V01.csv": 584,
+    "G6_COMPANION_UI_ASSET_MAPPING_V01.csv": 7,
+    "G6_CONFLICTS_AND_OPEN_ITEMS_V01.csv": 13,
+    "G6_FONT_AUDIO_LICENSE_MAPPING_V01.csv": 8,
+    "G6_MISSING_ORIGINALS_V01.csv": 100,
+    "G6_OTHER_ASSET_INVENTORY_V01.csv": 68,
+    "G6_PORTRAIT_FRAME_MAPPING_V01.csv": 126,
+    "G6_RELIC_ASSET_MAPPING_V01.csv": 109
+  }
+}
