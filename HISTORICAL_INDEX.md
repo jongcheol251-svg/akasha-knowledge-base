@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## HISTORICAL (790)
+## HISTORICAL (794)
 
 - [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
 - [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
@@ -754,6 +754,10 @@
 - [09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_CHECKPOINT_V01.md](<09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_CHECKPOINT_V01.md>) — G4_CLOSEOUT_CHECKPOINT_V01.md
 - [09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt](<09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt>) — G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt
 - [09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_V01.txt](<09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_V01.txt>) — G4_CLOSEOUT_SHA256SUMS_V01.txt
+- [09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md](<09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md>) — G5_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md
+- [09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_CHECKPOINT_V01.md](<09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_CHECKPOINT_V01.md>) — G5_CLOSEOUT_CHECKPOINT_V01.md
+- [09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt](<09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt>) — G5_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt
+- [09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_SHA256SUMS_V01.txt](<09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_SHA256SUMS_V01.txt>) — G5_CLOSEOUT_SHA256SUMS_V01.txt
 - [09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt](<09_development/original/AKASHA_REBOOT_00_BROWSER_LOG.txt>) — AKASHA_REBOOT_00_BROWSER_LOG.txt
 - [09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md](<09_development/original/AKASHA_REBOOT_00_IMPLEMENTATION_PLAN.md>) — AKASHA PROJECT 모험가 리부트 — 단계별 구현 및 검수 계획
 - [09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md](<09_development/original/AKASHA_REBOOT_00_SCRIPT_REQUESTS.md>) — AKASHA PROJECT 모험가 리부트 — 기획 담당 ChatGPT 원고 요구서

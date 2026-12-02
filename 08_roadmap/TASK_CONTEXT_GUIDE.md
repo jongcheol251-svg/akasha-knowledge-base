@@ -71,3 +71,9 @@ D06의 EV 계산·실전 시뮬레이션 지표는 [전투 효과 가치 기준 
 
 - [G5 요청](REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md) · [기술 분석](../09_development/returns/reboot04_g5/G5_TECHNICAL_REVIEW_V01.md) · [기획 인수인계](../09_development/returns/reboot04_g5/G5_CHATGPT_HANDOFF_V01.md)
 - [카드](../09_development/returns/reboot04_g5/G5_CARD_SELECTION_MAPPING_V01.csv) · [유물](../09_development/returns/reboot04_g5/G5_RELIC_SELECTION_MAPPING_V01.csv) · [능력·위젯](../09_development/returns/reboot04_g5/G5_SUPPORT_AND_WIDGET_MAPPING_V01.csv) · [UI 레이아웃·슬롯](../09_development/returns/reboot04_g5/G5_UI_LAYOUT_AND_INPUT_MAPPING_V01.csv) · [선택 계약](../09_development/returns/reboot04_g5/G5_SELECTION_INPUT_CONTRACT_V01.md)
+
+## G6 자산·음향·표현
+
+- [G5 직접 승인](../07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md) · [최종 승인](../07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md) · [G6 요청](REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md)
+- [기술 검토](../09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md) · [정적 결과](../09_development/returns/reboot04_g6/G6_ASSET_STATIC_VALIDATION_V01.json) · [원본 위치](../09_development/returns/reboot04_g6/G6_MISSING_ORIGINALS_V01.csv) · [표현 이벤트 계약](../09_development/returns/reboot04_g6/G6_PRESENTATION_EVENT_CONTRACT_V01.md) · [기획 인수인계](../09_development/returns/reboot04_g6/G6_CHATGPT_HANDOFF_V01.md)
+- [04-C 카드 자산](../07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md) · [유물 v0.4](REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv) · [동료 UI](../06_art_ui/COMPANION_UI_REFERENCES_V01.md) · [E5 포트레잇](../07_approvals/REBOOT_04_E_E5_PORTRAIT_ASSET_APPROVED_V01.md) · [E5 연출](../07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md) · [F4 상태](../07_approvals/REBOOT_04_F_F4_KO_PORTRAIT_APPROVED_V01.md) · [F5 적 행동](../07_approvals/REBOOT_04_F_F5_ENEMY_PRESENTATION_APPROVED_V01.md)
