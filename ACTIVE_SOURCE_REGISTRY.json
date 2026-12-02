@@ -937,6 +937,11 @@
       "scope": "총감독 직접 지시: REBOOT 04 필수 서체 4종"
     },
     {
+      "path": "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "G8 최종 채택 및 총감독의 REBOOT 04 실제 구현 착수 직접 승인"
+    },
+    {
       "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1295,6 +1300,11 @@
       "path": "09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "공식 D01~D06 검수 축. 구 유물·초상화 기대값은 F/R/E5 오버레이 적용"
+    },
+    {
+      "path": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "총감독 승인 이후 REBOOT 04 실제 구현 지시와 고정 근거"
     },
     {
       "path": "09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip",
@@ -1730,6 +1740,111 @@
       "path": "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/BASELINE_AND_REBOOT04_REGRESSION.txt",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/BROWSER_VALIDATION.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/INTEGRITY.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/SAVE_CAPACITY_DEVELOPMENT.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/SCREEN_EVIDENCE_MANIFEST.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-battle.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-rules.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-transaction.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-ui.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/dist/reboot04.css",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-build.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-package.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-stage.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
+    },
+    {
+      "path": "09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환"
     },
     {
       "path": "10_asset_index/ASSETS.json",
@@ -6634,5 +6749,22 @@
     "g8_state": "DRAFT_PENDING_DIRECTOR_REVIEW",
     "implementation_state": "SEPARATE_APPROVAL_REQUIRED",
     "new_runtime": "NOT_RUN"
+  },
+  "reboot04_implementation": {
+    "final_approval": "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md",
+    "implementation_directive": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "implementation_checkpoint": "09_development/history/reboot04_g8_closeout/G8_CLOSEOUT_IMPLEMENTATION_CHECKPOINT_V01.md",
+    "workstreams": "09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv",
+    "runtime_evidence": "09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md",
+    "artifact_integrity": "09_development/returns/reboot04_implementation/INTEGRITY.json",
+    "execution_trace": "09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv",
+    "source_delta_runbook": "09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md",
+    "planning_state": "G0_G8_ADOPTED_CLOSED",
+    "historical_baseline": "REBOOT_03_2_MONITOR_V12",
+    "implementation_state": "PARTIAL_DEVELOPMENT_CANDIDATE",
+    "font_stage": "REBOOT 04",
+    "font_completion_case": "G6-PLAN-05",
+    "font_candidate_result": "PASS",
+    "release_state": "PENDING_NOT_COMPLETE"
   }
 }

@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## ACTIVE (257)
+## ACTIVE (258)
 
 - [.gitattributes](<.gitattributes>) — .gitattributes
 - [01_canon/AKASHA_MASTER_CANON.md](<01_canon/AKASHA_MASTER_CANON.md>) — 최신 확정 세계관 및 서사 (창작자 전용, 스포일러)
@@ -72,6 +72,7 @@
 - [07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md>) — REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md
 - [07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md>) — REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md
 - [07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md>) — REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md
+- [07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md](<07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md>) — REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md
 - [07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md](<07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md>) — REBOOT 04-R 효과 설명문 및 범용 유물 추가 최종 승인
 - [07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md](<07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md>) — REBOOT 04-R 독립 평가 종합 반영 승인 v0.1
 - [07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md](<07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md>) — REBOOT 04-R R1 보충 — 유물 소유권·배정 최종 승인 v0.1
@@ -264,7 +265,7 @@
 - [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (230)
+## ACTIVE_DEPENDENCY (252)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -434,6 +435,7 @@
 - [09_development/KB_REVIEW_FOLLOWUP.md](<09_development/KB_REVIEW_FOLLOWUP.md>) — 지식베이스 검토 후속 조치
 - [09_development/KB_V11_BUILD_REPORT.md](<09_development/KB_V11_BUILD_REPORT.md>) — KB v1.1 구축·검수 보고서
 - [09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md](<09_development/checkpoint/CODEX_ACCEPTANCE_TEST_SPEC.md>) — CODEX ACCEPTANCE TEST SPEC — FAR LIGHT v1.2
+- [09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md](<09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md>) — REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md
 - [09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip](<09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip>) — AKASHA_G1_SOURCE_RECOVERY_V01.zip
 - [09_development/history/reboot04_g1/CHECKPOINT_APPROVED.txt](<09_development/history/reboot04_g1/CHECKPOINT_APPROVED.txt>) — CHECKPOINT_APPROVED.txt
 - [09_development/history/reboot04_g1/open_index.csv](<09_development/history/reboot04_g1/open_index.csv>) — open_index.csv
@@ -493,6 +495,27 @@
 - [09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv](<09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv>) — G8_REGRESSION_TRACE_MATRIX_V01.csv
 - [09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv](<09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv>) — G8_REQUIREMENT_TRACE_MATRIX_V01.csv
 - [09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv](<09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv>) — G8_SOURCE_COVERAGE_MATRIX_V01.csv
+- [09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv](<09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv>) — ACCEPTANCE_EXECUTION_TRACE.csv
+- [09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json](<09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json>) — APPROVED_PACKET_AND_BASELINE_VALIDATION.json
+- [09_development/returns/reboot04_implementation/BASELINE_AND_REBOOT04_REGRESSION.txt](<09_development/returns/reboot04_implementation/BASELINE_AND_REBOOT04_REGRESSION.txt>) — BASELINE_AND_REBOOT04_REGRESSION.txt
+- [09_development/returns/reboot04_implementation/BROWSER_VALIDATION.json](<09_development/returns/reboot04_implementation/BROWSER_VALIDATION.json>) — BROWSER_VALIDATION.json
+- [09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md](<09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md>) — IMPLEMENTATION_VALIDATION_REPORT.md
+- [09_development/returns/reboot04_implementation/INTEGRITY.json](<09_development/returns/reboot04_implementation/INTEGRITY.json>) — INTEGRITY.json
+- [09_development/returns/reboot04_implementation/SAVE_CAPACITY_DEVELOPMENT.json](<09_development/returns/reboot04_implementation/SAVE_CAPACITY_DEVELOPMENT.json>) — SAVE_CAPACITY_DEVELOPMENT.json
+- [09_development/returns/reboot04_implementation/SCREEN_EVIDENCE_MANIFEST.json](<09_development/returns/reboot04_implementation/SCREEN_EVIDENCE_MANIFEST.json>) — SCREEN_EVIDENCE_MANIFEST.json
+- [09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv](<09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv>) — WORKSTREAM_RESULTS.csv
+- [09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md](<09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md>) — REBOOT_04_RUNBOOK.md
+- [09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-battle.js](<09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-battle.js>) — reboot04-battle.js
+- [09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-rules.js](<09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-rules.js>) — reboot04-rules.js
+- [09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-transaction.js](<09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-transaction.js>) — reboot04-transaction.js
+- [09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-ui.js](<09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-ui.js>) — reboot04-ui.js
+- [09_development/returns/reboot04_implementation/source_delta/dist/reboot04.css](<09_development/returns/reboot04_implementation/source_delta/dist/reboot04.css>) — reboot04.css
+- [09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-build.py](<09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-build.py>) — reboot04-build.py
+- [09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-package.py](<09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-package.py>) — reboot04-package.py
+- [09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-stage.py](<09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-stage.py>) — reboot04-stage.py
+- [09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs](<09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs>) — reboot04-browser.cjs
+- [09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs](<09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs>) — reboot04-capacity.cjs
+- [09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs](<09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs>) — reboot04.test.cjs
 - [10_asset_index/ASSETS.json](<10_asset_index/ASSETS.json>) — AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md
 - [10_asset_index/DUPLICATES.json](<10_asset_index/DUPLICATES.json>) — DUPLICATES
 - [10_asset_index/PDF_PAGES.json](<10_asset_index/PDF_PAGES.json>) — PDF_PAGES
