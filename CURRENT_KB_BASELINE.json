@@ -1,6 +1,6 @@
 {
-  "source_commit": "dc78ee1592940ced43e255993e46c1e7b770faf7",
-  "previous_approved_profile_commit": "b0609d8b1918b094fc40b8d0687a6f8758b6ee62",
+  "source_commit": "e4814bf919a4318b1ddf84aef6373c2d847745fb",
+  "previous_approved_profile_commit": "d8823d81dab0d825e6f997a8e87b14ddd8f37a78",
   "source_selectors": {
     "07_approvals/CONSISTENCY": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
     "07_approvals/C_ASSET": "07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md",
@@ -53,7 +53,11 @@
     "07_approvals/G_G5_FINAL": "07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/G_G5_D01_COMMON": "07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md",
     "08_roadmap/G_G5_UI_INPUT": "08_roadmap/REBOOT_04_G_G5_UI_INPUT_INTEGRATION_DRAFT_V01.md",
-    "08_roadmap/G_G6_CODEX": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md"
+    "08_roadmap/G_G6_CODEX": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "07_approvals/G_G6_D01_D02": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "07_approvals/G_G6_FINAL": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "08_roadmap/G_G6_ASSET_AUDIO": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+    "08_roadmap/G_G7_CODEX": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md"
   },
   "protected_blobs": {
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md": "5c5e27d09f15ec0015a14a96d11518091711c070",
@@ -325,7 +329,27 @@
     "09_development/returns/reboot04_g6/G6_PRESENTATION_EVENT_CONTRACT_V01.md": "4c311cfa08331e9c80307064c4b343eb496b6b10",
     "09_development/returns/reboot04_g6/G6_RELIC_ASSET_MAPPING_V01.csv": "e36d294d4424289c5bdc8c59ed334cdbe8bc2670",
     "09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md": "fcb410f188a68f151a2e2575e59069ad63ac3c0f",
-    "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md": "d309aea0d07defba80db987348c5ad9bd5a4287c"
+    "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md": "d309aea0d07defba80db987348c5ad9bd5a4287c",
+    "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md": "26e748f4b0a1caa237b8e374d8e052f6700632d8",
+    "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md": "86b3f16829d1b6230a5326cf4a226f884b2cbb9d",
+    "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md": "655b73f419798756c72ede0519b15136e633a7a0",
+    "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md": "98dd126e13e1e15244949aca261b0b4a360af174",
+    "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md": "4dd182fe2b771f05b547fa1d52dd13cd629aae66",
+    "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_CHECKPOINT_V01.md": "bff931d2bf380dfabf911dc24674972c6e8c80f1",
+    "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt": "533607b7685eee0fe2c7a0c23f88d13fcb631299",
+    "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_SHA256SUMS_V01.txt": "5f5837a488b2f1793366c8f48af92adcff37d2ed",
+    "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json": "f2969c57425d43c14cb035e8d8ae349c881232d1",
+    "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md": "b079e5470e6f85758ac858df12c94852bfae25b6",
+    "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv": "b6170046668a5943ee8e070f1dc0e1c50045592a",
+    "09_development/returns/reboot04_g7/G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv": "6f888a6125ad4e5c833cdeaec13ce7093a1d454f",
+    "09_development/returns/reboot04_g7/G7_REGRESSION_TEST_INDEX_V01.csv": "41c69efd577b85aa2310ec3f5ae23c7d930b0bc5",
+    "09_development/returns/reboot04_g7/G7_RNG_AND_TRANSACTION_MAPPING_V01.csv": "83db97dda2c7883b99e2902699ee45fbff4c3c23",
+    "09_development/returns/reboot04_g7/G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv": "9f53cd04e038e216eca8af5b75994196b555555f",
+    "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md": "880f528238fe3c8218e31b4706abc9184f2edb36",
+    "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv": "520fef9ea0fe1ed223d068797b42a156ea86f67b",
+    "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md": "56e9374977578eb97cd6b4782707f86cb748ed68",
+    "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
+    "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md": "ad8cbccea44c1f9c031e40305e631140b824f194"
   },
   "current_approval_paths": [
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md",
@@ -371,6 +395,8 @@
     "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md",
@@ -597,5 +623,43 @@
       "G4-COND-01",
       "G-OPEN-17"
     ]
+  },
+  "g6_closeout_g7_analysis": {
+    "direct_decision": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "final_approval": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+    "request": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "g6_status": "APPROVED",
+    "g6_d01": "A",
+    "g6_d02": "A",
+    "g6_audio_and_additional_vfx": "ACTUAL_ASSETS_DEFERRED",
+    "enemy_portrait_source_pixels": [
+      1024,
+      1024
+    ],
+    "enemy_portrait_space_required": true,
+    "enemy_portrait_transitions": "IN_RESEARCH_AWAITING_APPROVAL",
+    "enemy_portrait_example_assets": "EXCLUDED",
+    "g6_planned_tests": 8,
+    "g6_enemy_planned_tests": 3,
+    "g7_proposed_tests": 12,
+    "g1_preserved_tests": 152,
+    "g_open_tracking_rows": 36,
+    "g7_status": "STATIC_PREANALYSIS_READY_FOR_DESIGN_REVIEW",
+    "runtime_status": "NOT_RUN",
+    "registration": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+    "analysis_routes": {
+      "chatgpt_handoff": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+      "conflicts_and_open_items": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "legacy_save_compatibility_mapping": "09_development/returns/reboot04_g7/G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv",
+      "regression_test_index": "09_development/returns/reboot04_g7/G7_REGRESSION_TEST_INDEX_V01.csv",
+      "rng_and_transaction_mapping": "09_development/returns/reboot04_g7/G7_RNG_AND_TRANSACTION_MAPPING_V01.csv",
+      "save_boundary_and_replay_mapping": "09_development/returns/reboot04_g7/G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv",
+      "save_schema_contract": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+      "state_field_mapping": "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv",
+      "storage_capacity_and_compatibility_review": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+      "technical_review": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+      "validation_plan": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md"
+    }
   }
 }

@@ -6799,6 +6799,46 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-dd3257ad75ad9635ba83",
+    "path": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "title": "REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "category": "07_approvals",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-25fda98323420e2ed951",
+    "path": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "title": "REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "category": "07_approvals",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-75b51d45d422e2c628fd",
     "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
     "title": "REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
@@ -7251,7 +7291,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "88fce249733a0a1f6ad1e3d70cac3251051e93a8141d1bf1aeefc7a2fa1b73d8",
+    "derived_sha256": "ba952484909b9127368b562c76aacb71e0fda4abc3f83e657d5691d5835a2b96",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7276,7 +7316,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
     "source_sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
-    "derived_sha256": "6474a7c8f13757261c84cf0c64b724a6ed55ffcc8d17818f42d9e38913fc1f9d",
+    "derived_sha256": "aaffbdea4ee8115cf78c1448c8b5e5d522dd18f68e2a9a6b1f81b8ae075b90fa",
     "currency": "현행 열람본",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8068,7 +8108,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "b8fad0c70dce61ecc27f7d1f2638705350e3eb2308a486f3fc0d36a301c5e6fb",
+    "derived_sha256": "f9c319dcffe46832e7b1e7f443744aafc9ac8b94e3fc42ce5ba6e31f206b4657",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8273,7 +8313,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "41b8620e3cc1c06956dc3a475e779bf8736528f552ecfd0faacc154d078d14c8",
+    "derived_sha256": "d3f466b741878598ee4fd138e368b8172e470461b4ad99d5cfd518743e1da422",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -17847,6 +17887,26 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-261cb50ef9ff6425d9a7",
+    "path": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+    "title": "REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-6bccbf44167095a8e753",
     "path": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
     "title": "REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
@@ -17860,6 +17920,26 @@
     "approval": "관리 색인",
     "version": "",
     "source": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-03293863d7d79b69bbf0",
+    "path": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "title": "REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -19148,6 +19228,246 @@
     "approval": "관리 색인",
     "version": "",
     "source": "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0d4825aeb2d48abab4f0",
+    "path": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+    "title": "G6_KB_REGISTRATION_VALIDATION_V01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G6_KB_REGISTRATION_VALIDATION_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0b94d19777fa1656a803",
+    "path": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+    "title": "G7_CHATGPT_HANDOFF_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_CHATGPT_HANDOFF_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0e419d4acb7c7141b476",
+    "path": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+    "title": "G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-10aae2348f418d08d7d2",
+    "path": "09_development/returns/reboot04_g7/G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv",
+    "title": "G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0b984ecc317f75ee690c",
+    "path": "09_development/returns/reboot04_g7/G7_REGRESSION_TEST_INDEX_V01.csv",
+    "title": "G7_REGRESSION_TEST_INDEX_V01.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_REGRESSION_TEST_INDEX_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_REGRESSION_TEST_INDEX_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ebf3b29b1c9fd70bccf5",
+    "path": "09_development/returns/reboot04_g7/G7_RNG_AND_TRANSACTION_MAPPING_V01.csv",
+    "title": "G7_RNG_AND_TRANSACTION_MAPPING_V01.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_RNG_AND_TRANSACTION_MAPPING_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_RNG_AND_TRANSACTION_MAPPING_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9adcca5a2f00c30bcb40",
+    "path": "09_development/returns/reboot04_g7/G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv",
+    "title": "G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5e6ef2fcae5c849850d3",
+    "path": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+    "title": "G7_SAVE_SCHEMA_CONTRACT_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_SAVE_SCHEMA_CONTRACT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8c651f4c52efd9a6d211",
+    "path": "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv",
+    "title": "G7_STATE_FIELD_MAPPING_V01.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_STATE_FIELD_MAPPING_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-807ecf4ef02909092c46",
+    "path": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+    "title": "G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f3c5a128d7c09efed431",
+    "path": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+    "title": "G7_TECHNICAL_REVIEW_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_TECHNICAL_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-384f1cdf4b8b8ea8f261",
+    "path": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
+    "title": "G7_VALIDATION_PLAN_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "G7_VALIDATION_PLAN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -37353,6 +37673,86 @@
     "approval": "관리 색인",
     "version": "",
     "source": "09_development/history/reboot04_g5_closeout/G5_CLOSEOUT_SHA256SUMS_V01.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a3883d26e125dccab8b7",
+    "path": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md",
+    "title": "G6_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "G6_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a920b2ac679eb149ec8f",
+    "path": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_CHECKPOINT_V01.md",
+    "title": "G6_CLOSEOUT_CHECKPOINT_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "G6_CLOSEOUT_CHECKPOINT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_CHECKPOINT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c6cb0848afc868cf9d8f",
+    "path": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+    "title": "G6_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "G6_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a84ae18a9759fe4c9950",
+    "path": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_SHA256SUMS_V01.txt",
+    "title": "G6_CLOSEOUT_SHA256SUMS_V01.txt",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "G6_CLOSEOUT_SHA256SUMS_V01.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/history/reboot04_g6_closeout/G6_CLOSEOUT_SHA256SUMS_V01.txt",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
