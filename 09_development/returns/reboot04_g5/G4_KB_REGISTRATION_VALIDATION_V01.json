@@ -1,0 +1,610 @@
+{
+  "base_commit": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "archive": {
+    "filename": "AKASHA_G4_APPROVED_G5_PREANALYSIS_V01.zip",
+    "sha256": "10f0f8e756da2ca0d4739c4ff38682ca1eee63af9f4b218a26a01124ad5beefa",
+    "zip_crc": "PASS"
+  },
+  "sources": {
+    "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md": {
+      "zip_member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "sha256": "64698904d6910d336293999a2232ca3120713dc162df28e52823995de030e47a",
+      "bytes": 4676,
+      "blob": "82df746c8cd66c5fa6e9bc91f8057a447a6ef1e9"
+    },
+    "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md": {
+      "zip_member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "sha256": "4777a02a70b9f333ff9ebf4f31792d287340840642901447c4c0b7107b2f90c7",
+      "bytes": 17931,
+      "blob": "f1a258fbe6ee038b319088cd61d12c4ecaa5fa43"
+    },
+    "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md": {
+      "zip_member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "sha256": "7370a3920cd706b61123b9e4a7c03373814b4bf8f5fa653840a22b2f4af38758",
+      "bytes": 16687,
+      "blob": "cb14f813aa0b90b703e622f88390217459e8d94c"
+    },
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_CHECKPOINT_V01.md": {
+      "zip_member": "G4_CLOSEOUT_CHECKPOINT_V01.md",
+      "sha256": "f30ae9e758d0ea1520a772b806ae39a5236d739cd62fcd435bc7ba50a98ee303",
+      "bytes": 1356,
+      "blob": "2b769a55dab2c29bad406e7b909a77523ecc5012"
+    },
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_V01.txt": {
+      "zip_member": "G4_CLOSEOUT_SHA256SUMS_V01.txt",
+      "sha256": "12ae2644e4e0b27dde1f4affd059105d493a66eec85e02cf6e900f9ef306c89f",
+      "bytes": 453,
+      "blob": "14f01b6204655a1fc22798b98fbc5a9f51e23193"
+    },
+    "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md": {
+      "zip_member": "REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+      "sha256": "93d82e647f434cf90fe4a7e1701361986fa90bffc34739737094b1751a449025",
+      "bytes": 3657,
+      "blob": "2e6bcbe17fb0e66a2629e98259b153d4ef9fc0e5"
+    },
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md": {
+      "zip_member": "G4_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md",
+      "sha256": "61c493e0624af69b073cb0ae24538d1915487056f7674bfcca36599597e8c7af",
+      "bytes": 984,
+      "blob": "fd73cf7c4d62d12283c56cb47aa00dbf78634c7f"
+    },
+    "09_development/history/reboot04_g4_closeout/G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt": {
+      "zip_member": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "sha256": "3fa3a7c7e711ab7da6cf0bf751a3bdf7d65131082359d8e6ec58530f9efa3c9e",
+      "bytes": 776,
+      "blob": "6e64ecde4ab7f84bd97e32f896d308a99f52d1e6"
+    }
+  },
+  "checksum_rows": [
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_V01.txt",
+      "filename": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "sha256": "64698904d6910d336293999a2232ca3120713dc162df28e52823995de030e47a"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_V01.txt",
+      "filename": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "sha256": "4777a02a70b9f333ff9ebf4f31792d287340840642901447c4c0b7107b2f90c7"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_V01.txt",
+      "filename": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "sha256": "7370a3920cd706b61123b9e4a7c03373814b4bf8f5fa653840a22b2f4af38758"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_V01.txt",
+      "filename": "G4_CLOSEOUT_CHECKPOINT_V01.md",
+      "sha256": "f30ae9e758d0ea1520a772b806ae39a5236d739cd62fcd435bc7ba50a98ee303"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "sha256": "64698904d6910d336293999a2232ca3120713dc162df28e52823995de030e47a"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "sha256": "4777a02a70b9f333ff9ebf4f31792d287340840642901447c4c0b7107b2f90c7"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "sha256": "7370a3920cd706b61123b9e4a7c03373814b4bf8f5fa653840a22b2f4af38758"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "G4_CLOSEOUT_CHECKPOINT_V01.md",
+      "sha256": "f30ae9e758d0ea1520a772b806ae39a5236d739cd62fcd435bc7ba50a98ee303"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "G4_CLOSEOUT_SHA256SUMS_V01.txt",
+      "sha256": "12ae2644e4e0b27dde1f4affd059105d493a66eec85e02cf6e900f9ef306c89f"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+      "sha256": "93d82e647f434cf90fe4a7e1701361986fa90bffc34739737094b1751a449025"
+    },
+    {
+      "manifest": "G4_CLOSEOUT_SHA256SUMS_FINAL_APPROVED_V01.txt",
+      "filename": "G4_CLOSEOUT_CHECKPOINT_FINAL_APPROVED_V01.md",
+      "sha256": "61c493e0624af69b073cb0ae24538d1915487056f7674bfcca36599597e8c7af"
+    }
+  ],
+  "fixed_references": [
+    {
+      "member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "line": 31,
+      "path": "09_development/returns/reboot04_g4/G4_CHATGPT_HANDOFF_V01.md",
+      "cited": "62be0d00d84a7af100ac9e1ddc721596ab03efec",
+      "actual": "62be0d00d84a7af100ac9e1ddc721596ab03efec",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "line": 32,
+      "path": "09_development/returns/reboot04_g4/G4_TECHNICAL_REVIEW_V01.md",
+      "cited": "572f76a0c50db04ed82edf40460d53b2b3179dbf",
+      "actual": "572f76a0c50db04ed82edf40460d53b2b3179dbf",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "line": 33,
+      "path": "09_development/returns/reboot04_g4/G4_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "cited": "562be83763cf3a362ceb272f1bd718949b00190e",
+      "actual": "562be83763cf3a362ceb272f1bd718949b00190e",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "line": 34,
+      "path": "07_approvals/REBOOT_04_E_E4_COMMUNICATION_APPROVED_V01.md",
+      "cited": "3d86f1d882939030fd33ee78f44155e69be98703",
+      "actual": "3d86f1d882939030fd33ee78f44155e69be98703",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "line": 35,
+      "path": "07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md",
+      "cited": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "actual": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "line": 36,
+      "path": "08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md",
+      "cited": "76ada17f3f3c894ac79caa65f678b2b4d1734fa1",
+      "actual": "76ada17f3f3c894ac79caa65f678b2b4d1734fa1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 16,
+      "path": "02_characters/approved_operator/OPERATOR_COMMON_APPROVED.md",
+      "cited": "d377b705e6c2c04712f6a8d6a31adfd0b9c55767",
+      "actual": "d377b705e6c2c04712f6a8d6a31adfd0b9c55767",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 17,
+      "path": "02_characters/approved_operator/OPERATOR_ABILITIES_APPROVED.md",
+      "cited": "e2532450c071235d8ba203b968ae9487b56beb7a",
+      "actual": "e2532450c071235d8ba203b968ae9487b56beb7a",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 18,
+      "path": "07_approvals/REBOOT_04_E_E1_OPERATOR_UI_APPROVED_V01.md",
+      "cited": "d3003c4ad3835dffd4bdfef10efdc3f36c1fe81a",
+      "actual": "d3003c4ad3835dffd4bdfef10efdc3f36c1fe81a",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 19,
+      "path": "07_approvals/REBOOT_04_E_E2_SUPPORT_FLOW_APPROVED_V01.md",
+      "cited": "2b0635a1a117d59b07e4e733790468ba09e1a735",
+      "actual": "2b0635a1a117d59b07e4e733790468ba09e1a735",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 20,
+      "path": "07_approvals/REBOOT_04_E_E3_ABILITY_LINK_APPROVED_V01.md",
+      "cited": "2cb1987baab9f88c74fba960c7f1be06c12c7e37",
+      "actual": "2cb1987baab9f88c74fba960c7f1be06c12c7e37",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 21,
+      "path": "07_approvals/REBOOT_04_E_E4_COMMUNICATION_APPROVED_V01.md",
+      "cited": "3d86f1d882939030fd33ee78f44155e69be98703",
+      "actual": "3d86f1d882939030fd33ee78f44155e69be98703",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 22,
+      "path": "07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md",
+      "cited": "912892c7521698eec70fe40f384637977cdc3159",
+      "actual": "912892c7521698eec70fe40f384637977cdc3159",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 23,
+      "path": "07_approvals/REBOOT_04_E_E5_PORTRAIT_ASSET_APPROVED_V01.md",
+      "cited": "ddd63d3864daa7b4f42b007985709c36f5194da3",
+      "actual": "ddd63d3864daa7b4f42b007985709c36f5194da3",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 24,
+      "path": "07_approvals/REBOOT_04_E_E6_INTEGRATION_APPROVED_V02.md",
+      "cited": "fee18bf1258fec3cb5539405c04183664eef7fd6",
+      "actual": "fee18bf1258fec3cb5539405c04183664eef7fd6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 25,
+      "path": "07_approvals/REBOOT_04_F_F4_KO_PORTRAIT_APPROVED_V01.md",
+      "cited": "3fb840d9975d051f4b4e13936b10d8894dc8f6a1",
+      "actual": "3fb840d9975d051f4b4e13936b10d8894dc8f6a1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 26,
+      "path": "07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md",
+      "cited": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "actual": "0047e759aa2a1bd380a9c5f7a2004b812e491317",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 27,
+      "path": "08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md",
+      "cited": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "actual": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 28,
+      "path": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "actual": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 29,
+      "path": "07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "actual": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 30,
+      "path": "08_roadmap/REBOOT_04_G_G3_RELIC_INTEGRATION_DRAFT_V01.md",
+      "cited": "0a5d86b5a5f24b34d8c3fd4c6f40f8f6e92884ab",
+      "actual": "0a5d86b5a5f24b34d8c3fd4c6f40f8f6e92884ab",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 31,
+      "path": "08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V02.md",
+      "cited": "76ada17f3f3c894ac79caa65f678b2b4d1734fa1",
+      "actual": "76ada17f3f3c894ac79caa65f678b2b4d1734fa1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 32,
+      "path": "07_approvals/REBOOT_04_R_R5_FINAL_APPROVED_V02.md",
+      "cited": "eb851530c0655f564959068ffc1540aa6987cc72",
+      "actual": "eb851530c0655f564959068ffc1540aa6987cc72",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 33,
+      "path": "02_characters/approved_operator/OPERATOR_DIALOGUE_APPROVED.json",
+      "cited": "21f385d1d2e7f3ce36f711885505dad1ff048de7",
+      "actual": "21f385d1d2e7f3ce36f711885505dad1ff048de7",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 34,
+      "path": "05_scenarios/approved/operator_expressions/OPERATOR_DIALOGUE_WITH_EXPRESSIONS_E5_APPROVED_V01.json",
+      "cited": "ce454ce788d6025354e1a6b0c40a18f692bd6abe",
+      "actual": "ce454ce788d6025354e1a6b0c40a18f692bd6abe",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "line": 35,
+      "path": "06_art_ui/PORTRAIT_REGISTRY_CURRENT.json",
+      "cited": "e5b9f34aedb8159e98061b4219acc0d6298ed148",
+      "actual": "e5b9f34aedb8159e98061b4219acc0d6298ed148",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 15,
+      "path": "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md",
+      "cited": "5c5e27d09f15ec0015a14a96d11518091711c070",
+      "actual": "5c5e27d09f15ec0015a14a96d11518091711c070",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 16,
+      "path": "07_approvals/REBOOT_04_C_TACTICAL_CARD_UI_APPROVED_V04.md",
+      "cited": "88720b9a903fdd6d82afb77a8f38752a5392d7a1",
+      "actual": "88720b9a903fdd6d82afb77a8f38752a5392d7a1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 17,
+      "path": "07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md",
+      "cited": "e207792f3edacd4179ae37fd163f521a822b96ec",
+      "actual": "e207792f3edacd4179ae37fd163f521a822b96ec",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 18,
+      "path": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
+      "cited": "cd285c03fe21feecfa87c34db700dbcf92f577a6",
+      "actual": "cd285c03fe21feecfa87c34db700dbcf92f577a6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 19,
+      "path": "07_approvals/REBOOT_04_D_LOUIS_COMBAT_UI_APPROVED_V01.md",
+      "cited": "672741bd8f38d9efea6c317f18f372e4f04256b3",
+      "actual": "672741bd8f38d9efea6c317f18f372e4f04256b3",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 20,
+      "path": "07_approvals/REBOOT_04_D_RUBELIA_COMBAT_UI_APPROVED_V01.md",
+      "cited": "a6363e327ede07d9288e86f799df4b169747c385",
+      "actual": "a6363e327ede07d9288e86f799df4b169747c385",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 21,
+      "path": "07_approvals/REBOOT_04_D_BORDEN_COMBAT_UI_APPROVED_V01.md",
+      "cited": "48174124e255393f146606d84685dd78bf81b29f",
+      "actual": "48174124e255393f146606d84685dd78bf81b29f",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 22,
+      "path": "07_approvals/REBOOT_04_D_SIRIUS_COMBAT_UI_APPROVED_V01.md",
+      "cited": "fbd550108986db22a28facf5cf91ecb7e61e98cd",
+      "actual": "fbd550108986db22a28facf5cf91ecb7e61e98cd",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 23,
+      "path": "07_approvals/REBOOT_04_D_RISHA_COMBAT_UI_APPROVED_V01.md",
+      "cited": "ad15adcf9a4791b0c4e1ec696a4046cf065f78d7",
+      "actual": "ad15adcf9a4791b0c4e1ec696a4046cf065f78d7",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 24,
+      "path": "07_approvals/REBOOT_04_D_BAEKHA_COMBAT_UI_APPROVED_V01.md",
+      "cited": "44d81105d89955877fdf54f6da285a0daedc4c9d",
+      "actual": "44d81105d89955877fdf54f6da285a0daedc4c9d",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 25,
+      "path": "07_approvals/REBOOT_04_E_E6_INTEGRATION_APPROVED_V02.md",
+      "cited": "fee18bf1258fec3cb5539405c04183664eef7fd6",
+      "actual": "fee18bf1258fec3cb5539405c04183664eef7fd6",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 26,
+      "path": "07_approvals/REBOOT_04_F_F4_KO_PORTRAIT_APPROVED_V01.md",
+      "cited": "3fb840d9975d051f4b4e13936b10d8894dc8f6a1",
+      "actual": "3fb840d9975d051f4b4e13936b10d8894dc8f6a1",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 27,
+      "path": "07_approvals/REBOOT_04_F_F5_ENEMY_PRESENTATION_APPROVED_V01.md",
+      "cited": "af0a8f43a4b1c05683fb471964943875703cd03b",
+      "actual": "af0a8f43a4b1c05683fb471964943875703cd03b",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 28,
+      "path": "07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md",
+      "cited": "1093f10720a3c1665d0b1635d964be692421da96",
+      "actual": "1093f10720a3c1665d0b1635b964be692421da96",
+      "status": "MISMATCH"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 29,
+      "path": "08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md",
+      "cited": "dfa6afd1a20da55a07fb59c172a8cb13efdcd251",
+      "actual": "dfa6afd1a20da55a07fb59c172a8cb13efdcd251",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 30,
+      "path": "07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md",
+      "cited": "1f240df764480a3cfc8db5fc84693d2a26d78b2c",
+      "actual": "1f240df764480a3cfc8db5fc84693d2a26d78b2c",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 31,
+      "path": "08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md",
+      "cited": "7e91ffcf9a4955ff0a7b12d0b320904d41813e03",
+      "actual": "7e91ffcf9a4955ff0a7b12d0b320904d41813e03",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 32,
+      "path": "07_approvals/REBOOT_04_G_CARD_DRAG_DROP_DIRECTIVE_V01.md",
+      "cited": "5193fb052602b9835f841d82280c73ab23d01046",
+      "actual": "5193fb052602b9835f841d82280c73ab23d01046",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 33,
+      "path": "08_roadmap/REBOOT_04_G_G1_COMBAT_ENGINE_INTEGRATION_DRAFT_V01.md",
+      "cited": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "actual": "71a5fd31b3293c05ee5ca54a0f28e2967818fe5c",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 34,
+      "path": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "actual": "e88ad7bfc8cfdbb20e6ce9a9f307895f185854db",
+      "status": "PASS"
+    },
+    {
+      "member": "REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "line": 35,
+      "path": "07_approvals/REBOOT_04_G_G3_FINAL_INTEGRATION_APPROVED_V01.md",
+      "cited": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "actual": "bed2083517c8339c052635faa40a6d942dcfe4c8",
+      "status": "PASS"
+    }
+  ],
+  "source_commit": "995b9b4b099b5eba771ea99377d96afdff59568b",
+  "previous_archive_provenance": {
+    "status": "CITED_IN_FINAL_APPROVAL",
+    "local_package_used": "AKASHA_G4_APPROVED_G5_PREANALYSIS_V01.zip",
+    "local_status": "NOT_FOUND_IN_DOWNLOADS"
+  },
+  "approval_status": "APPROVED",
+  "direct_decisions": {
+    "G4-D01": "B",
+    "G4-D02": "A"
+  },
+  "historical_reference_discrepancy": "원본 G5 요청서 L28의 blob 오기 한 글자. 같은 승인 문서 기준 main blob을 사용했다.",
+  "verification": {
+    "archive_member_sha256_and_committed_git_blob": "PASS",
+    "base_merge_parent_identity": "PASS",
+    "current_profile_before_receipt": {
+      "exit_code": 0,
+      "approval_count": 61,
+      "protected_sources": 246,
+      "scope": "receipt commit 이전 stage 스냅샷. 최종 관리 커밋에서 재확인"
+    },
+    "kb_index_write": "PASS",
+    "kb_index_check": {
+      "exit_code": 0,
+      "output": "drift []"
+    },
+    "git_diff_check_authored": "PASS",
+    "git_fsck_connectivity": "PASS",
+    "reference_comparison": {
+      "base_exit": 0,
+      "branch_exit": 0,
+      "equal": true,
+      "size": 174,
+      "new_broken_markdown_targets": []
+    },
+    "frozen_kb_validate": [
+      {
+        "scope": "fixed PR #5",
+        "commit": "931d25dbd00fd61bb23e11cc5cea646207b12852",
+        "exit_code": 1,
+        "failed": [
+          "KB-CLEAN-T04"
+        ],
+        "failed_evidence": {
+          "T04": {
+            "fixed_reference_map_matches": false,
+            "missing_local_links": 98
+          }
+        }
+      },
+      {
+        "scope": "previous main",
+        "commit": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+        "exit_code": 1,
+        "failed": [
+          "KB-CLEAN-T04",
+          "KB-CLEAN-T09",
+          "KB-CLEAN-T12"
+        ],
+        "failed_evidence": {
+          "T04": {
+            "fixed_reference_map_matches": false,
+            "missing_local_links": 98
+          },
+          "T09": {
+            "lookup_questions": 12,
+            "errors": [],
+            "resume": "08_roadmap/RESUME.md"
+          },
+          "T12": {
+            "unexpected_original_changes": [],
+            "new_files": {
+              "count": 190
+            }
+          }
+        }
+      },
+      {
+        "scope": "G4/G5 management stage before evidence file",
+        "exit_code": 1,
+        "failed": [
+          "KB-CLEAN-T04",
+          "KB-CLEAN-T09",
+          "KB-CLEAN-T12"
+        ],
+        "failed_evidence": {
+          "T04": {
+            "fixed_reference_map_matches": false,
+            "missing_local_links": 98
+          },
+          "T09": {
+            "lookup_questions": 12,
+            "errors": [],
+            "resume": "08_roadmap/RESUME.md"
+          },
+          "T12": {
+            "unexpected_original_changes": [],
+            "new_files": {
+              "count": 207
+            }
+          }
+        }
+      }
+    ],
+    "card_unique_variants": 584,
+    "card_unique_definitions": 299,
+    "relic_definitions": 109,
+    "relic_effects": 145,
+    "support_and_formation_and_widgets": 40,
+    "ui_rows": 30,
+    "protected_existing_approval_content_game_and_assets_changes": 0,
+    "explicit_self_drop_variants": 108,
+    "starter_definition_verified": 45
+  },
+  "legacy_runtime": "REBOOT 03.2 MONITOR v1.2",
+  "legacy_source_sha256": "d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32",
+  "runtime_status": "NOT_RUN"
+}

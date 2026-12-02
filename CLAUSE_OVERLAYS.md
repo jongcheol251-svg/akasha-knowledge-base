@@ -52,3 +52,12 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | [G3-D01 B안](07_approvals/REBOOT_04_G_G3_D01_LEGACY_DISCOVERY_APPROVED_V01.md) | 신규 도감은 승인109종, 구 발견 기록은 기존 캠페인에서 열람. 기존 저장·원문 보존, 구 효과/ID/자격/발견·밴·지참 자동 승계 금지 | G-OPEN-16 표시는 해결. 구 데이터 접근·호환·실제 스키마는 G7 |
 | G3 최종 통합 | R1~R6, F/G1/G2 기존 조항을 유지하며 109종/145행 기술 참조, G3-PLAN-01~08 채택 | G-OPEN-02는 실제 무료 직접 카드 사례 대기. G-OPEN-07은 확정. G-OPEN-06/14 기술 검수 유지 |
 | G4 분석 착수 | E1~E6·G1~G3의 지원/편성/통신 작동 조건을 연결. OP11 실제 OPERATOR와 차용 능력 소유자를 구분 | [G4 기술 분석](09_development/returns/reboot04_g4/G4_TECHNICAL_REVIEW_V01.md), 차용 발화 및 장기 보관은 기획 검토 |
+
+## G4 최종 승인과 후속 적용
+
+| 근거 | 현행 적용 | 범위 및 검수 |
+|---|---|---|
+| [G4-D01 B](07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md#2-g4-d01-b--op11-차용-지원-통신) | OP11 차용 자체 전용 발화 후보 생략. 실제 OPERATOR·차용 능력·원 인물·대상·실제 효과를 기존 사실 표시/전술 로그에 연결 | 다른 적격 통신 E4/완료 최대1. 0→0 소진 아님. 일반 지원 경계 유지 |
+| [G4-D02 A](07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md#3-g4-d02-a--현재-탐사-한정-통신-기록) | 현재 탐사 통신 전문·반복 방지 및 귀환 통신 보관. 귀환 정산 완료 때 해당 탐사 기록 종료 | 이전 저장 소급 변경 금지. 서사/결과 분리. G-OPEN-36 실제 저장·종료 검수 G7 |
+| [최종 승인](07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 상세](08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md) | 역사 대기 표기를 채택 상태로 대체. G4-PLAN-01~06 승인, 런타임 NOT_RUN. 발화/저장 정책 해결 | G-OPEN 36개 유지. G4-COND-01 실제 경합, G-OPEN-02 실제 무료 직접 사례, G-OPEN-17 FIELD 원고. E5 42 일치/84 미확보 G6 |
+| [G5 분석](09_development/returns/reboot04_g5/G5_TECHNICAL_REVIEW_V01.md) | 04-B/C/D, E6·F4/F5, G-S/G-DR 및 G1~G4 교차 대조. 선택 및 입력 기술표는 검토 자료 | G5-DEC-01 별도 드롭 미결. 320 CSS px 및 실제 신규 UI·입력 NOT_RUN |

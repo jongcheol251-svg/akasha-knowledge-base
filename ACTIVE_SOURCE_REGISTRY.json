@@ -897,6 +897,16 @@
       "scope": "총감독 직접 G3 최종 통합 승인 원문 및 G4 착수 승인"
     },
     {
+      "path": "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "총감독 직접 승인 원문 및 G4 최종 채택"
+    },
+    {
+      "path": "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "총감독 직접 승인 원문 및 G4 최종 채택"
+    },
+    {
       "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1070,6 +1080,16 @@
       "path": "08_roadmap/REBOOT_04_G_G4_CODEX_PREANALYSIS_REQUEST_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G4 분석 범위 및 고정 자료. 실제 게임 구현 승인 별도"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G4 채택 명세 또는 G5 승인된 분석 요청 원문"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G4 채택 명세 또는 G5 승인된 분석 요청 원문"
     },
     {
       "path": "08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md",
@@ -1415,6 +1435,56 @@
       "path": "09_development/returns/reboot04_g4/G4_TECHNICAL_REVIEW_V01.md",
       "status": "ACTIVE",
       "scope": "G4 역할·능력·통신·표정의 사전 기술 분석. 런타임 NOT_RUN"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G4_KB_REGISTRATION_VALIDATION_V01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_CARD_SELECTION_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_CHATGPT_HANDOFF_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_RELIC_SELECTION_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_SELECTION_INPUT_CONTRACT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_SUPPORT_AND_WIDGET_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_TECHNICAL_REVIEW_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_UI_LAYOUT_AND_INPUT_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g5/G5_VALIDATION_PLAN_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G5 읽기 전용 사전 기술 분석 및 검토 근거"
     },
     {
       "path": "10_asset_index/ASSETS.json",
@@ -6120,5 +6190,47 @@
       "evidence": "09_development/returns/reboot04_g4/G4_STATIC_EVIDENCE_V01.json"
     },
     "registration_validation": "09_development/returns/reboot04_g4/G3_KB_REGISTRATION_VALIDATION_V01.json"
+  },
+  "g4_closeout_g5_analysis": {
+    "final_approval": "07_approvals/REBOOT_04_G_G4_FINAL_INTEGRATION_APPROVED_V01.md",
+    "direct_decisions": "07_approvals/REBOOT_04_G_G4_D01_D02_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G4_SUPPORT_FORMATION_COMMUNICATION_INTEGRATION_DRAFT_V01.md",
+    "g5_request": "08_roadmap/REBOOT_04_G_G5_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "approval_provenance": "DIRECT_TRANSCRIPTION_IN_ATTACHED_FINAL_APPROVAL",
+    "g4_status": "APPROVED",
+    "g4_d01": "B",
+    "g4_d02": "A",
+    "g4_planned_tests": 6,
+    "runtime_status": "NOT_RUN",
+    "g5_status": "STATIC_REVIEWED_AWAITING_DESIGN_REVIEW",
+    "registration_validation": "09_development/returns/reboot04_g5/G4_KB_REGISTRATION_VALIDATION_V01.json",
+    "analysis_routes": {
+      "card_selection_mapping": "09_development/returns/reboot04_g5/G5_CARD_SELECTION_MAPPING_V01.csv",
+      "chatgpt_handoff": "09_development/returns/reboot04_g5/G5_CHATGPT_HANDOFF_V01.md",
+      "conflicts_and_open_items": "09_development/returns/reboot04_g5/G5_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "relic_selection_mapping": "09_development/returns/reboot04_g5/G5_RELIC_SELECTION_MAPPING_V01.csv",
+      "selection_input_contract": "09_development/returns/reboot04_g5/G5_SELECTION_INPUT_CONTRACT_V01.md",
+      "support_and_widget_mapping": "09_development/returns/reboot04_g5/G5_SUPPORT_AND_WIDGET_MAPPING_V01.csv",
+      "technical_review": "09_development/returns/reboot04_g5/G5_TECHNICAL_REVIEW_V01.md",
+      "ui_layout_and_input_mapping": "09_development/returns/reboot04_g5/G5_UI_LAYOUT_AND_INPUT_MAPPING_V01.csv",
+      "validation_plan": "09_development/returns/reboot04_g5/G5_VALIDATION_PLAN_V01.md"
+    },
+    "counts": {
+      "card_definitions": 299,
+      "card_variants": 584,
+      "relics": 109,
+      "relic_effects": 145,
+      "direct_relic_choices": 16,
+      "support": 12,
+      "formation": 17,
+      "widgets": 10,
+      "combat_slots": 15
+    },
+    "g5_decisions": [
+      "G5-DEC-01"
+    ],
+    "g_open_36": "D02_A_POLICY_APPROVED_G7_TECHNICAL",
+    "g_open_17": "FIELD_SOURCE_UNCONFIRMED",
+    "portrait_originals_missing_g6": 84
   }
 }
