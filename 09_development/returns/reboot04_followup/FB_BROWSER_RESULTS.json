@@ -1,0 +1,959 @@
+{
+  "browser": "158.0.8127.37",
+  "reports": {
+    "web": {
+      "status": "PASS",
+      "viewport": {
+        "width": 1440,
+        "height": 1050
+      },
+      "touch": false,
+      "seed": 241202,
+      "checks": {
+        "layout": {
+          "enemy": {
+            "x": 172,
+            "y": 179.046875,
+            "w": 1096,
+            "h": 291.015625,
+            "right": 1268,
+            "bottom": 470.0625
+          },
+          "row": {
+            "x": 181,
+            "y": 214.234375,
+            "w": 1078,
+            "h": 246.828125,
+            "right": 1259,
+            "bottom": 461.0625
+          },
+          "party": {
+            "x": 172,
+            "y": 478.0625,
+            "w": 725.328125,
+            "h": 237.8125,
+            "right": 897.328125,
+            "bottom": 715.875
+          },
+          "operator": {
+            "x": 905.328125,
+            "y": 478.0625,
+            "w": 362.65625,
+            "h": 237.8125,
+            "right": 1267.984375,
+            "bottom": 715.875
+          },
+          "portrait": {
+            "x": 676,
+            "y": 247.328125,
+            "w": 88,
+            "h": 88,
+            "right": 764,
+            "bottom": 335.328125
+          },
+          "hand": {
+            "x": 172,
+            "y": 787.453125,
+            "w": 685.03125,
+            "h": 208,
+            "right": 857.03125,
+            "bottom": 995.453125
+          },
+          "analysis": {
+            "x": 865.03125,
+            "y": 787.453125,
+            "w": 402.96875,
+            "h": 208,
+            "right": 1268,
+            "bottom": 995.453125
+          },
+          "log": {
+            "x": 172,
+            "y": 723.875,
+            "w": 1096,
+            "h": 41.1875,
+            "right": 1268,
+            "bottom": 765.0625
+          },
+          "viewport": 1440,
+          "total": 1440
+        },
+        "lookupAndManual": "PASS",
+        "explicitOne": "PASS",
+        "automaticDropEquivalence": "PASS",
+        "invalidAndManualDrag": "PASS",
+        "unusableLookup": "PASS",
+        "operator": "PASS",
+        "staleTab": "PASS",
+        "saveAndReplay": "PASS",
+        "fonts": {
+          "a": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Regular",
+                "isCustomFont": true,
+                "glyphCount": 19
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "FAR LIGHT 123 × + −"
+            }
+          },
+          "b": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Bold",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "700",
+              "text": "12 × 2"
+            }
+          },
+          "c": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR",
+                "postScriptName": "IBMPlexSansKR-Regular",
+                "isCustomFont": true,
+                "glyphCount": 16
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "한글 전술 단말기 ±×+−→…"
+            }
+          },
+          "d": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR SemiBold",
+                "postScriptName": "IBMPlexSansKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 5
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "600",
+              "text": "체력 보호"
+            }
+          },
+          "e": {
+            "fonts": [
+              {
+                "familyName": "D2Coding",
+                "postScriptName": "D2Coding",
+                "isCustomFont": true,
+                "glyphCount": 13
+              }
+            ],
+            "css": {
+              "family": "D2Coding, \"IBM Plex Sans KR\", \"Noto Serif KR\", monospace",
+              "weight": "400",
+              "text": "로그 001 ±×+−→…"
+            }
+          },
+          "f": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-Medium",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "500",
+              "text": "白河 淸明劍 한글 독백"
+            }
+          },
+          "g": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 17
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "600",
+              "text": "航路 장 제목 FAR LIGHT"
+            }
+          }
+        },
+        "typography": {
+          "width": 1440,
+          "layout": 1440,
+          "glyphs": [
+            {
+              "text": "고정 사격수",
+              "width": 187,
+              "scroll": 187,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "주인공",
+              "width": 337,
+              "scroll": 337,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "검증 에이전트 2",
+              "width": 337,
+              "scroll": 337,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "정밀 사격1",
+              "width": 126,
+              "scroll": 126,
+              "height": 97,
+              "scrollHeight": 97
+            },
+            {
+              "text": "엄호1",
+              "width": 126,
+              "scroll": 126,
+              "height": 97,
+              "scrollHeight": 97
+            },
+            {
+              "text": "집중0",
+              "width": 126,
+              "scroll": 126,
+              "height": 97,
+              "scrollHeight": 97
+            },
+            {
+              "text": "긴급 엄폐0",
+              "width": 126,
+              "scroll": 126,
+              "height": 97,
+              "scrollHeight": 97
+            },
+            {
+              "text": "방어 태세2",
+              "width": 126,
+              "scroll": 126,
+              "height": 97,
+              "scrollHeight": 97
+            }
+          ],
+          "fonts": [
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-Regular.ttf",
+              "ms": 101,
+              "bytes": 2797100
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/noto-serif-kr/NotoSerifKR[wght].ttf",
+              "ms": 345,
+              "bytes": 23795420
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/chakra-petch/ChakraPetch-Regular.ttf",
+              "ms": 75.10000002384186,
+              "bytes": 78488
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/chakra-petch/ChakraPetch-Bold.ttf",
+              "ms": 76,
+              "bytes": 78384
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-SemiBold.ttf",
+              "ms": 151.5,
+              "bytes": 2854744
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/d2coding/D2Coding-Ver1.4.0-20261003.ttf",
+              "ms": 174.39999997615814,
+              "bytes": 4119796
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/d2coding/D2CodingBold-Ver1.4.0-20261003.ttf",
+              "ms": 92.79999995231628,
+              "bytes": 4343276
+            }
+          ]
+        },
+        "external": []
+      },
+      "errors": [],
+      "bad": [],
+      "requests": 108
+    },
+    "mobile": {
+      "status": "PASS",
+      "viewport": {
+        "width": 320,
+        "height": 1050
+      },
+      "touch": true,
+      "seed": 241202,
+      "checks": {
+        "layout": {
+          "enemy": {
+            "x": 16.390625,
+            "y": 187.140625,
+            "w": 287.21875,
+            "h": 283.796875,
+            "right": 303.609375,
+            "bottom": 470.9375
+          },
+          "row": {
+            "x": 25.390625,
+            "y": 222.328125,
+            "w": 269.21875,
+            "h": 239.609375,
+            "right": 294.609375,
+            "bottom": 461.9375
+          },
+          "party": {
+            "x": 16.390625,
+            "y": 478.9375,
+            "w": 287.21875,
+            "h": 261,
+            "right": 303.609375,
+            "bottom": 739.9375
+          },
+          "operator": {
+            "x": 16.390625,
+            "y": 745.203125,
+            "w": 287.21875,
+            "h": 87.078125,
+            "right": 303.609375,
+            "bottom": 832.28125
+          },
+          "portrait": {
+            "x": 131.203125,
+            "y": 255.421875,
+            "w": 57.59375,
+            "h": 57.59375,
+            "right": 188.796875,
+            "bottom": 313.015625
+          },
+          "hand": {
+            "x": 16.390625,
+            "y": 936.640625,
+            "w": 287.21875,
+            "h": 186.421875,
+            "right": 303.609375,
+            "bottom": 1123.0625
+          },
+          "analysis": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "right": 0,
+            "bottom": 0
+          },
+          "log": {
+            "x": 16.390625,
+            "y": 840.28125,
+            "w": 287.21875,
+            "h": 73.96875,
+            "right": 303.609375,
+            "bottom": 914.25
+          },
+          "viewport": 320,
+          "total": 320
+        },
+        "lookupAndManual": "PASS",
+        "explicitOne": "PASS",
+        "automaticDropEquivalence": "PASS",
+        "invalidAndManualDrag": "PASS",
+        "unusableLookup": "PASS",
+        "operator": "PASS",
+        "staleTab": "PASS",
+        "saveAndReplay": "PASS",
+        "fonts": {
+          "a": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Regular",
+                "isCustomFont": true,
+                "glyphCount": 19
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "FAR LIGHT 123 × + −"
+            }
+          },
+          "b": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Bold",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "700",
+              "text": "12 × 2"
+            }
+          },
+          "c": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR",
+                "postScriptName": "IBMPlexSansKR-Regular",
+                "isCustomFont": true,
+                "glyphCount": 16
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "한글 전술 단말기 ±×+−→…"
+            }
+          },
+          "d": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR SemiBold",
+                "postScriptName": "IBMPlexSansKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 5
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "600",
+              "text": "체력 보호"
+            }
+          },
+          "e": {
+            "fonts": [
+              {
+                "familyName": "D2Coding",
+                "postScriptName": "D2Coding",
+                "isCustomFont": true,
+                "glyphCount": 13
+              }
+            ],
+            "css": {
+              "family": "D2Coding, \"IBM Plex Sans KR\", \"Noto Serif KR\", monospace",
+              "weight": "400",
+              "text": "로그 001 ±×+−→…"
+            }
+          },
+          "f": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-Medium",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "500",
+              "text": "白河 淸明劍 한글 독백"
+            }
+          },
+          "g": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 17
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "600",
+              "text": "航路 장 제목 FAR LIGHT"
+            }
+          }
+        },
+        "typography": {
+          "width": 320,
+          "layout": 320,
+          "glyphs": [
+            {
+              "text": "고정 사격수",
+              "width": 131,
+              "scroll": 131,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "주인공",
+              "width": 118,
+              "scroll": 118,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "검증 에이전트 2",
+              "width": 118,
+              "scroll": 118,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "정밀 사격1",
+              "width": 46,
+              "scroll": 46,
+              "height": 89,
+              "scrollHeight": 89
+            },
+            {
+              "text": "엄호1",
+              "width": 46,
+              "scroll": 46,
+              "height": 89,
+              "scrollHeight": 89
+            },
+            {
+              "text": "집중0",
+              "width": 46,
+              "scroll": 46,
+              "height": 89,
+              "scrollHeight": 89
+            },
+            {
+              "text": "긴급 엄폐0",
+              "width": 46,
+              "scroll": 46,
+              "height": 89,
+              "scrollHeight": 89
+            },
+            {
+              "text": "방어 태세2",
+              "width": 46,
+              "scroll": 46,
+              "height": 89,
+              "scrollHeight": 89
+            }
+          ],
+          "fonts": [
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-Regular.ttf",
+              "ms": 72.70000004768372,
+              "bytes": 2797100
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/noto-serif-kr/NotoSerifKR[wght].ttf",
+              "ms": 169.29999995231628,
+              "bytes": 23795420
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/chakra-petch/ChakraPetch-Regular.ttf",
+              "ms": 47.30000001192093,
+              "bytes": 78488
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/chakra-petch/ChakraPetch-Bold.ttf",
+              "ms": 47.89999997615814,
+              "bytes": 78384
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/ibm-plex-sans-kr/IBMPlexSansKR-SemiBold.ttf",
+              "ms": 124.59999996423721,
+              "bytes": 2854744
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/d2coding/D2Coding-Ver1.4.0-20261003.ttf",
+              "ms": 115.69999998807907,
+              "bytes": 4119796
+            },
+            {
+              "url": "http://127.0.0.1:52838/reboot04/fonts/d2coding/D2CodingBold-Ver1.4.0-20261003.ttf",
+              "ms": 45.39999997615814,
+              "bytes": 4343276
+            }
+          ]
+        },
+        "zoom200": 2,
+        "external": []
+      },
+      "errors": [],
+      "bad": [],
+      "requests": 104
+    },
+    "offline": {
+      "status": "PASS",
+      "viewport": {
+        "width": 1152,
+        "height": 1024
+      },
+      "touch": false,
+      "seed": 241202,
+      "checks": {
+        "layout": {
+          "enemy": {
+            "x": 28,
+            "y": 179.046875,
+            "w": 1096,
+            "h": 291.015625,
+            "right": 1124,
+            "bottom": 470.0625
+          },
+          "row": {
+            "x": 37,
+            "y": 214.234375,
+            "w": 1078,
+            "h": 246.828125,
+            "right": 1115,
+            "bottom": 461.0625
+          },
+          "party": {
+            "x": 28,
+            "y": 478.0625,
+            "w": 725.328125,
+            "h": 237.8125,
+            "right": 753.328125,
+            "bottom": 715.875
+          },
+          "operator": {
+            "x": 761.328125,
+            "y": 478.0625,
+            "w": 362.65625,
+            "h": 237.8125,
+            "right": 1123.984375,
+            "bottom": 715.875
+          },
+          "portrait": {
+            "x": 532,
+            "y": 247.328125,
+            "w": 88,
+            "h": 88,
+            "right": 620,
+            "bottom": 335.328125
+          },
+          "hand": {
+            "x": 28,
+            "y": 787.453125,
+            "w": 685.03125,
+            "h": 208,
+            "right": 713.03125,
+            "bottom": 995.453125
+          },
+          "analysis": {
+            "x": 721.03125,
+            "y": 787.453125,
+            "w": 402.96875,
+            "h": 208,
+            "right": 1124,
+            "bottom": 995.453125
+          },
+          "log": {
+            "x": 28,
+            "y": 723.875,
+            "w": 1096,
+            "h": 41.1875,
+            "right": 1124,
+            "bottom": 765.0625
+          },
+          "viewport": 1152,
+          "total": 1152
+        },
+        "lookupAndManual": "PASS",
+        "explicitOne": "PASS",
+        "automaticDropEquivalence": "PASS",
+        "invalidAndManualDrag": "PASS",
+        "unusableLookup": "PASS",
+        "operator": "PASS",
+        "saveAndReplay": "PASS",
+        "fonts": {
+          "a": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Regular",
+                "isCustomFont": true,
+                "glyphCount": 19
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "FAR LIGHT 123 × + −"
+            }
+          },
+          "b": {
+            "fonts": [
+              {
+                "familyName": "Chakra Petch",
+                "postScriptName": "ChakraPetch-Bold",
+                "isCustomFont": true,
+                "glyphCount": 6
+              }
+            ],
+            "css": {
+              "family": "\"Chakra Petch\", \"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "700",
+              "text": "12 × 2"
+            }
+          },
+          "c": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR",
+                "postScriptName": "IBMPlexSansKR-Regular",
+                "isCustomFont": true,
+                "glyphCount": 16
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "400",
+              "text": "한글 전술 단말기 ±×+−→…"
+            }
+          },
+          "d": {
+            "fonts": [
+              {
+                "familyName": "IBM Plex Sans KR SemiBold",
+                "postScriptName": "IBMPlexSansKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 5
+              }
+            ],
+            "css": {
+              "family": "\"IBM Plex Sans KR\", \"Noto Serif KR\", sans-serif",
+              "weight": "600",
+              "text": "체력 보호"
+            }
+          },
+          "e": {
+            "fonts": [
+              {
+                "familyName": "D2Coding",
+                "postScriptName": "D2Coding",
+                "isCustomFont": true,
+                "glyphCount": 13
+              }
+            ],
+            "css": {
+              "family": "D2Coding, \"IBM Plex Sans KR\", \"Noto Serif KR\", monospace",
+              "weight": "400",
+              "text": "로그 001 ±×+−→…"
+            }
+          },
+          "f": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-Medium",
+                "isCustomFont": true,
+                "glyphCount": 12
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "500",
+              "text": "白河 淸明劍 한글 독백"
+            }
+          },
+          "g": {
+            "fonts": [
+              {
+                "familyName": "Noto Serif KR ExtraLight",
+                "postScriptName": "NotoSerifKR-SemiBold",
+                "isCustomFont": true,
+                "glyphCount": 17
+              }
+            ],
+            "css": {
+              "family": "\"Noto Serif KR\", \"IBM Plex Sans KR\", serif",
+              "weight": "600",
+              "text": "航路 장 제목 FAR LIGHT"
+            }
+          }
+        },
+        "typography": {
+          "width": 1152,
+          "layout": 1152,
+          "glyphs": [
+            {
+              "text": "고정 사격수",
+              "width": 187,
+              "scroll": 187,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "주인공",
+              "width": 337,
+              "scroll": 337,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "검증 에이전트 2",
+              "width": 337,
+              "scroll": 337,
+              "height": 22,
+              "scrollHeight": 22
+            },
+            {
+              "text": "긴급 엄폐0",
+              "width": 126,
+              "scroll": 126,
+              "height": 95,
+              "scrollHeight": 95
+            },
+            {
+              "text": "연속 타격1",
+              "width": 126,
+              "scroll": 126,
+              "height": 95,
+              "scrollHeight": 95
+            },
+            {
+              "text": "방어 태세2",
+              "width": 126,
+              "scroll": 126,
+              "height": 95,
+              "scrollHeight": 95
+            },
+            {
+              "text": "견제 사격1",
+              "width": 126,
+              "scroll": 126,
+              "height": 95,
+              "scrollHeight": 95
+            },
+            {
+              "text": "강타2",
+              "width": 126,
+              "scroll": 126,
+              "height": 95,
+              "scrollHeight": 95
+            }
+          ],
+          "fonts": []
+        },
+        "external": []
+      },
+      "errors": [],
+      "bad": [],
+      "requests": 2
+    }
+  },
+  "allScenarios": true,
+  "contrast_observations": [
+    {
+      "width": 1440,
+      "checks": [
+        {
+          "text": "현재 통신 없음",
+          "contrast": 13.187668958985006
+        },
+        {
+          "text": "고정 사격수",
+          "contrast": 12.780524724277104
+        },
+        {
+          "text": "주인공",
+          "contrast": 12.780524724277104
+        },
+        {
+          "text": "검증 에이전트 2",
+          "contrast": 12.780524724277104
+        },
+        {
+          "text": "OFFLINE",
+          "contrast": 10.804916536543978
+        },
+        {
+          "text": "드로우",
+          "contrast": 13.536376714437809
+        },
+        {
+          "text": "엄호",
+          "contrast": 12.47129657931606
+        },
+        {
+          "text": "정밀 사격",
+          "contrast": 12.47129657931606
+        },
+        {
+          "text": "견제 사격",
+          "contrast": 12.47129657931606
+        },
+        {
+          "text": "집중",
+          "contrast": 8.542491572235264
+        },
+        {
+          "text": "강타",
+          "contrast": 12.47129657931606
+        },
+        {
+          "text": "집중",
+          "contrast": 13.536376714437809
+        },
+        {
+          "text": "드로우 1",
+          "contrast": 13.536376714437809
+        }
+      ],
+      "minContrast": 8.542491572235264
+    },
+    {
+      "width": 320,
+      "checks": [
+        {
+          "text": "현재 통신 없음",
+          "contrast": 13.187668958985006
+        },
+        {
+          "text": "고정 사격수",
+          "contrast": 12.780524724277104
+        },
+        {
+          "text": "주인공",
+          "contrast": 12.780524724277104
+        },
+        {
+          "text": "검증 에이전트 2",
+          "contrast": 12.780524724277104
+        },
+        {
+          "text": "OFFLINE",
+          "contrast": 10.804916536543978
+        },
+        {
+          "text": "드로우",
+          "contrast": 13.536376714437809
+        },
+        {
+          "text": "집중",
+          "contrast": 13.536376714437809
+        },
+        {
+          "text": "드로우 1",
+          "contrast": 13.536376714437809
+        }
+      ],
+      "minContrast": 10.804916536543978
+    }
+  ]
+}

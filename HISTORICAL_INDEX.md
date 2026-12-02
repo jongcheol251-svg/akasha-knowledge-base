@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## HISTORICAL (802)
+## HISTORICAL (805)
 
 - [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
 - [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
@@ -711,6 +711,7 @@
 - [08_roadmap/HANDOFF_V17_REBOOT_04_R_REVIEW.md](<08_roadmap/HANDOFF_V17_REBOOT_04_R_REVIEW.md>) — AKASHA PROJECT — 먼빛의 항로 / FAR LIGHT
 - [08_roadmap/REBOOT_04_C_CARD_ART_MILESTONE_20261128.md](<08_roadmap/REBOOT_04_C_CARD_ART_MILESTONE_20261128.md>) — REBOOT 04-C — 카드 아트 제작 완료 및 후속 작업 기록
 - [08_roadmap/REBOOT_04_E_E5_DIALOGUE_EXPRESSION_REVIEW_DRAFT_V01.md](<08_roadmap/REBOOT_04_E_E5_DIALOGUE_EXPRESSION_REVIEW_DRAFT_V01.md>) — REBOOT 04-E E5 — 통신 원고 전수 표정 검토 제안 v0.1
+- [08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md](<08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md>) — REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md
 - [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V01.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V01.md>) — FAR LIGHT 신규 유물 통합 독립 평가 자료 v0.1
 - [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V01.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V01.md>) — FAR LIGHT 통합 독립 평가 지시문 v0.1
 - [08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md](<08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PROMPT_V02.md>) — FAR LIGHT 통합 독립 평가 지시문 v0.2 — FINAL
@@ -744,6 +745,8 @@
 - [09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md](<09_development/history/26.11.25/2/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REPORT.md>) — AKASHA PROJECT v0.8.9 — 02-B-4 기능 구현 보고서
 - [09_development/history/26.11.25/2/BALANCE_REPORT.md](<09_development/history/26.11.25/2/BALANCE_REPORT.md>) — AKASHA PROJECT v0.8.9 — 1차 전투 밸런스 실측
 - [09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md](<09_development/history/26.11.25/3/AKASHA_v0.8.10_BALANCE_REPORT.md>) — 하늘도시 · AKASHA PROJECT v0.8.10 전투 밸런스 추가 검증
+- [09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md](<09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md>) — REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md
+- [09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt](<09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt>) — REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt
 - [09_development/history/reboot04_g1/CHECKPOINT.txt](<09_development/history/reboot04_g1/CHECKPOINT.txt>) — CHECKPOINT.txt
 - [09_development/history/reboot04_g1/README.md](<09_development/history/reboot04_g1/README.md>) — README.md
 - [09_development/history/reboot04_g2_closeout/CHECKPOINT.md](<09_development/history/reboot04_g2_closeout/CHECKPOINT.md>) — CHECKPOINT.md

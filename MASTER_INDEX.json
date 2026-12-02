@@ -6499,6 +6499,26 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-2dc78f7b4e5982c1c9a3",
+    "path": "07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md",
+    "title": "REBOOT_04_FB_R04_01_04_APPROVED_V01.md",
+    "category": "07_approvals",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "REBOOT_04_FB_R04_01_04_APPROVED_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-9076138004413d3ecf4c",
     "path": "07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md",
     "title": "REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md",
@@ -7351,7 +7371,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "b326bcc38bb815f887b7a67223c2bdefe64bdb4f65b4cefa6f8d8affd79fc674",
+    "derived_sha256": "71359c187b8016bd4c041da28c630495566b67430c0312216db8299b1c81be19",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7376,7 +7396,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
     "source_sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
-    "derived_sha256": "0dee3a5982682cb18ecc9c161b699d9162e9f551ae9115002c6dca122955a949",
+    "derived_sha256": "241944ec24b9d0e55640c7093e2b15219037623798cc863c7b75033d00ffdd36",
     "currency": "현행 열람본",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8168,7 +8188,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "4347c6dc4abf863883745776a3ac035dd8051a1fd9d219a19bfe7194937df2f6",
+    "derived_sha256": "e212817a67695d276a6c980f52eaea0c2ec5fa2ceaa40cb68ff5bee372a7c5c0",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8373,7 +8393,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "f83dd6af4891ea16539521d3996ccece6ef4482f823892066b9af3bc3751db73",
+    "derived_sha256": "c1cc894f499c60ca15bc3d3389d8cd90e613262bca173e649189767afa17d49d",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -18591,6 +18611,26 @@
     "lookup_kind": "document"
   },
   {
+    "id": "KB-NAV-79572de4592bdaa31127",
+    "path": "09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "title": "REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-a9df90947f88bd11a6bb",
     "path": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
     "title": "REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
@@ -18853,6 +18893,466 @@
     "checkpoint_path": "06_codex/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_REGRESSION.txt",
     "lookup_status": "ACTIVE_DEPENDENCY",
     "lookup_kind": "document"
+  },
+  {
+    "id": "KB-NAV-50057b1d7b092e3eaa00",
+    "path": "09_development/returns/reboot04_followup/APPROVAL_AND_BASELINE_VERIFICATION.json",
+    "title": "APPROVAL_AND_BASELINE_VERIFICATION.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "APPROVAL_AND_BASELINE_VERIFICATION.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/APPROVAL_AND_BASELINE_VERIFICATION.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-afda7da98af85c6c9321",
+    "path": "09_development/returns/reboot04_followup/FB_BROWSER_RESULTS.json",
+    "title": "FB_BROWSER_RESULTS.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "FB_BROWSER_RESULTS.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/FB_BROWSER_RESULTS.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7ecf6e4d51ba73a69733",
+    "path": "09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv",
+    "title": "FB_SUPPLEMENTARY_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "FB_SUPPLEMENTARY_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-22c8a573434b8902bc6a",
+    "path": "09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md",
+    "title": "FOLLOWUP_IMPLEMENTATION_REPORT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "FOLLOWUP_IMPLEMENTATION_REPORT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2c864daba345a4e84d5c",
+    "path": "09_development/returns/reboot04_followup/INTEGRITY.json",
+    "title": "INTEGRITY.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "INTEGRITY.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/INTEGRITY.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9b48a44260c436108239",
+    "path": "09_development/returns/reboot04_followup/OFFICIAL_ACCEPTANCE_FOLLOWUP.csv",
+    "title": "OFFICIAL_ACCEPTANCE_FOLLOWUP.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "OFFICIAL_ACCEPTANCE_FOLLOWUP.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/OFFICIAL_ACCEPTANCE_FOLLOWUP.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-870cdc8e73e77fe5fd2d",
+    "path": "09_development/returns/reboot04_followup/REGRESSION.txt",
+    "title": "REGRESSION.txt",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REGRESSION.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/REGRESSION.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8d56660eb89a95f28a6b",
+    "path": "09_development/returns/reboot04_followup/SAVE_CAPACITY_FOLLOWUP.json",
+    "title": "SAVE_CAPACITY_FOLLOWUP.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "SAVE_CAPACITY_FOLLOWUP.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/SAVE_CAPACITY_FOLLOWUP.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2c6a5f98d584cdc86bd8",
+    "path": "09_development/returns/reboot04_followup/SCREEN_EVIDENCE_MANIFEST.json",
+    "title": "SCREEN_EVIDENCE_MANIFEST.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "SCREEN_EVIDENCE_MANIFEST.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/SCREEN_EVIDENCE_MANIFEST.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3f20291bb62200a52f18",
+    "path": "09_development/returns/reboot04_followup/WORKSTREAM_FOLLOWUP.csv",
+    "title": "WORKSTREAM_FOLLOWUP.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "WORKSTREAM_FOLLOWUP.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/WORKSTREAM_FOLLOWUP.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-03513a0ffeb7ee5e624e",
+    "path": "09_development/returns/reboot04_followup/source_delta/REBOOT_04_RUNBOOK.md",
+    "title": "REBOOT_04_RUNBOOK.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_RUNBOOK.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/REBOOT_04_RUNBOOK.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e950ec5c3f17c4c65863",
+    "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-battle.js",
+    "title": "reboot04-battle.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-battle.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-battle.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-74e5f210d2e9e1e3b9ff",
+    "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-rules.js",
+    "title": "reboot04-rules.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-rules.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-rules.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7246a3649e9f8ffd7c1b",
+    "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-transaction.js",
+    "title": "reboot04-transaction.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-transaction.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-transaction.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-019eeba1a3f14e305154",
+    "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-ui.js",
+    "title": "reboot04-ui.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-ui.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-ui.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a66849e2f0cf4c5539a3",
+    "path": "09_development/returns/reboot04_followup/source_delta/dist/reboot04.css",
+    "title": "reboot04.css",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04.css"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/dist/reboot04.css",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7ca3667af733a934cb7c",
+    "path": "09_development/returns/reboot04_followup/source_delta/dist/reboot04/selection-verified.json",
+    "title": "selection-verified.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "selection-verified.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/dist/reboot04/selection-verified.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-28a5a2cc2bae71386667",
+    "path": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-build.py",
+    "title": "reboot04-build.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-build.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-build.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b5f55f8e46b57028464b",
+    "path": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-package.py",
+    "title": "reboot04-package.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-package.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-package.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-cffdea38f8334de21f26",
+    "path": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-verify-selection.py",
+    "title": "reboot04-verify-selection.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-verify-selection.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-verify-selection.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a523eb4d76ad1a1a7e6a",
+    "path": "09_development/returns/reboot04_followup/source_delta/tests/reboot04-capacity.cjs",
+    "title": "reboot04-capacity.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-capacity.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/tests/reboot04-capacity.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-052a31a7b77b4d5ed7f2",
+    "path": "09_development/returns/reboot04_followup/source_delta/tests/reboot04-followup-browser.cjs",
+    "title": "reboot04-followup-browser.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-followup-browser.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/tests/reboot04-followup-browser.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6f6e9b0ef847d1e083df",
+    "path": "09_development/returns/reboot04_followup/source_delta/tests/reboot04.test.cjs",
+    "title": "reboot04.test.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04.test.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_followup/source_delta/tests/reboot04.test.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
   },
   {
     "id": "KB-NAV-914f940e232c96dc375e",
@@ -37475,6 +37975,26 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-cf12fdaa5bca744e3231",
+    "path": "08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md",
+    "title": "REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-cfa809bf74e7e08f4647",
     "path": "08_roadmap/REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V01.md",
     "title": "REBOOT_04_R_INDEPENDENT_REVIEW_PACKET_V01.md",
@@ -38138,6 +38658,46 @@
     "player_disclosure": "공개 승인 확인 필요",
     "lookup_status": "HISTORICAL",
     "lookup_kind": "document"
+  },
+  {
+    "id": "KB-NAV-923f0298d90a5b57d128",
+    "path": "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md",
+    "title": "REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-992fddf49fbf0f00f036",
+    "path": "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt",
+    "title": "REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
   },
   {
     "id": "KB-NAV-621bf28a9fe5b6579c07",

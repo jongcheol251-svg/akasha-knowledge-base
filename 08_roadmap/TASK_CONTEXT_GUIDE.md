@@ -95,3 +95,9 @@ D06의 EV 계산·실전 시뮬레이션 지표는 [전투 효과 가치 기준 
 
 - [G8 최종 승인](../07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [구현 지시](../09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [패키지·기준 검증](../09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json)
 - [개발 검수 보고](../09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](../09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](../09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv) · [실행 안내](../09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md)
+
+## REBOOT 04 후속 실제 구현
+
+- [후속 승인](../07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) · [실제 지시](../09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md) · [후속 검수](../09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md) · [작업 단위](../09_development/returns/reboot04_followup/WORKSTREAM_FOLLOWUP.csv)
+- [공식 검수 대응](../09_development/returns/reboot04_followup/OFFICIAL_ACCEPTANCE_FOLLOWUP.csv) · [보충 12종](../09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv) · [무결성](../09_development/returns/reboot04_followup/INTEGRITY.json)
+- [FB-R04-05~08 별도 상세 기획](REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md)

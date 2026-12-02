@@ -787,6 +787,11 @@
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
     },
     {
+      "path": "07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "FB-R04-01~04 총감독 직접 승인 및 적용 기준"
+    },
+    {
       "path": "07_approvals/REBOOT_04_F_F1_BOUNDARY_APPROVED_V02.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1302,6 +1307,11 @@
       "scope": "공식 D01~D06 검수 축. 구 유물·초상화 기대값은 F/R/E5 오버레이 적용"
     },
     {
+      "path": "09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "총감독 승인 및 G8 실행 근거에 따른 후속 실제 구현 방향"
+    },
+    {
       "path": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "총감독 승인 이후 REBOOT 04 실제 구현 지시와 고정 근거"
@@ -1370,6 +1380,121 @@
       "path": "09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_REGRESSION.txt",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "03.2 실행 증빙, 자산 감사 또는 이전 경로/검증 후속 대조용. 실제 실행과 정적 감사 분리"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/APPROVAL_AND_BASELINE_VERIFICATION.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/FB_BROWSER_RESULTS.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/INTEGRITY.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/OFFICIAL_ACCEPTANCE_FOLLOWUP.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/REGRESSION.txt",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/SAVE_CAPACITY_FOLLOWUP.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/SCREEN_EVIDENCE_MANIFEST.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/WORKSTREAM_FOLLOWUP.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/REBOOT_04_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-battle.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-rules.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-transaction.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/dist/js/reboot04-ui.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/dist/reboot04.css",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/dist/reboot04/selection-verified.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-build.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-package.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/scripts/reboot04-verify-selection.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/tests/reboot04-capacity.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/tests/reboot04-followup-browser.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
+    },
+    {
+      "path": "09_development/returns/reboot04_followup/source_delta/tests/reboot04.test.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "후속 개발 실제 변경 소스 또는 구현·검수 증거"
     },
     {
       "path": "09_development/returns/reboot04_g2/G1_KB_REGISTRATION_VALIDATION_V01.json",
@@ -6766,5 +6891,20 @@
     "font_completion_case": "G6-PLAN-05",
     "font_candidate_result": "PASS",
     "release_state": "PENDING_NOT_COMPLETE"
+  },
+  "reboot04_followup_ui": {
+    "prior_candidate_commit": "78e07c283d033687111f43237944a08c4792441f",
+    "approval": "07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md",
+    "directive": "09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "checkpoint": "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md",
+    "planning_backlog": "08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md",
+    "runtime_report": "09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md",
+    "workstreams": "09_development/returns/reboot04_followup/WORKSTREAM_FOLLOWUP.csv",
+    "fb_tests": "09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv",
+    "official_tests": "09_development/returns/reboot04_followup/OFFICIAL_ACCEPTANCE_FOLLOWUP.csv",
+    "integrity": "09_development/returns/reboot04_followup/INTEGRITY.json",
+    "font_gate": "G6-PLAN-05_PASS_DEVELOPMENT_CANDIDATE",
+    "candidate_state": "W11_BLOCKED_REMAINING_APPROVED_IMPLEMENTATION",
+    "planning_addendum_state": "NOT_AUTHORIZED_FOR_IMPLEMENTATION"
   }
 }

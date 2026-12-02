@@ -32,3 +32,5 @@
 [D06 EVS 원문](03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md) · [현행 적용 범위](CLAUSE_OVERLAYS.md)
 
 - [G8 최종 승인](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [REBOOT 04 실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [구현·검수 보고](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv)
+
+- [FB-R04-01~04 승인](07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) · [후속 실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md) · [후속 보고](09_development/returns/reboot04_followup/FOLLOWUP_IMPLEMENTATION_REPORT.md) · [보충12](09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv) · [FB05~08 별도 상세 기획](08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md)

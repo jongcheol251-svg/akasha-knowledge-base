@@ -1,0 +1,135 @@
+:root {
+  --r04-ui: "IBM Plex Sans KR", "Noto Serif KR", sans-serif;
+  --r04-serif: "Noto Serif KR", "IBM Plex Sans KR", serif;
+  --r04-tactical: "Chakra Petch", "IBM Plex Sans KR", "Noto Serif KR", sans-serif;
+  --r04-system: "D2Coding", "IBM Plex Sans KR", "Noto Serif KR", monospace;
+}
+body, .title-menu, .title-button, .monitor-body, .dock, #far-menu {
+  font-family: var(--r04-ui);
+  font-weight: 400;
+}
+.monitor-body h1, .monitor-body .line.narration { font-family: var(--r04-serif); font-weight: 600; }
+.monitor-body .line.narration { font-weight: 500; }
+.monitor-body .line.speech { font-family: var(--r04-ui); font-weight: 400; }
+.monitor-body .speaker, .r04-name { font-family: var(--r04-ui); font-weight: 600; }
+.monitor-body .line.system, .slot-number, .monitor-footer, .room-indicator, #far-status {
+  font-family: var(--r04-system);
+  font-weight: 400;
+}
+.monitor-header, .r04-heading, .r04-number { font-family: var(--r04-tactical); font-weight: 400; }
+.r04-damage { font-family: var(--r04-tactical); font-weight: 700; }
+body .monitor-body, body #far-menu, body .r04-battle { font-synthesis: none; }
+
+
+.r04-battle {
+  width:min(100%,1120px); box-sizing:border-box; min-width:0; margin-inline:auto; padding:.75rem;
+  color:#e2e7e9; font:400 1rem/1.45 var(--r04-ui); overflow-wrap:anywhere;
+}
+.r04-battle *, .r04-save-menu * { box-sizing:border-box; }
+.r04-battle h1,.r04-battle h2,.r04-battle h3,.r04-battle p { margin:0; }
+.r04-battle h2 { color:#a2c6db; font:600 .95rem/1.25 var(--r04-ui); margin-block-end:.45rem; }
+.r04-battle h3 { font-size:.95rem; }
+.r04-header { border-block-end:2px solid #83aec9; align-items:baseline; min-height:0; padding:.45rem 0; }
+.r04-header h1 { font-family:var(--r04-serif); font-weight:600; }
+.r04-heading { font-size:1.4rem; color:#e8c88a; }
+.r04-operation {
+  display:flex; gap:.65rem; align-items:center; margin-block:.6rem; height:4.5rem;
+  padding:.35rem .65rem; border:1px solid #66577c; background:#1e1d32; min-width:0;
+}
+.r04-operation h2 { margin:0; font-family:var(--r04-tactical); color:#dbc5ff; }
+.r04-operation img,.r04-operator img { width:2.9rem; aspect-ratio:1; object-fit:contain; }
+.r04-operation-copy { max-height:100%; overflow:auto; min-width:0; font-size:.87rem; }
+.r04-operation-copy strong { font-weight:600; }
+.r04-enemies,.r04-party,.r04-operator,.r04-log,.r04-hand,.r04-analysis {
+  min-width:0; border:1px solid #4f6374; background:#101e2c; padding:.5rem;
+}
+.r04-enemies h2 { text-align:center; }
+.r04-enemy-row { display:flex; flex-wrap:wrap; gap:.45rem; justify-content:center; }
+.r04-enemy { width:min(12.5rem,100%); }
+.r04-enemy,.r04-agent { min-width:0; position:relative; border:1px solid #526c88; padding:.35rem; background:#132334; }
+.r04-enemy-portrait {
+  display:block; aspect-ratio:1; width:min(100%,5.5rem); margin:.28rem auto;
+  background:#101922; border:1px solid #536b7b;
+}
+.r04-enemy-portrait img { width:100%; height:100%; object-fit:contain; }
+.r04-intent,.r04-card-condition,.r04-notice { color:#f0d49d; }
+.r04-arena { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:.5rem; margin-block:.5rem; }
+.r04-party-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.4rem; }
+.r04-agent[data-selected=true] { border-color:#e8c88a; }
+.r04-agent[data-ko=true],.r04-enemy[data-ko=true] { border-style:dotted; }
+.r04-empty-agent { min-height:2.2rem; border:1px dashed #425463; padding:.38rem; color:#a2b7c6; }
+.r04-operator { border-color:#766299; }
+.r04-operator h2,.r04-operator-status { color:#dbc5ff; }
+.r04-operator img { float:inline-end; margin-inline-start:.4rem; }
+.r04-operator-reason,.r04-ability-info { margin-block:.22rem; font-size:.85rem; }
+.r04-unit-actions { margin-block-start:.25rem; min-height:44px; display:grid; grid-template-columns:minmax(0,max-content); }
+.r04-unit-actions button { grid-area:1/1; }
+.r04-unit-actions button[hidden] { display:block; visibility:hidden; }
+.r04-battle [data-eligible=true] { outline:2px solid #b2e6ff; outline-offset:-2px; }
+.r04-battle [data-drop=valid] { outline:2px dashed #a6d9f8; outline-offset:-2px; }
+.r04-battle [data-drop=valid][data-hover=true] { outline:3px solid #daf4ff; box-shadow:inset 0 0 0 3px #245173; }
+.r04-battle [data-drop=invalid][data-hover=true] { outline:2px dashed #e9ae83; outline-offset:-2px; }
+.r04-drop-mark {
+  display:block; min-height:1.15rem; margin-block:.12rem; color:#bfe8ff; pointer-events:none;
+  font:400 .74rem/1.2 var(--r04-ui);
+}
+.r04-log,.r04-save-menu { font-family:var(--r04-system); }
+.r04-log-bar { display:flex; gap:.6rem; flex-wrap:wrap; align-items:center; }
+.r04-log-bar h2 { margin:0; }
+.r04-log-bar p { flex:1 1 8rem; }
+.r04-log ol { padding-inline-start:1.65rem; margin:.35rem 0 0; font-size:.84rem; }
+.r04-log-pop { position:relative; }
+.r04-log-pop summary { cursor:pointer; }
+.r04-log-pop ol {
+  position:absolute; z-index:3; inset-inline-end:0; width:min(72vw,25rem); max-height:10rem; overflow:auto;
+  background:#101e2c; color:#f3f6fb; border:1px solid #8ea5bb; padding-block:.55rem;
+}
+.r04-notice { min-height:1.4rem; }
+.r04-battle button,.r04-save-menu button { min-height:44px; }
+.r04-battle button:focus-visible,.r04-save-menu button:focus-visible { outline:2px solid #a6e3ff; outline-offset:1px; }
+.r04-hand-analysis { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); gap:.5rem; }
+.r04-analysis { min-height:13rem; height:100%; max-height:15.5rem; overflow:auto; }
+.r04-analysis h3 { margin-block-end:.25rem; }
+.r04-analysis-body p { margin-block:.24rem; }
+.r04-card-effect { white-space:pre-wrap; }
+.r04-analysis-meta,.r04-input-hint { color:#b1d5e8; font-size:.87rem; }
+.r04-analysis-actions,.r04-save-actions { display:flex; flex-wrap:wrap; gap:.35rem; margin-block-start:.35rem; }
+.r04-slots { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:.3rem; }
+.r04-controls { margin-block-start:.45rem; }
+.r04-slot { min-height:44px; min-width:0; background:#101e2c; border:1px solid #526c88; }
+.r04-slot button { width:100%; height:100%; padding:.24rem; white-space:normal; }
+.r04-card button {
+  display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; align-items:start;
+  gap:.25rem; font-size:.9rem; touch-action:none; user-select:none;
+}
+.r04-card button .r04-name { line-height:1.2; }
+.r04-card button[data-usable=false] { border-style:dashed; color:#b4c9d5; }
+.r04-card button[data-upgrade=true] .r04-name,.r04-analysis [data-upgrade=true] { color:#a5e6ab; }
+.r04-card button[aria-pressed=true] { border-color:#cceeff; }
+.r04-card img { grid-column:1/-1; width:100%; height:clamp(27px,5.4vw,64px); object-fit:contain; pointer-events:none; }
+.r04-save-menu { width:min(610px,calc(100% - 1rem)); max-height:90vh; }
+.r04-save-menu::backdrop { background:#06101bd9; }
+.r04-save-row { display:flex; gap:.4rem; flex-wrap:wrap; align-items:center; padding-block:.18rem; }
+.r04-save-row span { min-width:6em; }
+.r04-save-menu label { display:inline-flex; align-items:center; gap:.3rem; padding:.3rem; }
+.r04-replay button { margin:.3rem .25rem .3rem 0; }
+
+@media(max-width:680px){
+  .r04-battle { padding:.4rem; }
+  .r04-operation { gap:.3rem; padding:.3rem; }
+  .r04-operation img { width:2rem; }
+  .r04-arena,.r04-hand-analysis { grid-template-columns:minmax(0,1fr); gap:.33rem; }
+  .r04-enemy { flex:1 1 6rem; max-width:9rem; }
+  .r04-enemy-portrait { width:min(100%,3.6rem); }
+  .r04-slot button { font-size:.76rem; }
+  .r04-card button { display:flex; flex-wrap:wrap; align-content:flex-start; }
+  .r04-card button .r04-name { flex:1 0 100%; }
+  .r04-analysis { display:none; height:13rem; min-height:0; }
+  .r04-hand-analysis[data-detail=true] .r04-hand { display:none; }
+  .r04-hand-analysis[data-detail=true] .r04-analysis { display:block; }
+  .r04-battle[data-dragging=true] .r04-analysis {
+    display:block; position:fixed; inset:auto .4rem .4rem; z-index:4; height:auto; max-height:7rem;
+    overflow:hidden; border-color:#a6e3ff; pointer-events:none;
+  }
+  .r04-battle[data-dragging=true] .r04-analysis h2,.r04-battle[data-dragging=true] .r04-analysis-meta { display:none; }
+}

@@ -93,3 +93,13 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 |---|---|---|
 | [G8-FINAL-01~03](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) §1~2 · [실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) | G0~G8 기획 마감. 앞의 G8 초안 검토 대기·실제 구현 승인 대기를 채택·구현 승인으로 오버레이 | 기존 초안과 산출물의 원래 DRAFT/DESIGN_REVIEW_ONLY/NOT_RUN 기록과 정책 보존. PR #13 승인/병합은 신규 PR에 적용하지 않는다 |
 | [실제 검수 결과](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [W01~W11 실측](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) | 기준 MONITOR 보호 및 별도 개발 후보. 공식 서체4종 실장·G6-PLAN-05 후보 PASS, 적 1024×1024 원본 공간 확인 | W02~W08 일부 및 W10 통합 미완료, W11 완료 차단. 적 예시 제외 및 전환 연구 대기. 실제 출시와 REBOOT 05 별도 승인 |
+
+## FB-R04-01~04 전투 UI 후속 승인
+
+| 후속 근거 | 현행 적용 | 보존 |
+|---|---|---|
+| [FB-R04-01](07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) | 적 중앙 상단, AGENT 2×2 및 독립 OPERATOR, 고정 OPERATION, 컴팩트 로그와 전체 열람, HAND/ANALYSIS | 15슬롯과 적 1024×1024 원본 공간. 승인 표기·역할·표현 유지 |
+| [FB-R04-02](07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) | 클릭/탭 조회 및 부적격 분석. 명시 사용·유효 대상 확정만 판정 | 04-C·G-S·G-DR의 비용·수동 대상·필수 단계 유지 |
+| [FB-R04-03](07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) | G5-D01 B 중립 박스 조항을 실제 적/아군 패널 드롭으로 대체. 자동 효과의 원래 대상은 패널 위치와 독립 | 기존 승인 원문과 구 기대값을 역사로 보존, 무작위·범위·대상·단계 유지 |
+| [FB-R04-04](07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md) · [보충 검수](09_development/returns/reboot04_followup/FB_SUPPLEMENTARY_RESULTS.csv) | 드래그 적격·현재 패널 강조, ANALYSIS 및 취소/이탈 정리. 실제 확정에서 재검사 | 표현은 비용/RNG 미소비. 기존 전체 효과와 저장 계약 유지. W11 BLOCKED |
+| [FB-R04-05~08](08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md) | 별도 상세 기획 목록에만 등록 | 제작·원고·아트·실제 구현 및 단계 확정 대기 |
