@@ -1,0 +1,12 @@
+workstream,status,verified,remaining,evidence
+W01,PASS,"KB 인용24/패키지5와 이전 HTML·ZIP, 기준 파일222 보존.",기준 manifest 과거 차이 보존.,APPROVAL_AND_BASELINE_VERIFICATION.json; INTEGRITY.json
+W02,PARTIAL,루이 순발력 기본치 초과 및 카드 피해·연타·방어·상태·드로우 확장.,피해 전담/KO/반응 및 적 특수 전수 미완료.,REGRESSION.txt
+W03,PARTIAL,"S05/S06 거래 포트, 권위 단계·예산·저장 복원과 조회 비소비.",전체 선택·큐·거래 실전 및 S18 전수 미완료.,REGRESSION.txt
+W04,PARTIAL,"24종·48판본 도달과 G5 원문 입력 대조, 1~4 AGENT/복수 적.",나머지 299/584·패시브24·스타터/기믹/적 전수 미완료.,source_delta/dist/reboot04/selection-verified.json
+W05,PARTIAL,"S05 최소0, S06 Cr20/HP5 실제 거래 명령과 복원/중복차단.",S18 통합 및 신109/145 효과·획득·도감/지참·밴 미완료.,REGRESSION.txt
+W06,PARTIAL,루이 발동 지원 및 잔량·쿨다운·소진·승인 REMOTE 원고와 프레임.,루이 해체 분석은 조회만. 다른 11 항목·OP11 장착·통신/귀환 전수 미완료.,FB_BROWSER_RESULTS.json
+W07,PARTIAL,"FB01~04 화면·조회·명시 사용·패널 드롭·터치 피드백, 되감기 CARD 선행.",기믹10·어검방진·공용 선택 및 미연결 카드/입력 전수 미완료.,FB_SUPPLEMENTARY_RESULTS.csv
+W08,PARTIAL,승인 아트와 E5 프레임 실제 표시. 적 1024 수용. 승인 이미지541 바이트 대조.,표정·VFX·다른 적 전수 미완료. 새 적 전환 연구 상태 및 예시 제외.,FB_BROWSER_RESULTS.json; INTEGRITY.json
+W09,PASS,"서체4종 실제 글리프·굵기·320/200%, TTF7/OFL4 및 외부망0 재검증.",전체 통합에서 회귀 재검수.,FB_BROWSER_RESULTS.json
+W10,PARTIAL,"64시드, 확장 편성, 지원·통신, 무손실 복원·11슬롯·stale 탭.",전체 다층·정산·장문 통신 및 통합 최악치 미실측.,SAVE_CAPACITY_FOLLOWUP.json
+W11,BLOCKED,"후속 HTML/ZIP과 브라우저 세 환경, Node269 성공.",W02~W08·W10 잔여 필수 기능/검수.,INTEGRITY.json; OFFICIAL_ACCEPTANCE_FOLLOWUP.csv

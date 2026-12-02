@@ -1,0 +1,587 @@
+{
+  "command": "node tests/reboot04-capacity.cjs SAVE_CAPACITY_DEVELOPMENT.json",
+  "environment": "v24.22.3",
+  "count": 64,
+  "maxPlainUTF8": 163542,
+  "maxPersistedUTF8": 32046,
+  "limit": 32768,
+  "failures": [],
+  "samples": [
+    {
+      "profile": "prior",
+      "seed": 241202,
+      "rawPeak": 31208,
+      "encodedPeak": 31208,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241203,
+      "rawPeak": 28787,
+      "encodedPeak": 28787,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241204,
+      "rawPeak": 28031,
+      "encodedPeak": 28031,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241205,
+      "rawPeak": 42997,
+      "encodedPeak": 32046,
+      "ticks": 7,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241206,
+      "rawPeak": 30684,
+      "encodedPeak": 30684,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241207,
+      "rawPeak": 27775,
+      "encodedPeak": 27775,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241208,
+      "rawPeak": 27787,
+      "encodedPeak": 27787,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241209,
+      "rawPeak": 30941,
+      "encodedPeak": 30941,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241210,
+      "rawPeak": 29042,
+      "encodedPeak": 29042,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241211,
+      "rawPeak": 30949,
+      "encodedPeak": 30949,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241212,
+      "rawPeak": 41444,
+      "encodedPeak": 28908,
+      "ticks": 7,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241213,
+      "rawPeak": 29054,
+      "encodedPeak": 29054,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241214,
+      "rawPeak": 28018,
+      "encodedPeak": 28018,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241215,
+      "rawPeak": 28000,
+      "encodedPeak": 28000,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241216,
+      "rawPeak": 28790,
+      "encodedPeak": 28790,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241217,
+      "rawPeak": 27793,
+      "encodedPeak": 27793,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241218,
+      "rawPeak": 31217,
+      "encodedPeak": 31217,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241219,
+      "rawPeak": 30698,
+      "encodedPeak": 30698,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241220,
+      "rawPeak": 33129,
+      "encodedPeak": 31168,
+      "ticks": 6,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241221,
+      "rawPeak": 30699,
+      "encodedPeak": 30699,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241222,
+      "rawPeak": 27191,
+      "encodedPeak": 27191,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241223,
+      "rawPeak": 30954,
+      "encodedPeak": 30954,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241224,
+      "rawPeak": 30700,
+      "encodedPeak": 30700,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241225,
+      "rawPeak": 30701,
+      "encodedPeak": 30701,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241226,
+      "rawPeak": 29033,
+      "encodedPeak": 29033,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241227,
+      "rawPeak": 26936,
+      "encodedPeak": 26936,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241228,
+      "rawPeak": 31237,
+      "encodedPeak": 31237,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241229,
+      "rawPeak": 26933,
+      "encodedPeak": 26933,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241230,
+      "rawPeak": 30868,
+      "encodedPeak": 30868,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241231,
+      "rawPeak": 27765,
+      "encodedPeak": 27765,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241232,
+      "rawPeak": 28794,
+      "encodedPeak": 28794,
+      "ticks": 4,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "prior",
+      "seed": 241233,
+      "rawPeak": 30977,
+      "encodedPeak": 30977,
+      "ticks": 5,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241202,
+      "rawPeak": 60652,
+      "encodedPeak": 30809,
+      "ticks": 8,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241203,
+      "rawPeak": 150991,
+      "encodedPeak": 30318,
+      "ticks": 23,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241204,
+      "rawPeak": 97514,
+      "encodedPeak": 30818,
+      "ticks": 17,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241205,
+      "rawPeak": 79937,
+      "encodedPeak": 31397,
+      "ticks": 12,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241206,
+      "rawPeak": 163542,
+      "encodedPeak": 28651,
+      "ticks": 24,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241207,
+      "rawPeak": 100198,
+      "encodedPeak": 30813,
+      "ticks": 18,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241208,
+      "rawPeak": 59895,
+      "encodedPeak": 30847,
+      "ticks": 8,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241209,
+      "rawPeak": 128277,
+      "encodedPeak": 28643,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241210,
+      "rawPeak": 100368,
+      "encodedPeak": 30890,
+      "ticks": 18,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241211,
+      "rawPeak": 81698,
+      "encodedPeak": 30795,
+      "ticks": 12,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241212,
+      "rawPeak": 149768,
+      "encodedPeak": 31466,
+      "ticks": 23,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241213,
+      "rawPeak": 102148,
+      "encodedPeak": 30815,
+      "ticks": 19,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241214,
+      "rawPeak": 61957,
+      "encodedPeak": 30803,
+      "ticks": 8,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241215,
+      "rawPeak": 128118,
+      "encodedPeak": 30304,
+      "ticks": 19,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241216,
+      "rawPeak": 117843,
+      "encodedPeak": 30889,
+      "ticks": 21,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241217,
+      "rawPeak": 65344,
+      "encodedPeak": 30810,
+      "ticks": 9,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241218,
+      "rawPeak": 130001,
+      "encodedPeak": 31463,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241219,
+      "rawPeak": 115127,
+      "encodedPeak": 30808,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241220,
+      "rawPeak": 80653,
+      "encodedPeak": 30823,
+      "ticks": 12,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241221,
+      "rawPeak": 130114,
+      "encodedPeak": 31445,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241222,
+      "rawPeak": 117165,
+      "encodedPeak": 30889,
+      "ticks": 21,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241223,
+      "rawPeak": 81128,
+      "encodedPeak": 30843,
+      "ticks": 13,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241224,
+      "rawPeak": 128719,
+      "encodedPeak": 28636,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241225,
+      "rawPeak": 95894,
+      "encodedPeak": 30816,
+      "ticks": 16,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241226,
+      "rawPeak": 84530,
+      "encodedPeak": 31387,
+      "ticks": 14,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241227,
+      "rawPeak": 132212,
+      "encodedPeak": 30306,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241228,
+      "rawPeak": 96840,
+      "encodedPeak": 30816,
+      "ticks": 17,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241229,
+      "rawPeak": 62576,
+      "encodedPeak": 30846,
+      "ticks": 8,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241230,
+      "rawPeak": 126004,
+      "encodedPeak": 30304,
+      "ticks": 19,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241231,
+      "rawPeak": 97454,
+      "encodedPeak": 30816,
+      "ticks": 17,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241232,
+      "rawPeak": 81537,
+      "encodedPeak": 30830,
+      "ticks": 12,
+      "result": "win",
+      "failure": null
+    },
+    {
+      "profile": "expanded",
+      "seed": 241233,
+      "rawPeak": 129366,
+      "encodedPeak": 30315,
+      "ticks": 20,
+      "result": "win",
+      "failure": null
+    }
+  ]
+}

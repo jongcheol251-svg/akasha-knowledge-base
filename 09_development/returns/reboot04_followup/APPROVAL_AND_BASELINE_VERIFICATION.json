@@ -1,0 +1,42 @@
+{
+  "zip_sha256": "617be7eae9da9e2779283f3f50ee7705f23685d55e8f56d8029746d721d88853",
+  "members": {
+    "07_approvals/REBOOT_04_FB_R04_01_04_APPROVED_V01.md": "f6b384b14609ed9e126d7afeb80c8b38db6b5492908bdd17c773b151fb94ec21",
+    "09_development/checkpoint/REBOOT_04_CODEX_FOLLOWUP_UI_IMPLEMENTATION_DIRECTIVE_V01.md": "87c0764c7ee081a2f13c3406f0f4d700e888d8ed200325466de6775519eadb78",
+    "08_roadmap/REBOOT_04_FB_R04_05_08_PLANNING_BACKLOG_V01.md": "1e59ca31146664aa666afb622e74157f3be5da54c2e2360a197cbf0e70f059d1",
+    "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_CHECKPOINT_V01.md": "f332ad23efd9430ac2cdd592b37b21c0595d6ecd091242c9a31c0459b20a03a1",
+    "09_development/history/reboot04_followup/REBOOT_04_FB_R04_FOLLOWUP_SHA256SUMS_V01.txt": "fe792df004d7f0e85648da711dff22a279d6473ad614417a36938a472d5271df"
+  },
+  "checksum_rows": 4,
+  "base_main": "f210de5ec8c2a8bdf9d882ef7a189f35e2643b80",
+  "prior_head": "78e07c283d033687111f43237944a08c4792441f",
+  "prior_tree": "735f80b6008cde81d73acdee52d532bb06476bad",
+  "fixed_blobs": {
+    "CORE_CONTEXT.md": "5683546c3d3343e64c6f7b5905ae7808c5599040",
+    "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md": "5c5e27d09f15ec0015a14a96d11518091711c070",
+    "07_approvals/REBOOT_04_C_TACTICAL_CARD_UI_APPROVED_V04.md": "88720b9a903fdd6d82afb77a8f38752a5392d7a1",
+    "07_approvals/REBOOT_04_E_E1_OPERATOR_UI_APPROVED_V01.md": "d3003c4ad3835dffd4bdfef10efdc3f36c1fe81a",
+    "07_approvals/REBOOT_04_E_E6_INTEGRATION_APPROVED_V02.md": "fee18bf1258fec3cb5539405c04183664eef7fd6",
+    "07_approvals/REBOOT_04_G_COMMON_SELECTION_UI_APPROVED_V01.md": "1093f10720a3c1665d0b1635b964be692421da96",
+    "07_approvals/REBOOT_04_G_CARD_DRAG_DROP_APPROVED_V01.md": "1f240df764480a3cfc8db5fc84693d2a26d78b2c",
+    "08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md": "7e91ffcf9a4955ff0a7b12d0b320904d41813e03",
+    "07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md": "098f8b9ae5182feccf65e99d0d33ec4a0e0d8c6f",
+    "09_development/returns/reboot04_g5/G5_VALIDATION_PLAN_V01.md": "09007d62bb5e91d2a6538fcce43cfcd4daba0d0a",
+    "09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md": "be23c47accd64e6bae249f39b62dfd5c891126c3",
+    "09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv": "71d5cb9e135ddbae16cd342ddda982365b38564e",
+    "09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv": "a0832102d1cce9c004113deb7afec2f39a617a5c",
+    "09_development/returns/reboot04_implementation/source_delta/dist/js/reboot04-ui.js": "42ce0816c63a823fe12754444401b37a59c3ded1",
+    "09_development/returns/reboot04_implementation/source_delta/dist/reboot04.css": "d5793167b31e233c0a71eec337dea82b586c7b43",
+    "05_scenarios/approved/prologue_original/prologue.readable.md": "6122ac89a26618ad053632a6246eeb0ff0b500a2",
+    "05_scenarios/approved/SHIP_SCRIPTS.md": "cb9df6c1cc414323e382ed1eeef7e3fce9271203",
+    "09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md": "11c1aa8ad3343ca439d811dea9de25a3b6278e1e",
+    "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv": "f37d4c009bd5c665eb7d1653485368d4e39bdb98",
+    "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv": "0286a681a7a3c284208e6bc6860c74ebffe49080",
+    "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv": "4b1fad730fdd4f26c244ceb90fd10378a230dcff",
+    "09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md": "74aec32634afda89ae33944e5bdf4d5e92da8754",
+    "09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv": "66381dbdc5286c27490d7b439af71e79a83f642d",
+    "09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv": "d160794e5bb3217c90658e7afd124dc7d20374b6"
+  },
+  "prior_source_sha256": "3ae47ae4a9e4eff0fda5b40a455df502d621718e7b872bd3c934e184a84b6ede",
+  "prior_offline_sha256": "cb7c058d17cfb59f3a0f516fd87084cf9a2131ba0839691225ebccd53f001668"
+}
