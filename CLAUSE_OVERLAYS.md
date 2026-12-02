@@ -69,3 +69,11 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 | [G5-D01 B](07_approvals/REBOOT_04_G_G5_D01_COMMON_DROP_APPROVED_V01.md) | G5-DEC-01 해결. 광역·무작위·무대상 **본 사용** 전용 중립 드롭 영역을 승인. 기존 클릭과 단일 적/아군/자신 스프라이트 및 실제 엔진 대상 선정을 유지 | [당시 분석](09_development/returns/reboot04_g5/G5_SELECTION_INPUT_CONTRACT_V01.md)의 클릭만 유지 조항을 이 범위에서 대체. 임계값·치수·위치·실제 입력 및 장식 간섭 기술 검수. 지원 드래그·신규 패드는 승인 범위 외 |
 | [G5 최종 채택](07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md) · [상세](08_roadmap/REBOOT_04_G_G5_UI_INPUT_INTEGRATION_DRAFT_V01.md) | 어검방진 수량→자신 포함 유효 아군 순서 유지. 사용 전후 필수 선택·재검사·취소·멱등·비용·잠금 유지 | G5-T01~08 및 G5-T02-B01~03, G5-T07-B01 채택 NOT_RUN. 과거 역순 예시는 실제 충돌 시 조건부. G5-COND-01/02, G-OPEN-02, G4-COND-01, G-OPEN-17 유지 |
 | [G6 전수 대조](09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md) | E5 126 모두, UI 7 모두 SHA-256 일치 로컬 확인. G4 당시 E5 42/84 기록 보존. 원본과 배포 상태는 독립 | 기존 승인 원문·효과·수치·대사·자산 보존. 실제 배포·코드·UI 실행 NOT_RUN. 표현/입력·저장 경계 G7 및 G8에 연결 |
+
+## G6 최종 승인과 후속 적용
+
+| 근거 | 현행 적용 | 연결·검수 |
+|---|---|---|
+| [G6-D01/D02 A](07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md) · [최종 채택](07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md) | 신규 실제 음원·추가 VFX 채택은 별도 후속. E5, F4/F5·TFX, 수치·프레임·로그·광원·텍스트/파형 유지. | 이전 [G6 반환](09_development/returns/reboot04_g6/G6_TECHNICAL_REVIEW_V01.md)의 선택안 중 A를 적용. 음향·VFX는 판정/RNG와 독립. 포트레잇126/UI7 로컬 일치와 실제 배포 분리 |
+| 적 포트레잇 직접 지시 §1~3 | 적 UI에 **1024×1024 원본을 수용하는 공간** 필수. 정사각 원본 비율과 적 정보·입력의 공존을 G5/G6과 연결 | G6-ENEMY-T01~03 채택 NOT_RUN. 제작 중 원본과 트리거·지속·우선·복귀·KO/저장 세부는 연구/승인 대기. 설명용 예시 제외 및 아군 F4 자동 전용 없음 |
+| [G6 채택 명세](08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md) · [G7 기술 분석](09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md) | G6-PLAN-01~08과 추가 적3 채택, 신규 저장 G7-T01~12는 제안. G1-D06/F5/G3-D01/G4-D02/G5 B안 유지 | 구 캠페인·개발 fixture·신규 규칙 저장 분리. Q18/C06·설정·재생·동시 탭 및 저장 경계 기술 이관. 36행·공식 검수·원본 ART-04/역사 실패 보존 |

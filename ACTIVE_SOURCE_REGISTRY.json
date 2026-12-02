@@ -917,6 +917,16 @@
       "scope": "총감독 G5 직접 승인 및 최종 채택 원문"
     },
     {
+      "path": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "G6 총감독 직접 지시 및 최종 승인 원문"
+    },
+    {
+      "path": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "G6 총감독 직접 지시 및 최종 승인 원문"
+    },
+    {
       "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1107,9 +1117,19 @@
       "scope": "채택된 G5 상세 명세 및 승인된 G6 분석 요청"
     },
     {
+      "path": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 채택 명세 또는 승인된 G7 분석 요청 원문"
+    },
+    {
       "path": "08_roadmap/REBOOT_04_G_G6_CODEX_PREANALYSIS_REQUEST_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "채택된 G5 상세 명세 및 승인된 G6 분석 요청"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G6 채택 명세 또는 승인된 G7 분석 요청 원문"
     },
     {
       "path": "08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md",
@@ -1580,6 +1600,66 @@
       "path": "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G6 읽기 전용 정적 분석 및 G5 승인 등록 근거"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_REGRESSION_TEST_INDEX_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_RNG_AND_TRANSACTION_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 정적 분석 또는 G6 등록 검증"
     },
     {
       "path": "10_asset_index/ASSETS.json",
@@ -6382,5 +6462,43 @@
       "G4-COND-01",
       "G-OPEN-17"
     ]
+  },
+  "g6_closeout_g7_analysis": {
+    "direct_decision": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
+    "final_approval": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
+    "request": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "g6_status": "APPROVED",
+    "g6_d01": "A",
+    "g6_d02": "A",
+    "g6_audio_and_additional_vfx": "ACTUAL_ASSETS_DEFERRED",
+    "enemy_portrait_source_pixels": [
+      1024,
+      1024
+    ],
+    "enemy_portrait_space_required": true,
+    "enemy_portrait_transitions": "IN_RESEARCH_AWAITING_APPROVAL",
+    "enemy_portrait_example_assets": "EXCLUDED",
+    "g6_planned_tests": 8,
+    "g6_enemy_planned_tests": 3,
+    "g7_proposed_tests": 12,
+    "g1_preserved_tests": 152,
+    "g_open_tracking_rows": 36,
+    "g7_status": "STATIC_PREANALYSIS_READY_FOR_DESIGN_REVIEW",
+    "runtime_status": "NOT_RUN",
+    "registration": "09_development/returns/reboot04_g7/G6_KB_REGISTRATION_VALIDATION_V01.json",
+    "analysis_routes": {
+      "chatgpt_handoff": "09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md",
+      "conflicts_and_open_items": "09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv",
+      "legacy_save_compatibility_mapping": "09_development/returns/reboot04_g7/G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv",
+      "regression_test_index": "09_development/returns/reboot04_g7/G7_REGRESSION_TEST_INDEX_V01.csv",
+      "rng_and_transaction_mapping": "09_development/returns/reboot04_g7/G7_RNG_AND_TRANSACTION_MAPPING_V01.csv",
+      "save_boundary_and_replay_mapping": "09_development/returns/reboot04_g7/G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv",
+      "save_schema_contract": "09_development/returns/reboot04_g7/G7_SAVE_SCHEMA_CONTRACT_V01.md",
+      "state_field_mapping": "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv",
+      "storage_capacity_and_compatibility_review": "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md",
+      "technical_review": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
+      "validation_plan": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md"
+    }
   }
 }
