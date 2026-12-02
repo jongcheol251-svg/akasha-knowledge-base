@@ -1,0 +1,11 @@
+# REBOOT 04-G · G7 저장 및 회귀 사전 기술 분석
+
+기준 main `d0f549fc76ae2ac3e81c6b6d180485202750ade4`, 실행 기준 REBOOT 03.2 MONITOR v1.2 소스 ZIP SHA-256 `d947ed0d5b416e71d350782c94954226024428e245157f2bd9a0a0cdd0df9f32`. ZIP의 코드·legacy fixture를 읽어 대조했다. 사용자 슬롯·파일이나 실행 코드에는 쓰지 않았다. [G6 등록·검증](G6_KB_REGISTRATION_VALIDATION_V01.json)
+
+- **현재 스키마** 정식 MONITOR의 `far-story.js` L182~221은 UTF-8 32,768바이트 제한을 인코딩·디코딩 양쪽에서 검사한다. `far-app.js` L280~283도 파일 바이트를 검사한다. 개발 `adventure-save.js` L11~27 및 과거 Stage03 명세의 JS 문자열 코드 단위 제한은 경로별로 유지한다. 공식 260개 fixture의 정적 최대는 4,373바이트, 합성 전체 상태 예시는 51,591바이트였다. 자동1·수동10 요구는 유지하며 통합 크기·할당량·시간은 새로 확정하지 않는다. [호환 매핑](G7_LEGACY_SAVE_COMPATIBILITY_MAPPING_V01.csv) · [용량과 환경 검수](G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md)
+- **전투와 RNG** 현재 정식 봉투는 서사 결정적 이력과 함선 상태 중심이다. `battle-next.js`의 전투 직렬화는 각 시험 세션을 저장하고, `relic-run.js`의 현재 pending offer는 구 유물 실험실의 확정 후보 근거다. 실제 소스에는 신규 4영역 RNG, 통합 4096 대기 연계, 정식 현재 탐사 통신 또는 F5 재생 커서의 저장 연결을 확인할 수 없다. [거래·RNG](G7_RNG_AND_TRANSACTION_MAPPING_V01.csv) · [안전 경계](G7_SAVE_BOUNDARY_AND_REPLAY_MAPPING_V01.csv)
+- **범위** 1,294행에 공통 상태, 카드584판본·299정의, 스타터45정의·초기82장, 패시브24, 유물109·효과145, 지원12·편성17·기믹10, 통신23사건·REMOTE294원고를 연결했다. 원고 해시·ID와 승인 표정 pointer를 보존했다. P25/P28, S05 최소0장, S06/18, 자연0·무료 자동 차이, OP11 및 정산은 거래·경계 표에 구체 사례로 기록했다. [상태 전수 매핑](G7_STATE_FIELD_MAPPING_V01.csv) · [스키마 계약](G7_SAVE_SCHEMA_CONTRACT_V01.md)
+- **적 공간** G6 A/A와 적 1024×1024 원본 공간은 승인됐다. G7에는 적 개체 참조와 확정 공개 사건/재생 커서의 연결만 남겼다. 제작 중 전환 규칙·파일·세부 표현/저장 필드는 그대로 미확정이고 예시 PNG는 사용·등록 대상에서 제외했다. [G6 직접 승인](../../../07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md)
+- **검수** G1 원문 152개 전체, G2~G6의 기존 그룹과 G7 신규12를 연결했다. 원문 그룹, 세부 ID, 구 실행 결과의 포함·겹침 관계를 별도 열에 두었다. 색인 803행은 역사 로그·그룹·검수 ID의 추적 행 수다. 기준 MONITOR의 기존 376건·260 save·각300 조합·600 preview·3,000 지도, 브라우저 메뉴 확대 NOT_RUN, ART-04 원본13 및 E5 REVIEW_REQUIRED8을 보존했다. [회귀 색인](G7_REGRESSION_TEST_INDEX_V01.csv) · [계획](G7_VALIDATION_PLAN_V01.md)
+
+현재 자료에서 새 사용자 정책 결정을 요구할 실제 사례는 확인하지 못했다. 구 캠페인 접근이 실제로 막히거나 무손실 저장이 환경 실측에서 한도를 넘을 때의 선택지와 기술 대안을 구분했다. G-OPEN 36행과 G-OPEN-31~36 정책 승인/구현 미검수, Q18/C06, FIELD·적 자산 후속을 보존했다. [결정·미결·역사](G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv) · [ChatGPT 기획 인수인계](G7_CHATGPT_HANDOFF_V01.md)
