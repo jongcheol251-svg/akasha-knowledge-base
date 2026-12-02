@@ -927,6 +927,16 @@
       "scope": "G6 총감독 직접 지시 및 최종 승인 원문"
     },
     {
+      "path": "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "G7 직접 승인"
+    },
+    {
+      "path": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+      "status": "ACTIVE",
+      "scope": "총감독 직접 지시: REBOOT 04 필수 서체 4종"
+    },
+    {
       "path": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
       "status": "ACTIVE",
       "scope": "G0 승인 출처 REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv 수록. 다음 단계 예고·제안은 제외하고 해당 승인 조항만 적용"
@@ -1130,6 +1140,16 @@
       "path": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G6 채택 명세 또는 승인된 G7 분석 요청 원문"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 채택 통합 명세 또는 승인 후 G8 준비 범위"
+    },
+    {
+      "path": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G7 채택 통합 명세 또는 승인 후 G8 준비 범위"
     },
     {
       "path": "08_roadmap/REBOOT_04_R_EFFECT_DESCRIPTION_STANDARD_DRAFT_V01.md",
@@ -1660,6 +1680,56 @@
       "path": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G7 정적 분석 또는 G6 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G7_KB_REGISTRATION_VALIDATION_V01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_CHATGPT_HANDOFF_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
     },
     {
       "path": "10_asset_index/ASSETS.json",
@@ -2972,6 +3042,21 @@
       "approval": "07_approvals/REBOOT_04_G_G2_FINAL_INTEGRATION_APPROVED_V01.md",
       "link_label": "G2-D01/D02 직접 승인 전사",
       "referenced": "07_approvals/REBOOT_04_G_G2_D01_D02_APPROVED_V01.md"
+    },
+    {
+      "approval": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+      "link_label": "AUD-02",
+      "referenced": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md"
+    },
+    {
+      "approval": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+      "link_label": "E5",
+      "referenced": "07_approvals/REBOOT_04_E_E5_PRESENTATION_APPROVED_V01.md"
+    },
+    {
+      "approval": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+      "link_label": "G6-PLAN-05",
+      "referenced": "09_development/returns/reboot04_g6/G6_VALIDATION_PLAN_V01.md"
     },
     {
       "approval": "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
@@ -6500,5 +6585,54 @@
       "technical_review": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
       "validation_plan": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md"
     }
+  },
+  "g7_closeout_g8_preparation": {
+    "final_approval": "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+    "g8_request": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "direct_font_scope": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+    "registration_validation": "09_development/returns/reboot04_g8/G7_KB_REGISTRATION_VALIDATION_V01.json",
+    "preparation_routes": {
+      "asset_and_release_readiness": "09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv",
+      "blockers_and_deferred_items": "09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv",
+      "chatgpt_handoff": "09_development/returns/reboot04_g8/G8_CHATGPT_HANDOFF_V01.md",
+      "codex_implementation_spec_draft": "09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md",
+      "data_id_and_interface_contract": "09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md",
+      "implementation_workstream_map": "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv",
+      "regression_trace_matrix": "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv",
+      "requirement_trace_matrix": "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv",
+      "source_coverage_matrix": "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv"
+    },
+    "approval_count": 67,
+    "requirement_rows": 2762,
+    "workstream_count": 11,
+    "regression_trace_rows": 803,
+    "g7_approved_tests": [
+      "G7-T01",
+      "G7-T02",
+      "G7-T03",
+      "G7-T04",
+      "G7-T05",
+      "G7-T06",
+      "G7-T07",
+      "G7-T08",
+      "G7-T09",
+      "G7-T10",
+      "G7-T11",
+      "G7-T12"
+    ],
+    "open_tracking_ids": 36,
+    "font_families": [
+      "Chakra Petch",
+      "IBM Plex Sans KR",
+      "D2Coding",
+      "Noto Serif KR"
+    ],
+    "font_mandatory_completion_test": "G6-PLAN-05",
+    "font_stage": "REBOOT 04",
+    "font_source_status": "SOURCE_FILES_AND_LICENSES_ACQUIRED_HASH_PINNED",
+    "g8_state": "DRAFT_PENDING_DIRECTOR_REVIEW",
+    "implementation_state": "SEPARATE_APPROVAL_REQUIRED",
+    "new_runtime": "NOT_RUN"
   }
 }

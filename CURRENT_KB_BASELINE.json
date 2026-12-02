@@ -1,6 +1,6 @@
 {
-  "source_commit": "e4814bf919a4318b1ddf84aef6373c2d847745fb",
-  "previous_approved_profile_commit": "d8823d81dab0d825e6f997a8e87b14ddd8f37a78",
+  "source_commit": "254cf54c8cca10212006b29f41cada2a7acdc77e",
+  "previous_approved_profile_commit": "d2e00c2b7dd5ca7ce25bba56f7ba7a14b13c2713",
   "source_selectors": {
     "07_approvals/CONSISTENCY": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
     "07_approvals/C_ASSET": "07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md",
@@ -57,7 +57,11 @@
     "07_approvals/G_G6_D01_D02": "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
     "07_approvals/G_G6_FINAL": "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
     "08_roadmap/G_G6_ASSET_AUDIO": "08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md",
-    "08_roadmap/G_G7_CODEX": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md"
+    "08_roadmap/G_G7_CODEX": "08_roadmap/REBOOT_04_G_G7_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "07_approvals/G_G7_FINAL": "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+    "07_approvals/G_G8_FONT_SCOPE": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+    "08_roadmap/G_G7_SAVE_REGRESSION": "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+    "08_roadmap/G_G8_CODEX": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md"
   },
   "protected_blobs": {
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md": "5c5e27d09f15ec0015a14a96d11518091711c070",
@@ -349,7 +353,23 @@
     "09_development/returns/reboot04_g7/G7_STATE_FIELD_MAPPING_V01.csv": "520fef9ea0fe1ed223d068797b42a156ea86f67b",
     "09_development/returns/reboot04_g7/G7_STORAGE_CAPACITY_AND_COMPATIBILITY_REVIEW_V01.md": "56e9374977578eb97cd6b4782707f86cb748ed68",
     "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md": "f43cba0e69ce39b6230f3c18694b08c6e816cd73",
-    "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md": "ad8cbccea44c1f9c031e40305e631140b824f194"
+    "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md": "ad8cbccea44c1f9c031e40305e631140b824f194",
+    "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md": "f79553132e6ba368369d77fc8648b8d7e863dc41",
+    "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md": "5001b3c0a14f49449c6d97ac84472632c4a3a56d",
+    "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md": "12525ee812a1e3e200351b6464d2aac5fe3cd2ab",
+    "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md": "c27e36559feaa51211160535bb197d379dd9f6ae",
+    "09_development/history/reboot04_g7_closeout/G7_CLOSEOUT_CHECKPOINT_V01.md": "0f138a078896d982cd709339332acdd66aa721a1",
+    "09_development/history/reboot04_g7_closeout/G7_CLOSEOUT_SHA256SUMS_V01.txt": "e0e6ef7755c4dd733465655178eab20ac6cb4302",
+    "09_development/returns/reboot04_g8/G7_KB_REGISTRATION_VALIDATION_V01.json": "9ebd91c677aaa2e3bc978b9eb8c8d72b6816fb6d",
+    "09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv": "d160794e5bb3217c90658e7afd124dc7d20374b6",
+    "09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv": "66381dbdc5286c27490d7b439af71e79a83f642d",
+    "09_development/returns/reboot04_g8/G8_CHATGPT_HANDOFF_V01.md": "d80e7b4c0f49d38f69d8e335c55e701177d98d70",
+    "09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md": "11c1aa8ad3343ca439d811dea9de25a3b6278e1e",
+    "09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md": "74aec32634afda89ae33944e5bdf4d5e92da8754",
+    "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv": "f37d4c009bd5c665eb7d1653485368d4e39bdb98",
+    "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv": "4b1fad730fdd4f26c244ceb90fd10378a230dcff",
+    "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv": "0286a681a7a3c284208e6bc6860c74ebffe49080",
+    "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv": "3e1b9ab7fdc7a12f48d1710d7afb30570fae547e"
   },
   "current_approval_paths": [
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md",
@@ -397,6 +417,8 @@
     "07_approvals/REBOOT_04_G_G5_FINAL_INTEGRATION_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md",
     "07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+    "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_DESCRIPTION_AND_ADDENDUM_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_INDEPENDENT_REVIEW_SYNTHESIS_APPROVED_V01.md",
     "07_approvals/REBOOT_04_R_R1_ASSIGNMENT_APPROVED_V01.md",
@@ -661,5 +683,54 @@
       "technical_review": "09_development/returns/reboot04_g7/G7_TECHNICAL_REVIEW_V01.md",
       "validation_plan": "09_development/returns/reboot04_g7/G7_VALIDATION_PLAN_V01.md"
     }
+  },
+  "g7_closeout_g8_preparation": {
+    "final_approval": "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+    "specification": "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
+    "g8_request": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
+    "direct_font_scope": "07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md",
+    "registration_validation": "09_development/returns/reboot04_g8/G7_KB_REGISTRATION_VALIDATION_V01.json",
+    "preparation_routes": {
+      "asset_and_release_readiness": "09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv",
+      "blockers_and_deferred_items": "09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv",
+      "chatgpt_handoff": "09_development/returns/reboot04_g8/G8_CHATGPT_HANDOFF_V01.md",
+      "codex_implementation_spec_draft": "09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md",
+      "data_id_and_interface_contract": "09_development/returns/reboot04_g8/G8_DATA_ID_AND_INTERFACE_CONTRACT_V01.md",
+      "implementation_workstream_map": "09_development/returns/reboot04_g8/G8_IMPLEMENTATION_WORKSTREAM_MAP_V01.csv",
+      "regression_trace_matrix": "09_development/returns/reboot04_g8/G8_REGRESSION_TRACE_MATRIX_V01.csv",
+      "requirement_trace_matrix": "09_development/returns/reboot04_g8/G8_REQUIREMENT_TRACE_MATRIX_V01.csv",
+      "source_coverage_matrix": "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv"
+    },
+    "approval_count": 67,
+    "requirement_rows": 2762,
+    "workstream_count": 11,
+    "regression_trace_rows": 803,
+    "g7_approved_tests": [
+      "G7-T01",
+      "G7-T02",
+      "G7-T03",
+      "G7-T04",
+      "G7-T05",
+      "G7-T06",
+      "G7-T07",
+      "G7-T08",
+      "G7-T09",
+      "G7-T10",
+      "G7-T11",
+      "G7-T12"
+    ],
+    "open_tracking_ids": 36,
+    "font_families": [
+      "Chakra Petch",
+      "IBM Plex Sans KR",
+      "D2Coding",
+      "Noto Serif KR"
+    ],
+    "font_mandatory_completion_test": "G6-PLAN-05",
+    "font_stage": "REBOOT 04",
+    "font_source_status": "SOURCE_FILES_AND_LICENSES_ACQUIRED_HASH_PINNED",
+    "g8_state": "DRAFT_PENDING_DIRECTOR_REVIEW",
+    "implementation_state": "SEPARATE_APPROVAL_REQUIRED",
+    "new_runtime": "NOT_RUN"
   }
 }

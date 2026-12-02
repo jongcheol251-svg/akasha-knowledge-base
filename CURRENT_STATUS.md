@@ -1,9 +1,9 @@
-# 현재 상태 · REBOOT 04-G G7
+# 현재 상태 · REBOOT 04-G G8
 
-**기획**　G1~G6 기획 마감. G6-D01/D02 A에 따라 신규 실제 음원·추가 VFX는 후속 승인까지 보류하며 기존 표시·재생 계약을 유지한다. 적 UI에는 1024×1024 포트레잇 원본 수용 공간이 필수다. 원본 및 세부 전환 정책은 제작·연구 중이며 설명용 이미지는 사용·등록 대상에서 제외한다. [G6 최종 승인](07_approvals/REBOOT_04_G_G6_FINAL_INTEGRATION_APPROVED_V01.md) · [직접 지시](07_approvals/REBOOT_04_G_G6_D01_D02_ENEMY_PORTRAIT_APPROVED_V01.md) · [채택 명세](08_roadmap/REBOOT_04_G_G6_ASSET_AUDIO_PRESENTATION_INTEGRATION_DRAFT_V01.md)
+**기획**　G1~G7 마감. G7 기술 반환과 G7-T01~12 채택. G8 기술 통합·최종 구현 지시서 초안은 총감독 검토 대기. 공식 서체4종 실제 적용과 G6-PLAN-05는 REBOOT 04 필수. 적 UI의 1024×1024 원본 수용 공간도 필수이며 원본·세부 전환은 연구 중이다. [G7 승인](07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md) · [채택 통합](08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md) · [서체 직접 지시](07_approvals/REBOOT_04_G_G8_DIRECTOR_FONT_SCOPE_APPROVED_V01.md)
 
-**실행**　REBOOT 03.2 MONITOR v1.2. G1 152건, G2~G6 공식 검수, G6-ENEMY-T01~03 및 G7 제안 12그룹의 신규 실행은 NOT_RUN이다. G6의 포트레잇126과 동료UI7은 로컬 정적 일치를 확인했다. 실제 배포·재생 및 서체4종 배포본 고정은 후속이다. [실행 반환](09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md)
+**실행**　REBOOT 03.2 MONITOR v1.2. G1 152, G2~G7 승인 검수군 및 신규 적용·빌드·실행은 NOT_RUN. 541개 승인 이미지 원본과 공식 서체 원본7·OFL4의 SHA-256을 확인했다. [실행 기준](09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md) · [자산](09_development/returns/reboot04_g8/G8_ASSET_AND_RELEASE_READINESS_V01.csv)
 
-**미결**　G-OPEN 36행 유지. G7에서 승인 정책과 저장 스키마·회귀·32,768 한도·동시 탭·구 캠페인 실제 접근 검수를 분리했다. G-OPEN-17 FIELD, 주인공 Pained/Wound, 적 전환 세부와 기존 조건부 미결을 유지한다. [미결·이관](09_development/returns/reboot04_g7/G7_CONFLICTS_AND_OPEN_ITEMS_V01.csv)
+**미결**　G-OPEN 36행과 역사 실패 보존. G7 기존 접근 장애·무손실 저장 결격은 재현 시 정책 검토. 조건부 효과/입력·후속 원본 및 신규 음원/VFX는 채택 규칙과 분리한다. [미결·이관](09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv) · [오버레이](CLAUSE_OVERLAYS.md)
 
-**재개**　G7 저장·복원 기술 반환과 검수 12그룹을 검토한다. G7 최종 채택 후 G8 통합 명세와 별도 구현 승인으로 이어진다. [재개](08_roadmap/RESUME.md) · [ChatGPT 인수인계](09_development/returns/reboot04_g7/G7_CHATGPT_HANDOFF_V01.md)
+**재개**　[재개](08_roadmap/RESUME.md)와 [G8 초안](09_development/returns/reboot04_g8/G8_CODEX_IMPLEMENTATION_SPEC_DRAFT_V01.md)을 확인한다. 실제 구현, 릴리스 및 main 병합은 총감독의 별도 승인을 따른다.
