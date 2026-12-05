@@ -30,3 +30,34 @@ same machine, maximum hydraulic pressure state, enormous steel impact plate rais
 human, humanoid robot, human face, eyes, mouth, military tank, weapons, guns, cannon, missiles, combat mech, rotary drill, circular saw, chainsaw, swinging hammer arm, organic flesh, animal, magical aura, earthquake scenery, massive explosion, excessive neon lights, photorealistic, 3d render, blurry, cropped impact plate, cropped body, scenery, text, watermark
 ```
 - 총감독 다음 진행 지시. H-E03 실제 제작 완료 명시/실물 미확인. §71 추가 포트레잇 집계 방침 및 일괄 QC 유지. main/공식 원문/코드/자산 변경 없음.
+
+## V02 — 거대 설비 인상 강화 (현재 제작 프롬프트)
+- 총감독 피드백: 상대적으로 작은 컴퓨터 칩처럼 느껴지므로 거대한 설비 인상을 강화. 건물 규모 산업용 프레스, 거대 철골/지지 기둥, 정비용 사다리·난간 발판·배관 및 약한 로우앵글을 시각적 크기 기준 후보로 추가. 실제 치수/세계관 확정 아님. 기존 2실린더/수직 타격판/색채/6슬롯 및 기믹 유지. 칩/소형 기기 부정 프롬프트 추가. 실제 수정 이미지 미제출/QC 대기.
+### BASE
+```
+masterpiece, pixel art, detailed pixel art, sci-fi RPG boss enemy sprite, solo, colossal heavy industrial hydraulic press installation, building-sized industrial rock crushing facility, monumental heavy steel gantry structure, massive reinforced load-bearing columns, wide trapezoidal foundation, exactly two gigantic vertical hydraulic cylinders, enormous thick rectangular steel impact plate suspended between the cylinders, massive exposed hydraulic pistons, thick industrial pipes, large reinforced steel beams, tiny maintenance ladders, small maintenance platforms with railings, oversized mechanical joints, industrial yellow painted steel, dark charcoal-gray metal, amber pressure gauges, weathered heavy industrial surfaces, overwhelming sense of scale and weight, imposing boss silhouette, slightly low-angle three-quarter view, facing left, entire structure visible, full body, transparent background
+```
+### HIT
+```
+same colossal industrial installation, massive steel gantry vibrating from impact, gigantic hydraulic cylinders shaking, enormous suspended impact plate trembling, small metallic sparks, minor dents and scratches, intact reinforced columns and maintenance platforms, overwhelming mechanical weight, unchanged monumental scale, same structure and colors, same pixel art style, transparent background
+```
+### KO
+```
+same colossal industrial installation, completely disabled, massive reinforced steel columns buckled, enormous impact plate resting on the ground, damaged giant hydraulic cylinders, bent steel beams, broken industrial pipes, inactive amber pressure gauges, damaged maintenance platforms, scattered small metal fragments, monumental ruined industrial machinery, same original scale and colors, same pixel art style, transparent background
+```
+### LOW
+```
+same colossal industrial installation, low hydraulic pressure state, relaxed giant hydraulic pistons, lowered idle impact plate, dim amber pressure gauges, massive stationary steel gantry, intact reinforced columns, inactive but operational industrial machinery, unchanged enormous scale, same structure and colors, same pixel art style, transparent background
+```
+### MID
+```
+same colossal industrial installation, enormous steel impact plate descending vertically with tremendous mechanical force, two gigantic hydraulic cylinders extending downward, massive reinforced gantry supporting the load, scattered dust beneath the impact plate, vibrating industrial pipes, illuminated amber pressure gauges, overwhelming weight and industrial power, same monumental scale, same pixel art style, transparent background
+```
+### HIGH
+```
+same colossal industrial installation, extreme hydraulic pressure state, enormous steel impact plate raised to its highest position, gigantic hydraulic cylinders under tremendous tension, massive reinforced steel gantry, strained industrial pipes, intensely illuminated amber pressure gauges, intimidating heavy mechanical attack preparation, monumental towering silhouette, overwhelming sense of scale and power, same structure and colors, same pixel art style, transparent background
+```
+### Negative
+```
+computer chip, microchip, processor, CPU, motherboard, circuit board, electronic component, integrated circuit, semiconductor, miniature machine, small robot, toy, desktop device, handheld device, compact gadget, flat square body, simple mechanical box, humanoid robot, military tank, combat mech, guns, rotary drill, magical aura, chibi, photorealistic, 3d render, blurry, cropped structure, scenery, text, watermark
+```
