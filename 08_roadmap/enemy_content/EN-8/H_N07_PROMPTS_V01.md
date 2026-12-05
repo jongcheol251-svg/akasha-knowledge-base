@@ -26,3 +26,30 @@ same machine, defensive state, folded protective shield plates unfolded across t
 human, humanoid robot, human face, eyes, mouth, military tank, guns, cannon, missiles, combat mech, single crushing blade, extra blades, handheld swords, organic flesh, animal, magical barrier, excessive neon lights, massive explosion, photorealistic, 3d render, blurry, cropped blades, cropped body, scenery, text, watermark
 ```
 - 총감독 다음 진행 지시. H-N06 실제 제작 완료 명시/실물 미확인. §71 추가 포트레잇 집계 방침 및 일괄 QC 유지. main/공식 원문/코드/자산 변경 없음.
+
+## V02 — 총감독 분쇄날 외형 수정 (현재 제작 프롬프트)
+- 직접 지시: 앞의 두 분쇄날을 '전기톱의 모양'이라고 명시. V01 원형 톱날 후보 대체, 전방 나란히 두 전기톱 바와 체인 톱날. 기존 슬롯 및 기믹 불변. 실제 실물/QC 미확인.
+### BASE
+```
+masterpiece, pixel art, detailed pixel art, sci-fi RPG enemy sprite, solo, futuristic mobile industrial rock crushing machine, low heavy mechanical chassis, exactly two large chainsaw-shaped cutting units mounted side by side at the front, two forward-facing chainsaw bars with visible chain teeth, individual protective metal frames around each chainsaw unit, folded protective shield plates, worn gray steel, oxidized brown metal surfaces, orange industrial warning stripes, sturdy caterpillar tracks, heavy-duty mining equipment, three-quarter view, facing left, full body, transparent background
+```
+### HIT
+```
+same machine, recoiling from impact, heavy chassis tilted backward slightly, twin chainsaw cutting units shaking, vibrating protective frames, small electrical sparks, minor dents and scratches on worn steel panels, folded shield plates, same mechanical structure and colors, same pixel art style, transparent background
+```
+### KO
+```
+same machine, disabled industrial rock crushing machine, collapsed mechanical chassis, damaged caterpillar tracks, two inactive chainsaw-shaped cutting units, bent protective frames, damaged folded shield plates, cracked steel panels, chipped orange warning paint, small electrical sparks, same mechanical structure and colors, same pixel art style, transparent background
+```
+### CUT
+```
+same machine, active twin chainsaw attack, first chainsaw bar extended forward, second chainsaw bar positioned slightly behind, rapidly moving chain teeth, subtle motion lines around both chainsaw units, small metallic sparks near the chain teeth, heavy chassis leaning forward, dynamic sequential cutting attack posture, same mechanical structure and colors, same pixel art style, transparent background
+```
+### SHIELD
+```
+same machine, defensive state, folded protective shield plates unfolded across the front of the chassis, broad reinforced steel shielding panels, twin chainsaw-shaped cutting units still partially visible behind the shield plates, orange warning stripes on deployed shield plates, sturdy grounded mechanical posture, unchanged fundamental mechanical structure, same colors and pixel art style, transparent background
+```
+### Negative
+```
+human, humanoid robot, human face, eyes, mouth, military tank, guns, cannon, missiles, combat mech, circular saw blade, single cutting unit, extra cutting units, handheld swords, organic flesh, animal, magical barrier, excessive neon lights, massive explosion, photorealistic, 3d render, blurry, cropped chainsaw units, cropped body, scenery, text, watermark
+```
