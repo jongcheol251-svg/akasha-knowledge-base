@@ -1,0 +1,236 @@
+2026-12-06 KST
+source_commit=ca9f78c8be0b2cb4b6fb184f9198dc4336472eb1
+실행 커밋: 없음
+python3 -B tools/kb_index.py --write
+status=NOT_RUN stdout=NOT_RUN stderr=NOT_RUN exit_code=null
+python3 -B tools/kb_index.py
+status=NOT_RUN stdout=NOT_RUN stderr=NOT_RUN exit_code=null
+환경 확인 git ls-remote https://github.com/jongcheol251-svg/akasha-knowledge-base.git HEAD 실패: Could not resolve host: github.com. 인증된 전체 checkout 없음. 생성 색인 수동 갱신을 실제 스크립트 실행으로 간주하지 않음. 새 파일 추가로 drift 예상; 병합 전 실제 --write 및 검사 필요.
+
+2026-12-06 KST | PR18-F01 인증 환경 실행
+stdout은 개행을 포함한 줄 배열이다. 이어 붙이면 실제 출력을 복원할 수 있다.
+{
+  "main_read_only": {
+    "execution_environment": {
+      "runtime": "Codex Cloud",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.14",
+      "git": "git version 2.56.1",
+      "cwd": "/workspace/scratch/akasha-pr18-main",
+      "timezone": "Asia/Seoul",
+      "locale": "C.UTF-8"
+    },
+    "execution_commit": "8489542758e593e016b96ee17e45a33bca417acd",
+    "working_tree_status_before_command": [],
+    "working_tree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command": "python3 -B tools/kb_index.py",
+    "started_at_kst": "2026-12-06T17:51:48+09:00",
+    "exit_code": 0,
+    "stdout": [
+      "drift []\n"
+    ],
+    "stderr": "",
+    "findings": "드리프트 없음."
+  },
+  "original_head_read_only": {
+    "execution_environment": {
+      "runtime": "Codex Cloud",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.14",
+      "git": "git version 2.56.1",
+      "cwd": "/workspace/scratch/akasha-pr18",
+      "timezone": "Asia/Seoul",
+      "locale": "C.UTF-8"
+    },
+    "execution_commit": "8bd8f59a226150f9b3d177f7cad72c32b3e1718a",
+    "working_tree_status_before_command": [],
+    "working_tree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command": "python3 -B tools/kb_index.py",
+    "started_at_kst": "2026-12-06T17:51:48+09:00",
+    "exit_code": 1,
+    "stdout": [
+      "drift ['MASTER_INDEX.md', 'HISTORICAL_INDEX.md', 'MASTER_INDEX.json', 'ACTIVE_SOURCE_REGISTRY.json', '10_asset_index/FILES.txt']\n"
+    ],
+    "stderr": "",
+    "findings": "생성 색인 5개 드리프트."
+  },
+  "regeneration": {
+    "execution_environment": {
+      "runtime": "Codex Cloud",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.14",
+      "git": "git version 2.56.1",
+      "cwd": "/workspace/scratch/akasha-pr18",
+      "timezone": "Asia/Seoul",
+      "locale": "C.UTF-8"
+    },
+    "execution_commit": "8bd8f59a226150f9b3d177f7cad72c32b3e1718a",
+    "working_tree_status_before_command": [],
+    "working_tree_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "command": "python3 -B tools/kb_index.py --write",
+    "started_at_kst": "2026-12-06T17:52:00+09:00",
+    "exit_code": 0,
+    "stdout": [
+      "updated ['MASTER_INDEX.md', 'HISTORICAL_INDEX.md', 'MASTER_INDEX.json', 'ACTIVE_SOURCE_REGISTRY.json', '10_asset_index/FILES.txt']\n"
+    ],
+    "stderr": "",
+    "findings": "기존 KB 스크립트로 생성 색인 5개 갱신."
+  },
+  "regenerated_read_only": {
+    "execution_environment": {
+      "runtime": "Codex Cloud",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.12.14",
+      "git": "git version 2.56.1",
+      "cwd": "/workspace/scratch/akasha-pr18",
+      "timezone": "Asia/Seoul",
+      "locale": "C.UTF-8"
+    },
+    "execution_commit": "8bd8f59a226150f9b3d177f7cad72c32b3e1718a",
+    "working_tree_status_before_command": [
+      " M 10_asset_index/FILES.txt",
+      " M ACTIVE_SOURCE_REGISTRY.json",
+      " M HISTORICAL_INDEX.md",
+      " M MASTER_INDEX.json",
+      " M MASTER_INDEX.md"
+    ],
+    "working_tree_diff_sha256": "121bc1c48908082b9295edefc124edae9575a63a7508de0e1ca52cc997c4212f",
+    "command": "python3 -B tools/kb_index.py",
+    "started_at_kst": "2026-12-06T17:52:01+09:00",
+    "exit_code": 0,
+    "stdout": [
+      "drift []\n"
+    ],
+    "stderr": "",
+    "findings": "재검수에서 드리프트 없음."
+  },
+  "regenerated_files": {
+    "MASTER_INDEX.md": {
+      "sha256": "d405acde78e680192bcf0c58851740ca55801866854af9de76bb8aaf4bf6d4d2",
+      "bytes": 75032
+    },
+    "HISTORICAL_INDEX.md": {
+      "sha256": "85321fc1e1b3fb73146184ff3332bb2022ec1ff4661e1352898c576f73e97f79",
+      "bytes": 89591
+    },
+    "MASTER_INDEX.json": {
+      "sha256": "acb9c81ae2a59f685f6b9cf6874e704743e0f700fd88d1f98f86d690d8e7c386",
+      "bytes": 1573192
+    },
+    "ACTIVE_SOURCE_REGISTRY.json": {
+      "sha256": "dfe6bf32ba0ce2c4fccc3b32a7d2f57086ef601f9b089837a4dad58ffc5efb18",
+      "bytes": 288447
+    },
+    "10_asset_index/FILES.txt": {
+      "sha256": "97c4f77cede396c287cc22ce61a1aa4b217aec8b76910e73c8baaa741d262f54",
+      "bytes": 55567
+    }
+  },
+  "classification_and_discovery": {
+    "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md": {
+      "classification": "ACTIVE",
+      "id": "KB-NAV-269191b64585d8031a94",
+      "markdown_index": "MASTER_INDEX.md",
+      "active_registry": true,
+      "files_txt": true
+    },
+    "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md": {
+      "classification": "ACTIVE_DEPENDENCY",
+      "id": "KB-NAV-c317d617e71a3986fcff",
+      "markdown_index": "MASTER_INDEX.md",
+      "active_registry": true,
+      "files_txt": true
+    },
+    "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md": {
+      "classification": "ACTIVE",
+      "id": "KB-NAV-8f7c5b4e2998c3500a76",
+      "markdown_index": "MASTER_INDEX.md",
+      "active_registry": true,
+      "files_txt": true
+    },
+    "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md": {
+      "classification": "ACTIVE_DEPENDENCY",
+      "id": "KB-NAV-9168b84773a8f7ddec35",
+      "markdown_index": "MASTER_INDEX.md",
+      "active_registry": true,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/BASELINE_COMPARISON.json": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-beb3b647b3a004166e10",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_APPROVAL_STATUS.csv": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-4ef4b511e4eab20df0f6",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_PR16_PR17_CROSSWALK.csv": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-27061388097866d34b8d",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/KB_CURRENT_RESULT.json": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-e84b7ed2e463a69bd89e",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/KB_INDEX_VALIDATION.txt": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-8c8144dee0acde303b15",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/KB_VALIDATE_RESULT.json": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-b69f66a1854776310b08",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-98dfef42232625348e48",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-5d9b6e8789b872d6d79c",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/REFERENCE_VALIDATION.json": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-b9ab00ae5a16328175de",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-60e61762c310d798ddc4",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    },
+    "09_development/returns/exploration_event_kb_review_20261206/SOURCE_PROTECTION_REPORT.json": {
+      "classification": "HISTORICAL",
+      "id": "KB-NAV-338257c7813860186b97",
+      "markdown_index": "HISTORICAL_INDEX.md",
+      "active_registry": false,
+      "files_txt": true
+    }
+  }
+}

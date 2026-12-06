@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## HISTORICAL (802)
+## HISTORICAL (813)
 
 - [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
 - [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
@@ -783,6 +783,17 @@
 - [09_development/original/STAGE02_SAVE_SPEC.md](<09_development/original/STAGE02_SAVE_SPEC.md>) — AKASHA PROJECT 모험가 리부트 — 2단계 상태·저장 명세
 - [09_development/rebuild/AKASHA_CHECKPOINT_v1.3_REBUILD.py](<09_development/rebuild/AKASHA_CHECKPOINT_v1.3_REBUILD.py>) — AKASHA_CHECKPOINT_v1.3_REBUILD.py
 - [09_development/rebuild/AKASHA_CHECKPOINT_v1.4_REBUILD.py](<09_development/rebuild/AKASHA_CHECKPOINT_v1.4_REBUILD.py>) — AKASHA_CHECKPOINT_v1.4_REBUILD.py
+- [09_development/returns/exploration_event_kb_review_20261206/BASELINE_COMPARISON.json](<09_development/returns/exploration_event_kb_review_20261206/BASELINE_COMPARISON.json>) — BASELINE_COMPARISON.json
+- [09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_APPROVAL_STATUS.csv](<09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_APPROVAL_STATUS.csv>) — EXPLORATION_EVENT_APPROVAL_STATUS.csv
+- [09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_PR16_PR17_CROSSWALK.csv](<09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_PR16_PR17_CROSSWALK.csv>) — EXPLORATION_EVENT_PR16_PR17_CROSSWALK.csv
+- [09_development/returns/exploration_event_kb_review_20261206/KB_CURRENT_RESULT.json](<09_development/returns/exploration_event_kb_review_20261206/KB_CURRENT_RESULT.json>) — KB_CURRENT_RESULT.json
+- [09_development/returns/exploration_event_kb_review_20261206/KB_INDEX_VALIDATION.txt](<09_development/returns/exploration_event_kb_review_20261206/KB_INDEX_VALIDATION.txt>) — KB_INDEX_VALIDATION.txt
+- [09_development/returns/exploration_event_kb_review_20261206/KB_VALIDATE_RESULT.json](<09_development/returns/exploration_event_kb_review_20261206/KB_VALIDATE_RESULT.json>) — KB_VALIDATE_RESULT.json
+- [09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md](<09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md>) — MERGE_READINESS_REPORT.md
+- [09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md](<09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md>) — PR16_PR17_INTEGRATION_REVIEW.md
+- [09_development/returns/exploration_event_kb_review_20261206/REFERENCE_VALIDATION.json](<09_development/returns/exploration_event_kb_review_20261206/REFERENCE_VALIDATION.json>) — REFERENCE_VALIDATION.json
+- [09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md](<09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md>) — ROADMAP_INTEGRATION_CHECKPOINT.md
+- [09_development/returns/exploration_event_kb_review_20261206/SOURCE_PROTECTION_REPORT.json](<09_development/returns/exploration_event_kb_review_20261206/SOURCE_PROTECTION_REPORT.json>) — SOURCE_PROTECTION_REPORT.json
 - [09_development/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt](<09_development/returns/reboot03/AKASHA_REBOOT_03_AUTOMATIC.txt>) — AKASHA_REBOOT_03_AUTOMATIC.txt
 - [09_development/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt](<09_development/returns/reboot03/AKASHA_REBOOT_03_BROWSER.txt>) — AKASHA_REBOOT_03_BROWSER.txt
 - [09_development/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json](<09_development/returns/reboot03/AKASHA_REBOOT_03_INTEGRITY.json>) — AKASHA_REBOOT_03_INTEGRITY.json

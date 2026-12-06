@@ -1,0 +1,157 @@
+{
+  "status": "STATIC_CANDIDATE_ONLY",
+  "source_commit": "ca9f78c8be0b2cb4b6fb184f9198dc4336472eb1",
+  "previous_approved_profile_commit": "8489542758e593e016b96ee17e45a33bca417acd",
+  "source_parent": "8489542758e593e016b96ee17e45a33bca417acd",
+  "previous_profile_blob": "a445cc2b1f8b2acbdf29e1f2e890f5a269712dfe",
+  "source_profile_blob": "a445cc2b1f8b2acbdf29e1f2e890f5a269712dfe",
+  "existing_protected_count": 331,
+  "existing_pin_errors": [],
+  "new_protected_count": 4,
+  "candidate_protected_count": 335,
+  "source_documents": [
+    {
+      "document_id": "EV-SRC-01",
+      "path": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "pr16": {
+        "path": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+        "blob": "09b5b1588a4d2c8855698f41ec50b664d7290930",
+        "sha256": "0f5a7a8a783d2c37b02b0222441c8ec95ee7afe0643f272095956ad1e4743031"
+      },
+      "pr17": {
+        "path": "07_approvals/EXPLORATION_EVENT_DIRECTOR_DECISIONS_V01.md",
+        "blob": "0b692ae517adb76ba663a70209a0a41e55d6496d",
+        "sha256": "d28226562e95f9018065afb5589548815525c2e8ef874c11baf2de5a65e5fb63"
+      },
+      "candidate": {
+        "blob": "821bc195db75506e2216af92afe48ba65c54653e",
+        "sha256": "0b91ab1a02cac5ae7fbebdb3caf234b6806dee14892260d6d1943ba052793d1d"
+      }
+    },
+    {
+      "document_id": "EV-SRC-02",
+      "path": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "pr16": {
+        "path": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+        "blob": "c71b2ec2c7b2ef9f7dd4cfa2b8497c9170375266",
+        "sha256": "f7914ee09267fe9fa54e2bd04132bf50017d6f5eab2dffb62bdf8e15c5db559c"
+      },
+      "pr17": {
+        "path": "08_roadmap/EXPLORATION_EVENT_SYSTEM_V06.md",
+        "blob": "6744d074a9ab6dd631a2eb520671c91d666e6b97",
+        "sha256": "2049bd371213000b313fa2da786d339f07fb875d330c88bd0147dd714259a77d"
+      },
+      "candidate": {
+        "blob": "fff8164494366b1caf28e711840cd765079ca349",
+        "sha256": "d02239dfe47a0ada26dfc8c4e433a62092f1ce81c1dd2f0e41aa5c50f11dec28"
+      }
+    },
+    {
+      "document_id": "EV-SRC-03",
+      "path": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "pr16": {
+        "path": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+        "blob": "b804c6d4dcb67b62c279520d2c4b856c61273fc8",
+        "sha256": "925a03e371b0f58d027ba67f975f730031bf951b534c934779ad25492085db35"
+      },
+      "pr17": {
+        "path": "08_roadmap/EXPLORATION_EVENT_HAVENRIDGE_V06.md",
+        "blob": "f1ebe8d724f906c5b6f5d6e53132a550db8b2c2f",
+        "sha256": "2cb5006479f13d195a9e31a758f97e9e6b5e74cbd6105280df4ba7cf6b49338f"
+      },
+      "candidate": {
+        "blob": "c6e0a73c42a38bf686b44cb82b7525f34647c4f5",
+        "sha256": "1d3db2550c5452b3135e50adbe382ad80c0ac16cd0e7bf64fdc4b430b6aac038"
+      }
+    },
+    {
+      "document_id": "EV-SRC-04",
+      "path": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "pr16": {
+        "path": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+        "blob": "585ea8eb091c1337e4f24e9d8abd0cfaf31a9efb",
+        "sha256": "9b602b1e2df7b708882c4df818b77b5d29b650b9f60ac68c8551f9703c9874df"
+      },
+      "pr17": {
+        "path": "08_roadmap/EXPLORATION_EVENT_ROADMAP_V01.md",
+        "blob": "77de0d014209b2a404f563cf802de0cbcf34d222",
+        "sha256": "1165261527779cccde0e46e61cd59d47eee3880b38d8fa9912f52bc9d401b7c6"
+      },
+      "candidate": {
+        "blob": "733f93e432a1a9754c13f9f07bace43674fa270a",
+        "sha256": "f560216b82b64349d77aff7bc9683b294cbb5bc983ee4a77a88bbe9b48beceb4"
+      }
+    }
+  ],
+  "sha256_method": "SHA-256 of connector returned UTF-8 content; abc known vector and PR16 first recorded hash verified; no local raw checkout",
+  "current_approval_count": 68,
+  "approval_membership_rule": "tools/kb_current.py: 07_approvals/REBOOT_ prefix only; exploration excluded from count but ACTIVE numbered source must be pinned",
+  "script_validation": "NOT_RUN",
+  "authenticated_review_20261206": {
+    "status": "PASS",
+    "execution_commit": "8bd8f59a226150f9b3d177f7cad72c32b3e1718a",
+    "check": "로컬 Git tree와 작업 트리의 원시 바이트에서 Git blob을 계산하여 고정 blob을 대조했다.",
+    "protected_sources": {
+      "main_existing": 331,
+      "new": 4,
+      "total": 335,
+      "mismatches": [],
+      "new_source_verified_git_blob_and_sha256": {
+        "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md": {
+          "blob": "821bc195db75506e2216af92afe48ba65c54653e",
+          "sha256": "0b91ab1a02cac5ae7fbebdb3caf234b6806dee14892260d6d1943ba052793d1d",
+          "bytes": 7499
+        },
+        "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md": {
+          "blob": "c6e0a73c42a38bf686b44cb82b7525f34647c4f5",
+          "sha256": "1d3db2550c5452b3135e50adbe382ad80c0ac16cd0e7bf64fdc4b430b6aac038",
+          "bytes": 22999
+        },
+        "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md": {
+          "blob": "733f93e432a1a9754c13f9f07bace43674fa270a",
+          "sha256": "f560216b82b64349d77aff7bc9683b294cbb5bc983ee4a77a88bbe9b48beceb4",
+          "bytes": 5738
+        },
+        "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md": {
+          "blob": "fff8164494366b1caf28e711840cd765079ca349",
+          "sha256": "d02239dfe47a0ada26dfc8c4e433a62092f1ce81c1dd2f0e41aa5c50f11dec28",
+          "bytes": 18504
+        }
+      },
+      "previous_approved_profile_blob": "a445cc2b1f8b2acbdf29e1f2e890f5a269712dfe"
+    },
+    "approval_and_catalog": {
+      "reboot_approval_paths": 68,
+      "source_selector_count": 62,
+      "source_selectors_equal_to_main": true,
+      "approval_paths_equal_to_main": true,
+      "profile_other_fields_equal_to_main": true,
+      "card_assets": 299,
+      "display_variants": 584,
+      "relics": 109,
+      "havenridge_events": {
+        "HV-F1-01": "APPROVED",
+        "HV-F1-02": "APPROVED",
+        "HV-F1-03": "APPROVED",
+        "HV-F1-04": "APPROVED",
+        "HV-F1-05": "APPROVED",
+        "HV-F2-01": "APPROVED",
+        "HV-F2-02": "PENDING",
+        "HV-F2-03": "PENDING",
+        "HV-F2-04": "PENDING",
+        "HV-F2-05": "PENDING"
+      },
+      "preserved_exploration_states": {
+        "EV-14": "DEFERRED",
+        "EV-30": "REVISION_REQUIRED",
+        "EV-30-R": "PENDING_REVIEW",
+        "EV-32": "PENDING_REVIEW",
+        "EV-33": "PENDING_REVIEW",
+        "EV-34": "PENDING_REVIEW",
+        "HV-F2-01-FALLBACK": "PENDING_REVIEW",
+        "HV-F2-01-ENCOUNTER": "PENDING_REVIEW"
+      },
+      "reboot04_profile_and_pr_head_navigation_unchanged": true
+    }
+  }
+}

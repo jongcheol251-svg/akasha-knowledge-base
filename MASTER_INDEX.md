@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## ACTIVE (258)
+## ACTIVE (260)
 
 - [.gitattributes](<.gitattributes>) — .gitattributes
 - [01_canon/AKASHA_MASTER_CANON.md](<01_canon/AKASHA_MASTER_CANON.md>) — 최신 확정 세계관 및 서사 (창작자 전용, 스포일러)
@@ -36,6 +36,7 @@
 - [05_scenarios/approved/prologue_original/prologue.approved.json](<05_scenarios/approved/prologue_original/prologue.approved.json>) — prologue.approved.json
 - [05_scenarios/approved/prologue_original/prologue.readable.md](<05_scenarios/approved/prologue_original/prologue.readable.md>) — 먼빛이 닿는 곳 — 승인 원고 v0.1 (기술 분할본)
 - [05_scenarios/approved/prologue_original/speakers.json](<05_scenarios/approved/prologue_original/speakers.json>) — speakers.json
+- [07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md](<07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md>) — 탐사 이벤트 v0.1~v0.5 총감독 승인 기록
 - [07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md](<07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md>) — AKASHA PROJECT — 먼빛의 항로 (FAR LIGHT)
 - [07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md](<07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md>) — REBOOT 04 — 기획 정합성 점검 승인 v0.1
 - [07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md](<07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md>) — REBOOT 04-C — 카드 자산 최종 적용 승인 v0.1
@@ -92,6 +93,7 @@
 - [07_approvals/REBOOT_04_R_R6_RELIC_ASSETS_APPROVED_V01.md](<07_approvals/REBOOT_04_R_R6_RELIC_ASSETS_APPROVED_V01.md>) — REBOOT 04-R R6-4 — 유물 이미지 원본 최종 승인
 - [07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md](<07_approvals/REBOOT_04_R_R6_RELIC_NAMES_APPROVED_V01.md>) — REBOOT 04-R R6-4 유물 표시명 최종 승인 v0.1
 - [07_approvals/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_APPROVED_V01.md](<07_approvals/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_APPROVED_V01.md>) — REBOOT 04-R R6-D05~06 — 실물 기준 명칭 및 분류 최종 승인
+- [08_roadmap/EXPLORATION_EVENTS_ROADMAP.md](<08_roadmap/EXPLORATION_EVENTS_ROADMAP.md>) — 탐사 이벤트 후속 로드맵
 - [08_roadmap/REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv](<08_roadmap/REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv>) — REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01
 - [08_roadmap/REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01.md](<08_roadmap/REBOOT_04_G_ENTRY_AND_TRACEABILITY_DRAFT_V01.md>) — REBOOT 04-G G0 — 통합 구현 명세 착수 및 누락 방지 기준 v0.1
 - [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv>) — REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04
@@ -265,7 +267,7 @@
 - [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (252)
+## ACTIVE_DEPENDENCY (254)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -393,6 +395,8 @@
 - [07_approvals/SOURCE_REGISTRY.json](<07_approvals/SOURCE_REGISTRY.json>) — SOURCE_REGISTRY.json
 - [07_approvals/SOURCE_REGISTRY_V12.json](<07_approvals/SOURCE_REGISTRY_V12.json>) — SOURCE_REGISTRY_V12.json
 - [08_roadmap/CHARACTER_SCRIPT_STANDARD_V1_0.md](<08_roadmap/CHARACTER_SCRIPT_STANDARD_V1_0.md>) — FAR LIGHT — CHARACTER SCRIPT STANDARD v1.0
+- [08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md](<08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md>) — 헤이븐리지 탐사 사건 상세 v0.6
+- [08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md](<08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md>) — 탐사 이벤트 v0.6 통합 기획 체크포인트
 - [08_roadmap/PLAYTEST_FEEDBACK_V1_0.md](<08_roadmap/PLAYTEST_FEEDBACK_V1_0.md>) — FAR LIGHT — PLAYTEST FEEDBACK v1.0
 - [08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md](<08_roadmap/REBOOT_04_G_CARD_DRAG_DROP_DRAFT_V01.md>) — REBOOT 04-G — 카드 드래그 앤 드롭 입력 보충 명세 v0.1
 - [08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md](<08_roadmap/REBOOT_04_G_COMMON_SELECTION_UI_DRAFT_V01.md>) — REBOOT 04-G — 공용 선택 UI 상세 명세 v0.1

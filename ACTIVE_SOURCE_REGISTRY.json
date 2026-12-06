@@ -697,6 +697,11 @@
       "scope": "P01 등 콘텐츠 고유 ID와 당시 패키징/전달 상태 보존. 현 실행 여부는 03.2 반환으로 확인"
     },
     {
+      "path": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "status": "ACTIVE",
+      "scope": "총감독 대화 승인 및 직접 지시 기록. v0.6 미승인 항목은 별도 상태 유지"
+    },
+    {
       "path": "07_approvals/OPEN_ITEMS.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "출처·해시·승인 범위·미결 또는 실제 반환 대조. 버전별 적용 범위를 유지"
@@ -1065,6 +1070,21 @@
       "path": "08_roadmap/CHARACTER_SCRIPT_STANDARD_V1_0.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "승인 범위의 상세 원문·검수 근거. REBOOT_04_E_E4_COMMUNICATION_APPROVED_V01"
+    },
+    {
+      "path": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "헤이븐리지 10종 사건 상세. 승인6/검토4 구분"
+    },
+    {
+      "path": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "status": "ACTIVE",
+      "scope": "후속 기획 재개 위치와 승인 게이트. 기존 REBOOT 04 실행 범위 불변"
+    },
+    {
+      "path": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "탐사 이벤트 승인 규격과 v0.6 미승인 세부안을 상태별 보존"
     },
     {
       "path": "08_roadmap/PLAYTEST_FEEDBACK_V1_0.md",

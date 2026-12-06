@@ -7,3 +7,7 @@
 **미결**　W02~W08 일부와 W10 전체 규격의 통합 구현·검수가 남아 있다. W11 완료 차단. 승인 카드·유물·지원·저장·재생의 전체 동작과 검수 증빙이 필요하다. 적 원본과 전환은 제작·연구 중, 예시 제외. 정책이 필요한 실제 경합은 [미결 표](09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv) 조건을 따른다.
 
 **재개**　[재개](08_roadmap/RESUME.md)에서 구현 범위와 테스트 증거를 확인한다. 최종 릴리스, 새 PR main 병합, REBOOT 05 착수는 별도 승인이다.
+
+**후속 기획(별도 작업선)**　[탐사 이벤트 로드맵](08_roadmap/EXPLORATION_EVENTS_ROADMAP.md) · [v0.6 체크포인트](08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md) · [승인 기록](07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md). 상세10종/승인6종/검토4종. EV-14 보류, v0.6 검토 8건 대기. 기존 REBOOT 04 실행·검수 범위 및 후속 착수 승인 경계 유지.
+
+**검토 경계**　PR15는 별도 개발 검토 브랜치 병합, main과 구분. CCI v0.3/v0.4 원문 미확보; [통합 인계 후보](09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md). W11 BLOCKED. 탐사 기획 후보 정식 채택·자동 색인 검수·병합은 보류.

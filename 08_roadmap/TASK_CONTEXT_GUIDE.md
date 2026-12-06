@@ -95,3 +95,9 @@ D06의 EV 계산·실전 시뮬레이션 지표는 [전투 효과 가치 기준 
 
 - [G8 최종 승인](../07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [구현 지시](../09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [패키지·기준 검증](../09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json)
 - [개발 검수 보고](../09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](../09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](../09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv) · [실행 안내](../09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md)
+
+## 탐사 이벤트 후속 기획
+- [탐사 이벤트 로드맵](EXPLORATION_EVENTS_ROADMAP.md) · [총감독 승인 기록](../07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md) · [통합 기획 체크포인트](EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md) · [헤이븐리지 상세](EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md).
+- 현장 의뢰는 [기본 시스템 §9](../03_systems/original/01_SYSTEM_SPEC.md) 및 [STAGE03 승인](../05_scenarios/approved/prologue_original/STAGE03_DECISION_PROPOSALS.md), 개조/성장/저장은 G1/D06/G2/G5/G7을 함께 확인. v0.6 세부 미승인, 기술 분석 및 구현 NOT_RUN. 신규 실행·후속 단계 착수 승인 아님.
+
+- [병합 전 통합 검토](../09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md) · [인계 후보](../09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md). 실제 검수 명령 NOT_RUN; CCI 원문 미확보.
