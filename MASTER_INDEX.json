@@ -6136,6 +6136,26 @@
     "lookup_kind": "document"
   },
   {
+    "id": "KB-NAV-269191b64585d8031a94",
+    "path": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+    "title": "EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+    "category": "07_approvals",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-0e6721e15cc1b4d5",
     "title": "REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md.txt",
     "category": "07_approvals",
@@ -7279,6 +7299,26 @@
     "player_disclosure": "내부 색인"
   },
   {
+    "id": "KB-NAV-8f7c5b4e2998c3500a76",
+    "path": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+    "title": "EXPLORATION_EVENTS_ROADMAP.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EXPLORATION_EVENTS_ROADMAP.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
     "id": "KB-NAV-1ed29b539059f43a9c4d",
     "path": "08_roadmap/REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv",
     "title": "REBOOT_04_G_APPROVAL_SOURCE_INDEX_V01.csv",
@@ -7351,7 +7391,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "b326bcc38bb815f887b7a67223c2bdefe64bdb4f65b4cefa6f8d8affd79fc674",
+    "derived_sha256": "d39961e8a610293738fa9f376837b157fd3cd0b4ee95b298f45f2e0b485e5fac",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7376,7 +7416,7 @@
     "version": "KB v1.1",
     "source": "인수인계/핵심/1.3 체크포인트/HANDOFF_V15_REBOOT_04_C.md.txt",
     "source_sha256": "2d303dc9d6fe6e2bc9eb8f63ed642ea362586f2fd0acdc0171105dedf21fdd89",
-    "derived_sha256": "0dee3a5982682cb18ecc9c161b699d9162e9f551ae9115002c6dca122955a949",
+    "derived_sha256": "44fc94be933e891d1f19b0aa90fe91ea63adbd1b9145a7e00eb66ef152395589",
     "currency": "현행 열람본",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8168,7 +8208,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "4347c6dc4abf863883745776a3ac035dd8051a1fd9d219a19bfe7194937df2f6",
+    "derived_sha256": "d9d339eb028874731a47f8278af8a0132f812d33a12591a678157c8a53434c21",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8373,7 +8413,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "f83dd6af4891ea16539521d3996ccece6ef4482f823892066b9af3bc3751db73",
+    "derived_sha256": "26e4735e09fa2152d5b5c12b9794f21da36e2be7563640f4b954bce64efb2c76",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -17720,6 +17760,46 @@
     "approval": "관리 색인",
     "version": "",
     "source": "08_roadmap/CHARACTER_SCRIPT_STANDARD_V1_0.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c317d617e71a3986fcff",
+    "path": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+    "title": "EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9168b84773a8f7ddec35",
+    "path": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+    "title": "EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
