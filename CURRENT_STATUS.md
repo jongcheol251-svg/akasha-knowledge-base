@@ -7,3 +7,5 @@
 **미결**　W02~W08 일부와 W10 전체 규격의 통합 구현·검수가 남아 있다. W11 완료 차단. 승인 카드·유물·지원·저장·재생의 전체 동작과 검수 증빙이 필요하다. 적 원본과 전환은 제작·연구 중, 예시 제외. 정책이 필요한 실제 경합은 [미결 표](09_development/returns/reboot04_g8/G8_BLOCKERS_AND_DEFERRED_ITEMS_V01.csv) 조건을 따른다.
 
 **재개**　[재개](08_roadmap/RESUME.md)에서 구현 범위와 테스트 증거를 확인한다. 최종 릴리스, 새 PR main 병합, REBOOT 05 착수는 별도 승인이다.
+
+**병행 후속 기획(구현 범위와 분리)**　탐사 이벤트 v0.1~v0.6 보존·로드맵 편입. 헤이븐리지 1층5종 및 2층01 승인, 2층 잔여4종과 성장/개조 수정안 검토 대기. [탐사 이벤트 로드맵·재개](08_roadmap/EXPLORATION_EVENT_ROADMAP_V01.md) · [총감독 결정 기록](07_approvals/EXPLORATION_EVENT_DIRECTOR_DECISIONS_V01.md). 기존 REBOOT 04 구현 우선순위/기준선과 REBOOT 05 착수 조건 불변; 신규 구현 별도 승인.

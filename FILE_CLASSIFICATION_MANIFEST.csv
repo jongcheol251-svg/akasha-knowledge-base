@@ -1320,3 +1320,7 @@ tools/kb_g4.py,ACTIVE,G3 승인 및 G4 원고·역할·자산 참조의 읽기 �
 09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs,ACTIVE_DEPENDENCY,REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환,reboot04-browser.cjs,,,,,
 09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs,ACTIVE_DEPENDENCY,REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환,reboot04-capacity.cjs,,,,,
 09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs,ACTIVE_DEPENDENCY,REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환,reboot04.test.cjs,,,,,
+07_approvals/EXPLORATION_EVENT_DIRECTOR_DECISIONS_V01.md,ACTIVE,대화 기반 총감독 승인 및 보류 범위 재구성; 미승인 조항 구별,탐사 이벤트 총감독 결정 추적,,,,,
+08_roadmap/EXPLORATION_EVENT_SYSTEM_V06.md,ACTIVE,후속 탐사 이벤트 공통 설계; 승인 및 미승인 조항 구별,탐사 이벤트 시스템 통합 v0.6,,,,,
+08_roadmap/EXPLORATION_EVENT_HAVENRIDGE_V06.md,ACTIVE,헤이븐리지 승인 6종 및 검토 대기 4종 구별,헤이븐리지 이벤트 원고 v0.6,,,,,
+08_roadmap/EXPLORATION_EVENT_ROADMAP_V01.md,ACTIVE,후속 기획 로드맵 및 재개 체크포인트,탐사 이벤트 후속 기획 로드맵,,,,,

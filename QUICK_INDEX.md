@@ -32,3 +32,6 @@
 [D06 EVS 원문](03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md) · [현행 적용 범위](CLAUSE_OVERLAYS.md)
 
 - [G8 최종 승인](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [REBOOT 04 실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [구현·검수 보고](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv)
+
+## 탐사 이벤트 후속 기획 (v0.6)
+- [로드맵·재개 체크포인트](08_roadmap/EXPLORATION_EVENT_ROADMAP_V01.md) · [총감독 결정 추적](07_approvals/EXPLORATION_EVENT_DIRECTOR_DECISIONS_V01.md) · [공통 시스템](08_roadmap/EXPLORATION_EVENT_SYSTEM_V06.md) · [헤이븐리지 원고 10종](08_roadmap/EXPLORATION_EVENT_HAVENRIDGE_V06.md). 승인 6종, 상세 초안 4종. EV-14 보류, EV-30-R/32~34 및 HV-F2-02~05 검토 대기. 신규 엔진 구현/검수 NOT_RUN.

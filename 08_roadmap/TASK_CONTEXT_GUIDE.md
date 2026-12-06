@@ -95,3 +95,7 @@ D06의 EV 계산·실전 시뮬레이션 지표는 [전투 효과 가치 기준 
 
 - [G8 최종 승인](../07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [구현 지시](../09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [패키지·기준 검증](../09_development/returns/reboot04_implementation/APPROVED_PACKET_AND_BASELINE_VALIDATION.json)
 - [개발 검수 보고](../09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](../09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](../09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv) · [실행 안내](../09_development/returns/reboot04_implementation/source_delta/REBOOT_04_RUNBOOK.md)
+
+## 탐사 이벤트 후속 기획 (기존 04-G 구현 범위 외)
+- [결정 추적](../07_approvals/EXPLORATION_EVENT_DIRECTOR_DECISIONS_V01.md) · [공통 시스템](EXPLORATION_EVENT_SYSTEM_V06.md) · [헤이븐리지 10종](EXPLORATION_EVENT_HAVENRIDGE_V06.md) · [로드맵/미결/재개](EXPLORATION_EVENT_ROADMAP_V01.md).
+- 기존 의뢰 [시스템 명세 §9](../03_systems/original/01_SYSTEM_SPEC.md), 선택 UI G5, D06, G7, R6 획득 경제를 준수. 신규 카드·유물/개조/성장/현장 의뢰의 실제 구현 및 정식 카탈로그 등록은 별도 승인·기술 분석 후 진행.
