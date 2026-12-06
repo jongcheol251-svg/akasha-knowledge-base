@@ -1,6 +1,6 @@
 {
-  "source_commit": "2a23914e5bf60c471ed7946f3052e4120379f6a0",
-  "previous_approved_profile_commit": "6f31617c00e3c2e20e7b9f785d73204d4b5104f5",
+  "source_commit": "9741b3fec522b91ddb5cdce378c62106d39fb64b",
+  "previous_approved_profile_commit": "8489542758e593e016b96ee17e45a33bca417acd",
   "source_selectors": {
     "07_approvals/CONSISTENCY": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
     "07_approvals/C_ASSET": "07_approvals/REBOOT_04_C_ASSET_FINAL_APPROVED_V01.md",
@@ -63,7 +63,11 @@
     "08_roadmap/G_G7_SAVE_REGRESSION": "08_roadmap/REBOOT_04_G_G7_SAVE_REGRESSION_INTEGRATION_V01.md",
     "08_roadmap/G_G8_CODEX": "08_roadmap/REBOOT_04_G_G8_CODEX_PREANALYSIS_REQUEST_V01.md",
     "07_approvals/G_G8_FINAL_IMPLEMENTATION": "07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md",
-    "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md"
+    "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE": "09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "07_approvals/EXPLORATION_EVENTS": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+    "08_roadmap/EXPLORATION_EVENTS_CHECKPOINT": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+    "08_roadmap/EXPLORATION_EVENTS_CONTENT": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+    "08_roadmap/EXPLORATION_EVENTS_ROADMAP": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md"
   },
   "protected_blobs": {
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md": "5c5e27d09f15ec0015a14a96d11518091711c070",
@@ -396,7 +400,11 @@
     "09_development/returns/reboot04_implementation/source_delta/scripts/reboot04-stage.py": "3f1ef133be77bd01c758cbd252bad4af8dbc18a9",
     "09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs": "cfe9644d4da63b50c2d2e0aec603a729a9a798ae",
     "09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs": "ddb8fbe4d5d1f5060ea6cc9d6d3b645c24cc8351",
-    "09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs": "4174ce1473f6032fdfd21d450eba30b11a07e304"
+    "09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs": "4174ce1473f6032fdfd21d450eba30b11a07e304",
+    "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md": "09b5b1588a4d2c8855698f41ec50b664d7290930",
+    "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md": "c71b2ec2c7b2ef9f7dd4cfa2b8497c9170375266",
+    "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md": "b804c6d4dcb67b62c279520d2c4b856c61273fc8",
+    "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md": "585ea8eb091c1337e4f24e9d8abd0cfaf31a9efb"
   },
   "current_approval_paths": [
     "07_approvals/REBOOT_04_B_TACTICAL_UI_APPROVED_V03.md",

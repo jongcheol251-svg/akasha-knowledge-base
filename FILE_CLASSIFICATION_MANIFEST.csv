@@ -1320,3 +1320,7 @@ tools/kb_g4.py,ACTIVE,G3 승인 및 G4 원고·역할·자산 참조의 읽기 �
 09_development/returns/reboot04_implementation/source_delta/tests/reboot04-browser.cjs,ACTIVE_DEPENDENCY,REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환,reboot04-browser.cjs,,,,,
 09_development/returns/reboot04_implementation/source_delta/tests/reboot04-capacity.cjs,ACTIVE_DEPENDENCY,REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환,reboot04-capacity.cjs,,,,,
 09_development/returns/reboot04_implementation/source_delta/tests/reboot04.test.cjs,ACTIVE_DEPENDENCY,REBOOT 04 별도 개발 구현 소스 또는 해당 실행 검증·반환,reboot04.test.cjs,,,,,
+07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md,ACTIVE,총감독 대화 승인 및 직접 지시 기록. v0.6 미승인 항목은 별도 상태 유지,탐사 이벤트 v0.1~v0.5 총감독 승인 기록,,,,,
+08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md,ACTIVE_DEPENDENCY,탐사 이벤트 승인 규격과 v0.6 미승인 세부안을 상태별 보존,탐사 이벤트 v0.6 통합 기획 체크포인트,,,,,
+08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md,ACTIVE_DEPENDENCY,헤이븐리지 10종 사건 상세. 승인6/검토4 구분,헤이븐리지 탐사 사건 상세 v0.6,,,,,
+08_roadmap/EXPLORATION_EVENTS_ROADMAP.md,ACTIVE,후속 기획 재개 위치와 승인 게이트. 기존 REBOOT 04 실행 범위 불변,탐사 이벤트 후속 로드맵,,,,,
