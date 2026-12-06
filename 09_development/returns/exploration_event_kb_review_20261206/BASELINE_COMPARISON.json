@@ -51,5 +51,86 @@
     "generated_index_files_changed": [],
     "generated_index_validation": "NOT_RUN",
     "reports": 11
+  },
+  "authenticated_review_20261206": {
+    "status": "PASS_CURRENT_KB_WITH_HISTORICAL_FAILURES",
+    "execution_commit": "8bd8f59a226150f9b3d177f7cad72c32b3e1718a",
+    "tracking": {
+      "tracked": 1336,
+      "manifest_rows": 1336,
+      "missing": [],
+      "extra": []
+    },
+    "historical_audit": {
+      "main_failed_tests": [
+        "KB-CLEAN-T04",
+        "KB-CLEAN-T09",
+        "KB-CLEAN-T12"
+      ],
+      "candidate_failed_tests": [
+        "KB-CLEAN-T04",
+        "KB-CLEAN-T09",
+        "KB-CLEAN-T12"
+      ],
+      "t04_t09_same_evidence_as_main": true,
+      "t04_missing_local_targets": 98,
+      "t04_new_broken_links": 0,
+      "t04_source_map_errors": 76,
+      "t04_external_index_hash_errors": 109,
+      "t12_main_new_files_list_count": 292,
+      "t12_candidate_new_files_list_count": 307,
+      "t12_added_paths_vs_main": [
+        "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+        "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+        "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+        "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+        "09_development/returns/exploration_event_kb_review_20261206/BASELINE_COMPARISON.json",
+        "09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_APPROVAL_STATUS.csv",
+        "09_development/returns/exploration_event_kb_review_20261206/EXPLORATION_EVENT_PR16_PR17_CROSSWALK.csv",
+        "09_development/returns/exploration_event_kb_review_20261206/KB_CURRENT_RESULT.json",
+        "09_development/returns/exploration_event_kb_review_20261206/KB_INDEX_VALIDATION.txt",
+        "09_development/returns/exploration_event_kb_review_20261206/KB_VALIDATE_RESULT.json",
+        "09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md",
+        "09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md",
+        "09_development/returns/exploration_event_kb_review_20261206/REFERENCE_VALIDATION.json",
+        "09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md",
+        "09_development/returns/exploration_event_kb_review_20261206/SOURCE_PROTECTION_REPORT.json"
+      ],
+      "t12_unexpected_original_changes": [],
+      "reference_stdout_byte_identical_to_main": true
+    },
+    "approval_and_catalog": {
+      "reboot_approval_paths": 68,
+      "source_selector_count": 62,
+      "source_selectors_equal_to_main": true,
+      "approval_paths_equal_to_main": true,
+      "profile_other_fields_equal_to_main": true,
+      "card_assets": 299,
+      "display_variants": 584,
+      "relics": 109,
+      "havenridge_events": {
+        "HV-F1-01": "APPROVED",
+        "HV-F1-02": "APPROVED",
+        "HV-F1-03": "APPROVED",
+        "HV-F1-04": "APPROVED",
+        "HV-F1-05": "APPROVED",
+        "HV-F2-01": "APPROVED",
+        "HV-F2-02": "PENDING",
+        "HV-F2-03": "PENDING",
+        "HV-F2-04": "PENDING",
+        "HV-F2-05": "PENDING"
+      },
+      "preserved_exploration_states": {
+        "EV-14": "DEFERRED",
+        "EV-30": "REVISION_REQUIRED",
+        "EV-30-R": "PENDING_REVIEW",
+        "EV-32": "PENDING_REVIEW",
+        "EV-33": "PENDING_REVIEW",
+        "EV-34": "PENDING_REVIEW",
+        "HV-F2-01-FALLBACK": "PENDING_REVIEW",
+        "HV-F2-01-ENCOUNTER": "PENDING_REVIEW"
+      },
+      "reboot04_profile_and_pr_head_navigation_unchanged": true
+    }
   }
 }
