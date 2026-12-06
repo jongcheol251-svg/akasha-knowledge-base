@@ -31,5 +31,25 @@
     "implementation": "W11 BLOCKED",
     "reboot05": "NOT_AUTHORIZED",
     "release": "NOT_AUTHORIZED"
+  },
+  "static_candidate_tree": {
+    "checked_commit": "c3b595b937ce73382223bfc403ae0b5f38a670bb",
+    "tracked": 1336,
+    "manifest_rows": 1336,
+    "unique": 1336,
+    "missing": [],
+    "extra": [],
+    "deleted": [],
+    "changed": 21,
+    "added": 15,
+    "modified": 6,
+    "all_335_pins_match_source_and_head": true,
+    "existing_331_unchanged": true,
+    "previous_profile_at_source_equals_main": true,
+    "approval_paths_unchanged": true,
+    "source_selectors_unchanged": true,
+    "generated_index_files_changed": [],
+    "generated_index_validation": "NOT_RUN",
+    "reports": 11
   }
 }

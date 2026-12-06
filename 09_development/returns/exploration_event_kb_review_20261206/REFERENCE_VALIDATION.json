@@ -140,5 +140,11 @@
     }
   ],
   "static_missing": [],
-  "note": "new source documents only; full validation NOT_RUN"
+  "note": "new source documents only; full validation NOT_RUN",
+  "static_navigation": {
+    "checked_commit": "c3b595b937ce73382223bfc403ae0b5f38a670bb",
+    "occurrences": 26,
+    "missing": 0
+  },
+  "total_static_occurrences": 52
 }
