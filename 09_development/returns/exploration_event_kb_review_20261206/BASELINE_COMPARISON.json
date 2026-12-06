@@ -1,0 +1,35 @@
+{
+  "main": "8489542758e593e016b96ee17e45a33bca417acd",
+  "pr16": "b76c5b8614fac3a9a48c2ca3d004ea16775b1938",
+  "pr17": "2003ad3d1dab8599f3e9dd739601bce9e3ba01fe",
+  "pr15": {
+    "merged": true,
+    "base": "maintenance/reboot-04-implementation-review",
+    "head": "1ee77000ec65c2c45277bf75230430c59d1138e0",
+    "merge_commit": "213c9a49f047af4d35718e2991a19428910508de",
+    "compare_to_main": "diverged",
+    "merge_base": "78e07c283d033687111f43237944a08c4792441f"
+  },
+  "separate_checkpoint": {
+    "head": "b081930a0b2286d86d4e6ad031379938575e67d0",
+    "source": "08_roadmap/reboot04_fb11_17_checkpoint_20261203/ROADMAP_PROGRESS_AND_RESUME_V03.md",
+    "evidence": "reported 128KiB G7-POLICY-02, Node273, max51516; original runtime evidence not independently verified"
+  },
+  "cci": {
+    "v03": "NOT_VERIFIED_SOURCE_UNAVAILABLE",
+    "v04": "NOT_VERIFIED_SOURCE_UNAVAILABLE",
+    "search": "CCI code search 0; main, PR15 merged branch and FB11~17 checkpoint tree searched; not evidence of absence"
+  },
+  "baseline": {
+    "existing_pins": 331,
+    "new_pins": 4,
+    "existing_REBOOT_approval_count": 68,
+    "card_assets": 299,
+    "display_variants": 584,
+    "relics": 109,
+    "source_selectors_unchanged": true,
+    "implementation": "W11 BLOCKED",
+    "reboot05": "NOT_AUTHORIZED",
+    "release": "NOT_AUTHORIZED"
+  }
+}

@@ -1,0 +1,8 @@
+2026-12-06 KST
+source_commit=ca9f78c8be0b2cb4b6fb184f9198dc4336472eb1
+실행 커밋: 없음
+python3 -B tools/kb_index.py --write
+status=NOT_RUN stdout=NOT_RUN stderr=NOT_RUN exit_code=null
+python3 -B tools/kb_index.py
+status=NOT_RUN stdout=NOT_RUN stderr=NOT_RUN exit_code=null
+환경 확인 git ls-remote https://github.com/jongcheol251-svg/akasha-knowledge-base.git HEAD 실패: Could not resolve host: github.com. 인증된 전체 checkout 없음. 생성 색인 수동 갱신을 실제 스크립트 실행으로 간주하지 않음. 새 파일 추가로 drift 예상; 병합 전 실제 --write 및 검사 필요.

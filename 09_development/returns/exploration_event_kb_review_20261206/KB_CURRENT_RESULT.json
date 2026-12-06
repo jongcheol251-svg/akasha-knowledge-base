@@ -1,0 +1,14 @@
+{
+  "command": "python3 -B tools/kb_current.py",
+  "status": "NOT_RUN",
+  "execution_commit": null,
+  "stdout": null,
+  "stderr": null,
+  "exit_code": null,
+  "blocker": "No authenticated checkout; GitHub DNS resolution failed. Connector reads are not Python script execution.",
+  "historical_failures": "Preserved; not rerun; no new failure classification claimed.",
+  "static_existing_pins_checked": 331,
+  "static_pin_mismatches": [],
+  "new_pins": 4,
+  "approval_count": 68
+}

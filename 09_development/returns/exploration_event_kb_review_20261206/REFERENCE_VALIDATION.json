@@ -1,0 +1,144 @@
+{
+  "command": "python3 -B tools/kb_validate.py --references",
+  "status": "NOT_RUN",
+  "execution_commit": null,
+  "stdout": null,
+  "stderr": null,
+  "exit_code": null,
+  "blocker": "No authenticated checkout; GitHub DNS resolution failed. Connector reads are not Python script execution.",
+  "historical_failures": "Preserved; not rerun; no new failure classification claimed.",
+  "static_source_links": [
+    {
+      "from": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "exists": true
+    },
+    {
+      "from": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "exists": true
+    },
+    {
+      "from": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "03_systems/AKASHA_MASTER_SYSTEM.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "03_systems/original/01_SYSTEM_SPEC.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "01_canon/AKASHA_MASTER_CANON.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "05_scenarios/approved/prologue_original/STAGE03_DECISION_PROPOSALS.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "03_systems/original/stage02_docs/AKASHA_COMBAT_RULEBOOK.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "07_approvals/REBOOT_04_G_G1_D06_RNG_SAVE_APPROVED_V01.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "08_roadmap/REBOOT_04_G_G5_UI_INPUT_INTEGRATION_DRAFT_V01.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "07_approvals/REBOOT_04_G_G7_FINAL_INTEGRATION_APPROVED_V01.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "target": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "target": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "08_roadmap/REBOOT_04_R_R6_PREPARATION_AND_EVENT_EXPANSION.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "08_roadmap/RESUME.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "CURRENT_STATUS.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "03_systems/original/01_SYSTEM_SPEC.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "01_canon/AKASHA_MASTER_CANON.md",
+      "exists": true
+    },
+    {
+      "from": "08_roadmap/EXPLORATION_EVENTS_ROADMAP.md",
+      "target": "KB_MAINTENANCE.md",
+      "exists": true
+    }
+  ],
+  "static_missing": [],
+  "note": "new source documents only; full validation NOT_RUN"
+}
