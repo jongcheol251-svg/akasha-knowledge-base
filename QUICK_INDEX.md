@@ -32,3 +32,8 @@
 [D06 EVS 원문](03_systems/original/stage02_docs/AKASHA_BALANCE_EVS.md) · [현행 적용 범위](CLAUSE_OVERLAYS.md)
 
 - [G8 최종 승인](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) · [REBOOT 04 실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) · [구현·검수 보고](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [작업 단위 결과](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) · [검수 대응](09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv)
+
+## 탐사 이벤트 후속 기획 (v0.6 체크포인트)
+- [로드맵·재개 순서](08_roadmap/EXPLORATION_EVENTS_ROADMAP.md) · [총감독 승인 기록](07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md) · [공통 기획](08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md) · [헤이븐리지 10종 상세](08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md). 6종 승인/4종 검토, EV-14 보류, v0.6 검토 대기. 기존 실행 범위 변경 없음.
+
+- [탐사 이벤트 통합 검토](09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md) · [검수 상태](09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md). 정식 채택·병합 보류.
