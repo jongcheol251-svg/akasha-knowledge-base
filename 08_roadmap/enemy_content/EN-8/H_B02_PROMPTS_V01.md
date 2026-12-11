@@ -26,3 +26,9 @@ same colossal mountain-shaped industrial fortress, defensive bracing state, giga
 small machine, standalone industrial machine, miniature excavator, ordinary construction vehicle, compact robot, computer chip, microchip, CPU, motherboard, circuit board, mechanical box, toy, vehicle, wheels, caterpillar tracks, humanoid robot, combat mech, military tank, natural mountain, rocky landscape, organic creature, simple geometric structure, single-story building, diorama, isometric game tile, chibi, photorealistic, 3d render, blurry, cropped building, background scenery, text, watermark
 ```
 - 총감독 다음 진행 지시. H-B01 V03 수정 실물 및 실제 제작 완료 명시 미확인. §71 추가 포트레잇 집계 방침 및 일괄 QC 유지. main/공식 원문/코드/자산 변경 없음.
+
+
+## V02 — 구역 파괴형 외관 / 총감독 채택
+- 총감독 제공 BASE 후보: 계단형 다층 철골 건축물, 암회/청회 금속, 황색 띠. 별도 모듈 합성은 AI 결과물 제작 난도 때문에 폐기. 총감독 "좋은 아이디어야. 그 아이디어를 살려서 진행해보자." 이후 "이번 포트레잇에서 BRACE는 안만들거야. 다음 적 이미지 생성으로 넘어가자."
+- 현재 본체 제작 대상 BASE/HIT/KO/ATTACK 4종. BRACE 독립 포트레잇 제외, BASE 재사용 후보이며 방어 행동 삭제 아님. 기존 M01/M02/M03 개별 포트레잇 9슬롯 대신 본체 국소 구역 정지 마스크 또는 상태 이미지 3종 후보. A 하층 방진(M01), B 좌측 반응(M02), C 우측 동력(M03) 배치는 이전 제시안이며 실제 마스크 좌표/구역 겹침은 EN-9 및 Codex 확인 필요. 서로 다른 구역 정지 조합을 전체 이미지로 재생성할 필요 없음. 독립 공격 대상/HP/기존 기능 유지, M02 반격 연출/방향 HOLD 유지. 굴착 팔은 건축물형 이미지에서 필수 시각 요소로 강제하지 않음. ATTACK은 하층 내부 설비 가동/먼지·스파크 후보. 기믹 자체 변경 아님.
+- 현재 제작 계획 4 본체+3 국소 상태 후보, 기존 14슬롯 역사 기준과 구분. 실제 제출 수량 및 최종 승인 미확인; §71 초과 수량 허용. 공식 요구표 및 기획 원문, main/코드/자산 변경 없음. Codex 구현/기술 검증 NOT_RUN.
