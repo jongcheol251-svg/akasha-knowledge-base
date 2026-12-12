@@ -1,0 +1,24 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "offline",
+  "errors": [],
+  "tests": [
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "fonts": {
+        "IBM Plex Sans KR": 1,
+        "Noto Serif KR": 1,
+        "D2Coding": 1,
+        "Chakra Petch": 1
+      },
+      "images": [
+        320,
+        1024,
+        1024
+      ],
+      "text": "먼빛의 항로 / 전투 시험실\nEN–11 · DEV\n기존 개발본\nL-C01 · 삽뿔 짐승 / BASE\nL-C02 · 웅크린 산짐승 / COMPARE\nL-C03 · 피어나는 균사 / COMPARE\nL-C04 · 철먹이 버섯 / COMPARE\nL-C05 · 열매주머니 짐승 / STRESS\nL-C06 · 동수하초 / HOLD\nH-C01 · 고정식 천공기 / BASE\nH-C02 · 보호막 운반기 / COMPARE\nH-C03 · 진동 감지기 / COMPARE\nH-C04 ·",
+      "interactions": "PASS"
+    }
+  ]
+}

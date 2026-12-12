@@ -1982,6 +1982,286 @@
       "scope": "승인 PNG 등록 결과와 04-G 이관 범위"
     },
     {
+      "path": "09_development/returns/en11_combat_integration/BASELINE.tap",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_AXES.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_BALANCE_ANALYSIS.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_BOUNDARIES.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_BOUNDARIES.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_BOUNDARY.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_CHANGES.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_CHATGPT_HANDOFF.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_COMPARE.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_COMPARE.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_ENCOUNTER_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_ENEMY_IMPLEMENTATION_MATRIX.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_ENGINE_ID_REGISTRY.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_EVENT_CONTRACT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_MECHANIC_TEST_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_OPEN_DECISIONS.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_PORTRAIT_STATE_CONTRACT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_REGRESSION_RESULTS.tap",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_REQUIREMENT_TRACE.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_SAMPLES.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_SAVE_REPLAY_VALIDATION.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_SOURCE_PROTECTION.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_TEXTURES.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/EN11_WORKSTREAM_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/ENGINE.tap",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/edge.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/env-package.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/env-pnpm-lock.yaml",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/http.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/offline.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/EN11_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/en11.css",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-data.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-portraits.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-ui.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-battle.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-data.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-battle.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-engine.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-relics.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-transaction.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/scripts/en11-assets.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/scripts/en11-build.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/scripts/en11_patch.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/scripts/reboot04-build.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-browser.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-driver.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-sample.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-visual.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11.test.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
+      "path": "09_development/returns/en11_combat_integration/web.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"
+    },
+    {
       "path": "09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "03.2 실행 증빙, 자산 감사 또는 이전 경로/검증 후속 대조용. 실제 실행과 정적 감사 분리"

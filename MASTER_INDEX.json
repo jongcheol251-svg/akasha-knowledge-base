@@ -7391,7 +7391,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "2839f19f3a232e8afc367e2dcbc7343488356c06a6d0bbdf16d185738afb63f7",
+    "derived_sha256": "dbbd5e6495d2fb25bbf87813aaa9e1745152f7c7fef879177ad1a40aae9f3632",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -8388,7 +8388,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "56b0cecca6f9956c8e574c1d9179ad518755b0e9295e97a687cc58029363e48f",
+    "derived_sha256": "ca183d7879acc8c406ab4a2115d57c343c3037bf90d89918ad61c693dcf40611",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8593,7 +8593,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "7286d9622084b340787ef15538f73f143aaa0b35c564accd118a534a37cf4b02",
+    "derived_sha256": "1234e864e55cc5b962072100f0584444a92d8c9ec6ec6b8dbed2327415768cf9",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -21284,6 +21284,1126 @@
     "approval": "관리 색인",
     "version": "",
     "source": "09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-20d17f8abdc8021ced58",
+    "path": "09_development/returns/en11_combat_integration/BASELINE.tap",
+    "title": "BASELINE.tap",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BASELINE.tap"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/BASELINE.tap",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9f7d788a4723048b03c1",
+    "path": "09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv",
+    "title": "EN11_ASSET_MAPPING.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_ASSET_MAPPING.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-808637e4e2b59a47c40d",
+    "path": "09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md",
+    "title": "EN11_ASSET_QC_REPORT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_ASSET_QC_REPORT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0c78fe8f4f8e9dd7a2b6",
+    "path": "09_development/returns/en11_combat_integration/EN11_AXES.csv",
+    "title": "EN11_AXES.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_AXES.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_AXES.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7704892ea24238c965c5",
+    "path": "09_development/returns/en11_combat_integration/EN11_BALANCE_ANALYSIS.md",
+    "title": "EN11_BALANCE_ANALYSIS.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_BALANCE_ANALYSIS.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_BALANCE_ANALYSIS.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-29c1f022eba4cf71b6f0",
+    "path": "09_development/returns/en11_combat_integration/EN11_BOUNDARIES.cjs",
+    "title": "EN11_BOUNDARIES.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_BOUNDARIES.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_BOUNDARIES.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8d3b60fdd704e3fda67b",
+    "path": "09_development/returns/en11_combat_integration/EN11_BOUNDARIES.json",
+    "title": "EN11_BOUNDARIES.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_BOUNDARIES.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_BOUNDARIES.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b806a27968ee1ec88df0",
+    "path": "09_development/returns/en11_combat_integration/EN11_BOUNDARY.csv",
+    "title": "EN11_BOUNDARY.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_BOUNDARY.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_BOUNDARY.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a8e94eee21e871c9b491",
+    "path": "09_development/returns/en11_combat_integration/EN11_CHANGES.csv",
+    "title": "EN11_CHANGES.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_CHANGES.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_CHANGES.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ecb923e926f7d2da6688",
+    "path": "09_development/returns/en11_combat_integration/EN11_CHATGPT_HANDOFF.md",
+    "title": "EN11_CHATGPT_HANDOFF.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_CHATGPT_HANDOFF.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_CHATGPT_HANDOFF.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-20c088deb6703e0877ab",
+    "path": "09_development/returns/en11_combat_integration/EN11_COMPARE.cjs",
+    "title": "EN11_COMPARE.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_COMPARE.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_COMPARE.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b4757f9d6a541167c5d1",
+    "path": "09_development/returns/en11_combat_integration/EN11_COMPARE.json",
+    "title": "EN11_COMPARE.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_COMPARE.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_COMPARE.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a16f38d277d25effba01",
+    "path": "09_development/returns/en11_combat_integration/EN11_ENCOUNTER_RESULTS.csv",
+    "title": "EN11_ENCOUNTER_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_ENCOUNTER_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_ENCOUNTER_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6a2e3789313e1fe3dcec",
+    "path": "09_development/returns/en11_combat_integration/EN11_ENEMY_IMPLEMENTATION_MATRIX.csv",
+    "title": "EN11_ENEMY_IMPLEMENTATION_MATRIX.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_ENEMY_IMPLEMENTATION_MATRIX.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_ENEMY_IMPLEMENTATION_MATRIX.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e200b47f2c5eaeeab866",
+    "path": "09_development/returns/en11_combat_integration/EN11_ENGINE_ID_REGISTRY.csv",
+    "title": "EN11_ENGINE_ID_REGISTRY.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_ENGINE_ID_REGISTRY.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_ENGINE_ID_REGISTRY.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-45c7f1aa1cf9615ae596",
+    "path": "09_development/returns/en11_combat_integration/EN11_EVENT_CONTRACT.md",
+    "title": "EN11_EVENT_CONTRACT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_EVENT_CONTRACT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_EVENT_CONTRACT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-254ef03296a0197925b4",
+    "path": "09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md",
+    "title": "EN11_FINAL_IMPLEMENTATION_REPORT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_FINAL_IMPLEMENTATION_REPORT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ebe86e708f029813c49b",
+    "path": "09_development/returns/en11_combat_integration/EN11_MECHANIC_TEST_RESULTS.csv",
+    "title": "EN11_MECHANIC_TEST_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_MECHANIC_TEST_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_MECHANIC_TEST_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d4efedf836c7f9f7aa1f",
+    "path": "09_development/returns/en11_combat_integration/EN11_OPEN_DECISIONS.md",
+    "title": "EN11_OPEN_DECISIONS.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_OPEN_DECISIONS.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_OPEN_DECISIONS.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-101cb76a57cef3173614",
+    "path": "09_development/returns/en11_combat_integration/EN11_PORTRAIT_STATE_CONTRACT.md",
+    "title": "EN11_PORTRAIT_STATE_CONTRACT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_PORTRAIT_STATE_CONTRACT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_PORTRAIT_STATE_CONTRACT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-79c2b613a4d0570ab192",
+    "path": "09_development/returns/en11_combat_integration/EN11_REGRESSION_RESULTS.tap",
+    "title": "EN11_REGRESSION_RESULTS.tap",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_REGRESSION_RESULTS.tap"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_REGRESSION_RESULTS.tap",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7cff81afd28bcbe4e6ec",
+    "path": "09_development/returns/en11_combat_integration/EN11_REQUIREMENT_TRACE.csv",
+    "title": "EN11_REQUIREMENT_TRACE.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_REQUIREMENT_TRACE.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_REQUIREMENT_TRACE.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d3aeb2c99086b4afde56",
+    "path": "09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md",
+    "title": "EN11_RESUME_CHECKPOINT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_RESUME_CHECKPOINT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-47a1666471d5e3db7e43",
+    "path": "09_development/returns/en11_combat_integration/EN11_RUNBOOK.md",
+    "title": "EN11_RUNBOOK.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_RUNBOOK.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_RUNBOOK.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-26c56ec77000c294dc43",
+    "path": "09_development/returns/en11_combat_integration/EN11_SAMPLES.csv",
+    "title": "EN11_SAMPLES.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_SAMPLES.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_SAMPLES.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-66d2cc19c1a87de12f94",
+    "path": "09_development/returns/en11_combat_integration/EN11_SAVE_REPLAY_VALIDATION.md",
+    "title": "EN11_SAVE_REPLAY_VALIDATION.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_SAVE_REPLAY_VALIDATION.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_SAVE_REPLAY_VALIDATION.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f1ef64bb3babdeed7bc6",
+    "path": "09_development/returns/en11_combat_integration/EN11_SOURCE_PROTECTION.csv",
+    "title": "EN11_SOURCE_PROTECTION.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_SOURCE_PROTECTION.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_SOURCE_PROTECTION.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8bbf5781d383c5caea48",
+    "path": "09_development/returns/en11_combat_integration/EN11_TEXTURES.csv",
+    "title": "EN11_TEXTURES.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_TEXTURES.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_TEXTURES.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-25b13762d7c0de6822b1",
+    "path": "09_development/returns/en11_combat_integration/EN11_WORKSTREAM_RESULTS.csv",
+    "title": "EN11_WORKSTREAM_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_WORKSTREAM_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/EN11_WORKSTREAM_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-19ebb83a62aa1d24fc30",
+    "path": "09_development/returns/en11_combat_integration/ENGINE.tap",
+    "title": "ENGINE.tap",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ENGINE.tap"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/ENGINE.tap",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-cc83a6bdffee7fc00a1f",
+    "path": "09_development/returns/en11_combat_integration/edge.json",
+    "title": "edge.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "edge.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/edge.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-faf6340c8dacd1ade0f5",
+    "path": "09_development/returns/en11_combat_integration/env-package.json",
+    "title": "env-package.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "env-package.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/env-package.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8bc9f30280b252a77c17",
+    "path": "09_development/returns/en11_combat_integration/env-pnpm-lock.yaml",
+    "title": "env-pnpm-lock.yaml",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "env-pnpm-lock.yaml"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/env-pnpm-lock.yaml",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-87d99047a6b29deb638a",
+    "path": "09_development/returns/en11_combat_integration/http.json",
+    "title": "http.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "http.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/http.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-35d3242f79ed4e577ae4",
+    "path": "09_development/returns/en11_combat_integration/offline.json",
+    "title": "offline.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "offline.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/offline.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e1748ac852668905baeb",
+    "path": "09_development/returns/en11_combat_integration/source_delta/EN11_RUNBOOK.md",
+    "title": "EN11_RUNBOOK.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN11_RUNBOOK.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/EN11_RUNBOOK.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0f6a0f4b758c7cc9d213",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/en11.css",
+    "title": "en11.css",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11.css"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/en11.css",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-775c9f5d6d4b036e0c24",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-data.js",
+    "title": "en11-data.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-data.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-data.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-91588942fb6f7b9fda00",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-portraits.js",
+    "title": "en11-portraits.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-portraits.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-portraits.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ffe4b103f2c7f6cdc90b",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-ui.js",
+    "title": "en11-ui.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-ui.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/en11-ui.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-98043510a6785dd5ac79",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-battle.js",
+    "title": "enemy-battle.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "enemy-battle.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-battle.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-21ed8538258660fe4f85",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-data.js",
+    "title": "enemy-data.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "enemy-data.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-data.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-53441e5261fad89ce24a",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-battle.js",
+    "title": "reboot04-battle.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-battle.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-battle.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-767fd67be2bdfedc97fe",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-engine.js",
+    "title": "reboot04-engine.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-engine.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-engine.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b08953c088567d4784c9",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-relics.js",
+    "title": "reboot04-relics.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-relics.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-relics.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ee4079254ee120584b43",
+    "path": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-transaction.js",
+    "title": "reboot04-transaction.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-transaction.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-transaction.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-af3efb6dc379adb31679",
+    "path": "09_development/returns/en11_combat_integration/source_delta/scripts/en11-assets.cjs",
+    "title": "en11-assets.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-assets.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/scripts/en11-assets.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-40146937e2c2023d5129",
+    "path": "09_development/returns/en11_combat_integration/source_delta/scripts/en11-build.py",
+    "title": "en11-build.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-build.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/scripts/en11-build.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-23da7ed6c5197e06c1dc",
+    "path": "09_development/returns/en11_combat_integration/source_delta/scripts/en11_patch.py",
+    "title": "en11_patch.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11_patch.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/scripts/en11_patch.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-cf359c5c6795aaf4a9f9",
+    "path": "09_development/returns/en11_combat_integration/source_delta/scripts/reboot04-build.py",
+    "title": "reboot04-build.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-build.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/scripts/reboot04-build.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-070e40e0f13187f4a557",
+    "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-browser.cjs",
+    "title": "en11-browser.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-browser.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/tests/en11-browser.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6097fce1bf23189dc176",
+    "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-driver.cjs",
+    "title": "en11-driver.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-driver.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/tests/en11-driver.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9ed3fe5de29d70565cab",
+    "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-sample.cjs",
+    "title": "en11-sample.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-sample.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/tests/en11-sample.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-35d17151c3a45d5a3dcc",
+    "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11-visual.cjs",
+    "title": "en11-visual.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11-visual.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/tests/en11-visual.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-10efb78c7d7b9804c0b1",
+    "path": "09_development/returns/en11_combat_integration/source_delta/tests/en11.test.cjs",
+    "title": "en11.test.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "en11.test.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/source_delta/tests/en11.test.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-255f5d08b90b0ac23fc8",
+    "path": "09_development/returns/en11_combat_integration/web.json",
+    "title": "web.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "web.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/en11_combat_integration/web.json",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",

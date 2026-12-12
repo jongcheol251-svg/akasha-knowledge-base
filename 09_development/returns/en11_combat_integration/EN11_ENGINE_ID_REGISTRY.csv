@@ -1,0 +1,67 @@
+plan,parent,planet,class,origin,audit,engine,legacy,art_alias,previous_en2e_ko,previous_en2e_en,proposed_display_ko,proposed_display_en,ko_status,en_status,scope,folder
+L-N01,,L,N,기존,N04,dormant_sentinel,휴면 감시체,웅크린 굴짐승 (구명/아트 별칭),웅크린 굴짐승,Curled Burrowbeast,웅크린 산짐승,Curled Mountain Beast,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,L-N01
+L-N02,,L,N,신규,NEW,en11_l_n02,,삽뿔 짐승,,,삽뿔 짐승,Shovelhorn Beast,IDEA,IDEA,신규 후보,L-N02
+L-N03,,L,N,신규,NEW,en11_l_n03,,접시등 짐승,,,접시등 짐승,Saucerback,IDEA,IDEA,신규 후보,L-N03
+L-N04,,L,N,기존,N08,reconstructor,재구성체,상처를 아물리는 균사 생물 (구명/아트 별칭),상처를 아물리는 균사 생물,Wound-Mending Mycelid,피어나는 균사,Blooming Mycelium,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,L-N04
+L-N05,,L,N,기존,N09,spore,오염 포자체,부식 포자를 뿜는 생물 (구명/아트 별칭),부식 포자를 뿜는 생물,Corrosive Spore Emitter,철먹이 버섯,Iron-Eating Mushroom,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,L-N05
+L-N06,,L,N,신규,NEW,en11_l_n06,,차광막 운반기,,,차광막 운반기,Shadecloth Carrier,IDEA,IDEA,신규 후보,L-N06
+L-N07,,L,N,신규,NEW,en11_l_n07,,긴귀 굴사냥꾼,,,긴귀 굴사냥꾼,Long-eared Burrow Hunter,IDEA,IDEA,신규 후보,L-N07
+L-N08,,L,N,기존,N13,resonant_pair,공명 쌍체,생명을 잇는 균사체 (구명/아트 별칭),생명을 잇는 균사체,Life-Linked Mycelid,동수하초,Dongsuhacho,DIRECTOR_SPECIFIED,IDEA,"DIRECTOR_SPECIFIED/IDEA; 연결 상대/정체 HOLD, 단독 금지",L-N08
+L-N09,,L,N,신규,NEW,en11_l_n09,,열매주머니 짐승,,,열매주머니 짐승,Fruitpouch Beast,IDEA,IDEA,신규 후보,L-N09
+L-E01,,L,E,기존,EL03,adaptive_subject,적응형 실험체,껍질을 바꾸는 균사 생물 (구명/아트 별칭),껍질을 바꾸는 균사 생물,Shifting-Shell Mycelid,허물갈이,Skinshifter,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,L-E01
+L-E02,,L,E,신규,NEW,en11_l_e02,,묵각 숲지기,,,묵각 숲지기,Duskhorn Warden,IDEA,IDEA,신규 후보,L-E02
+L-E03,,L,E,신규,NEW,en11_l_e03,,수막 등지기,,,수막 등지기,Watermantle Keeper,IDEA,IDEA,신규 후보,L-E03
+L-B01,,L,B,신규,NEW,en11_l_b01,,거암뿔,,,거암뿔,Craghorn,IDEA,IDEA,신규 후보,L-B01
+L-B02,,L,B,신규,NEW,en11_l_b02,,뿌리 어미,,,뿌리 어미,Rootmother,IDEA,IDEA,신규 후보,L-B02
+L-B03,,L,B,기존,B04,devouring_lord,포식의 군주,굶주린 숲의 왕,굶주린 숲의 왕,The Hungry King of the Woods,굶주린 숲의 왕,The Hungry King of the Woods,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,L-B03
+L-B04,,L,B,기존,B05,deep_conductor,심해의 지휘자,세 뿌리의 심장,세 뿌리의 심장,Heart of Three Roots,세 뿌리의 심장,Heart of Three Roots,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; L/Q 정체·배분 HOLD,L-B04
+L-B05,,L,B,신규,NEW,en11_l_b05,,큰물주머니,,,큰물주머니,Great Waterpouch,IDEA,IDEA,신규 후보,L-B05
+L-B03/M04,L-B03,L,M,기존,M04,tribute_minion,헌납체,양분 나르는 공생체,양분 나르는 공생체,Nutrient-Bearing Symbiont,양분 나르는 공생체,Nutrient-Bearing Symbiont,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,L-B03/L-M04
+L-B04/M05,L-B04,L,M,기존,M05,deep_executor,심해의 집행자,몰아치는 균사체,몰아치는 균사체,Striking Mycelial Growth,몰아치는 균사체,Striking Mycelial Growth,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 부모 HOLD,L-B04/L-M05
+L-B04/M06,L-B04,L,M,기존,M06,deep_breaker,심해의 파쇄자,충격을 퍼뜨리는 균사체,충격을 퍼뜨리는 균사체,Shockwave Mycelial Growth,충격을 퍼뜨리는 균사체,Shockwave Mycelial Growth,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 부모 HOLD,L-B04/L-M06
+L-B04/M07,L-B04,L,M,기존,M07,deep_eroder,심해의 침식자,힘을 빼는 균사체,힘을 빼는 균사체,Disruptive Mycelial Growth,힘을 빼는 균사체,Disruptive Mycelial Growth,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 부모 HOLD,L-B04/L-M07
+L-B02/M01,L-B02,L,M,신규,NEW,en11_l_b02_m01,,수액주머니,,,수액주머니,Sap Pouch,IDEA,IDEA,신규 후보,L-B02/L-M01
+L-B02/M02,L-B02,L,M,신규,NEW,en11_l_b02_m02,,포자봉오리,,,포자봉오리,Spore Bud,IDEA,IDEA,신규 후보,L-B02/L-M02
+H-N01,,H,N,기존,N02,ward_carrier,역장 운반체,보호막 운반기,보호막 운반기,Shielded Hauler,보호막 운반기,Shielded Hauler,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-N01
+H-N02,,H,N,기존,N03,fixed_shooter,고정 사격수,고정식 천공기,고정식 천공기,Stationary Drill,고정식 천공기,Stationary Drill,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-N02
+H-N03,,H,N,기존,N06,overreactor,과잉 반응체,진동 감지기,진동 감지기,Vibration Sensor,진동 감지기,Vibration Sensor,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-N03
+H-N04,,H,N,기존,N07,seal_caster,기술 봉인자,신호를 흐리는 송신기 (구명/아트 별칭),신호를 흐리는 송신기,Signal-Jamming Transmitter,전파 간섭기,Radio Interference Unit,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,H-N04
+H-N05,,H,N,기존,N10,energy_eater,에너지 포식자,남은 전력을 모으는 기계 (구명/아트 별칭),남은 전력을 모으는 기계,Residual Power Collector,잔류 전력 수집가,Residual Power Collector,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,H-N05
+H-N06,,H,N,신규,NEW,en11_h_n06,,먼지등 짐승,,,먼지등 짐승,Dustback Beast,IDEA,IDEA,신규 후보,H-N06
+H-N07,,H,N,신규,NEW,en11_h_n07,,쌍날 파쇄기,,,쌍날 파쇄기,Twin-blade Crusher,IDEA,IDEA,신규 후보,H-N07
+H-N08,,H,N,신규,NEW,en11_h_n08,,작업 경보기,,,작업 경보기,Worksite Alarm,IDEA,IDEA,신규 후보,H-N08
+H-N09,,H,N,신규,NEW,en11_h_n09,,보강판 정비기,,,보강판 정비기,Plating Repair Unit,IDEA,IDEA,신규 후보,H-N09
+H-E01,,H,E,기존,EL01,armored_sentinel,철갑의 파수꾼,철벽 (구명/아트 별칭),철벽,Ironwall,아이언 이터,Iron Eater,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,H-E01
+H-E02,,H,E,기존,EL05,pressure_colossus,축압의 거상,숨을 참는 탑 (구명/아트 별칭),숨을 참는 탑,The Breath-Holding Tower,숨을 참는 것,The Breath-Holding Thing,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,H-E02
+H-E03,,H,E,신규,NEW,en11_h_e03,,정비 지휘기,,,정비 지휘기,Maintenance Controller,IDEA,IDEA,신규 후보,H-E03
+H-B01,,H,B,기존,B01,pressure_gatekeeper,압력의 수문장,땅울림,땅울림,Groundrumble,땅울림,Groundrumble,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-B01
+H-B02,,H,B,기존,B02,steel_diver,강철 잠수자,쇠로 된 산 (구명/아트 별칭),쇠로 된 산,The Iron Mountain,평지 제작자,Flatland Maker,DIRECTOR_SPECIFIED,DIRECTOR_SPECIFIED,DIRECTOR_SPECIFIED/DIRECTOR_SPECIFIED,H-B02
+H-B03,,H,B,기존,B03,runaway_capacitor,폭주하는 축전기,천둥통 (구명/아트 별칭),천둥통,Thunder Drum,끝 없는 발전,Endless Generation,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,H-B03
+H-B04,,H,B,기존,B07,information_corruptor,정보 오염체,메아리,메아리,Echo,메아리,Echo,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-B04
+H-B05,,H,B,신규,NEW,en11_h_b05,,끊임없는 생산,,,끊임없는 생산,Ceaseless Production,IDEA,IDEA,신규 후보,H-B05
+H-B02/M01,H-B02,H,M,기존,M01,diver_armor,방호 모듈,충격 흡수판,충격 흡수판,Impact Shield Plate,충격 흡수판,Impact Shield Plate,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-B02/ZONE A DOWN
+H-B02/M02,H-B02,H,M,기존,M02,diver_counter,반격 모듈,충격 대응 장치,충격 대응 장치,Impact Response Unit,충격 대응 장치,Impact Response Unit,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 반격 방향 U,H-B02/ZONE B DOWN
+H-B02/M03,H-B02,H,M,기존,M03,diver_power,동력 모듈,동력 공급기,동력 공급기,Power Supply Unit,동력 공급기,Power Supply Unit,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,H-B02/ZONE C DOWN
+H-B05/M01,H-B05,H,M,신규,NEW,en11_h_b05_m01,,생산 잔재,,,생산 잔재,Assembly Drone,IDEA,IDEA,신규 후보,H-B05/H-M01
+Q-N01,,Q,N,기존,N01,duelist,결투가,길목의 검객,길목의 검객,Swordsman at the Pass,길목의 검객,Swordsman at the Pass,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,Q-N01
+Q-N02,,Q,N,기존,N05,mimic,모방형 능력자,자세를 바꾸는 무인 (구명/아트 별칭),자세를 바꾸는 무인,Stance-Shifting Fighter,응수 전문가,Counter Specialist,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,Q-N02
+Q-N03,,Q,N,기존,N11,pattern_reader,패턴 해석자,움직임을 읽는 무인 (구명/아트 별칭),움직임을 읽는 무인,Pattern-Reading Fighter,기다리는 고수,Waiting Master,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA; 정체/대체 HOLD,Q-N03
+Q-N04,,Q,N,기존,N12,avenger,복수의 추적자,상처를 기억하는 짐승 (구명/아트 별칭),상처를 기억하는 짐승,Wound-Remembering Beast,상처 추적자,Wound Tracker,DIRECTOR_SPECIFIED,IDEA,DIRECTOR_SPECIFIED/IDEA,Q-N04
+Q-N05,,Q,N,신규,NEW,en11_q_n05,,바위발 사냥개,,,바위발 사냥개,Cragfoot Hound,IDEA,IDEA,신규 후보,Q-N05
+Q-N06,,Q,N,신규,NEW,en11_q_n06,,돌비늘 산짐승,,,돌비늘 산짐승,Stonescale Beast,IDEA,IDEA,신규 후보,Q-N06
+Q-N07,,Q,N,신규,NEW,en11_q_n07,,안개사냥꾼,,,안개사냥꾼,Mist Hunter,IDEA,IDEA,신규 후보,Q-N07
+Q-N08,,Q,N,신규,NEW,en11_q_n08,,운송 제동기,,,운송 제동기,Cargo Brake Unit,IDEA,IDEA,신규 후보,Q-N08
+Q-N09,,Q,N,신규,NEW,en11_q_n09,,가시털 채집쥐,,,가시털 채집쥐,Bristle Forager,IDEA,IDEA,신규 후보,Q-N09
+Q-E01,,Q,E,기존,EL02,frenzied_fighter,광란의 투사,성난 바위뿔,성난 바위뿔,Raging Craghorn,성난 바위뿔,Raging Craghorn,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA,Q-E01
+Q-E02,,Q,E,기존,EL04,mind_eroder,정신 침식자,생각을 묶는 자,생각을 묶는 자,Mindbinder,생각을 묶는 자,Mindbinder,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; Q/H 정체·완전봉쇄 HOLD,Q-E02
+Q-E03,,Q,E,신규,NEW,en11_q_e03,,긴갈기 사냥대장,,,긴갈기 사냥대장,Longmane Pack Leader,IDEA,IDEA,신규 후보,Q-E03
+Q-B01,,Q,B,신규,NEW,en11_q_b01,,검보를 훔치는 자,,,속박의 집행자,Chain Warden,IDEA,IDEA,"감금 V02 개명 방향; 속박의 집행자는 후속 이름 후보, 정식 ID 미등록",Q-B01
+Q-B02,,Q,B,기존,B06,absolute_enforcer,절대 집행관,철의 감독관,철의 감독관,The Iron Overseer,철의 감독관,The Iron Overseer,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; Q/H 정체·배분 HOLD,Q-B02
+Q-B03,,Q,B,신규,NEW,en11_q_b03,,산길의 추격자,,,산길의 추격자,Mountain Pursuer,IDEA,IDEA,신규 후보,Q-B03
+Q-B04,,Q,B,신규,NEW,en11_q_b04,,안개 속의 그림자,,,안개 속의 그림자,Shadow in the Mist,IDEA,IDEA,신규 후보,Q-B04
+Q-B05,,Q,B,신규,NEW,en11_q_b05,,흉조를 읊는 도술사,,,흉조를 읊는 도술사,Omen Diviner,IDEA,IDEA,신규 후보,Q-B05
+Q-B02/M08,Q-B02,Q,M,기존,M08,enforcer_watch,감시 장치,감시 장치,감시 장치,Watch Unit,감시 장치,Watch Unit,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 부모 HOLD,Q-B02/Q-M03
+Q-B02/M09,Q-B02,Q,M,기존,M09,enforcer_strike,집행 장치,공격 장치,공격 장치,Strike Unit,공격 장치,Strike Unit,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 부모 HOLD,Q-B02/Q-M04
+Q-B02/M10,Q-B02,Q,M,기존,M10,enforcer_guard,방호 장치,방어 지원 장치,방어 지원 장치,Defense Support Unit,방어 지원 장치,Defense Support Unit,IDEA_UNCHANGED,IDEA,IDEA_UNCHANGED/IDEA; 부모 HOLD,Q-B02/Q-M05
+Q-B01/M01,Q-B01,Q,M,신규,NEW,en11_q_b01_m01,,속박의 감옥,,,속박의 감옥,Binding Prison,IDEA,IDEA,신규 후보,Q-B01/Q-M02
+Q-B04/M01,Q-B04,Q,M,신규,NEW,en11_q_b04_m01,,안개 분신,,,안개 분신,Mist Double,IDEA,IDEA,신규 후보,Q-B04/Q-M06

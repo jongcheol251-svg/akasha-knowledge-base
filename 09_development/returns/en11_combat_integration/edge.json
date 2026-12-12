@@ -1,0 +1,149 @@
+{
+  "result": 322,
+  "edge": [
+    {
+      "file": "H\\H-B03\\BASE.png",
+      "side": "B",
+      "count": 59,
+      "start": 254,
+      "end": 632,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "H\\H-E02\\BASE.png",
+      "side": "T",
+      "count": 3,
+      "start": 502,
+      "end": 506,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "H\\H-N06\\KO.png",
+      "side": "L",
+      "count": 28,
+      "start": 596,
+      "end": 623,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "H\\H-N06\\KO.png",
+      "side": "R",
+      "count": 16,
+      "start": 564,
+      "end": 579,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "H\\H-N08\\BASE.png",
+      "side": "T",
+      "count": 66,
+      "start": 481,
+      "end": 546,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "H\\H-N08\\BASE.png",
+      "side": "B",
+      "count": 39,
+      "start": 508,
+      "end": 546,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "L\\L-B05\\RELEASE.png",
+      "side": "R",
+      "count": 388,
+      "start": 91,
+      "end": 478,
+      "w": 1254,
+      "h": 1254
+    },
+    {
+      "file": "Q\\Q-E01\\BASE.png",
+      "side": "R",
+      "count": 28,
+      "start": 717,
+      "end": 754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "Q\\Q-E01\\BLINK.png",
+      "side": "R",
+      "count": 28,
+      "start": 717,
+      "end": 754,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "Q\\Q-N01\\BASE.png",
+      "side": "T",
+      "count": 38,
+      "start": 441,
+      "end": 478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "Q\\Q-N01\\BASE.png",
+      "side": "B",
+      "count": 45,
+      "start": 548,
+      "end": 592,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "Q\\Q-N01\\BLINK.png",
+      "side": "T",
+      "count": 38,
+      "start": 441,
+      "end": 478,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "Q\\Q-N01\\BLINK.png",
+      "side": "B",
+      "count": 45,
+      "start": 548,
+      "end": 592,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "L\\L-B04\\L-M05\\WAVE2.png",
+      "side": "B",
+      "count": 60,
+      "start": 709,
+      "end": 768,
+      "w": 1254,
+      "h": 1254
+    },
+    {
+      "file": "Q\\Q-B01\\Q-M02\\BASE.png",
+      "side": "T",
+      "count": 61,
+      "start": 481,
+      "end": 541,
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "file": "Q\\Q-B01\\Q-M02\\BASE.png",
+      "side": "B",
+      "count": 53,
+      "start": 490,
+      "end": 542,
+      "w": 1024,
+      "h": 1024
+    }
+  ]
+}

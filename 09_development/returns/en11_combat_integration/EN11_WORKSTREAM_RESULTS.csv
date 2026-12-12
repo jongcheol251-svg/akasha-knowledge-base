@@ -1,0 +1,7 @@
+﻿stage,status,executed,evidence,remaining
+EN-11A,PARTIAL,흡수·완막·상한·선택·탈출,ENGINE.tap T068~112,전담·자동사용·처치 구독자 전 조합
+EN-11B,PARTIAL,기존 35종 배치 및 복원,EN11_ENEMY_IMPLEMENTATION_MATRIX.csv,각 설계 경계와 기존 수치 차이
+EN-11C,PARTIAL,신규 31종 배치 및 복원,ENGINE.tap T002~067,Q-E02 봉쇄 및 D04~08
+EN-11D,PARTIAL,원본 318장 및 합성 4장 디코딩,edge.json,상태 전수와 독립 물줄기 레이어
+EN-11E,PARTIAL,연구 83종 1665전과 별도 정책 비교 90전,EN11_SAMPLES.csv + EN11_COMPARE.json,성장·경제·실덱 및 BC6-L02
+EN-11F,PARTIAL,656건 통과 및 오프라인·HTTP 조작,EN11_REGRESSION_RESULTS.tap + http.json + offline.json,저장 크기 초과와 G6-PLAN-05 잔여
