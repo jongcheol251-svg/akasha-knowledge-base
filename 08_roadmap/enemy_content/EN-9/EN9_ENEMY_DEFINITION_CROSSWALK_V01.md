@@ -24,7 +24,7 @@
 | L-B03/M04 | 양분 나르는 공생체 | M04 / tribute_minion / 헌납체 | 양분 나르는 공생체 / Nutrient-Bearing Symbiont | IDEA_UNCHANGED/IDEA | A — 동종3, A7→A10, 지정/희생/반복 부활 — MD04/E25~28 [3D/3E P1 비교] | L-B03/L-M04: BASE, HIT, KO |
 | L-B04/M05 | 몰아치는 균사체 | M05 / deep_executor / 심해의 집행자 | 몰아치는 균사체 / Striking Mycelial Growth | IDEA_UNCHANGED/IDEA; 부모 HOLD | A — 집중·연속 공격 및 지휘, 링크50 — MD05/E29~33 [3D/3E P1 비교] | L-B04/L-M05: BASE, HIT, KO, WAVE2 |
 | L-B04/M06 | 충격을 퍼뜨리는 균사체 | M06 / deep_breaker / 심해의 파쇄자 | 충격을 퍼뜨리는 균사체 / Shockwave Mycelial Growth | IDEA_UNCHANGED/IDEA; 부모 HOLD | A — 광역 공격 및 지휘, 링크40 — MD06/G-OPEN-15 [3D/3E P1 비교] | L-B04/L-M06: BASE, HIT, KO, WAVE2 |
-| L-B04/M07 | 힘을 빼는 균사체 | M07 / deep_eroder / 심해의 침식자 | 힘을 빼는 균사체 / Disruptive Mycelial Growth | IDEA_UNCHANGED/IDEA; 부모 HOLD | 피해/상태/우선 표적이 사실상 동일하거나 화상 표적만 과중하면 A 유지 [3D/3E P1 비교] | L-B04/L-M07: BASE, HIT, KO, WAVE2 |
+| L-B04/M07 | 힘을 빼는 균사체 | M07 / deep_eroder / 심해의 침식자 | 힘을 빼는 균사체 / Disruptive Mycelial Growth | IDEA_UNCHANGED/IDEA; 부모 HOLD | 기존 상태·지휘·침잠 유지; B 비교 P2 첫 슬롯 단일 화상5→전체 약화2→전체 무방비2 (미채택) [3D/3E P1 비교] | L-B04/L-M07: BASE, HIT, KO, WAVE2 |
 | L-B02/M01 | 수액주머니 | NEW / 엔진 ID 미등록 | 수액주머니 | 신규 후보 | 수액주머니: 교란 활성 상한3→2 (제거 후), 독립 HP/행동, 5D V02 [신규 권속 원문] | L-B02/L-M01: BASE, HIT, KO |
 | L-B02/M02 | 포자봉오리 | NEW / 엔진 ID 미등록 | 포자봉오리 | 신규 후보 | 포자봉오리: 첫 파종 draw top 조건, 독립 HP/행동, 5D V02 [신규 권속 원문] | L-B02/L-M02: BASE, HIT, KO |
 | H-N01 | 보호막 운반기 | N02 / ward_carrier / 역장 운반체 | 보호막 운반기 / Shielded Hauler | IDEA_UNCHANGED/IDEA | 역장3, 양수 유효 공격 타격(완막 포함) 소모, 간접 제외, 소진 무방비2 [3A/3E P1] | H-N01: BASE, HIT, KO |
@@ -46,7 +46,7 @@
 | H-B05 | 끊임없는 생산 | NEW / 엔진 ID 미등록 | 끊임없는 생산 | 신규 후보 | BG-T08/BG-T01 — 권속0, q1로 생성1/2/3, 다음 만석 정상 행동 희생3→합산 AoE24, 신규 생성 행동 대기, 빈자리면 생산, 버프 없음 [5E + 생산 직접 방향] | H-B05: BASE, HIT, KO, ASSEMBLE, FULL, COMMAND |
 | H-B02/M01 | 충격 흡수판 | M01 / diver_armor / 방호 모듈 | 충격 흡수판 / Impact Shield Plate | IDEA_UNCHANGED/IDEA | A — 본체 공격 피해25% 감소, 간접 제외 — MD01/E23 [3D/3E P1 비교] | H-B02/ZONE A DOWN: 독립 그림 대신 본체 국소 구역 상태 1 |
 | H-B02/M02 | 충격 대응 장치 | M02 / diver_counter / 반격 모듈 | 충격 대응 장치 / Impact Response Unit | IDEA_UNCHANGED/IDEA; 반격 방향 U | U — 본체가 받은 양수 공격 일반 방어 완막→공격자 간접3 명시 후보 — MD02/P0-T05 실제 방향/훅 미확인 [3D/3E P1 비교] | H-B02/ZONE B DOWN: 독립 그림 대신 본체 국소 구역 상태 1 |
-| H-B02/M03 | 동력 공급기 | M03 / diver_power / 동력 모듈 | 동력 공급기 / Power Supply Unit | IDEA_UNCHANGED/IDEA | M03 선처치가 항상 압도적이면 원형 9×2 우선 [3D/3E P1 비교] | H-B02/ZONE C DOWN: 독립 그림 대신 본체 국소 구역 상태 1 |
+| H-B02/M03 | 동력 공급기 | M03 / diver_power / 동력 모듈 | 동력 공급기 / Power Supply Unit | IDEA_UNCHANGED/IDEA | 생존 시 개별 기본+3; 파괴 후 해당 A9×2→A9×1 B 비교 (미채택) [3D/3E P1 비교] | H-B02/ZONE C DOWN: 독립 그림 대신 본체 국소 구역 상태 1 |
 | H-B05/M01 | 생산 잔재 | NEW / 엔진 ID 미등록 | 생산 잔재 | 신규 후보 | 생산 잔재: HP22/A7 시험, 독립 인스턴스, 새 플레이어 단계 후 행동, 만석 희생은 KO 아님; 5E [신규 권속 원문] | H-B05/H-M01: BASE, HIT, KO |
 | Q-N01 | 길목의 검객 | N01 / duelist / 결투가 | 길목의 검객 / Swordsman at the Pass | IDEA_UNCHANGED/IDEA | 첫 직접 공격 카드 실제 HP합>=10이면 자기 취약1, 아니면 B6 [3A/3E P1] | Q-N01: BASE, BLINK, HIT, KO, GUARD, OPEN |
 | Q-N02 | 자세를 바꾸는 무인 | N05 / mimic / 모방형 능력자 | 자세를 바꾸는 무인 / Stance-Shifting Fighter | DIRECTOR_SPECIFIED/IDEA | 첫 카드 유형 공격이면 B6 및 예정 기본-2, 아니면 +4 [3A/3E P1] | Q-N02: BASE, BLINK, HIT, KO, DEFENSIVE, OFFENSIVE |
@@ -60,13 +60,13 @@
 | Q-E01 | 성난 바위뿔 | EL02 / frenzied_fighter / 광란의 투사 | 성난 바위뿔 / Raging Craghorn | IDEA_UNCHANGED/IDEA | EH-T07 — 광란4에서 실제 HP타격3→광란5 및 추가2타, 폭주5×7 기본, 탈진 유지, 평시 적 단계 광란+1 [5H V01 EH04 + V02] | Q-E01: BASE, BLINK, HIT, KO, BURST, FATIGUE, RAGE |
 | Q-E02 | 생각을 묶는 자 | EL04 / mind_eroder / 정신 침식자 | 생각을 묶는 자 / Mindbinder | IDEA_UNCHANGED/IDEA; Q/H 정체·완전봉쇄 HOLD | EH-T08 — AoE3+점착물→A8+봉쇄, 생성 다음 플레이어 단계 반복 창, 첫 적격 공격자 자신의 봉쇄 실제 소멸, 완전 손패 봉쇄 HOLD [5H V02 §5 (B2 역사)] | Q-E02: BASE, BLINK, HIT, KO, STICKY, LOCK |
 | Q-E03 | 긴갈기 사냥대장 | NEW / 엔진 ID 미등록 | 긴갈기 사냥대장 | 신규 후보 | EH-T09 — 선봉 실제 HP양수 완료→후속 첫 타격 +4+k; 완막은 N07 협공 가능·지휘 보너스 없음, 공동 표적 마지막 적격 공격자/고정 예약 우선 [5C + 5H V01 EH06 + V02] | Q-E03: BASE, BLINK, HIT, KO, COMMAND, LUNGE |
-| Q-B01 | 속박의 집행자 | NEW / 엔진 ID 미등록 | 속박의 집행자 | 신규 후보 | BG-T03 — 솔로 감금 금지 A14+k, 2~4인 감옥1/포로1, 실제 파괴 구출 및 비상 해제/본체 KO·포로 KO, AP/드로우 소급 없음 [감금 V02 (압류 폐기)] | Q-B01: BASE, BLINK, HIT, KO, CAPTURE, STRIKE |
+| Q-B01 | 속박의 집행자 | NEW / 엔진 ID 미등록 (역사: 검보를 훔치는 자) | 속박의 집행자 | 감금 V02 개명 방향; 정식 ID 미등록 | BG-T03 — 솔로 감금 금지 A14+k, 2~4인 감옥1/포로1, 실제 파괴 구출 및 비상 해제/본체 KO·포로 KO, AP/드로우 소급 없음 [감금 V02 (압류 폐기)] | Q-B01: BASE, BLINK, HIT, KO, CAPTURE, STRIKE |
 | Q-B02 | 철의 감독관 | B06 / absolute_enforcer / 절대 집행관 | 철의 감독관 / The Iron Overseer | IDEA_UNCHANGED/IDEA; Q/H 정체·배분 HOLD | BG-T09/BG-T01 — 개별 규약 실제 완료/위반 1회 및 준수, 감시 KO/본체 KO·무료 자동 카드 경계, 단계2와 소환 [3E/3D] | Q-B02: BASE, HIT, KO, SUMMON, PHASE2, DECREE |
 | Q-B03 | 산길의 추격자 | NEW / 엔진 ID 미등록 | 산길의 추격자 | 신규 후보 | BG-T04/BG-T06 — 거리2→24, 1AP+3 공동2회, 실제 HP12 견제-1, 처치/거리 성공 동일 기본 보상·비KO/정산1회 [추격 V02 + 동일보상 V03] | Q-B03: BASE, BLINK, HIT, KO, PURSUE, CHECKED |
 | Q-B04 | 안개 속의 그림자 | NEW / 엔진 ID 미등록 | 안개 속의 그림자 | 신규 후보 | BG-T08 — 개전 실제 본체1+분신2, seed 표시 순열 고정, 실제 유효 효과/행동 식별·전체 공개, 갱신 정지/실제 KO 및 후반 분신3 [5F2 §4] | Q-B04: BASE, HIT, KO, RENEW, MASKED (BLINK 제외) |
 | Q-B05 | 흉조를 읊는 도술사 | NEW / 엔진 ID 미등록 | 흉조를 읊는 도술사 | 신규 후보 | BG-T05 — 개전 첫 적 단계 보호2+B12만, 플레이어2/5/8... 고정 선택, 별도 정상 공격12/14/AoE7+무방비1, 누적·저장·기절 시간 [5F1 + 조기흉조 V02] | Q-B05: BASE, BLINK, HIT, KO, OMEN, CURSE_ATTACK, WARD |
 | Q-B02/M08 | 감시 장치 | M08 / enforcer_watch / 감시 장치 | 감시 장치 / Watch Unit | IDEA_UNCHANGED/IDEA; 부모 HOLD | A — 집행 시 생존 +4, A6 — MD08/E35 [3D/3E P1 비교] | Q-B02/Q-M03: BASE, HIT, KO |
-| Q-B02/M09 | 공격 장치 | M09 / enforcer_strike / 집행 장치 | 공격 장치 / Strike Unit | IDEA_UNCHANGED/IDEA; 부모 HOLD | 무위협 재정비 반복/쉬운 만석 성장 유도 또는 전투 시간만 늘면 원형 [3D/3E P1 비교] | Q-B02/Q-M04: BASE, HIT, KO |
+| Q-B02/M09 | 공격 장치 | M09 / enforcer_strike / 집행 장치 | 공격 장치 / Strike Unit | IDEA_UNCHANGED/IDEA; 부모 HOLD | 원형 단일/연속 공격; B 비교 A12→A7×2→비공격 재정비 (미채택) [3D/3E P1 비교] | Q-B02/Q-M04: BASE, HIT, KO |
 | Q-B02/M10 | 방어 지원 장치 | M10 / enforcer_guard / 방호 장치 | 방어 지원 장치 / Defense Support Unit | IDEA_UNCHANGED/IDEA; 부모 HOLD | A — 본체 B12→자신 제외 다른 생존 적 보호1 — MD10/E37~38 [3D/3E P1 비교] | Q-B02/Q-M05: BASE, HIT, KO |
 | Q-B01/M01 | 속박의 감옥 | NEW / 엔진 ID 미등록 | 속박의 감옥 | 신규 후보 | 속박의 감옥: HP28+4k 생성시 고정 시험, 수동, 실제 파괴 구출; 감금 V02 [신규 권속 원문] | Q-B01/Q-M02: BASE, HIT, KO |
 | Q-B04/M01 | 안개 분신 | NEW / 엔진 ID 미등록 | 안개 분신 | 신규 후보 | 안개 분신: HP18/A5 시험, 실제 HP/ID, 갱신 정지는 KO 아님, 공용 MASKED; 5F2 §4 [신규 권속 원문] | Q-B04/Q-M06: BASE, HIT, KO |
