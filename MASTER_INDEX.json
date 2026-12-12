@@ -7391,7 +7391,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "3e3426e232a98e508c678d8b9c37cdb7c2aaaeca0995a7d654f1f77b38eaacd8",
+    "derived_sha256": "2839f19f3a232e8afc367e2dcbc7343488356c06a6d0bbdf16d185738afb63f7",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7427,6 +7427,186 @@
     "lookup_status": "ACTIVE",
     "lookup_kind": "document",
     "previous_derived_sha256": "26f7d3efca0b65af7341623809f0f5cac700e0ac1c6274ef2bafff2d2ab50a0c"
+  },
+  {
+    "id": "KB-NAV-171480551e9483d245d3",
+    "path": "08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md",
+    "title": "EN_INTEGRATION_REPORT.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN_INTEGRATION_REPORT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c417adc854ca4208cf92",
+    "path": "08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md",
+    "title": "EN_OPEN_DECISIONS.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN_OPEN_DECISIONS.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8588c0831d9ddcc14e42",
+    "path": "08_roadmap/enemy_content/EN-10/EN_PORTRAIT_STATE_CONTRACT.md",
+    "title": "EN_PORTRAIT_STATE_CONTRACT.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN_PORTRAIT_STATE_CONTRACT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_PORTRAIT_STATE_CONTRACT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0dedb6f86bf017a31d4a",
+    "path": "08_roadmap/enemy_content/EN-10/EN_VALIDATION.md",
+    "title": "EN_VALIDATION.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN_VALIDATION.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_VALIDATION.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-86c974a13b70f36a71de",
+    "path": "08_roadmap/enemy_content/EN-2/EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md",
+    "title": "EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-31fb04df3b24a9250e4e",
+    "path": "08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V02.csv",
+    "title": "EN2E_ENEMY_NAMING_CANDIDATES_V02.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN2E_ENEMY_NAMING_CANDIDATES_V02.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V02.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d38962ece97d35bdb799",
+    "path": "08_roadmap/enemy_content/EN-9/EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md",
+    "title": "EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-9/EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c5f84611ecf204c99ad9",
+    "path": "08_roadmap/enemy_content/EN-9/EN9_ENEMY_DEFINITION_CROSSWALK_V01.md",
+    "title": "EN9_ENEMY_DEFINITION_CROSSWALK_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN9_ENEMY_DEFINITION_CROSSWALK_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-9/EN9_ENEMY_DEFINITION_CROSSWALK_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d9ed3cae044278ee64e9",
+    "path": "08_roadmap/enemy_content/EN_PROGRESS_CHECKPOINT_V01.md",
+    "title": "EN_PROGRESS_CHECKPOINT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "EN_PROGRESS_CHECKPOINT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN_PROGRESS_CHECKPOINT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
   },
   {
     "id": "KB-NAV-8fc15f61b9393c358cf8",
@@ -8208,7 +8388,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "1048e624c434eb1181be668e758b554ba7986732bbc0c4857830444d241ac1bb",
+    "derived_sha256": "56b0cecca6f9956c8e574c1d9179ad518755b0e9295e97a687cc58029363e48f",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8413,7 +8593,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "b42cecb2027fac4b1a412f92411c4b822b9586929107b7187e5a05c2960ffa97",
+    "derived_sha256": "7286d9622084b340787ef15538f73f143aaa0b35c564accd118a534a37cf4b02",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -18560,6 +18740,2266 @@
     "approval": "관리 색인",
     "version": "",
     "source": "08_roadmap/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_DRAFT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6e02081828b84bda9a5b",
+    "path": "08_roadmap/enemy_content/EN-0/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-0/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b7143bec92a1a0ea9653",
+    "path": "08_roadmap/enemy_content/EN-1/EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md",
+    "title": "EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f0ebd81a56a8c8beee25",
+    "path": "08_roadmap/enemy_content/EN-1/EN1B_PLANET_ALLOCATION_ROSTER_V01.md",
+    "title": "EN1B_PLANET_ALLOCATION_ROSTER_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN1B_PLANET_ALLOCATION_ROSTER_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/EN1B_PLANET_ALLOCATION_ROSTER_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-89627f4552af060f424b",
+    "path": "08_roadmap/enemy_content/EN-1/EN1C_BENCHMARK_RESEARCH_V01.md",
+    "title": "EN1C_BENCHMARK_RESEARCH_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN1C_BENCHMARK_RESEARCH_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/EN1C_BENCHMARK_RESEARCH_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-46cd9f2f1a6fe1b49856",
+    "path": "08_roadmap/enemy_content/EN-1/EN1C_BOSS_EXPERIENCE_MATRIX_V01.md",
+    "title": "EN1C_BOSS_EXPERIENCE_MATRIX_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN1C_BOSS_EXPERIENCE_MATRIX_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/EN1C_BOSS_EXPERIENCE_MATRIX_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c1193cb2bad7861c9fd6",
+    "path": "08_roadmap/enemy_content/EN-1/EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md",
+    "title": "EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6697ea2d4de0cd5ece7f",
+    "path": "08_roadmap/enemy_content/EN-1/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-02c0e398a7ced87b01ab",
+    "path": "08_roadmap/enemy_content/EN-10/ABSORB.json",
+    "title": "ABSORB.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ABSORB.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/ABSORB.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-872c19743fec4cb3ef06",
+    "path": "08_roadmap/enemy_content/EN-10/BOUNDARIES.json",
+    "title": "BOUNDARIES.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BOUNDARIES.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/BOUNDARIES.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1d7f5d62315fa1eabbcf",
+    "path": "08_roadmap/enemy_content/EN-10/ECI01_DIRECT.json",
+    "title": "ECI01_DIRECT.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ECI01_DIRECT.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/ECI01_DIRECT.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2a0c660d2b5e5668df42",
+    "path": "08_roadmap/enemy_content/EN-10/EN_ASSET_INVENTORY.csv",
+    "title": "EN_ASSET_INVENTORY.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_ASSET_INVENTORY.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_ASSET_INVENTORY.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-64c7ede97b5119ceb9c1",
+    "path": "08_roadmap/enemy_content/EN-10/EN_DETAIL_LOCATORS.csv",
+    "title": "EN_DETAIL_LOCATORS.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_DETAIL_LOCATORS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_DETAIL_LOCATORS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d65209b90ae9f70a0a32",
+    "path": "08_roadmap/enemy_content/EN-10/EN_ENCOUNTER_VALIDATION_RESULTS.csv",
+    "title": "EN_ENCOUNTER_VALIDATION_RESULTS.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_ENCOUNTER_VALIDATION_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_ENCOUNTER_VALIDATION_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-13d043bea3e7164fe21a",
+    "path": "08_roadmap/enemy_content/EN-10/EN_ENEMY_ID_NAME_MAPPING.csv",
+    "title": "EN_ENEMY_ID_NAME_MAPPING.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_ENEMY_ID_NAME_MAPPING.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_ENEMY_ID_NAME_MAPPING.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bd41a17ce050f23af672",
+    "path": "08_roadmap/enemy_content/EN-10/EN_LOCAL_BUILD.csv",
+    "title": "EN_LOCAL_BUILD.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_LOCAL_BUILD.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_LOCAL_BUILD.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1a0d721d6e38a9515773",
+    "path": "08_roadmap/enemy_content/EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv",
+    "title": "EN_MECHANIC_IMPLEMENTATION_TRACE.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_MECHANIC_IMPLEMENTATION_TRACE.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-76e9dfd2852b3fec793f",
+    "path": "08_roadmap/enemy_content/EN-10/EN_REFERENCE_REVIEW.csv",
+    "title": "EN_REFERENCE_REVIEW.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_REFERENCE_REVIEW.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_REFERENCE_REVIEW.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a7d285baee7f7395ccc6",
+    "path": "08_roadmap/enemy_content/EN-10/EN_SOURCE_PROTECTION.csv",
+    "title": "EN_SOURCE_PROTECTION.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_SOURCE_PROTECTION.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_SOURCE_PROTECTION.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c8ca41e9e2fff2e36bd5",
+    "path": "08_roadmap/enemy_content/EN-10/EN_TEST_LINKS.csv",
+    "title": "EN_TEST_LINKS.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_TEST_LINKS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/EN_TEST_LINKS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ab07bf7584f2884626f1",
+    "path": "08_roadmap/enemy_content/EN-10/M02.json",
+    "title": "M02.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "M02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/M02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5506cd9fa2edd3159e8b",
+    "path": "08_roadmap/enemy_content/EN-10/REGRESSION.tap",
+    "title": "REGRESSION.tap",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REGRESSION.tap"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/REGRESSION.tap",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b8f91cc1066de49c9f05",
+    "path": "08_roadmap/enemy_content/EN-10/REVIEW.tap",
+    "title": "REVIEW.tap",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REVIEW.tap"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/REVIEW.tap",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6f781b35b188aad063d9",
+    "path": "08_roadmap/enemy_content/EN-10/map.py",
+    "title": "map.py",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "map.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/map.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4c65869f9737d9510af4",
+    "path": "08_roadmap/enemy_content/EN-10/probe.cjs",
+    "title": "probe.cjs",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "probe.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/probe.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d94347037fadf1ad11d5",
+    "path": "08_roadmap/enemy_content/EN-10/qc.py",
+    "title": "qc.py",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "qc.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/qc.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5c293808fd0502964d54",
+    "path": "08_roadmap/enemy_content/EN-10/review.test.cjs",
+    "title": "review.test.cjs",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "review.test.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/review.test.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3654491b4fb57329183c",
+    "path": "08_roadmap/enemy_content/EN-10/zones.txt",
+    "title": "zones.txt",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "zones.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/zones.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-287c4923d0b40b91c5f5",
+    "path": "08_roadmap/enemy_content/EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md",
+    "title": "EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bdbec8e0ab390358ee24",
+    "path": "08_roadmap/enemy_content/EN-2/EN2A_NORMAL_IDENTITY_REDESIGN_V01.md",
+    "title": "EN2A_NORMAL_IDENTITY_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN2A_NORMAL_IDENTITY_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2A_NORMAL_IDENTITY_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9cacd02cb696b7b7ced5",
+    "path": "08_roadmap/enemy_content/EN-2/EN2B_ELITE_IDENTITY_REDESIGN_V01.md",
+    "title": "EN2B_ELITE_IDENTITY_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN2B_ELITE_IDENTITY_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2B_ELITE_IDENTITY_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c0ce7207dfd212a1fee0",
+    "path": "08_roadmap/enemy_content/EN-2/EN2C_BOSS_IDENTITY_REDESIGN_V01.md",
+    "title": "EN2C_BOSS_IDENTITY_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN2C_BOSS_IDENTITY_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2C_BOSS_IDENTITY_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d80f4fecd2542af0b8a5",
+    "path": "08_roadmap/enemy_content/EN-2/EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md",
+    "title": "EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7b29a9baa4899c99c203",
+    "path": "08_roadmap/enemy_content/EN-2/EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md",
+    "title": "EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a3a27c8625f20246c034",
+    "path": "08_roadmap/enemy_content/EN-2/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e36aba7ff533185e507e",
+    "path": "08_roadmap/enemy_content/EN-3/EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md",
+    "title": "EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-217f1d3593954b35bdef",
+    "path": "08_roadmap/enemy_content/EN-3/EN3A_NORMAL_MECHANIC_REDESIGN_V01.md",
+    "title": "EN3A_NORMAL_MECHANIC_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3A_NORMAL_MECHANIC_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3A_NORMAL_MECHANIC_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a04b51d6af934d607ba6",
+    "path": "08_roadmap/enemy_content/EN-3/EN3B_ELITE_MECHANIC_REDESIGN_V01.md",
+    "title": "EN3B_ELITE_MECHANIC_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3B_ELITE_MECHANIC_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3B_ELITE_MECHANIC_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-022da72e42d0817bb438",
+    "path": "08_roadmap/enemy_content/EN-3/EN3C_BOSS_MECHANIC_REDESIGN_V01.md",
+    "title": "EN3C_BOSS_MECHANIC_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3C_BOSS_MECHANIC_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3C_BOSS_MECHANIC_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-79917dc09e54667fa1bf",
+    "path": "08_roadmap/enemy_content/EN-3/EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md",
+    "title": "EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5fecbc373ed97c521610",
+    "path": "08_roadmap/enemy_content/EN-3/EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md",
+    "title": "EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-30b6b86d272cda74182a",
+    "path": "08_roadmap/enemy_content/EN-3/EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md",
+    "title": "EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ade875f0575f29b1c2f5",
+    "path": "08_roadmap/enemy_content/EN-3/EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md",
+    "title": "EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-43839add1516a472ae7f",
+    "path": "08_roadmap/enemy_content/EN-3/EN3E_P1_FINAL_RECOMMENDATIONS_V01.md",
+    "title": "EN3E_P1_FINAL_RECOMMENDATIONS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3E_P1_FINAL_RECOMMENDATIONS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3E_P1_FINAL_RECOMMENDATIONS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b3c01899111ae7347e7d",
+    "path": "08_roadmap/enemy_content/EN-3/EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "title": "EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4b000a7a61d3edd58eb3",
+    "path": "08_roadmap/enemy_content/EN-3/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-cd4e99bd693c710b11f3",
+    "path": "08_roadmap/enemy_content/EN-4/EN4A_LUANA_NORMAL_ENEMIES_V01.md",
+    "title": "EN4A_LUANA_NORMAL_ENEMIES_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN4A_LUANA_NORMAL_ENEMIES_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/EN4A_LUANA_NORMAL_ENEMIES_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a6bb59918c617cc99786",
+    "path": "08_roadmap/enemy_content/EN-4/EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md",
+    "title": "EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0a4e68f02c230f7b1f3f",
+    "path": "08_roadmap/enemy_content/EN-4/EN4C_QINGHE_NORMAL_ENEMIES_V01.md",
+    "title": "EN4C_QINGHE_NORMAL_ENEMIES_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN4C_QINGHE_NORMAL_ENEMIES_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/EN4C_QINGHE_NORMAL_ENEMIES_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7ba6c3dfa93d9ffed52d",
+    "path": "08_roadmap/enemy_content/EN-4/EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md",
+    "title": "EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-74361fc7a95d63f818ed",
+    "path": "08_roadmap/enemy_content/EN-4/EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "title": "EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f2b5d1ebcc2d8dd238cb",
+    "path": "08_roadmap/enemy_content/EN-4/EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md",
+    "title": "EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1f98740b54967532c24c",
+    "path": "08_roadmap/enemy_content/EN-4/Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md",
+    "title": "Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bbbbff1771339a8606e9",
+    "path": "08_roadmap/enemy_content/EN-4/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6884a6a4b4b5411f529f",
+    "path": "08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md",
+    "title": "EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b5a06e37634b4baf7275",
+    "path": "08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_ENCOUNTERS_V01.md",
+    "title": "EN5A_LUANA_ELITE_ENCOUNTERS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5A_LUANA_ELITE_ENCOUNTERS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_ENCOUNTERS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fcfb9675851915fa95c8",
+    "path": "08_roadmap/enemy_content/EN-5/EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md",
+    "title": "EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ffc42f1d8892f2ae343c",
+    "path": "08_roadmap/enemy_content/EN-5/EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md",
+    "title": "EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-240e2a7eb989e4547c06",
+    "path": "08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_ENCOUNTERS_V01.md",
+    "title": "EN5D_LUANA_BOSS_ENCOUNTERS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5D_LUANA_BOSS_ENCOUNTERS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_ENCOUNTERS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e23fd75ecd5e19d8f1cf",
+    "path": "08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md",
+    "title": "EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ec55151ce461eac85662",
+    "path": "08_roadmap/enemy_content/EN-5/EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md",
+    "title": "EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7a9fc88bbb18ade925c9",
+    "path": "08_roadmap/enemy_content/EN-5/EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md",
+    "title": "EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-104b69e493a22be9811c",
+    "path": "08_roadmap/enemy_content/EN-5/EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md",
+    "title": "EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-23a2c120b1397d44fd79",
+    "path": "08_roadmap/enemy_content/EN-5/EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md",
+    "title": "EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c1b378f35d2f9f519f1f",
+    "path": "08_roadmap/enemy_content/EN-5/EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md",
+    "title": "EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a3192f0363b664cc06ea",
+    "path": "08_roadmap/enemy_content/EN-5/EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md",
+    "title": "EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d6cdcce47cd901b36937",
+    "path": "08_roadmap/enemy_content/EN-5/EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md",
+    "title": "EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-98b3e2a780f0e06c17a1",
+    "path": "08_roadmap/enemy_content/EN-5/EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "title": "EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c21736d22b79183e7d30",
+    "path": "08_roadmap/enemy_content/EN-5/EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md",
+    "title": "EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4ef4b1bab47f31584b6c",
+    "path": "08_roadmap/enemy_content/EN-5/H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md",
+    "title": "H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-858d6e92bd73f5162918",
+    "path": "08_roadmap/enemy_content/EN-5/H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md",
+    "title": "H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f4f7baaa15d2a44292e9",
+    "path": "08_roadmap/enemy_content/EN-5/L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md",
+    "title": "L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7550be6789e22554ea68",
+    "path": "08_roadmap/enemy_content/EN-5/L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md",
+    "title": "L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-94c79af6c3f1271c044b",
+    "path": "08_roadmap/enemy_content/EN-5/L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md",
+    "title": "L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-deff80b5da9e31980769",
+    "path": "08_roadmap/enemy_content/EN-5/Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md",
+    "title": "Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4a5b0c59d84aebe0a8a6",
+    "path": "08_roadmap/enemy_content/EN-5/Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md",
+    "title": "Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f2908f593f2a69f5b230",
+    "path": "08_roadmap/enemy_content/EN-5/Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md",
+    "title": "Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6cbcde880fdb2b43d478",
+    "path": "08_roadmap/enemy_content/EN-5/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f681e5e7dc56d08ddbc4",
+    "path": "08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md",
+    "title": "EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-dfdf7149015756185519",
+    "path": "08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_REGISTRY_V01.md",
+    "title": "EN6A_ENCOUNTER_REGISTRY_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6A_ENCOUNTER_REGISTRY_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_REGISTRY_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1b8494f570db8fa2ed1b",
+    "path": "08_roadmap/enemy_content/EN-6/EN6B_LUANA_ENCOUNTER_DESIGN_V01.md",
+    "title": "EN6B_LUANA_ENCOUNTER_DESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6B_LUANA_ENCOUNTER_DESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6B_LUANA_ENCOUNTER_DESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9464b412ce76a982b77d",
+    "path": "08_roadmap/enemy_content/EN-6/EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md",
+    "title": "EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5c17175c69a65ada8863",
+    "path": "08_roadmap/enemy_content/EN-6/EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md",
+    "title": "EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-54171b1bf656f5cb30d1",
+    "path": "08_roadmap/enemy_content/EN-6/EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md",
+    "title": "EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-074f15ad5e2035639912",
+    "path": "08_roadmap/enemy_content/EN-6/EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md",
+    "title": "EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-21bc24d226172c77dd00",
+    "path": "08_roadmap/enemy_content/EN-6/EN6E_VALIDATION_EXPECTED_EVENTS_V01.md",
+    "title": "EN6E_VALIDATION_EXPECTED_EVENTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6E_VALIDATION_EXPECTED_EVENTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6E_VALIDATION_EXPECTED_EVENTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7e1153a6d3838d28918e",
+    "path": "08_roadmap/enemy_content/EN-6/EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "title": "EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a2843cb4637b314d6e98",
+    "path": "08_roadmap/enemy_content/EN-6/EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md",
+    "title": "EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7f57ed3ddb0b13abbd0d",
+    "path": "08_roadmap/enemy_content/EN-6/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-6/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-93f41cca9bf64e860506",
+    "path": "08_roadmap/enemy_content/EN-7/EN7A_VISUAL_ASSET_STANDARD_V01.md",
+    "title": "EN7A_VISUAL_ASSET_STANDARD_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7A_VISUAL_ASSET_STANDARD_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7A_VISUAL_ASSET_STANDARD_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-802af08a7694ba647bf4",
+    "path": "08_roadmap/enemy_content/EN-7/EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md",
+    "title": "EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c8a12f1a70d4260a5807",
+    "path": "08_roadmap/enemy_content/EN-7/EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md",
+    "title": "EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ab350927db23bf221162",
+    "path": "08_roadmap/enemy_content/EN-7/EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md",
+    "title": "EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1b89370768abdaa0125c",
+    "path": "08_roadmap/enemy_content/EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md",
+    "title": "EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1711ac1723c512bdae30",
+    "path": "08_roadmap/enemy_content/EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md",
+    "title": "EN7E_VISUAL_PRODUCTION_PLAN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7E_VISUAL_PRODUCTION_PLAN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9f94b3f28441ba6d1259",
+    "path": "08_roadmap/enemy_content/EN-7/EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "title": "EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5f8f3868c6435d08dd57",
+    "path": "08_roadmap/enemy_content/EN-7/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-7/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-97893caee8cce5e1609d",
+    "path": "08_roadmap/enemy_content/EN-8/EN8_ENEMY_ZIP_VISUAL_QC_V01.md",
+    "title": "EN8_ENEMY_ZIP_VISUAL_QC_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN8_ENEMY_ZIP_VISUAL_QC_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/EN8_ENEMY_ZIP_VISUAL_QC_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1773019ae5b989f78b0e",
+    "path": "08_roadmap/enemy_content/EN0B_BOSS_AUDIT_V01.md",
+    "title": "EN0B_BOSS_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0B_BOSS_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0B_BOSS_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f317c3104186286f8707",
+    "path": "08_roadmap/enemy_content/EN0B_ELITE_AUDIT_V01.md",
+    "title": "EN0B_ELITE_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0B_ELITE_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0B_ELITE_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-067724030f72d6869b06",
+    "path": "08_roadmap/enemy_content/EN0B_MINION_PART_AUDIT_V01.md",
+    "title": "EN0B_MINION_PART_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0B_MINION_PART_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0B_MINION_PART_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8a8f9d837ffe8032edd2",
+    "path": "08_roadmap/enemy_content/EN0B_NORMAL_AUDIT_V01.md",
+    "title": "EN0B_NORMAL_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0B_NORMAL_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0B_NORMAL_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-48e1f9beed9dc4ecb2b0",
+    "path": "08_roadmap/enemy_content/EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md",
+    "title": "EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4ff621be9a0eb6f71797",
+    "path": "08_roadmap/enemy_content/EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md",
+    "title": "EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bec73b4cde4360ec62e4",
+    "path": "08_roadmap/enemy_content/EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md",
+    "title": "EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ca9271fdef4026286ae0",
+    "path": "08_roadmap/enemy_content/EN0F_OPERATOR_SUPPORT_AUDIT_V01.md",
+    "title": "EN0F_OPERATOR_SUPPORT_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0F_OPERATOR_SUPPORT_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0F_OPERATOR_SUPPORT_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-04d3a32be866f33366a6",
+    "path": "08_roadmap/enemy_content/EN0F_RELIC_AUDIT_V01.md",
+    "title": "EN0F_RELIC_AUDIT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0F_RELIC_AUDIT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0F_RELIC_AUDIT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b6370d3e01d2c93651f0",
+    "path": "08_roadmap/enemy_content/EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md",
+    "title": "EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-229c2527d0b2587eebad",
+    "path": "08_roadmap/enemy_content/EN0G_VALIDATION_PLAN_V01.md",
+    "title": "EN0G_VALIDATION_PLAN_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0G_VALIDATION_PLAN_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0G_VALIDATION_PLAN_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5abd6f023730b53859a0",
+    "path": "08_roadmap/enemy_content/EN0H_DIRECTOR_REVIEW_V01.md",
+    "title": "EN0H_DIRECTOR_REVIEW_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN0H_DIRECTOR_REVIEW_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN0H_DIRECTOR_REVIEW_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-2d2a73d009021ec9b92a",
+    "path": "08_roadmap/enemy_content/EN1_BOSS_CONCEPT_WORKSHEET_V01.md",
+    "title": "EN1_BOSS_CONCEPT_WORKSHEET_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN1_BOSS_CONCEPT_WORKSHEET_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN1_BOSS_CONCEPT_WORKSHEET_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f204216e4339d83638bd",
+    "path": "08_roadmap/enemy_content/EN8_IMAGE_PRODUCTION_HANDOFF_V01.md",
+    "title": "EN8_IMAGE_PRODUCTION_HANDOFF_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN8_IMAGE_PRODUCTION_HANDOFF_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN8_IMAGE_PRODUCTION_HANDOFF_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-046835bae584d42db2ff",
+    "path": "08_roadmap/enemy_content/EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt",
+    "title": "EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-de2af47d845b6d58e54c",
+    "path": "08_roadmap/enemy_content/README.md",
+    "title": "README.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/README.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -37708,6 +40148,1386 @@
     "approval": "관리 색인",
     "version": "",
     "source": "08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ec8434a8674040182575",
+    "path": "08_roadmap/enemy_content/EN-0/DOCUMENT_MANIFEST_V01.json",
+    "title": "DOCUMENT_MANIFEST_V01.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "DOCUMENT_MANIFEST_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-0/DOCUMENT_MANIFEST_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-272aad891149219dc255",
+    "path": "08_roadmap/enemy_content/EN-1/DOCUMENT_MANIFEST_V01.json",
+    "title": "DOCUMENT_MANIFEST_V01.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "DOCUMENT_MANIFEST_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-1/DOCUMENT_MANIFEST_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8e50cc2034cbfdbfc34c",
+    "path": "08_roadmap/enemy_content/EN-10/engine.log",
+    "title": "engine.log",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "engine.log"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-10/engine.log",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-04af6f2e55197e0e6f39",
+    "path": "08_roadmap/enemy_content/EN-2/DOCUMENT_MANIFEST_V01.json",
+    "title": "DOCUMENT_MANIFEST_V01.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "DOCUMENT_MANIFEST_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/DOCUMENT_MANIFEST_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6a43243ec1b19dbd1d37",
+    "path": "08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V01.csv",
+    "title": "EN2E_ENEMY_NAMING_CANDIDATES_V01.csv",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "EN2E_ENEMY_NAMING_CANDIDATES_V01.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4fc66706354aebbe96c3",
+    "path": "08_roadmap/enemy_content/EN-3/DOCUMENT_MANIFEST_V01.json",
+    "title": "DOCUMENT_MANIFEST_V01.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "DOCUMENT_MANIFEST_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-3/DOCUMENT_MANIFEST_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6c750dae1fd502281a35",
+    "path": "08_roadmap/enemy_content/EN-4/DOCUMENT_MANIFEST_V01.json",
+    "title": "DOCUMENT_MANIFEST_V01.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "DOCUMENT_MANIFEST_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-4/DOCUMENT_MANIFEST_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-847733507145a2ca45fe",
+    "path": "08_roadmap/enemy_content/EN-5/DOCUMENT_MANIFEST_V01.json",
+    "title": "DOCUMENT_MANIFEST_V01.json",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "DOCUMENT_MANIFEST_V01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-5/DOCUMENT_MANIFEST_V01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-26b22d2ef6dfd65505df",
+    "path": "08_roadmap/enemy_content/EN-8/H_B01_PROMPTS_V01.md",
+    "title": "H_B01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_B01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_B01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c85ef920392c22cf6ff7",
+    "path": "08_roadmap/enemy_content/EN-8/H_B02_PROMPTS_V01.md",
+    "title": "H_B02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_B02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_B02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-77e2e19d12709ac0f3cd",
+    "path": "08_roadmap/enemy_content/EN-8/H_B03_PROMPTS_V01.md",
+    "title": "H_B03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_B03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_B03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c29e618af909ee41e974",
+    "path": "08_roadmap/enemy_content/EN-8/H_B04_PROMPTS_V01.md",
+    "title": "H_B04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_B04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_B04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e3d5b764b60209ea6577",
+    "path": "08_roadmap/enemy_content/EN-8/H_B05_M01_PROMPTS_V01.md",
+    "title": "H_B05_M01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_B05_M01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_B05_M01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-11e6d958d011003ba461",
+    "path": "08_roadmap/enemy_content/EN-8/H_B05_PROMPTS_V01.md",
+    "title": "H_B05_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_B05_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_B05_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a70a12d150d02eb92180",
+    "path": "08_roadmap/enemy_content/EN-8/H_E01_PROMPTS_V01.md",
+    "title": "H_E01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_E01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_E01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f17ea0139b98e961faff",
+    "path": "08_roadmap/enemy_content/EN-8/H_E02_PROMPTS_V01.md",
+    "title": "H_E02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_E02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_E02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-019efc8d78e2642528d7",
+    "path": "08_roadmap/enemy_content/EN-8/H_E03_PROMPTS_V01.md",
+    "title": "H_E03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_E03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_E03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5482cf57fdd1bbab8177",
+    "path": "08_roadmap/enemy_content/EN-8/H_N01_PROMPTS_V01.md",
+    "title": "H_N01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-50869614b8346c43d0d8",
+    "path": "08_roadmap/enemy_content/EN-8/H_N02_PROMPTS_V01.md",
+    "title": "H_N02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-30cdb222f0a1fdec745d",
+    "path": "08_roadmap/enemy_content/EN-8/H_N03_PROMPTS_V01.md",
+    "title": "H_N03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fbbd406563b093da55ec",
+    "path": "08_roadmap/enemy_content/EN-8/H_N04_PROMPTS_V01.md",
+    "title": "H_N04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-89b837a7f37c6be02f8b",
+    "path": "08_roadmap/enemy_content/EN-8/H_N05_PROMPTS_V01.md",
+    "title": "H_N05_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N05_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N05_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-79c43bb78d46c0300f68",
+    "path": "08_roadmap/enemy_content/EN-8/H_N06_PROMPTS_V01.md",
+    "title": "H_N06_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N06_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N06_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6f2fea2496b01ba0ec2c",
+    "path": "08_roadmap/enemy_content/EN-8/H_N07_PROMPTS_V01.md",
+    "title": "H_N07_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N07_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N07_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1d6172ec659055eebc9c",
+    "path": "08_roadmap/enemy_content/EN-8/H_N08_PROMPTS_V01.md",
+    "title": "H_N08_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N08_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N08_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-112a604ee89b1638632a",
+    "path": "08_roadmap/enemy_content/EN-8/H_N09_PROMPTS_V01.md",
+    "title": "H_N09_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "H_N09_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/H_N09_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-462ed48ec59d38967cb2",
+    "path": "08_roadmap/enemy_content/EN-8/L_B01_PROMPTS_V01.md",
+    "title": "L_B01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8c71a2ecf77265b09ca9",
+    "path": "08_roadmap/enemy_content/EN-8/L_B02_MINION_PROMPTS_V01.md",
+    "title": "L_B02_MINION_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B02_MINION_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B02_MINION_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fe3ff733b7ad8704ea28",
+    "path": "08_roadmap/enemy_content/EN-8/L_B02_PROMPTS_V01.md",
+    "title": "L_B02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ae06d48b697828a88adc",
+    "path": "08_roadmap/enemy_content/EN-8/L_B03_M04_PROMPTS_V01.md",
+    "title": "L_B03_M04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B03_M04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B03_M04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-699dc8eb9ac462d63daf",
+    "path": "08_roadmap/enemy_content/EN-8/L_B03_PROMPTS_V01.md",
+    "title": "L_B03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e72fb3b326b9347c2795",
+    "path": "08_roadmap/enemy_content/EN-8/L_B04_MINION_PROMPTS_V01.md",
+    "title": "L_B04_MINION_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B04_MINION_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B04_MINION_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-98795a798301ab5e8a47",
+    "path": "08_roadmap/enemy_content/EN-8/L_B04_PROMPTS_V01.md",
+    "title": "L_B04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8b4ca0e9e1f64a305bb6",
+    "path": "08_roadmap/enemy_content/EN-8/L_B05_PROMPTS_V01.md",
+    "title": "L_B05_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_B05_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_B05_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6aa86260b72095ab7918",
+    "path": "08_roadmap/enemy_content/EN-8/L_E01_PROMPTS_V01.md",
+    "title": "L_E01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_E01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_E01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b41a3da3abe92803b20a",
+    "path": "08_roadmap/enemy_content/EN-8/L_E02_PROMPTS_V01.md",
+    "title": "L_E02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_E02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_E02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-398eb98094a7ea4e2240",
+    "path": "08_roadmap/enemy_content/EN-8/L_E03_PROMPTS_V01.md",
+    "title": "L_E03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_E03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_E03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-aedc47cf9f4302eb6a41",
+    "path": "08_roadmap/enemy_content/EN-8/L_N01_BASE_PROMPT_V01.md",
+    "title": "L_N01_BASE_PROMPT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N01_BASE_PROMPT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N01_BASE_PROMPT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9569112e8372e2bfc32e",
+    "path": "08_roadmap/enemy_content/EN-8/L_N02_BASE_PROMPT_V01.md",
+    "title": "L_N02_BASE_PROMPT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N02_BASE_PROMPT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N02_BASE_PROMPT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-faca83d9177d06755d94",
+    "path": "08_roadmap/enemy_content/EN-8/L_N03_BASE_PROMPT_V01.md",
+    "title": "L_N03_BASE_PROMPT_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N03_BASE_PROMPT_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N03_BASE_PROMPT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-220c300edb8eb88db34c",
+    "path": "08_roadmap/enemy_content/EN-8/L_N04_PROMPTS_V01.md",
+    "title": "L_N04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6e35672a228fb5b36286",
+    "path": "08_roadmap/enemy_content/EN-8/L_N05_PROMPTS_V01.md",
+    "title": "L_N05_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N05_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N05_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-12844ac74f4e2bc94df9",
+    "path": "08_roadmap/enemy_content/EN-8/L_N06_PROMPTS_V01.md",
+    "title": "L_N06_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N06_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N06_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a9b9e5233f3c63bfdc16",
+    "path": "08_roadmap/enemy_content/EN-8/L_N07_PROMPTS_V01.md",
+    "title": "L_N07_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N07_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N07_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b58072dd4beb40db0e89",
+    "path": "08_roadmap/enemy_content/EN-8/L_N08_PROMPTS_V01.md",
+    "title": "L_N08_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N08_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N08_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-32c013ce3e004425bd46",
+    "path": "08_roadmap/enemy_content/EN-8/L_N09_PROMPTS_V01.md",
+    "title": "L_N09_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "L_N09_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/L_N09_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4a9b15881c479e943828",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B01_M01_PROMPTS_V01.md",
+    "title": "Q_B01_M01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B01_M01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B01_M01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c52e40768456f46498ec",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B01_PROMPTS_V01.md",
+    "title": "Q_B01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-52c36b9e118c7ffd90f3",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B02_M08_PROMPTS_V01.md",
+    "title": "Q_B02_M08_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B02_M08_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B02_M08_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f4583bbd4e5d6faffe07",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B02_M09_PROMPTS_V01.md",
+    "title": "Q_B02_M09_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B02_M09_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B02_M09_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7e8658c4201b766e396e",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B02_M10_PROMPTS_V01.md",
+    "title": "Q_B02_M10_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B02_M10_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B02_M10_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c312c1d895f82c608043",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B02_PROMPTS_V01.md",
+    "title": "Q_B02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d4a1bd0e073dbec896ea",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B03_PROMPTS_V01.md",
+    "title": "Q_B03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4273cd6cdb6928db99de",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B04_M01_PROMPTS_V01.md",
+    "title": "Q_B04_M01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B04_M01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B04_M01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-093ffdd96b099115d42a",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B04_PROMPTS_V01.md",
+    "title": "Q_B04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1416291b502180942d74",
+    "path": "08_roadmap/enemy_content/EN-8/Q_B05_PROMPTS_V01.md",
+    "title": "Q_B05_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_B05_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_B05_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c219b83f4ea0f96c4eb1",
+    "path": "08_roadmap/enemy_content/EN-8/Q_E01_PROMPTS_V01.md",
+    "title": "Q_E01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_E01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_E01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5640a5a737f98b6d86ea",
+    "path": "08_roadmap/enemy_content/EN-8/Q_E02_PROMPTS_V01.md",
+    "title": "Q_E02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_E02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_E02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-79287c02edb5eae67bd4",
+    "path": "08_roadmap/enemy_content/EN-8/Q_E03_PROMPTS_V01.md",
+    "title": "Q_E03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_E03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_E03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8240981683cf6aa52ee5",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N01_PROMPTS_V01.md",
+    "title": "Q_N01_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N01_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N01_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4783d18bcceec3cd2ece",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N02_PROMPTS_V01.md",
+    "title": "Q_N02_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N02_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N02_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-515d4c9e904b4bc8c9e3",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N03_PROMPTS_V01.md",
+    "title": "Q_N03_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N03_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N03_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-eb152a432729fe0e8735",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N04_PROMPTS_V01.md",
+    "title": "Q_N04_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N04_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N04_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-88ba5fa7028238efbe58",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N05_PROMPTS_V01.md",
+    "title": "Q_N05_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N05_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N05_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a2220f175ca28e6e5053",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N06_PROMPTS_V01.md",
+    "title": "Q_N06_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N06_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N06_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-cd2768adca045bd2445d",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N07_PROMPTS_V01.md",
+    "title": "Q_N07_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N07_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N07_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3c6fb67db8ee034c613a",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N08_PROMPTS_V01.md",
+    "title": "Q_N08_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N08_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N08_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ccbf32cd247e949a76de",
+    "path": "08_roadmap/enemy_content/EN-8/Q_N09_PROMPTS_V01.md",
+    "title": "Q_N09_PROMPTS_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "Q_N09_PROMPTS_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN-8/Q_N09_PROMPTS_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3124aa3da43d1133fc80",
+    "path": "08_roadmap/enemy_content/EN_CHATGPT_HANDOFF_V01.md",
+    "title": "EN_CHATGPT_HANDOFF_V01.md",
+    "category": "08_roadmap",
+    "lookup_kind": "file",
+    "lookup_status": "HISTORICAL",
+    "keywords": [
+      "EN_CHATGPT_HANDOFF_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "08_roadmap/enemy_content/EN_CHATGPT_HANDOFF_V01.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",

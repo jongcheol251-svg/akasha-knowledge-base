@@ -1,0 +1,79 @@
+{
+  "schema": "EN-NAV-01",
+  "scope": "EN working branch research snapshot only",
+  "source_snapshot": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+  "main_at_snapshot": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "stage_status": "RESEARCH_OUTPUTS_READY; DIRECTOR_CLOSURE_PENDING",
+  "runtime": "NOT_RUN",
+  "definition_counts": {
+    "existing_normal": 13,
+    "new_normal": 14,
+    "total_normal": 27
+  },
+  "encounter_research_ids": {
+    "EC4": 12,
+    "ED4": 14,
+    "general": 23,
+    "elite": 3,
+    "total": 26,
+    "notes": "not distinct final encounters; original 1D 18 separate historical fixtures; variants and HOLD included"
+  },
+  "documents": [
+    {
+      "stage": "EN-4A",
+      "path": "08_roadmap/enemy_content/EN-4/EN4A_LUANA_NORMAL_ENEMIES_V01.md",
+      "scope": "5종",
+      "status": "IDEA",
+      "snapshot_commit": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+      "blob": "76d6277249c548bc1a5227bf095c4ced6630eb26",
+      "lines": 107
+    },
+    {
+      "stage": "EN-4B",
+      "path": "08_roadmap/enemy_content/EN-4/EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md",
+      "scope": "4종",
+      "status": "IDEA",
+      "snapshot_commit": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+      "blob": "271e9b3e6a69bdce111b06781f81eb5ef4e30d6b",
+      "lines": 93
+    },
+    {
+      "stage": "EN-4C",
+      "path": "08_roadmap/enemy_content/EN-4/EN4C_QINGHE_NORMAL_ENEMIES_V01.md",
+      "scope": "5종; Q-N09 V01 역사",
+      "status": "IDEA; Q-N09 V02 overlay",
+      "snapshot_commit": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+      "blob": "fe45faf3f59a28af8ac8b1ffecc0e7992e658b49",
+      "lines": 82
+    },
+    {
+      "stage": "EN-4C",
+      "path": "08_roadmap/enemy_content/EN-4/EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md",
+      "scope": "총감독 전투 구성 지시/EC4 12",
+      "status": "DIRECTOR_SPECIFIED_DESIGN_DIRECTION; encounter IDEA",
+      "snapshot_commit": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+      "blob": "f97b140d0197a15bab3fe312e8f30c1047db3c15",
+      "lines": 39
+    },
+    {
+      "stage": "EN-4D",
+      "path": "08_roadmap/enemy_content/EN-4/Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md",
+      "scope": "총감독 가시 교대 방향",
+      "status": "DIRECTOR_SPECIFIED_DESIGN_DIRECTION; numbers IDEA",
+      "snapshot_commit": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+      "blob": "0719290dcc9e2c5beebbb8a16cfa091cd168e9bd",
+      "lines": 22
+    },
+    {
+      "stage": "EN-4D",
+      "path": "08_roadmap/enemy_content/EN-4/EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md",
+      "scope": "27정의/ED4 14/검수8",
+      "status": "REVIEW_READY",
+      "snapshot_commit": "e08a1854cfa03537318bd672bd900621eb18d0f5",
+      "blob": "14523744e7eb5536c5af63cd714e671abc855f0d",
+      "lines": 99
+    }
+  ],
+  "line_count_convention": "split newline; includes trailing empty line if terminal LF",
+  "note": "Blob/readback verification only; full KB SHA-256 and runtime NOT_RUN"
+}

@@ -1,0 +1,3393 @@
+TAP version 13
+# Subtest: five fixed identities and four unchanged ability IDs are independent of initial stats
+ok 1 - five fixed identities and four unchanged ability IDs are independent of initial stats
+  ---
+  duration_ms: 7.1088
+  type: 'test'
+  ...
+# Subtest: species, origin, identity and power are independent across all development combinations
+ok 2 - species, origin, identity and power are independent across all development combinations
+  ---
+  duration_ms: 54.4673
+  type: 'test'
+  ...
+# Subtest: loaded current planet can differ from the permanent origin; the prologue entry stays pinned
+ok 3 - loaded current planet can differ from the permanent origin; the prologue entry stays pinned
+  ---
+  duration_ms: 1.9938
+  type: 'test'
+  ...
+# Subtest: registration rejects invalid identity, power and name; display values are not internal IDs
+ok 4 - registration rejects invalid identity, power and name; display values are not internal IDs
+  ---
+  duration_ms: 1.4934
+  type: 'test'
+  ...
+# Subtest: commands are immutable and registration cannot be changed after creation
+ok 5 - commands are immutable and registration cannot be changed after creation
+  ---
+  duration_ms: 0.7418
+  type: 'test'
+  ...
+# Subtest: absolute time is monotonic across midnight and rejects invalid or overflowing values
+ok 6 - absolute time is monotonic across midnight and rejects invalid or overflowing values
+  ---
+  duration_ms: 1.2501
+  type: 'test'
+  ...
+# Subtest: camera uses 7 columns × 5 rows, clamps corners, and handles smaller maps
+ok 7 - camera uses 7 columns × 5 rows, clamps corners, and handles smaller maps
+  ---
+  duration_ms: 0.4515
+  type: 'test'
+  ...
+# Subtest: 15 fixed choices reserve the last slot for a continuation without dropping choices
+ok 8 - 15 fixed choices reserve the last slot for a continuation without dropping choices
+  ---
+  duration_ms: 1.1866
+  type: 'test'
+  ...
+# Subtest: one automatic and ten manual keys never touch legacy or development lab storage
+ok 9 - one automatic and ten manual keys never touch legacy or development lab storage
+  ---
+  duration_ms: 2.1252
+  type: 'test'
+  ...
+# Subtest: round-trip and invalid imports preserve existing bytes
+ok 10 - round-trip and invalid imports preserve existing bytes
+  ---
+  duration_ms: 5.0978
+  type: 'test'
+  ...
+# Subtest: stale confirmations and storage write failures do not erase a previous slot
+ok 11 - stale confirmations and storage write failures do not erase a previous slot
+  ---
+  duration_ms: 1.4615
+  type: 'test'
+  ...
+# Subtest: corrupt slot is visible and stays intact until an explicit write or deletion
+ok 12 - corrupt slot is visible and stays intact until an explicit write or deletion
+  ---
+  duration_ms: 0.5667
+  type: 'test'
+  ...
+# Subtest: stage1 saves stay unmodified and require an explicit species choice
+ok 13 - stage1 saves stay unmodified and require an explicit species choice
+  ---
+  duration_ms: 7.0943
+  type: 'test'
+  ...
+# Subtest: eight facilities, all 19 tracks, every quoted step and original cost tier
+ok 14 - eight facilities, all 19 tracks, every quoted step and original cost tier
+  ---
+  duration_ms: 55.2604
+  type: 'test'
+  ...
+# Subtest: four opening costs, atomic denial, duplicate opening and cargo caps
+ok 15 - four opening costs, atomic denial, duplicate opening and cargo caps
+  ---
+  duration_ms: 2.5061
+  type: 'test'
+  ...
+# Subtest: party checks 5/8/11, duplicates, operator lock, retirement and capacity
+ok 16 - party checks 5/8/11, duplicates, operator lock, retirement and capacity
+  ---
+  duration_ms: 6.1607
+  type: 'test'
+  ...
+# Subtest: presets revalidate conditions and participation charges 1/2/3/4 across roles
+ok 17 - presets revalidate conditions and participation charges 1/2/3/4 across roles
+  ---
+  duration_ms: 5.2824
+  type: 'test'
+  ...
+# Subtest: inactive streak resets for each outcome; only success recovers and failure injures only front companions
+ok 18 - inactive streak resets for each outcome; only success recovers and failure injures only front companions
+  ---
+  duration_ms: 2.2954
+  type: 'test'
+  ...
+# Subtest: day rest uses following date at 08:00; midnight alone does not heal
+ok 19 - day rest uses following date at 08:00; midnight alone does not heal
+  ---
+  duration_ms: 2.1714
+  type: 'test'
+  ...
+# Subtest: shared and personal relics use the same rarity budget and cannot change owners
+ok 20 - shared and personal relics use the same rarity budget and cannot change owners
+  ---
+  duration_ms: 4.7255
+  type: 'test'
+  ...
+# Subtest: fatigue upgrades preserve spent amount and injury upgrades affect only new injuries
+ok 21 - fatigue upgrades preserve spent amount and injury upgrades affect only new injuries
+  ---
+  duration_ms: 2.9225
+  type: 'test'
+  ...
+# Subtest: per-power bans and common bans are independent; starter and approved effects are unchanged
+ok 22 - per-power bans and common bans are independent; starter and approved effects are unchanged
+  ---
+  duration_ms: 5.4619
+  type: 'test'
+  ...
+# Subtest: relic discovery survives failed trial; carry validates power, uniqueness, cap and permits a banned relic
+ok 23 - relic discovery survives failed trial; carry validates power, uniqueness, cap and permits a banned relic
+  ---
+  duration_ms: 4.7505
+  type: 'test'
+  ...
+# Subtest: EVS v0.1의 계수, 실험 기준과 0코스트 검토 표기
+ok 24 - EVS v0.1의 계수, 실험 기준과 0코스트 검토 표기
+  ---
+  duration_ms: 6.9772
+  type: 'test'
+  ...
+# Subtest: 공격 보정의 순서·합산, 타격별 버림, 방어 흡수와 관통
+ok 25 - 공격 보정의 순서·합산, 타격별 버림, 방어 흡수와 관통
+  ---
+  duration_ms: 17.8181
+  type: 'test'
+  ...
+# Subtest: 간접 피해와 강제·자발 소모는 방어와 공격 반응에서 분리되며 비용 실패는 원자적
+ok 26 - 간접 피해와 강제·자발 소모는 방어와 공격 반응에서 분리되며 비용 실패는 원자적
+  ---
+  duration_ms: 4.9344
+  type: 'test'
+  ...
+# Subtest: 첫 파티·적 턴의 개전 방어 보존, 기량과 무방비를 카드마다 적용
+ok 27 - 첫 파티·적 턴의 개전 방어 보존, 기량과 무방비를 카드마다 적용
+  ---
+  duration_ms: 4.1834
+  type: 'test'
+  ...
+# Subtest: 화상·출혈·재생과 턴 종료 중 최초 부여 보류 및 기존 중첩 반영
+ok 28 - 화상·출혈·재생과 턴 종료 중 최초 부여 보류 및 기존 중첩 반영
+  ---
+  duration_ms: 5.7287
+  type: 'test'
+  ...
+# Subtest: 면역 소비, 정화/해제 대상, 약화 지속시간 합산, 보호 상대 턴 만료
+ok 29 - 면역 소비, 정화/해제 대상, 약화 지속시간 합산, 보호 상대 턴 만료
+  ---
+  duration_ms: 5.5436
+  type: 'test'
+  ...
+# Subtest: 적·아군 기절, 정화 가능성, 연속 기절 저항 및 적별 충전/면역
+ok 30 - 적·아군 기절, 정화 가능성, 연속 기절 저항 및 적별 충전/면역
+  ---
+  duration_ms: 20.0972
+  type: 'test'
+  ...
+# Subtest: 유인 대상 재지정/독점/사망과 단일 다중 타격 및 광역 예외
+ok 31 - 유인 대상 재지정/독점/사망과 단일 다중 타격 및 광역 예외
+  ---
+  duration_ms: 5.4519
+  type: 'test'
+  ...
+# Subtest: 지참 우선, 휘발과 유지 순서, 생성 및 손패 상한, 사용 중인 카드 재드로우 불가
+ok 32 - 지참 우선, 휘발과 유지 순서, 생성 및 손패 상한, 사용 중인 카드 재드로우 불가
+  ---
+  duration_ms: 4.3832
+  type: 'test'
+  ...
+# Subtest: 적 출혈은 일반 공격 완료 시 한 번이며, 죽은 전방은 재생할 수 없다
+ok 33 - 적 출혈은 일반 공격 완료 시 한 번이며, 죽은 전방은 재생할 수 없다
+  ---
+  duration_ms: 2.4158
+  type: 'test'
+  ...
+# Subtest: 종료 정리, 자원·회복 낭비 통계, 로그 절단과 v2 복원 결정성, v1과 버전 격리
+ok 34 - 종료 정리, 자원·회복 낭비 통계, 로그 절단과 v2 복원 결정성, v1과 버전 격리
+  ---
+  duration_ms: 48.1385
+  type: 'test'
+  ...
+# Subtest: 기본 방어 상한 없이 합산하고 완전히 막힌 공격도 적중으로 기록한다
+ok 35 - 기본 방어 상한 없이 합산하고 완전히 막힌 공격도 적중으로 기록한다
+  ---
+  duration_ms: 3.2122
+  type: 'test'
+  ...
+# Subtest: 유인 대상이 먼저 쓰러지면 같은 적 턴의 다음 공격을 원래 대상으로 재지정한다
+ok 36 - 유인 대상이 먼저 쓰러지면 같은 적 턴의 다음 공격을 원래 대상으로 재지정한다
+  ---
+  duration_ms: 2.514
+  type: 'test'
+  ...
+# Subtest: 명시적으로 고른 여러 대상은 유인으로 덮어쓰지 않는다
+ok 37 - 명시적으로 고른 여러 대상은 유인으로 덮어쓰지 않는다
+  ---
+  duration_ms: 6.0904
+  type: 'test'
+  ...
+# Subtest: 잔화 덱은 19종·38판본, 스타팅 8장, 후보 15종, 소멸 7종과 소유권을 지킨다
+ok 38 - 잔화 덱은 19종·38판본, 스타팅 8장, 후보 15종, 소멸 7종과 소유권을 지킨다
+  ---
+  duration_ms: 109.5074
+  type: 'test'
+  ...
+# Subtest: 직접 공격·방어·화상·드로우의 기본·강화 값과 공통 전투 보정
+ok 39 - 직접 공격·방어·화상·드로우의 기본·강화 값과 공통 전투 보정
+  ---
+  duration_ms: 21.0954
+  type: 'test'
+  ...
+# Subtest: 자연 화상 실제 HP 피해만 살아 있는 전방 잔화마다 독립적으로 누적한다
+ok 40 - 자연 화상 실제 HP 피해만 살아 있는 전방 잔화마다 독립적으로 누적한다
+  ---
+  duration_ms: 16.6991
+  type: 'test'
+  ...
+# Subtest: 잔열은 직접 화상에만 카드당 한 번 소비하고 광역·면역·처치·실패를 분리한다
+ok 41 - 잔열은 직접 화상에만 카드당 한 번 소비하고 광역·면역·처치·실패를 분리한다
+  ---
+  duration_ms: 31.3443
+  type: 'test'
+  ...
+# Subtest: 전량·부분·광역 소비는 실제 소비를 읽고 방어층·공격 보정·면역을 우회한다
+ok 42 - 전량·부분·광역 소비는 실제 소비를 읽고 방어층·공격 보정·면역을 우회한다
+  ---
+  duration_ms: 39.9272
+  type: 'test'
+  ...
+# Subtest: 인페르노는 증폭, 애프터번은 강제 틱이며 면역·잔열·자연 배율을 독립 처리한다
+ok 43 - 인페르노는 증폭, 애프터번은 강제 틱이며 면역·잔열·자연 배율을 독립 처리한다
+  ---
+  duration_ms: 19.1487
+  type: 'test'
+  ...
+# Subtest: 리이그니션은 다음 소비 후 한 번만 재부여하고 면역·0·사망·턴 만료를 처리한다
+ok 44 - 리이그니션은 다음 소비 후 한 번만 재부여하고 면역·0·사망·턴 만료를 처리한다
+  ---
+  duration_ms: 21.6744
+  type: 'test'
+  ...
+# Subtest: 와일드파이어는 사망 전 화상을 사용하고 최종 처치·소비·면역·활성 소유자를 구분한다
+ok 45 - 와일드파이어는 사망 전 화상을 사용하고 최종 처치·소비·면역·활성 소유자를 구분한다
+  ---
+  duration_ms: 38.1225
+  type: 'test'
+  ...
+# Subtest: 플래시포인트는 실제 부여자의 10 단위 진입만 세며 동일 인과 경로의 반복을 차단한다
+ok 46 - 플래시포인트는 실제 부여자의 10 단위 진입만 세며 동일 인과 경로의 반복을 차단한다
+  ---
+  duration_ms: 44.5123
+  type: 'test'
+  ...
+# Subtest: 오버히트·이터널 플레임은 자연 피해만 증폭하고 모든 생존 발동 뒤에 한 번 감소한다
+ok 47 - 오버히트·이터널 플레임은 자연 피해만 증폭하고 모든 생존 발동 뒤에 한 번 감소한다
+  ---
+  duration_ms: 34.6151
+  type: 'test'
+  ...
+# Subtest: 신규 부여 유예·정화·KO/부활·반응 한도·이전 저장과 같은 시드의 결정성
+ok 48 - 신규 부여 유예·정화·KO/부활·반응 한도·이전 저장과 같은 시드의 결정성
+  ---
+  duration_ms: 80.9559
+  type: 'test'
+  ...
+# Subtest: 네 능력 76종·152판본, 중력매듭 19종 사용·개별 강화·스타팅과 소멸을 검증한다
+ok 49 - 네 능력 76종·152판본, 중력매듭 19종 사용·개별 강화·스타팅과 소멸을 검증한다
+  ---
+  duration_ms: 356.1246
+  type: 'test'
+  ...
+# Subtest: 일반 카드의 기본·강화 효과와 결속 2→붕괴→피해 16의 스타팅 순서
+ok 50 - 일반 카드의 기본·강화 효과와 결속 2→붕괴→피해 16의 스타팅 순서
+  ---
+  duration_ms: 36.3928
+  type: 'test'
+  ...
+# Subtest: 붕괴·취약 합산은 공격에만 적용하며 보호·방어·관통과 파티 턴 만료를 지킨다
+ok 51 - 붕괴·취약 합산은 공격에만 적용하며 보호·방어·관통과 파티 턴 만료를 지킨다
+  ---
+  duration_ms: 16.8514
+  type: 'test'
+  ...
+# Subtest: 면역, 중복 붕괴, 정화와 앵커 기본/강화의 소멸 차이만 유지한다
+ok 52 - 면역, 중복 붕괴, 정화와 앵커 기본/강화의 소멸 차이만 유지한다
+  ---
+  duration_ms: 20.3434
+  type: 'test'
+  ...
+# Subtest: 헤비 프레셔와 중압은 일반 전투 보정 전에 실제 해로운 상태를 평가한다
+ok 53 - 헤비 프레셔와 중압은 일반 전투 보정 전에 실제 해로운 상태를 평가한다
+  ---
+  duration_ms: 94.9042
+  type: 'test'
+  ...
+# Subtest: 중력 왜곡은 다른 디버프 종류에서만 지속시간을 늘리고 필드와 기절의 효과를 분리한다
+ok 54 - 중력 왜곡은 다른 디버프 종류에서만 지속시간을 늘리고 필드와 기절의 효과를 분리한다
+  ---
+  duration_ms: 32.0166
+  type: 'test'
+  ...
+# Subtest: 인력은 카드 실행과 대상별 한 번, 공통 완료 반응 뒤 간섭과 간접 피해를 처리한다
+ok 55 - 인력은 카드 실행과 대상별 한 번, 공통 완료 반응 뒤 간섭과 간접 피해를 처리한다
+  ---
+  duration_ms: 38.2509
+  type: 'test'
+  ...
+# Subtest: 코어는 자기 결속 2를 즉시 소비하고 복수 소유자의 기준·공유 붕괴·면역을 구별한다
+ok 56 - 코어는 자기 결속 2를 즉시 소비하고 복수 소유자의 기준·공유 붕괴·면역을 구별한다
+  ---
+  duration_ms: 15.4652
+  type: 'test'
+  ...
+# Subtest: 제로 그래비티는 소유자별 처음 성공에서만 생존 전열 개인 덱을 1/2장 읽는다
+ok 57 - 제로 그래비티는 소유자별 처음 성공에서만 생존 전열 개인 덱을 1/2장 읽는다
+  ---
+  duration_ms: 29.5586
+  type: 'test'
+  ...
+# Subtest: 오비탈 월·페이즈 시프트의 대상과 개인 비용·드로우, 상한 및 순환을 검증한다
+ok 58 - 오비탈 월·페이즈 시프트의 대상과 개인 비용·드로우, 상한 및 순환을 검증한다
+  ---
+  duration_ms: 81.2589
+  type: 'test'
+  ...
+# Subtest: 소유자 전투 불능·복원·동일 시드 및 독립 저장과 로그 통계를 검증한다
+ok 59 - 소유자 전투 불능·복원·동일 시드 및 독립 저장과 로그 통계를 검증한다
+  ---
+  duration_ms: 99.7164
+  type: 'test'
+  ...
+# Subtest: v0.3에는 두 능력 19종씩 있으며 기존 30종·스타팅 및 신규 16판본을 확인한다
+ok 60 - v0.3에는 두 능력 19종씩 있으며 기존 30종·스타팅 및 신규 16판본을 확인한다
+  ---
+  duration_ms: 58.979
+  type: 'test'
+  ...
+# Subtest: 일시 및 전투 지속 근력은 합산하고 턴 종료 시 일시 근력만 제거한다
+ok 61 - 일시 및 전투 지속 근력은 합산하고 턴 종료 시 일시 근력만 제거한다
+  ---
+  duration_ms: 19.2789
+  type: 'test'
+  ...
+# Subtest: 액셀러레이터는 완료한 공격 카드당 한 번만 더하고 명시 획득량과 상한을 유지한다
+ok 62 - 액셀러레이터는 완료한 공격 카드당 한 번만 더하고 명시 획득량과 상한을 유지한다
+  ---
+  duration_ms: 21.494
+  type: 'test'
+  ...
+# Subtest: 맥스 아웃은 소비 전 최대 추진력을 기본·강화 소비 공격 전체에 고정한다
+ok 63 - 맥스 아웃은 소비 전 최대 추진력을 기본·강화 소비 공격 전체에 고정한다
+  ---
+  duration_ms: 30.2827
+  type: 'test'
+  ...
+# Subtest: 맥스 아웃은 타격별 공통 보정과 합성되며 독립 반응은 실시간 추진력을 읽는다
+ok 64 - 맥스 아웃은 타격별 공통 보정과 합성되며 독립 반응은 실시간 추진력을 읽는다
+  ---
+  duration_ms: 20.5466
+  type: 'test'
+  ...
+# Subtest: 브레이크스루는 활성화 이후 실제 소비만 추적하고 카드 효과 이후 근력을 부여한다
+ok 65 - 브레이크스루는 활성화 이후 실제 소비만 추적하고 카드 효과 이후 근력을 부여한다
+  ---
+  duration_ms: 21.7897
+  type: 'test'
+  ...
+# Subtest: 미러 아머는 양수의 완막 타격별로만 반격하고 잔광 지급 이후 기록한다
+ok 66 - 미러 아머는 양수의 완막 타격별로만 반격하고 잔광 지급 이후 기록한다
+  ---
+  duration_ms: 35.2603
+  type: 'test'
+  ...
+# Subtest: 홀로그램 디코이는 실제 바뀐 단일 공격에서 첫 타격 전 방어를 한 번만 만든다
+ok 67 - 홀로그램 디코이는 실제 바뀐 단일 공격에서 첫 타격 전 방어를 한 번만 만든다
+  ---
+  duration_ms: 71.4042
+  type: 'test'
+  ...
+# Subtest: 앱솔루트 프리즘은 초기화 뒤 잔광 비례 방어를 지급하고 저장·중첩·순환을 유지한다
+ok 68 - 앱솔루트 프리즘은 초기화 뒤 잔광 비례 방어를 지급하고 저장·중첩·순환을 유지한다
+  ---
+  duration_ms: 14.7981
+  type: 'test'
+  ...
+# Subtest: 새 세션과 기존 세션을 각자의 규칙으로 복원하고 혼합 2·4인 및 후방에 격리한다
+ok 69 - 새 세션과 기존 세션을 각자의 규칙으로 복원하고 혼합 2·4인 및 후방에 격리한다
+  ---
+  duration_ms: 12.3153
+  type: 'test'
+  ...
+# Subtest: 1·2·4 전방과 1 후방, 빈 슬롯, 역할 및 계통을 독립 저장한다
+ok 70 - 1·2·4 전방과 1 후방, 빈 슬롯, 역할 및 계통을 독립 저장한다
+  ---
+  duration_ms: 27.409
+  type: 'test'
+  ...
+# Subtest: 카드 소유권, 비용, 선택 전환 및 독립 드로우와 더미
+ok 71 - 카드 소유권, 비용, 선택 전환 및 독립 드로우와 더미
+  ---
+  duration_ms: 7.8539
+  type: 'test'
+  ...
+# Subtest: 동일 카드 각각 강화 및 제거, 카드별 강화 비용·효과·지속시간
+ok 72 - 동일 카드 각각 강화 및 제거, 카드별 강화 비용·효과·지속시간
+  ---
+  duration_ms: 0.9847
+  type: 'test'
+  ...
+# Subtest: 아군 카드가 다른 전방의 회복·방어·행동 자원·손패를 바꾸고 자기 소멸 더미로 간다
+ok 73 - 아군 카드가 다른 전방의 회복·방어·행동 자원·손패를 바꾸고 자기 소멸 더미로 간다
+  ---
+  duration_ms: 1.5746
+  type: 'test'
+  ...
+# Subtest: 주인공이 전투 불능이어도 동료가 이어서 행동하고, 후방만 남으면 패배한다
+ok 74 - 주인공이 전투 불능이어도 동료가 이어서 행동하고, 후방만 남으면 패배한다
+  ---
+  duration_ms: 4.6441
+  type: 'test'
+  ...
+# Subtest: 후방 고유 충전·자동 효과·수동 행동과 사용 간격, 일반 공격 대상 제외
+ok 75 - 후방 고유 충전·자동 효과·수동 행동과 사용 간격, 일반 공격 대상 제외
+  ---
+  duration_ms: 20.5627
+  type: 'test'
+  ...
+# Subtest: 턴 마감·정리·상태 틱·적 행동·다음 시작 순서와 상태 적용 출처
+ok 76 - 턴 마감·정리·상태 틱·적 행동·다음 시작 순서와 상태 적용 출처
+  ---
+  duration_ms: 3.9386
+  type: 'test'
+  ...
+# Subtest: 반응 우선순위와 선언 순서, 연쇄 중복 차단 및 턴당 발동 제한
+ok 77 - 반응 우선순위와 선언 순서, 연쇄 중복 차단 및 턴당 발동 제한
+  ---
+  duration_ms: 1.7941
+  type: 'test'
+  ...
+# Subtest: 임시 카드 수정은 전투와 소유 인스턴스에만 적용된다
+ok 78 - 임시 카드 수정은 전투와 소유 인스턴스에만 적용된다
+  ---
+  duration_ms: 2.1156
+  type: 'test'
+  ...
+# Subtest: 최종 처치 즉시 승리하고 카드에 붙은 후속 일반 처리를 중단한다
+ok 79 - 최종 처치 즉시 승리하고 카드에 붙은 후속 일반 처리를 중단한다
+  ---
+  duration_ms: 1.597
+  type: 'test'
+  ...
+# Subtest: 진행 중인 전방 전투 불능의 복귀 전환과 확정 패배의 경계를 지킨다
+ok 80 - 진행 중인 전방 전투 불능의 복귀 전환과 확정 패배의 경계를 지킨다
+  ---
+  duration_ms: 4.3494
+  type: 'test'
+  ...
+# Subtest: 연속 폐기·재드로우가 명령 안전 한도를 넘으면 세션을 변경하지 않는다
+ok 81 - 연속 폐기·재드로우가 명령 안전 한도를 넘으면 세션을 변경하지 않는다
+  ---
+  duration_ms: 9.6552
+  type: 'test'
+  ...
+# Subtest: 전투 저장 복원 후 같은 명령이 같은 RNG와 상태, 카드, 반응 기록을 만든다
+ok 82 - 전투 저장 복원 후 같은 명령이 같은 RNG와 상태, 카드, 반응 기록을 만든다
+  ---
+  duration_ms: 19.1903
+  type: 'test'
+  ...
+# Subtest: 편광막 스타팅은 승인된 여덟 기본 인스턴스이며 카드 16종의 판본과 소유권을 검증한다
+ok 83 - 편광막 스타팅은 승인된 여덟 기본 인스턴스이며 카드 16종의 판본과 소유권을 검증한다
+  ---
+  duration_ms: 92.9495
+  type: 'test'
+  ...
+# Subtest: 일반 방어→기존 잔광→HP→신규 잔광과 다중 타격별 흡수를 검증한다
+ok 84 - 일반 방어→기존 잔광→HP→신규 잔광과 다중 타격별 흡수를 검증한다
+  ---
+  duration_ms: 22.6912
+  type: 'test'
+  ...
+# Subtest: 관통, 간접 피해, 체력 소모, 개전 방어, 턴 초기화, 잔광 120에 상한이 없다
+ok 85 - 관통, 간접 피해, 체력 소모, 개전 방어, 턴 초기화, 잔광 120에 상한이 없다
+  ---
+  duration_ms: 19.7301
+  type: 'test'
+  ...
+# Subtest: 잔광 분수는 턴과 저장을 넘어 보존되고 비율이 이전 분수를 소급 증폭하지 않는다
+ok 86 - 잔광 분수는 턴과 저장을 넘어 보존되고 비율이 이전 분수를 소급 증폭하지 않는다
+  ---
+  duration_ms: 13.9626
+  type: 'test'
+  ...
+# Subtest: 글리머는 버림한 양만 원자적으로 옮기며 상태·획득 보정을 다시 적용하지 않는다
+ok 87 - 글리머는 버림한 양만 원자적으로 옮기며 상태·획득 보정을 다시 적용하지 않는다
+  ---
+  duration_ms: 6.7371
+  type: 'test'
+  ...
+# Subtest: 일반 방어의 조건값·대상 기량·전방 전체를 독립 계산한다
+ok 88 - 일반 방어의 조건값·대상 기량·전방 전체를 독립 계산한다
+  ---
+  duration_ms: 9.502
+  type: 'test'
+  ...
+# Subtest: 버스트와 임팩트가 방어 소모 없이 단일 공격으로 보정·상한·강화 비용을 처리한다
+ok 89 - 버스트와 임팩트가 방어 소모 없이 단일 공격으로 보정·상한·강화 비용을 처리한다
+  ---
+  duration_ms: 6.6025
+  type: 'test'
+  ...
+# Subtest: 잔광 소비의 실제 수량, 회복과 초과 회복, 불가능한 명령의 원자성을 검증한다
+ok 90 - 잔광 소비의 실제 수량, 회복과 초과 회복, 불가능한 명령의 원자성을 검증한다
+  ---
+  duration_ms: 9.981
+  type: 'test'
+  ...
+# Subtest: 일시 및 전투 지속 기량, 무방비, 연계 순서를 확인한다
+ok 91 - 일시 및 전투 지속 기량, 무방비, 연계 순서를 확인한다
+  ---
+  duration_ms: 21.9296
+  type: 'test'
+  ...
+# Subtest: 광역·복수 예고는 유인이 바꾸지 않으며 보호·유인 만료와 기존 피해 반응을 보존한다
+ok 92 - 광역·복수 예고는 유인이 바꾸지 않으며 보호·유인 만료와 기존 피해 반응을 보존한다
+  ---
+  duration_ms: 9.2402
+  type: 'test'
+  ...
+# Subtest: 초근력 전량 관통은 양쪽 방어를 우회하고 종전 저장·로그 제한을 보존한다
+ok 93 - 초근력 전량 관통은 양쪽 방어를 우회하고 종전 저장·로그 제한을 보존한다
+  ---
+  duration_ms: 87.7723
+  type: 'test'
+  ...
+# Subtest: 해제는 일반 상태만 제거하며 중도 전투 불능과 부활에서 잔광은 시험 정책에 따라 유지된다
+ok 94 - 해제는 일반 상태만 제거하며 중도 전투 불능과 부활에서 잔광은 시험 정책에 따라 유지된다
+  ---
+  duration_ms: 2.3949
+  type: 'test'
+  ...
+# Subtest: R10–R11 가속 증폭기·오버드라이브와 관성 실제 추진력·브레이크스루의 독립 집계
+ok 95 - R10–R11 가속 증폭기·오버드라이브와 관성 실제 추진력·브레이크스루의 독립 집계
+  ---
+  duration_ms: 71.6416
+  type: 'test'
+  ...
+# Subtest: R12–R13 개시 잔광·잔열과 굴절 및 자연 화상 분모만 변경한다
+ok 96 - R12–R13 개시 잔광·잔열과 굴절 및 자연 화상 분모만 변경한다
+  ---
+  duration_ms: 19.7449
+  type: 'test'
+  ...
+# Subtest: R14–R15 개시 결속·면역과 사건의 핵 출처 배율을 보존한다
+ok 97 - R14–R15 개시 결속·면역과 사건의 핵 출처 배율을 보존한다
+  ---
+  duration_ms: 22.6699
+  type: 'test'
+  ...
+# Subtest: R16–R18 카드 분류·공격 첫 타격·디버프 성공 경계를 소비한다
+ok 98 - R16–R18 카드 분류·공격 첫 타격·디버프 성공 경계를 소비한다
+  ---
+  duration_ms: 28.6462
+  type: 'test'
+  ...
+# Subtest: R19–R20 할인 사용 전 실패는 원자적이고 첫 턴 자원·드로우를 별도로 계산한다
+ok 99 - R19–R20 할인 사용 전 실패는 원자적이고 첫 턴 자원·드로우를 별도로 계산한다
+  ---
+  duration_ms: 31.8101
+  type: 'test'
+  ...
+# Subtest: R21–R23 승리 회복, 탐사 덱 규모, 실제 재편과 턴 간 소멸 집계
+ok 100 - R21–R23 승리 회복, 탐사 덱 규모, 실제 재편과 턴 간 소멸 집계
+  ---
+  duration_ms: 39.4814
+  type: 'test'
+  ...
+# Subtest: R24 유지할 일반 인스턴스를 미리 검증하고 휘발을 우선한다
+ok 101 - R24 유지할 일반 인스턴스를 미리 검증하고 휘발을 우선한다
+  ---
+  duration_ms: 4.8355
+  type: 'test'
+  ...
+# Subtest: R26–R27 복제 실제 피해·소비, 단일 완료 및 격파 경계를 구분한다
+ok 102 - R26–R27 복제 실제 피해·소비, 단일 완료 및 격파 경계를 구분한다
+  ---
+  duration_ms: 14.1902
+  type: 'test'
+  ...
+# Subtest: R28–R30 타격·처형 경계와 시작 방어, 보존·완막 예약을 처리한다
+ok 103 - R28–R30 타격·처형 경계와 시작 방어, 보존·완막 예약을 처리한다
+  ---
+  duration_ms: 20.8161
+  type: 'test'
+  ...
+# Subtest: R31–R32 분석기 성공만 소비, 직접 아군 회복·방어와 자동 효과를 분리한다
+ok 104 - R31–R32 분석기 성공만 소비, 직접 아군 회복·방어와 자동 효과를 분리한다
+  ---
+  duration_ms: 11.6089
+  type: 'test'
+  ...
+# Subtest: R33–R34 후열 지원 제한과 전투 종료·새 탐사의 상태 분리를 검증한다
+ok 105 - R33–R34 후열 지원 제한과 전투 종료·새 탐사의 상태 분리를 검증한다
+  ---
+  duration_ms: 19.5911
+  type: 'test'
+  ...
+# Subtest: R34 쓰러진 소유자는 반응을 멈추고 부활 시 현재 턴 보정을 복구한다
+ok 106 - R34 쓰러진 소유자는 반응을 멈추고 부활 시 현재 턴 보정을 복구한다
+  ---
+  duration_ms: 12.44
+  type: 'test'
+  ...
+# Subtest: R27–R35 휘발·복제 반응의 안전 한도와 검증 실패의 원본 보존
+ok 107 - R27–R35 휘발·복제 반응의 안전 한도와 검증 실패의 원본 보존
+  ---
+  duration_ms: 30.2197
+  type: 'test'
+  ...
+# strength {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+# prism {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+# ember {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+# gravity {"generated":1200,"forbidden":0,"common":0,"duplicates":0,"wrongSize":0,"forbiddenGrants":0}
+# Subtest: 정확한 능력별 1,200개 시드로 총 4,800개 보상과 4,800건 지급을 검증한다
+ok 108 - 정확한 능력별 1,200개 시드로 총 4,800개 보상과 4,800건 지급을 검증한다
+  ---
+  duration_ms: 644.2343
+  type: 'test'
+  ...
+# Subtest: 공용·타 능력·동일 계통 오염·소유권 누락·미등록·보상 부족을 차단한다
+ok 109 - 공용·타 능력·동일 계통 오염·소유권 누락·미등록·보상 부족을 차단한다
+  ---
+  duration_ms: 2.1001
+  type: 'test'
+  ...
+# Subtest: 실제 캐릭터·판본·제시·저장 검증과 중복 보상 방지, 재획득과 포기
+ok 110 - 실제 캐릭터·판본·제시·저장 검증과 중복 보상 방지, 재획득과 포기
+  ---
+  duration_ms: 6.1559
+  type: 'test'
+  ...
+# Subtest: 공용 40종·80판본 및 전체 116종·232판본, 정식 스타팅과 전체 판본 실행
+ok 111 - 공용 40종·80판본 및 전체 116종·232판본, 정식 스타팅과 전체 판본 실행
+  ---
+  duration_ms: 312.978
+  type: 'test'
+  ...
+# Subtest: 기존 지참·유지·휘발 우선과 공격·관통·출혈 완료 순서를 보호한다
+ok 112 - 기존 지참·유지·휘발 우선과 공격·관통·출혈 완료 순서를 보호한다
+  ---
+  duration_ms: 42.1204
+  type: 'test'
+  ...
+# Subtest: 잔여 전력·임기응변·최후의 수단·과잉 행동은 현재 개인 영역과 완료만 참조한다
+ok 113 - 잔여 전력·임기응변·최후의 수단·과잉 행동은 현재 개인 영역과 완료만 참조한다
+  ---
+  duration_ms: 41.8003
+  type: 'test'
+  ...
+# Subtest: 전술 재편과 되감기는 실제 인스턴스·영역·RNG를 구분하고 잘못된 선택을 롤백한다
+ok 114 - 전술 재편과 되감기는 실제 인스턴스·영역·RNG를 구분하고 잘못된 선택을 롤백한다
+  ---
+  duration_ms: 9.4846
+  type: 'test'
+  ...
+# Subtest: 일시 보정, 예약 합산, 전투 기본 자원·드로우 증가 및 복원을 검증한다
+ok 115 - 일시 보정, 예약 합산, 전투 기본 자원·드로우 증가 및 복원을 검증한다
+  ---
+  duration_ms: 16.1256
+  type: 'test'
+  ...
+# Subtest: 준비된 전술과 전술 교본은 실제 지불·0코스트 횟수·설치 시점·실패를 공유한다
+ok 116 - 준비된 전술과 전술 교본은 실제 지불·0코스트 횟수·설치 시점·실패를 공유한다
+  ---
+  duration_ms: 31.2679
+  type: 'test'
+  ...
+# Subtest: 방어 장비·재순환·적응의 자동 방어와 실제 소멸을 따로 검증한다
+ok 117 - 방어 장비·재순환·적응의 자동 방어와 실제 소멸을 따로 검증한다
+  ---
+  duration_ms: 21.6937
+  type: 'test'
+  ...
+# Subtest: 회복·모든 해로운 상태 정화와 불굴의 의지의 치명 사건을 검증한다
+ok 118 - 회복·모든 해로운 상태 정화와 불굴의 의지의 치명 사건을 검증한다
+  ---
+  duration_ms: 25.1745
+  type: 'test'
+  ...
+# Subtest: 네 능력 패시브, 혼합 독립성, 공통 안전 한도와 구형 저장을 검증한다
+ok 119 - 네 능력 패시브, 혼합 독립성, 공통 안전 한도와 구형 저장을 검증한다
+  ---
+  duration_ms: 85.0356
+  type: 'test'
+  ...
+# Subtest: 승인 스타팅 덱과 14개 정의·28판본, 희귀도 및 레거시 ID 충돌 검사
+ok 120 - 승인 스타팅 덱과 14개 정의·28판본, 희귀도 및 레거시 ID 충돌 검사
+  ---
+  duration_ms: 41.8865
+  type: 'test'
+  ...
+# Subtest: 14개 기본·강화판을 각각 실행해 피해, 방어, 추진력과 행동 자원을 검증
+ok 121 - 14개 기본·강화판을 각각 실행해 피해, 방어, 추진력과 행동 자원을 검증
+  ---
+  duration_ms: 41.6275
+  type: 'test'
+  ...
+# Subtest: 기본 카드 조합과 추진력 0·상한·사용 실패 및 미리보기
+ok 122 - 기본 카드 조합과 추진력 0·상한·사용 실패 및 미리보기
+  ---
+  duration_ms: 22.4668
+  type: 'test'
+  ...
+# Subtest: 오버드라이브의 순서·합산과 소비당 공격 보정, 방어 미적용
+ok 123 - 오버드라이브의 순서·합산과 소비당 공격 보정, 방어 미적용
+  ---
+  duration_ms: 6.9648
+  type: 'test'
+  ...
+# Subtest: 전량 관통은 공격 보정을 받으며 기존 방어도를 차감하지 않는다
+ok 124 - 전량 관통은 공격 보정을 받으며 기존 방어도를 차감하지 않는다
+  ---
+  duration_ms: 3.9166
+  type: 'test'
+  ...
+# Subtest: 전방 2~4인과 후방·자동 반격·간접 효과는 소유한 추진력에 간섭하지 않는다
+ok 125 - 전방 2~4인과 후방·자동 반격·간접 효과는 소유한 추진력에 간섭하지 않는다
+  ---
+  duration_ms: 7.9688
+  type: 'test'
+  ...
+# Subtest: 턴 유지와 전투 종료 정리 및 규칙 세트별 저장·결정성
+ok 126 - 턴 유지와 전투 종료 정리 및 규칙 세트별 저장·결정성
+  ---
+  duration_ms: 5.6961
+  type: 'test'
+  ...
+# Subtest: 기절 저항을 먼저 판정하여 면역을 보존하며 정화·해제로 저항을 지우지 않는다
+ok 127 - 기절 저항을 먼저 판정하여 면역을 보존하며 정화·해제로 저항을 지우지 않는다
+  ---
+  duration_ms: 1.9107
+  type: 'test'
+  ...
+# Subtest: all card descriptions are generated for base and improved copies
+ok 128 - all card descriptions are generated for base and improved copies
+  ---
+  duration_ms: 9.5187
+  type: 'test'
+  ...
+# Subtest: two-cost attacks fill distinct roles before and after improvements
+ok 129 - two-cost attacks fill distinct roles before and after improvements
+  ---
+  duration_ms: 7.25
+  type: 'test'
+  ...
+# Subtest: positive route metadata is independent of rarity
+ok 130 - positive route metadata is independent of rarity
+  ---
+  duration_ms: 0.5646
+  type: 'test'
+  ...
+# Subtest: cards usable by the same power have no exact or strictly dominated matching effect template
+ok 131 - cards usable by the same power have no exact or strictly dominated matching effect template
+  ---
+  duration_ms: 5.4112
+  type: 'test'
+  ...
+# Subtest: hero completes and saves every phase of the prologue
+ok 132 - hero completes and saves every phase of the prologue
+  ---
+  duration_ms: 32.0161
+  type: 'test'
+  ...
+# Subtest: villain completes and saves every phase of the prologue
+ok 133 - villain completes and saves every phase of the prologue
+  ---
+  duration_ms: 6.0811
+  type: 'test'
+  ...
+# Subtest: skip is equivalent for allowances, date, landmark discovery without an initial charge
+ok 134 - skip is equivalent for allowances, date, landmark discovery without an initial charge
+  ---
+  duration_ms: 1.5083
+  type: 'test'
+  ...
+# Subtest: legacy save keeps date, credits and formation while gaining the matching hub coordinates
+ok 135 - legacy save keeps date, credits and formation while gaining the matching hub coordinates
+  ---
+  duration_ms: 1.395
+  type: 'test'
+  ...
+# Subtest: movement costs 3 minutes, blocks walls and grade gates; services charge once at their tile
+ok 136 - movement costs 3 minutes, blocks walls and grade gates; services charge once at their tile
+  ---
+  duration_ms: 2.1157
+  type: 'test'
+  ...
+# Subtest: rail changes region only from rail tiles; market gate and transit discovery stay separate
+ok 137 - rail changes region only from rail tiles; market gate and transit discovery stay separate
+  ---
+  duration_ms: 1.0143
+  type: 'test'
+  ...
+# Subtest: a discovered route stops on its first risky arrival and only bills the cells reached
+ok 138 - a discovered route stops on its first risky arrival and only bills the cells reached
+  ---
+  duration_ms: 2.838
+  type: 'test'
+  ...
+# Subtest: hero can request the first fight and apply on Monday at the faction office
+ok 139 - hero can request the first fight and apply on Monday at the faction office
+  ---
+  duration_ms: 6.9341
+  type: 'test'
+  ...
+# Subtest: villain can request the first fight and apply on Monday at the faction office
+ok 140 - villain can request the first fight and apply on Monday at the faction office
+  ---
+  duration_ms: 3.1228
+  type: 'test'
+  ...
+# Subtest: a legacy city evaluation saved away from the office can be requested at the office
+ok 141 - a legacy city evaluation saved away from the office can be requested at the office
+  ---
+  duration_ms: 1.6412
+  type: 'test'
+  ...
+# Subtest: sleep crosses month end at 0 Cr and still stops for a regular event
+ok 142 - sleep crosses month end at 0 Cr and still stops for a regular event
+  ---
+  duration_ms: 3.3979
+  type: 'test'
+  ...
+# Subtest: movement and time-consuming facilities run through the monthly boundary
+ok 143 - movement and time-consuming facilities run through the monthly boundary
+  ---
+  duration_ms: 2.001
+  type: 'test'
+  ...
+# Subtest: retired onboarding notices resume at the same guide location without a new charge
+ok 144 - retired onboarding notices resume at the same guide location without a new charge
+  ---
+  duration_ms: 2.9265
+  type: 'test'
+  ...
+# Subtest: clinic dialogue and direct treatment charge the same minute, price and recovery
+ok 145 - clinic dialogue and direct treatment charge the same minute, price and recovery
+  ---
+  duration_ms: 3.5567
+  type: 'test'
+  ...
+# Subtest: a legacy fight phase away from the encounter can arrive, lose and retry without payout
+ok 146 - a legacy fight phase away from the encounter can arrive, lose and retry without payout
+  ---
+  duration_ms: 10.8879
+  type: 'test'
+  ...
+# Subtest: weekly promotion uses 08:00 inclusive and 20:00 exclusive and locks failed attempts
+ok 147 - weekly promotion uses 08:00 inclusive and 20:00 exclusive and locks failed attempts
+  ---
+  duration_ms: 1.3895
+  type: 'test'
+  ...
+# Subtest: legacy deleted cells relocate to a safe station and retain existing team and credits
+ok 148 - legacy deleted cells relocate to a safe station and retain existing team and credits
+  ---
+  duration_ms: 1.9686
+  type: 'test'
+  ...
+# Subtest: separate two-cell lift and safe streets retain movement cost without random encounters
+ok 149 - separate two-cell lift and safe streets retain movement cost without random encounters
+  ---
+  duration_ms: 1.8965
+  type: 'test'
+  ...
+# Subtest: touching market tiles without a corridor need a detour
+ok 150 - touching market tiles without a corridor need a detour
+  ---
+  duration_ms: 2.9838
+  type: 'test'
+  ...
+# Subtest: hero canal contract survives reload and pays once without a fight
+ok 151 - hero canal contract survives reload and pays once without a fight
+  ---
+  duration_ms: 5.4146
+  type: 'test'
+  ...
+# Subtest: villain canal contract survives reload and pays once without a fight
+ok 152 - villain canal contract survives reload and pays once without a fight
+  ---
+  duration_ms: 3.9527
+  type: 'test'
+  ...
+# Subtest: hero continues an old completed canal job via field
+ok 153 - hero continues an old completed canal job via field
+  ---
+  duration_ms: 2.7749
+  type: 'test'
+  ...
+# Subtest: villain continues an old completed canal job via office
+ok 154 - villain continues an old completed canal job via office
+  ---
+  duration_ms: 1.1258
+  type: 'test'
+  ...
+# Subtest: station name stays hidden until the introduction and survives reload
+ok 155 - station name stays hidden until the introduction and survives reload
+  ---
+  duration_ms: 1.2125
+  type: 'test'
+  ...
+# Subtest: v0.8.10 colossus policy resolves the documented seed with visible party attacks
+ok 156 - v0.8.10 colossus policy resolves the documented seed with visible party attacks
+  ---
+  duration_ms: 1755.3669
+  type: 'test'
+  ...
+# Subtest: v0.8.10 development trials edit only the specified HP, damage or disruption order
+ok 157 - v0.8.10 development trials edit only the specified HP, damage or disruption order
+  ---
+  duration_ms: 7.8092
+  type: 'test'
+  ...
+# Subtest: v0.8.11 promotes exactly the approved values and resumes unversioned enemy saves
+ok 158 - v0.8.11 promotes exactly the approved values and resumes unversioned enemy saves
+  ---
+  duration_ms: 37.5536
+  type: 'test'
+  ...
+# Subtest: E01/E46: approved definitions, fixed layouts, acquisition separation and power decks
+ok 159 - E01/E46: approved definitions, fixed layouts, acquisition separation and power decks
+  ---
+  duration_ms: 3.2368
+  type: 'test'
+  ...
+# Subtest: E02/E03/E06: one immunity per event, stun first, submerge effective limit / expiry
+ok 160 - E02/E03/E06: one immunity per event, stun first, submerge effective limit / expiry
+  ---
+  duration_ms: 13.3831
+  type: 'test'
+  ...
+# Subtest: E04/E05: thorns aggregate, trigger on lethal and full block, never on indirect
+ok 161 - E04/E05: thorns aggregate, trigger on lethal and full block, never on indirect
+  ---
+  duration_ms: 13.3774
+  type: 'test'
+  ...
+# Subtest: E07/E08: duelist total card damage including replica, ward shields any positive hit
+ok 162 - E07/E08: duelist total card damage including replica, ward shields any positive hit
+  ---
+  duration_ms: 12.7535
+  type: 'test'
+  ...
+# Subtest: E09–E13: shooter, dormancy, mimic, overreaction, seal, immunity rebuild, spore, energy, pattern, revenge
+ok 163 - E09–E13: shooter, dormancy, mimic, overreaction, seal, immunity rebuild, spore, energy, pattern, revenge
+  ---
+  duration_ms: 48.0362
+  type: 'test'
+  ...
+# Subtest: E14–E18: link, all eight traits, armor break, frenzy expiry and damage adaptation
+ok 164 - E14–E18: link, all eight traits, armor break, frenzy expiry and damage adaptation
+  ---
+  duration_ms: 30.6879
+  type: 'test'
+  ...
+# Subtest: E19/E41/E42: lockdown remains playable, generation positions, expiry and temporary cleanup
+ok 165 - E19/E41/E42: lockdown remains playable, generation positions, expiry and temporary cleanup
+  ---
+  duration_ms: 36.4072
+  type: 'test'
+  ...
+# Subtest: E20–E21: full preparation round precedes colossus discharge at 4/12/20
+ok 166 - E20–E21: full preparation round precedes colossus discharge at 4/12/20
+  ---
+  duration_ms: 22.9698
+  type: 'test'
+  ...
+# Subtest: E22–E24: pressure thresholds, diver part isolation, capacitor overdrive
+ok 167 - E22–E24: pressure thresholds, diver part isolation, capacitor overdrive
+  ---
+  duration_ms: 16.9373
+  type: 'test'
+  ...
+# Subtest: E25–E28: designated tribute, no retarget, empowered attack before deferred revival
+ok 168 - E25–E28: designated tribute, no retarget, empowered attack before deferred revival
+  ---
+  duration_ms: 30.7515
+  type: 'test'
+  ...
+# Subtest: E29–E33: immune conductor, maximum-HP links, delayed revival and focused intent
+ok 169 - E29–E33: immune conductor, maximum-HP links, delayed revival and focused intent
+  ---
+  duration_ms: 36.4912
+  type: 'test'
+  ...
+# Subtest: E34–E38: rule violation only once, reward state, seeded fixed summon and phase
+ok 170 - E34–E38: rule violation only once, reward state, seeded fixed summon and phase
+  ---
+  duration_ms: 48.2843
+  type: 'test'
+  ...
+# Subtest: E39–E45: information discard count and aliases, legal interactions, pure replay
+ok 171 - E39–E45: information discard count and aliases, legal interactions, pure replay
+  ---
+  duration_ms: 13.9107
+  type: 'test'
+  ...
+# Subtest: simulator uses real commands and deterministic state, never converts limit into defeat
+ok 172 - simulator uses real commands and deterministic state, never converts limit into defeat
+  ---
+  duration_ms: 1540.6473
+  type: 'test'
+  ...
+# Subtest: E03/E05: resistance precedes immunity; burn tick and interruption stay independent
+ok 173 - E03/E05: resistance precedes immunity; burn tick and interruption stay independent
+  ---
+  duration_ms: 8.7221
+  type: 'test'
+  ...
+# Subtest: E20/E24: fatal enemy-turn burn starts a new preparation round and stun cannot suppress overload
+ok 174 - E20/E24: fatal enemy-turn burn starts a new preparation round and stun cannot suppress overload
+  ---
+  duration_ms: 8.8175
+  type: 'test'
+  ...
+# Subtest: E25/E27: a stunned absorption or revival retains its reservation; boss defeat stops survivors
+ok 175 - E25/E27: a stunned absorption or revival retains its reservation; boss defeat stops survivors
+  ---
+  duration_ms: 20.1456
+  type: 'test'
+  ...
+# Subtest: E33/E34: all three focus patterns and all four laws are expressed as separate public checks
+ok 176 - E33/E34: all three focus patterns and all four laws are expressed as separate public checks
+  ---
+  duration_ms: 13.297
+  type: 'test'
+  ...
+# Subtest: E41–E43: discard and exhaust interactions include disruptions, startup memory excludes generated cards
+ok 177 - E41–E43: discard and exhaust interactions include disruptions, startup memory excludes generated cards
+  ---
+  duration_ms: 9.5302
+  type: 'test'
+  ...
+# Subtest: three districts have distinct valid content and single-source rewards
+ok 178 - three districts have distinct valid content and single-source rewards
+  ---
+  duration_ms: 2.0006
+  type: 'test'
+  ...
+# Subtest: legacy saves preserve date, deck and RNG and initialize exploration
+ok 179 - legacy saves preserve date, deck and RNG and initialize exploration
+  ---
+  duration_ms: 16.5457
+  type: 'test'
+  ...
+# Subtest: first meeting can be deferred while regular local incidents continue
+ok 180 - first meeting can be deferred while regular local incidents continue
+  ---
+  duration_ms: 7.5237
+  type: 'test'
+  ...
+# Subtest: recruitment closes the boss branch and aftermath plays only once
+ok 181 - recruitment closes the boss branch and aftermath plays only once
+  ---
+  duration_ms: 3.2023
+  type: 'test'
+  ...
+# Subtest: boss confirmation, retreat, defeat retry, real combat and unique reward
+ok 182 - boss confirmation, retreat, defeat retry, real combat and unique reward
+  ---
+  duration_ms: 12.801
+  type: 'test'
+  ...
+# Subtest: ordinary district combat charges time once and offers only ordinary cards
+ok 183 - ordinary district combat charges time once and offers only ordinary cards
+  ---
+  duration_ms: 5.9564
+  type: 'test'
+  ...
+# Subtest: exploration is available on the final evening and survives save and reload
+ok 184 - exploration is available on the final evening and survives save and reload
+  ---
+  duration_ms: 1.4655
+  type: 'test'
+  ...
+# Subtest: district contacts are excluded from the ordinary recruitment pool
+ok 185 - district contacts are excluded from the ordinary recruitment pool
+  ---
+  duration_ms: 3.7264
+  type: 'test'
+  ...
+# Subtest: four copies and a companion card keep separate enhancement levels after save and removal
+ok 186 - four copies and a companion card keep separate enhancement levels after save and removal
+  ---
+  duration_ms: 2.5102
+  type: 'test'
+  ...
+# Subtest: legacy upgrade migrates the first copy, including during an active battle
+ok 187 - legacy upgrade migrates the first copy, including during an active battle
+  ---
+  duration_ms: 7.2561
+  type: 'test'
+  ...
+# Subtest: draw, energy and exhaust recovery play their upgraded amounts
+ok 188 - draw, energy and exhaust recovery play their upgraded amounts
+  ---
+  duration_ms: 1.3878
+  type: 'test'
+  ...
+# Subtest: former city event has distinct narratives and real deltas routed through exploration
+ok 189 - former city event has distinct narratives and real deltas routed through exploration
+  ---
+  duration_ms: 1.4455
+  type: 'test'
+  ...
+# Subtest: SC-02/03 paragraph breaks alone change, all scenes retain their original block order
+ok 190 - SC-02/03 paragraph breaks alone change, all scenes retain their original block order
+  ---
+  duration_ms: 3.0899
+  type: 'test'
+  ...
+# Subtest: SC-04–10, SV-02/03 300 complete runs through the new confirmation flow
+ok 191 - SC-04–10, SV-02/03 300 complete runs through the new confirmation flow
+  ---
+  duration_ms: 13469.8895
+  type: 'test'
+  ...
+# Subtest: SV-01 earlier name/species saves and 200 re-selections restore without history growth
+ok 192 - SV-01 earlier name/species saves and 200 re-selections restore without history growth
+  ---
+  duration_ms: 67.4384
+  type: 'test'
+  ...
+# Subtest: SH/SV exact facilities costs, valid facility saves, one charge and first visit state
+ok 193 - SH/SV exact facilities costs, valid facility saves, one charge and first visit state
+  ---
+  duration_ms: 38.8948
+  type: 'test'
+  ...
+# Subtest: PL-01–05/08 exact approved paragraphs, punctuation, Hanja and panel data
+ok 194 - PL-01–05/08 exact approved paragraphs, punctuation, Hanja and panel data
+  ---
+  duration_ms: 59.8752
+  type: 'test'
+  ...
+# Subtest: PL-06–09/SV-04–07 300 new prologues restore every step and retain exact arrival and one-time 150 Cr
+ok 195 - PL-06–09/SV-04–07 300 new prologues restore every step and retain exact arrival and one-time 150 Cr
+  ---
+  duration_ms: 14221.2897
+  type: 'test'
+  ...
+# Subtest: PL-07/SV-06 600 previews and retries have bounded history, no resources, no stale candidate
+ok 196 - PL-07/SV-06 600 previews and retries have bounded history, no resources, no stale candidate
+  ---
+  duration_ms: 217.6809
+  type: 'test'
+  ...
+# Subtest: SV-01–03/08–09 TITLE v1.0 and MONITOR v1.1 snapshots replay with original meanings
+ok 197 - SV-01–03/08–09 TITLE v1.0 and MONITOR v1.1 snapshots replay with original meanings
+  ---
+  duration_ms: 117.4219
+  type: 'test'
+  ...
+# C01 combinations=300, largest progressed save UTF-8=4025
+# {"floor":1,"seeds":1000,"hidden":113,"lucky":66,"fallback":0,"enhanced":682,"normal":6515}
+# {"floor":2,"seeds":1000,"hidden":158,"lucky":99,"fallback":0,"enhanced":1680,"normal":8428}
+# {"floor":3,"seeds":1000,"hidden":181,"lucky":105,"fallback":0,"enhanced":3165,"normal":10520}
+# C06 largest sampled map UTF-8=1611
+# Subtest: C01 approved manuscript hash, graph, bindings and portrait fallback
+ok 198 - C01 approved manuscript hash, graph, bindings and portrait fallback
+  ---
+  duration_ms: 24.7318
+  type: 'test'
+  ...
+# Subtest: C01 actual engine 300 combinations, intermediate restore and literal input
+ok 199 - C01 actual engine 300 combinations, intermediate restore and literal input
+  ---
+  duration_ms: 2389.3032
+  type: 'test'
+  ...
+# Subtest: C02 shortest routes, discount, waypoints, rank and isolated permit edge
+ok 200 - C02 shortest routes, discount, waypoints, rank and isolated permit edge
+  ---
+  duration_ms: 1.6075
+  type: 'test'
+  ...
+# Subtest: C03 templates, deterministic registration, deadlines and no settlement rewards
+ok 201 - C03 templates, deterministic registration, deadlines and no settlement rewards
+  ---
+  duration_ms: 2.3828
+  type: 'test'
+  ...
+# Subtest: C04/C05 3,000 deterministic maps: counts, connectivity, fallback and hidden rate
+ok 202 - C04/C05 3,000 deterministic maps: counts, connectivity, fallback and hidden rate
+  ---
+  duration_ms: 4253.0403
+  type: 'test'
+  ...
+# Subtest: C04 moves and waits are atomic, actual route reveals hidden only on entry
+ok 203 - C04 moves and waits are atomic, actual route reveals hidden only on entry
+  ---
+  duration_ms: 3.7304
+  type: 'test'
+  ...
+# Subtest: C04/C05 locked preparation, no-cost rejected reroll and saved forward floor traversal
+ok 204 - C04/C05 locked preparation, no-cost rejected reroll and saved forward floor traversal
+  ---
+  duration_ms: 3.4871
+  type: 'test'
+  ...
+# PASS 화상 축적 뒤 수확은 현재 화상으로 피해를 늘리고 화상을 보존한다
+# PASS 약화 조건부 피해는 예고와 실제 효과가 일치한다
+# PASS 방어 축적과 투사는 방어를 유지하고 소멸하므로 재활용에 제약이 있다
+# PASS 세 가지 시작 덱은 각 능력의 준비와 결실을 제공한다
+# PASS 같은 시드의 만남이 재현되며 미결정 상태를 저장하고 거절해도 20Cr만 소비한다
+# PASS 네임드도 공통추첨에서 나오고 상시 목록 없이 합류 제안으로 영입된다
+# PASS 합류 비용이 모자라면 사건과 RNG를 소모하지 않는다
+# PASS 교류는 대답 후 신뢰가 오르고 다음 대화가 이어진다
+# PASS 훈련장 교본은 기존 덱을 보존하며 1회만 지급한다
+# PASS 네임드는 서로 다른 고유 능력이며 일반 추첨/플레이어 생성에 섞이지 않는다
+# PASS 구버전 네임드는 다음 도시 로드에서 고유 능력을 얻고 체력은 보존한다
+# 11 feedback regression checks passed
+# Subtest: tests\\feedback.test.cjs
+ok 20 - tests\\feedback.test.cjs
+  ---
+  duration_ms: 344.4147
+  type: 'test'
+  ...
+# Subtest: ordinary rewards, facilities, and all new starter decks exclude level-only cards
+ok 206 - ordinary rewards, facilities, and all new starter decks exclude level-only cards
+  ---
+  duration_ms: 34.3991
+  type: 'test'
+  ...
+# Subtest: two wins level up the owner, save candidates, choose one or skip; tier guarantees hold
+ok 207 - two wins level up the owner, save candidates, choose one or skip; tier guarantees hold
+  ---
+  duration_ms: 4.5487
+  type: 'test'
+  ...
+# Subtest: support can learn but does not add cards; reserve and losing parties get no XP
+ok 208 - support can learn but does not add cards; reserve and losing parties get no XP
+  ---
+  duration_ms: 1.8535
+  type: 'test'
+  ...
+# Subtest: temporary and persistent drive, fracture and repeat hits agree with preview
+ok 209 - temporary and persistent drive, fracture and repeat hits agree with preview
+  ---
+  duration_ms: 3.8548
+  type: 'test'
+  ...
+# Subtest: finisher heals only on its kill and set cards need a valid owner
+ok 210 - finisher heals only on its kill and set cards need a valid owner
+  ---
+  duration_ms: 0.8734
+  type: 'test'
+  ...
+# Subtest: legacy polluted decks and pending rewards migrate without losing the per-copy upgrade index
+ok 211 - legacy polluted decks and pending rewards migrate without losing the per-copy upgrade index
+  ---
+  duration_ms: 0.9306
+  type: 'test'
+  ...
+# Subtest: 승인 파일은 지정 SHA-256 그대로이며 장면 13개와 목표 문구가 모두 연결된다
+ok 212 - 승인 파일은 지정 SHA-256 그대로이며 장면 13개와 목표 문구가 모두 연결된다
+  ---
+  duration_ms: 11.6901
+  type: 'test'
+  ...
+# Subtest: v1.2 오리엔테이션 중간 저장의 읽기 위치가 v1.3에서 그대로 열린다
+ok 213 - v1.2 오리엔테이션 중간 저장의 읽기 위치가 v1.3에서 그대로 열린다
+  ---
+  duration_ms: 20.2239
+  type: 'test'
+  ...
+# Subtest: hero은 실제 진영·등록·신원 공개·이동·승리·숙박·자유 활동으로 연결된다
+ok 214 - hero은 실제 진영·등록·신원 공개·이동·승리·숙박·자유 활동으로 연결된다
+  ---
+  duration_ms: 22.8646
+  type: 'test'
+  ...
+# Subtest: hero 패배는 안전 구역 회복과 재입장을 거쳐 재도전하고 첫 보상을 한번 받는다
+ok 215 - hero 패배는 안전 구역 회복과 재입장을 거쳐 재도전하고 첫 보상을 한번 받는다
+  ---
+  duration_ms: 9.3403
+  type: 'test'
+  ...
+# Subtest: villain은 실제 진영·등록·신원 공개·이동·승리·숙박·자유 활동으로 연결된다
+ok 216 - villain은 실제 진영·등록·신원 공개·이동·승리·숙박·자유 활동으로 연결된다
+  ---
+  duration_ms: 6.8419
+  type: 'test'
+  ...
+# Subtest: villain 패배는 안전 구역 회복과 재입장을 거쳐 재도전하고 첫 보상을 한번 받는다
+ok 217 - villain 패배는 안전 구역 회복과 재입장을 거쳐 재도전하고 첫 보상을 한번 받는다
+  ---
+  duration_ms: 8.1803
+  type: 'test'
+  ...
+# Subtest: 허브의 세 양방향 연결은 셀 비용·발견·동행·저장 상태를 보존한다
+ok 218 - 허브의 세 양방향 연결은 셀 비용·발견·동행·저장 상태를 보존한다
+  ---
+  duration_ms: 9.798
+  type: 'test'
+  ...
+# Subtest: 비교전구역과 라이브 입구의 안전 셀에서는 전투를 생성하지 않는다
+ok 219 - 비교전구역과 라이브 입구의 안전 셀에서는 전투를 생성하지 않는다
+  ---
+  duration_ms: 2.5947
+  type: 'test'
+  ...
+# Subtest: 10개 슬롯에서 프롤로그 장면·진영·동행·전투·정산을 보존한다
+ok 220 - 10개 슬롯에서 프롤로그 장면·진영·동행·전투·정산을 보존한다
+  ---
+  duration_ms: 13.3196
+  type: 'test'
+  ...
+# Subtest: 숙박료가 부족하면 지도에 머물며 기존 도시 일감으로 비용을 마련할 수 있다
+ok 221 - 숙박료가 부족하면 지도에 머물며 기존 도시 일감으로 비용을 마련할 수 있다
+  ---
+  duration_ms: 18.8715
+  type: 'test'
+  ...
+# Subtest: 오래 탐험한 프롤로그도 날짜 전환 후 저장·재개할 수 있다
+ok 222 - 오래 탐험한 프롤로그도 날짜 전환 후 저장·재개할 수 있다
+  ---
+  duration_ms: 7.9326
+  type: 'test'
+  ...
+# Subtest: 초능력 계통은 실제 능력 데이터에서 검증하며 기존 저장은 능력을 보존한다
+ok 223 - 초능력 계통은 실제 능력 데이터에서 검증하며 기존 저장은 능력을 보존한다
+  ---
+  duration_ms: 1.7349
+  type: 'test'
+  ...
+# Subtest: 첫 자유교전 안내는 세이브에서 복구되고 조기 패배 뒤 재개되며 완료 후 일반 교전에 나오지 않는다
+ok 224 - 첫 자유교전 안내는 세이브에서 복구되고 조기 패배 뒤 재개되며 완료 후 일반 교전에 나오지 않는다
+  ---
+  duration_ms: 4.0771
+  type: 'test'
+  ...
+# Subtest: 조건부 블록을 제외하고 첫 블록에서 시작하며 마지막 블록에만 선택지를 연다
+ok 225 - 조건부 블록을 제외하고 첫 블록에서 시작하며 마지막 블록에만 선택지를 연다
+  ---
+  duration_ms: 4.838
+  type: 'test'
+  ...
+# Subtest: 10개 슬롯과 파일 저장은 현재 블록과 선택지 표시를 보존하고 onEnter를 다시 실행하지 않는다
+ok 226 - 10개 슬롯과 파일 저장은 현재 블록과 선택지 표시를 보존하고 onEnter를 다시 실행하지 않는다
+  ---
+  duration_ms: 7.1329
+  type: 'test'
+  ...
+# Subtest: 과거 저장에는 첫 블록 기본값을 주고 잘못된 진행도와 진행 불능 콘텐츠를 검출한다
+ok 227 - 과거 저장에는 첫 블록 기본값을 주고 잘못된 진행도와 진행 불능 콘텐츠를 검출한다
+  ---
+  duration_ms: 1.802
+  type: 'test'
+  ...
+# Subtest: CCI selected common, power and companion definitions run both approved variants
+ok 228 - CCI selected common, power and companion definitions run both approved variants
+  ---
+  duration_ms: 8728.3535
+  type: 'test'
+  ...
+# Subtest: P06 and Rubelia freedom with Earth Blessing
+ok 229 - P06 and Rubelia freedom with Earth Blessing
+  ---
+  duration_ms: 19.7485
+  type: 'test'
+  ...
+# Subtest: P11 actual hand before cleanup / second turn
+ok 230 - P11 actual hand before cleanup / second turn
+  ---
+  duration_ms: 30.6599
+  type: 'test'
+  ...
+# Subtest: P15 first party turn and saved count
+ok 231 - P15 first party turn and saved count
+  ---
+  duration_ms: 8.3101
+  type: 'test'
+  ...
+# Subtest: P17 zero direct attack and paid negative control
+ok 232 - P17 zero direct attack and paid negative control
+  ---
+  duration_ms: 14.4704
+  type: 'test'
+  ...
+# Subtest: Sirius legacy uses the approved original cost
+ok 233 - Sirius legacy uses the approved original cost
+  ---
+  duration_ms: 10.0466
+  type: 'test'
+  ...
+# Subtest: Sirius lossless reacts to actual disruption exhaust only
+ok 234 - Sirius lossless reacts to actual disruption exhaust only
+  ---
+  duration_ms: 31.2188
+  type: 'test'
+  ...
+# Subtest: Baekha warden and target dexterity stack per assigned carrier; locks occupied carriers
+ok 235 - Baekha warden and target dexterity stack per assigned carrier; locks occupied carriers
+  ---
+  duration_ms: 12.3577
+  type: 'test'
+  ...
+# Subtest: Baekha guard target KO returns the blade, and Baekha KO stores all three
+ok 236 - Baekha guard target KO returns the blade, and Baekha KO stores all three
+  ---
+  duration_ms: 25.8452
+  type: 'test'
+  ...
+# Subtest: all 80 common variants execute against fixed expected effect values
+ok 237 - all 80 common variants execute against fixed expected effect values
+  ---
+  duration_ms: 1977.5418
+  type: 'test'
+  ...
+# Subtest: RU reservations: all six new ordered command cards and both versions survive save
+ok 238 - RU reservations: all six new ordered command cards and both versions survive save
+  ---
+  duration_ms: 302.3799
+  type: 'test'
+  ...
+# Subtest: RU water passive activates from a previous injury even with no hit on its target
+ok 239 - RU water passive activates from a previous injury even with no hit on its target
+  ---
+  duration_ms: 54.4004
+  type: 'test'
+  ...
+# Subtest: RU earth passive is driven by actual direct card block
+ok 240 - RU earth passive is driven by actual direct card block
+  ---
+  duration_ms: 17.2236
+  type: 'test'
+  ...
+# Subtest: SI negotiation casts a drawn-pile attack for free, with one parent and an original-cost reaction
+ok 241 - SI negotiation casts a drawn-pile attack for free, with one parent and an original-cost reaction
+  ---
+  duration_ms: 58.9403
+  type: 'test'
+  ...
+# Subtest: SI candidate pool empty preserves RNG; KO retargets to the sole remaining enemy
+ok 242 - SI candidate pool empty preserves RNG; KO retargets to the sole remaining enemy
+  ---
+  duration_ms: 18.7061
+  type: 'test'
+  ...
+# Subtest: SI debtor applies block before a burning enemy attack, once per action
+ok 243 - SI debtor applies block before a burning enemy attack, once per action
+  ---
+  duration_ms: 10.8923
+  type: 'test'
+  ...
+# Subtest: RI interception moves the initial attack to Risha, uses tenacity and expires
+ok 244 - RI interception moves the initial attack to Risha, uses tenacity and expires
+  ---
+  duration_ms: 22.7999
+  type: 'test'
+  ...
+# Subtest: RI resolve marks one attacker after its actual action, plus tenacity carry
+ok 245 - RI resolve marks one attacker after its actual action, plus tenacity carry
+  ---
+  duration_ms: 14.2294
+  type: 'test'
+  ...
+# Subtest: RE S09 chooses highest current HP at first enemy start and never repeats
+ok 246 - RE S09 chooses highest current HP at first enemy start and never repeats
+  ---
+  duration_ms: 30.8006
+  type: 'test'
+  ...
+# Subtest: RE S10 grants 5 block to lowest HP ratio after a positive fully blocked hit only
+ok 247 - RE S10 grants 5 block to lowest HP ratio after a positive fully blocked hit only
+  ---
+  duration_ms: 17.941
+  type: 'test'
+  ...
+# Subtest: RE P08 reserves a real harmful application and applies Exposed to the base 6 payout at next start; immunity prevents reservation
+ok 248 - RE P08 reserves a real harmful application and applies Exposed to the base 6 payout at next start; immunity prevents reservation
+  ---
+  duration_ms: 33.5393
+  type: 'test'
+  ...
+# Subtest: all 80 common variants execute against fixed expected effect values
+ok 249 - all 80 common variants execute against fixed expected effect values
+  ---
+  duration_ms: 1929.6208
+  type: 'test'
+  ...
+# Subtest: RU reservations: all six new ordered command cards and both versions survive save
+ok 250 - RU reservations: all six new ordered command cards and both versions survive save
+  ---
+  duration_ms: 291.6472
+  type: 'test'
+  ...
+# Subtest: RU water passive activates from a previous injury even with no hit on its target
+ok 251 - RU water passive activates from a previous injury even with no hit on its target
+  ---
+  duration_ms: 29.4734
+  type: 'test'
+  ...
+# Subtest: RU earth passive is driven by actual direct card block
+ok 252 - RU earth passive is driven by actual direct card block
+  ---
+  duration_ms: 20.6297
+  type: 'test'
+  ...
+# Subtest: SI negotiation casts a drawn-pile attack for free, with one parent and an original-cost reaction
+ok 253 - SI negotiation casts a drawn-pile attack for free, with one parent and an original-cost reaction
+  ---
+  duration_ms: 46.5692
+  type: 'test'
+  ...
+# Subtest: SI candidate pool empty preserves RNG; KO retargets to the sole remaining enemy
+ok 254 - SI candidate pool empty preserves RNG; KO retargets to the sole remaining enemy
+  ---
+  duration_ms: 24.3876
+  type: 'test'
+  ...
+# Subtest: SI debtor applies block before a burning enemy attack, once per action
+ok 255 - SI debtor applies block before a burning enemy attack, once per action
+  ---
+  duration_ms: 17.514
+  type: 'test'
+  ...
+# Subtest: RI interception moves the initial attack to Risha, uses tenacity and expires
+ok 256 - RI interception moves the initial attack to Risha, uses tenacity and expires
+  ---
+  duration_ms: 29.6178
+  type: 'test'
+  ...
+# Subtest: RI resolve marks one attacker after its actual action, plus tenacity carry
+ok 257 - RI resolve marks one attacker after its actual action, plus tenacity carry
+  ---
+  duration_ms: 12.4195
+  type: 'test'
+  ...
+# Subtest: RE S09 chooses highest current HP at first enemy start and never repeats
+ok 258 - RE S09 chooses highest current HP at first enemy start and never repeats
+  ---
+  duration_ms: 25.1461
+  type: 'test'
+  ...
+# Subtest: RE S10 grants 5 block to lowest HP ratio after a positive fully blocked hit only
+ok 259 - RE S10 grants 5 block to lowest HP ratio after a positive fully blocked hit only
+  ---
+  duration_ms: 26.9453
+  type: 'test'
+  ...
+# Subtest: RE P08 reserves a real harmful application and applies Exposed to the base 6 payout at next start; immunity prevents reservation
+ok 260 - RE P08 reserves a real harmful application and applies Exposed to the base 6 payout at next start; immunity prevents reservation
+  ---
+  duration_ms: 44.8385
+  type: 'test'
+  ...
+# Subtest: CCI03-CH01-05 exact diagnostic transaction budget, RNG rollback and committed parent
+ok 261 - CCI03-CH01-05 exact diagnostic transaction budget, RNG rollback and committed parent
+  ---
+  duration_ms: 45.9021
+  type: 'test'
+  ...
+# Subtest: CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection
+ok 262 - CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection
+  ---
+  duration_ms: 20.5957
+  type: 'test'
+  ...
+# Subtest: CCI03 live Louis charge budget, distinct request and stale response on reopened choice
+ok 263 - CCI03 live Louis charge budget, distinct request and stale response on reopened choice
+  ---
+  duration_ms: 45.9392
+  type: 'test'
+  ...
+# Subtest: BA snapshot: base and upgraded pay once, current strength, only used exhausted in order
+ok 264 - BA snapshot: base and upgraded pay once, current strength, only used exhausted in order
+  ---
+  duration_ms: 36.8125
+  type: 'test'
+  ...
+# Subtest: BA one or multiple slashes, target KO stops remaining with no redirect; P05 counts free completion
+ok 265 - BA one or multiple slashes, target KO stops remaining with no redirect; P05 counts free completion
+  ---
+  duration_ms: 13.7328
+  type: 'test'
+  ...
+# Subtest: BA draws: card-specific draw then restriction, other agents unaffected, return next turn
+ok 266 - BA draws: card-specific draw then restriction, other agents unaffected, return next turn
+  ---
+  duration_ms: 52.6832
+  type: 'test'
+  ...
+# Subtest: RU purification transforms in-place, preserves IDs and avoids exhaust reactions; water real use
+ok 267 - RU purification transforms in-place, preserves IDs and avoids exhaust reactions; water real use
+  ---
+  duration_ms: 83.4068
+  type: 'test'
+  ...
+# Subtest: RI actual approved capacitor area and repeat-hit actions retain separate recipients
+ok 268 - RI actual approved capacitor area and repeat-hit actions retain separate recipients
+  ---
+  duration_ms: 46.2134
+  type: 'test'
+  ...
+# Subtest: RE P10 first actual refill reserves, survives restore, then grants protection at enemy start
+ok 269 - RE P10 first actual refill reserves, survives restore, then grants protection at enemy start
+  ---
+  duration_ms: 26.5673
+  type: 'test'
+  ...
+# Subtest: SI paid parent and free selected child keep preparation/actual full cost boundaries
+ok 270 - SI paid parent and free selected child keep preparation/actual full cost boundaries
+  ---
+  duration_ms: 12.3471
+  type: 'test'
+  ...
+# Subtest: RU both orders on the same target are independent and complete once
+ok 271 - RU both orders on the same target are independent and complete once
+  ---
+  duration_ms: 18.0752
+  type: 'test'
+  ...
+# Subtest: CCI03 selective passives: 24 approved choices activate and persist independently
+ok 272 - CCI03 selective passives: 24 approved choices activate and persist independently
+  ---
+  duration_ms: 168.5404
+  type: 'test'
+  ...
+# Subtest: BA active draw restriction clears on victory and the winning state remains saveable
+ok 273 - BA active draw restriction clears on victory and the winning state remains saveable
+  ---
+  duration_ms: 16.6166
+  type: 'test'
+  ...
+# Subtest: S15 single and split are paid once, never before all targets, with persisted budget
+ok 274 - S15 single and split are paid once, never before all targets, with persisted budget
+  ---
+  duration_ms: 151.2098
+  type: 'test'
+  ...
+# Subtest: S15 identical outcome and event ancestry from each real save boundary
+ok 275 - S15 identical outcome and event ancestry from each real save boundary
+  ---
+  duration_ms: 106.3761
+  type: 'test'
+  ...
+# Subtest: S15 solo, KO filters, skipped stages and fresh encounter reset
+ok 276 - S15 solo, KO filters, skipped stages and fresh encounter reset
+  ---
+  duration_ms: 78.7059
+  type: 'test'
+  ...
+# Subtest: S15 32 real encounter seeds retain every safe selection boundary
+ok 277 - S15 32 real encounter seeds retain every safe selection boundary
+  ---
+  duration_ms: 1382.7059
+  type: 'test'
+  ...
+# Subtest: AG01 same-target prior card damage and only first qualified hit
+ok 278 - AG01 same-target prior card damage and only first qualified hit
+  ---
+  duration_ms: 43.975
+  type: 'test'
+  ...
+# Subtest: AG02 other ally ward only once; self block excluded
+ok 279 - AG02 other ally ward only once; self block excluded
+  ---
+  duration_ms: 10.8459
+  type: 'test'
+  ...
+# Subtest: B01/B02/B03 actual failure, paid success, jackpot exclusions and two-die result
+ok 280 - B01/B02/B03 actual failure, paid success, jackpot exclusions and two-die result
+  ---
+  duration_ms: 1713.3392
+  type: 'test'
+  ...
+# Subtest: BA02 completion once at two slots and BA03 direct slash versus replay
+ok 281 - BA02 completion once at two slots and BA03 direct slash versus replay
+  ---
+  duration_ms: 55.1927
+  type: 'test'
+  ...
+# Subtest: C01 authorized initial resource and first gravity bind; C03 distinct complete definitions
+ok 282 - C01 authorized initial resource and first gravity bind; C03 distinct complete definitions
+  ---
+  duration_ms: 96.9379
+  type: 'test'
+  ...
+# Subtest: B relics honor opener, actual protection, spirit reserve and disruption provenance
+ok 283 - B relics honor opener, actual protection, spirit reserve and disruption provenance
+  ---
+  duration_ms: 89.3103
+  type: 'test'
+  ...
+# Subtest: RI01 receives protection once and increases actual tenacity
+ok 284 - RI01 receives protection once and increases actual tenacity
+  ---
+  duration_ms: 12.4796
+  type: 'test'
+  ...
+# Subtest: P22/P27 exact preview cost, natural zero preservation and actual direct confirmation
+ok 285 - P22/P27 exact preview cost, natural zero preservation and actual direct confirmation
+  ---
+  duration_ms: 18.699
+  type: 'test'
+  ...
+# Subtest: RU legacy spirit guards, installed persistence and additive silence restore
+ok 286 - RU legacy spirit guards, installed persistence and additive silence restore
+  ---
+  duration_ms: 29.408
+  type: 'test'
+  ...
+# Subtest: A B C relic groups 32 each activate actual approved effects and roundtrip
+ok 287 - A B C relic groups 32 each activate actual approved effects and roundtrip
+  ---
+  duration_ms: 2086.2335
+  type: 'test'
+  ...
+# Subtest: DIS variants, distinct status, total stacks, KO and K0/K1/K3
+ok 288 - DIS variants, distinct status, total stacks, KO and K0/K1/K3
+  ---
+  duration_ms: 301.6636
+  type: 'test'
+  ...
+# Subtest: P13 opening choice skips and replaces one exact card after save
+ok 289 - P13 opening choice skips and replaces one exact card after save
+  ---
+  duration_ms: 37.1091
+  type: 'test'
+  ...
+# Subtest: P23 selected discard instance returns before next basic draw
+ok 290 - P23 selected discard instance returns before next basic draw
+  ---
+  duration_ms: 115.7945
+  type: 'test'
+  ...
+# Subtest: AG03 actual first support arms once; P22 stacks last; P27 taxes third
+ok 291 - AG03 actual first support arms once; P22 stacks last; P27 taxes third
+  ---
+  duration_ms: 71.5739
+  type: 'test'
+  ...
+# Subtest: P16 paid card total and P26 distinct paid types reserve and pay after restore
+ok 292 - P16 paid card total and P26 distinct paid types reserve and pay after restore
+  ---
+  duration_ms: 67.2376
+  type: 'test'
+  ...
+# Subtest: P20 actual ordinary block threshold, no payout under threshold, cap two
+ok 293 - P20 actual ordinary block threshold, no payout under threshold, cap two
+  ---
+  duration_ms: 94.368
+  type: 'test'
+  ...
+# Subtest: 128 continuing samples: opening selection, exact card bookmark and actual enemy
+ok 294 - 128 continuing samples: opening selection, exact card bookmark and actual enemy
+  ---
+  duration_ms: 5804.1245
+  type: 'test'
+  ...
+# Subtest: CCI05-T26 4 groups with 32 matched seeds
+ok 295 - CCI05-T26 4 groups with 32 matched seeds
+  ---
+  duration_ms: 5065.2143
+  type: 'test'
+  ...
+# Subtest: M02 and M04 real Louis before draw; exact identity and order survive
+ok 296 - M02 and M04 real Louis before draw; exact identity and order survive
+  ---
+  duration_ms: 20.7684
+  type: 'test'
+  ...
+# Subtest: N04 breach and cover in actual Sirius family, no effect on skip
+ok 297 - N04 breach and cover in actual Sirius family, no effect on skip
+  ---
+  duration_ms: 23.8735
+  type: 'test'
+  ...
+# Subtest: Q01 first eligible harmful status after actual round start
+ok 298 - Q01 first eligible harmful status after actual round start
+  ---
+  duration_ms: 12.3689
+  type: 'test'
+  ...
+# Subtest: M03 actual cleanup snapshot retains requested instances; P23 follows without repeated turn ends
+ok 299 - M03 actual cleanup snapshot retains requested instances; P23 follows without repeated turn ends
+  ---
+  duration_ms: 13.8187
+  type: 'test'
+  ...
+# Subtest: M01 same definition across variants and AG03 order; W04 opposite type; Q04 recovery before P22
+ok 300 - M01 same definition across variants and AG03 order; W04 opposite type; Q04 recovery before P22
+  ---
+  duration_ms: 51.8089
+  type: 'test'
+  ...
+# Subtest: C04 four distinct power trigger branches pay only at the next basic recovery
+ok 301 - C04 four distinct power trigger branches pay only at the next basic recovery
+  ---
+  duration_ms: 35.5256
+  type: 'test'
+  ...
+# Subtest: Baekha dance actual third recall in normal card resolution
+ok 302 - Baekha dance actual third recall in normal card resolution
+  ---
+  duration_ms: 8.8738
+  type: 'test'
+  ...
+# Subtest: H01 completes paid skill then persists a single live target prompt
+ok 303 - H01 completes paid skill then persists a single live target prompt
+  ---
+  duration_ms: 109.688
+  type: 'test'
+  ...
+# Subtest: N03 persists actual hand discard after either paid type and pays only once
+ok 304 - N03 persists actual hand discard after either paid type and pays only once
+  ---
+  duration_ms: 139.6187
+  type: 'test'
+  ...
+# Subtest: W03 first direct paid attack, 3/4/5 block, no pre-commit mutation, first hit only
+ok 305 - W03 first direct paid attack, 3/4/5 block, no pre-commit mutation, first hit only
+  ---
+  duration_ms: 86.3036
+  type: 'test'
+  ...
+# Subtest: Louis 46 displayed faces, staged full synchronization, both modes and repeat-safe L01-L03
+ok 306 - Louis 46 displayed faces, staged full synchronization, both modes and repeat-safe L01-L03
+  ---
+  duration_ms: 118.8189
+  type: 'test'
+  ...
+# Subtest: OP11 all six approved borrowed abilities, separate target roll, cooldown and no stock debit
+ok 307 - OP11 all six approved borrowed abilities, separate target roll, cooldown and no stock debit
+  ---
+  duration_ms: 164.1686
+  type: 'test'
+  ...
+# Subtest: S16 and AG04 actual current actors and zero-cost break
+ok 308 - S16 and AG04 actual current actors and zero-cost break
+  ---
+  duration_ms: 64.2175
+  type: 'test'
+  ...
+# Subtest: CCI06 128 real-content saves in 8 groups
+ok 309 - CCI06 128 real-content saves in 8 groups
+  ---
+  duration_ms: 7161.0291
+  type: 'test'
+  ...
+# Subtest: Independent relics H02/H03/H04, N02, P18/P19, Q02/Q03 and W02 apply actual effects
+ok 310 - Independent relics H02/H03/H04, N02, P18/P19, Q02/Q03 and W02 apply actual effects
+  ---
+  duration_ms: 65.8236
+  type: 'test'
+  ...
+# Subtest: RI02 targets other agents only; RI03 actual capped healing after true tenacity consumption
+ok 311 - RI02 targets other agents only; RI03 actual capped healing after true tenacity consumption
+  ---
+  duration_ms: 20.0842
+  type: 'test'
+  ...
+# Subtest: Sirius warm-up is based on cost after P27; free ordinary plays leave it armed
+ok 312 - Sirius warm-up is based on cost after P27; free ordinary plays leave it armed
+  ---
+  duration_ms: 17.3805
+  type: 'test'
+  ...
+# Subtest: R01 current attack block and R02 heal after the actual Pebbles counter
+ok 313 - R01 current attack block and R02 heal after the actual Pebbles counter
+  ---
+  duration_ms: 14.8507
+  type: 'test'
+  ...
+# Subtest: OP11 two eligible abilities can each draw either eligible target
+ok 314 - OP11 two eligible abilities can each draw either eligible target
+  ---
+  duration_ms: 502.9662
+  type: 'test'
+  ...
+# Subtest: OSI-active-louis
+ok 315 - OSI-active-louis
+  ---
+  duration_ms: 128.8346
+  type: 'test'
+  ...
+# Subtest: OSI-active-rubelia
+ok 316 - OSI-active-rubelia
+  ---
+  duration_ms: 43.9415
+  type: 'test'
+  ...
+# Subtest: OSI-active-borden
+ok 317 - OSI-active-borden
+  ---
+  duration_ms: 34.792
+  type: 'test'
+  ...
+# Subtest: OSI-active-sirius
+ok 318 - OSI-active-sirius
+  ---
+  duration_ms: 42.4887
+  type: 'test'
+  ...
+# Subtest: OSI-active-risha
+ok 319 - OSI-active-risha
+  ---
+  duration_ms: 67.4791
+  type: 'test'
+  ...
+# Subtest: OSI-active-baekha
+ok 320 - OSI-active-baekha
+  ---
+  duration_ms: 38.7504
+  type: 'test'
+  ...
+# Subtest: OSI-passive-louis
+ok 321 - OSI-passive-louis
+  ---
+  duration_ms: 48.7801
+  type: 'test'
+  ...
+# Subtest: OSI-passive-sirius
+ok 322 - OSI-passive-sirius
+  ---
+  duration_ms: 36.497
+  type: 'test'
+  ...
+# Subtest: OSI-passive-risha
+ok 323 - OSI-passive-risha
+  ---
+  duration_ms: 42.0595
+  type: 'test'
+  ...
+# Subtest: OSI-OP11-louis
+ok 324 - OSI-OP11-louis
+  ---
+  duration_ms: 41.7245
+  type: 'test'
+  ...
+# Subtest: OSI-OP11-rubelia
+ok 325 - OSI-OP11-rubelia
+  ---
+  duration_ms: 49.0549
+  type: 'test'
+  ...
+# Subtest: OSI-OP11-borden
+ok 326 - OSI-OP11-borden
+  ---
+  duration_ms: 20.6821
+  type: 'test'
+  ...
+# Subtest: OSI-OP11-sirius
+ok 327 - OSI-OP11-sirius
+  ---
+  duration_ms: 30.0459
+  type: 'test'
+  ...
+# Subtest: OSI-OP11-risha
+ok 328 - OSI-OP11-risha
+  ---
+  duration_ms: 40.126
+  type: 'test'
+  ...
+# Subtest: OSI-OP11-baekha
+ok 329 - OSI-OP11-baekha
+  ---
+  duration_ms: 16.0628
+  type: 'test'
+  ...
+# Subtest: OSI-stock-cooldown-formation
+ok 330 - OSI-stock-cooldown-formation
+  ---
+  duration_ms: 372.6581
+  type: 'test'
+  ...
+# Subtest: H04-two-cycles-tie-immunity-KO-restore
+ok 331 - H04-two-cycles-tie-immunity-KO-restore
+  ---
+  duration_ms: 470.8098
+  type: 'test'
+  ...
+# Subtest: CCI07-support-save-samples
+ok 332 - CCI07-support-save-samples
+  ---
+  duration_ms: 5270.6339
+  type: 'test'
+  ...
+# Subtest: common_combo_strike/base
+ok 333 - common_combo_strike/base
+  ---
+  duration_ms: 15.2949
+  type: 'test'
+  ...
+# Subtest: common_combo_strike/upgraded
+ok 334 - common_combo_strike/upgraded
+  ---
+  duration_ms: 14.1731
+  type: 'test'
+  ...
+# Subtest: common_heavy_strike/base
+ok 335 - common_heavy_strike/base
+  ---
+  duration_ms: 13.5897
+  type: 'test'
+  ...
+# Subtest: common_heavy_strike/upgraded
+ok 336 - common_heavy_strike/upgraded
+  ---
+  duration_ms: 14.0073
+  type: 'test'
+  ...
+# Subtest: common_precision_shot/base
+ok 337 - common_precision_shot/base
+  ---
+  duration_ms: 14.5088
+  type: 'test'
+  ...
+# Subtest: common_precision_shot/upgraded
+ok 338 - common_precision_shot/upgraded
+  ---
+  duration_ms: 17.0937
+  type: 'test'
+  ...
+# Subtest: common_laceration/base
+ok 339 - common_laceration/base
+  ---
+  duration_ms: 13.4665
+  type: 'test'
+  ...
+# Subtest: common_laceration/upgraded
+ok 340 - common_laceration/upgraded
+  ---
+  duration_ms: 18.2138
+  type: 'test'
+  ...
+# Subtest: common_suppressive_shot/base
+ok 341 - common_suppressive_shot/base
+  ---
+  duration_ms: 18.2714
+  type: 'test'
+  ...
+# Subtest: common_suppressive_shot/upgraded
+ok 342 - common_suppressive_shot/upgraded
+  ---
+  duration_ms: 16.1179
+  type: 'test'
+  ...
+# Subtest: common_vital_strike/base
+ok 343 - common_vital_strike/base
+  ---
+  duration_ms: 14.4467
+  type: 'test'
+  ...
+# Subtest: common_vital_strike/upgraded
+ok 344 - common_vital_strike/upgraded
+  ---
+  duration_ms: 14.6138
+  type: 'test'
+  ...
+# Subtest: common_defensive_stance/base
+ok 345 - common_defensive_stance/base
+  ---
+  duration_ms: 12.508
+  type: 'test'
+  ...
+# Subtest: common_defensive_stance/upgraded
+ok 346 - common_defensive_stance/upgraded
+  ---
+  duration_ms: 13.3411
+  type: 'test'
+  ...
+# Subtest: common_emergency_cover/base
+ok 347 - common_emergency_cover/base
+  ---
+  duration_ms: 13.6339
+  type: 'test'
+  ...
+# Subtest: common_emergency_cover/upgraded
+ok 348 - common_emergency_cover/upgraded
+  ---
+  duration_ms: 13.707
+  type: 'test'
+  ...
+# Subtest: common_cover_ally/base
+ok 349 - common_cover_ally/base
+  ---
+  duration_ms: 12.2723
+  type: 'test'
+  ...
+# Subtest: common_cover_ally/upgraded
+ok 350 - common_cover_ally/upgraded
+  ---
+  duration_ms: 14.7026
+  type: 'test'
+  ...
+# Subtest: common_focus/base
+ok 351 - common_focus/base
+  ---
+  duration_ms: 12.9215
+  type: 'test'
+  ...
+# Subtest: common_focus/upgraded
+ok 352 - common_focus/upgraded
+  ---
+  duration_ms: 16.0824
+  type: 'test'
+  ...
+# Subtest: common_tactical_analysis/base
+ok 353 - common_tactical_analysis/base
+  ---
+  duration_ms: 13.6196
+  type: 'test'
+  ...
+# Subtest: common_tactical_analysis/upgraded
+ok 354 - common_tactical_analysis/upgraded
+  ---
+  duration_ms: 12.7694
+  type: 'test'
+  ...
+# Subtest: common_deep_breath/base
+ok 355 - common_deep_breath/base
+  ---
+  duration_ms: 11.7771
+  type: 'test'
+  ...
+# Subtest: common_deep_breath/upgraded
+ok 356 - common_deep_breath/upgraded
+  ---
+  duration_ms: 12.0026
+  type: 'test'
+  ...
+# Subtest: common_combat_awakening/base
+ok 357 - common_combat_awakening/base
+  ---
+  duration_ms: 21.0061
+  type: 'test'
+  ...
+# Subtest: common_combat_awakening/upgraded
+ok 358 - common_combat_awakening/upgraded
+  ---
+  duration_ms: 15.8268
+  type: 'test'
+  ...
+# Subtest: common_guard_focus/base
+ok 359 - common_guard_focus/base
+  ---
+  duration_ms: 20.2072
+  type: 'test'
+  ...
+# Subtest: common_guard_focus/upgraded
+ok 360 - common_guard_focus/upgraded
+  ---
+  duration_ms: 19.1157
+  type: 'test'
+  ...
+# Subtest: common_first_aid/base
+ok 361 - common_first_aid/base
+  ---
+  duration_ms: 13.952
+  type: 'test'
+  ...
+# Subtest: common_first_aid/upgraded
+ok 362 - common_first_aid/upgraded
+  ---
+  duration_ms: 12.5094
+  type: 'test'
+  ...
+# Subtest: common_remaining_force/base
+ok 363 - common_remaining_force/base
+  ---
+  duration_ms: 14.644
+  type: 'test'
+  ...
+# Subtest: common_remaining_force/upgraded
+ok 364 - common_remaining_force/upgraded
+  ---
+  duration_ms: 14.0506
+  type: 'test'
+  ...
+# Subtest: common_improvise/base
+ok 365 - common_improvise/base
+  ---
+  duration_ms: 13.7219
+  type: 'test'
+  ...
+# Subtest: common_improvise/upgraded
+ok 366 - common_improvise/upgraded
+  ---
+  duration_ms: 13.4971
+  type: 'test'
+  ...
+# Subtest: common_flurry/base
+ok 367 - common_flurry/base
+  ---
+  duration_ms: 16.839
+  type: 'test'
+  ...
+# Subtest: common_flurry/upgraded
+ok 368 - common_flurry/upgraded
+  ---
+  duration_ms: 13.7633
+  type: 'test'
+  ...
+# Subtest: common_open_wound/base
+ok 369 - common_open_wound/base
+  ---
+  duration_ms: 11.2169
+  type: 'test'
+  ...
+# Subtest: common_open_wound/upgraded
+ok 370 - common_open_wound/upgraded
+  ---
+  duration_ms: 12.7481
+  type: 'test'
+  ...
+# Subtest: common_disarm/base
+ok 371 - common_disarm/base
+  ---
+  duration_ms: 14.025
+  type: 'test'
+  ...
+# Subtest: common_disarm/upgraded
+ok 372 - common_disarm/upgraded
+  ---
+  duration_ms: 13.3103
+  type: 'test'
+  ...
+# Subtest: common_combat_training/base
+ok 373 - common_combat_training/base
+  ---
+  duration_ms: 13.6692
+  type: 'test'
+  ...
+# Subtest: common_combat_training/upgraded
+ok 374 - common_combat_training/upgraded
+  ---
+  duration_ms: 11.5591
+  type: 'test'
+  ...
+# Subtest: common_guard_training/base
+ok 375 - common_guard_training/base
+  ---
+  duration_ms: 11.2189
+  type: 'test'
+  ...
+# Subtest: common_guard_training/upgraded
+ok 376 - common_guard_training/upgraded
+  ---
+  duration_ms: 10.579
+  type: 'test'
+  ...
+# Subtest: common_tactical_reform/base
+ok 377 - common_tactical_reform/base
+  ---
+  duration_ms: 13.8453
+  type: 'test'
+  ...
+# Subtest: common_tactical_reform/upgraded
+ok 378 - common_tactical_reform/upgraded
+  ---
+  duration_ms: 12.9807
+  type: 'test'
+  ...
+# Subtest: common_mental_focus/base
+ok 379 - common_mental_focus/base
+  ---
+  duration_ms: 16.9543
+  type: 'test'
+  ...
+# Subtest: common_mental_focus/upgraded
+ok 380 - common_mental_focus/upgraded
+  ---
+  duration_ms: 16.3688
+  type: 'test'
+  ...
+# Subtest: common_antidote/base
+ok 381 - common_antidote/base
+  ---
+  duration_ms: 12.2385
+  type: 'test'
+  ...
+# Subtest: common_antidote/upgraded
+ok 382 - common_antidote/upgraded
+  ---
+  duration_ms: 13.13
+  type: 'test'
+  ...
+# Subtest: common_medkit/base
+ok 383 - common_medkit/base
+  ---
+  duration_ms: 11.9611
+  type: 'test'
+  ...
+# Subtest: common_medkit/upgraded
+ok 384 - common_medkit/upgraded
+  ---
+  duration_ms: 11.8059
+  type: 'test'
+  ...
+# Subtest: common_regen_booster/base
+ok 385 - common_regen_booster/base
+  ---
+  duration_ms: 12.9739
+  type: 'test'
+  ...
+# Subtest: common_regen_booster/upgraded
+ok 386 - common_regen_booster/upgraded
+  ---
+  duration_ms: 13.1057
+  type: 'test'
+  ...
+# Subtest: common_defensive_gear/base
+ok 387 - common_defensive_gear/base
+  ---
+  duration_ms: 20.7571
+  type: 'test'
+  ...
+# Subtest: common_defensive_gear/upgraded
+ok 388 - common_defensive_gear/upgraded
+  ---
+  duration_ms: 21.5798
+  type: 'test'
+  ...
+# Subtest: common_tactics_manual/base
+ok 389 - common_tactics_manual/base
+  ---
+  duration_ms: 25.4991
+  type: 'test'
+  ...
+# Subtest: common_tactics_manual/upgraded
+ok 390 - common_tactics_manual/upgraded
+  ---
+  duration_ms: 22.4339
+  type: 'test'
+  ...
+# Subtest: common_rewind/base
+ok 391 - common_rewind/base
+  ---
+  duration_ms: 13.6426
+  type: 'test'
+  ...
+# Subtest: common_rewind/upgraded
+ok 392 - common_rewind/upgraded
+  ---
+  duration_ms: 11.521
+  type: 'test'
+  ...
+# Subtest: common_last_resort/base
+ok 393 - common_last_resort/base
+  ---
+  duration_ms: 12.5793
+  type: 'test'
+  ...
+# Subtest: common_last_resort/upgraded
+ok 394 - common_last_resort/upgraded
+  ---
+  duration_ms: 12.1022
+  type: 'test'
+  ...
+# Subtest: common_overaction/base
+ok 395 - common_overaction/base
+  ---
+  duration_ms: 19.1498
+  type: 'test'
+  ...
+# Subtest: common_overaction/upgraded
+ok 396 - common_overaction/upgraded
+  ---
+  duration_ms: 20.3058
+  type: 'test'
+  ...
+# Subtest: common_deferred_payment/base
+ok 397 - common_deferred_payment/base
+  ---
+  duration_ms: 17.6639
+  type: 'test'
+  ...
+# Subtest: common_deferred_payment/upgraded
+ok 398 - common_deferred_payment/upgraded
+  ---
+  duration_ms: 17.3514
+  type: 'test'
+  ...
+# Subtest: common_trump_card/base
+ok 399 - common_trump_card/base
+  ---
+  duration_ms: 19.4704
+  type: 'test'
+  ...
+# Subtest: common_trump_card/upgraded
+ok 400 - common_trump_card/upgraded
+  ---
+  duration_ms: 16.4674
+  type: 'test'
+  ...
+# Subtest: common_recycle/base
+ok 401 - common_recycle/base
+  ---
+  duration_ms: 16.0027
+  type: 'test'
+  ...
+# Subtest: common_recycle/upgraded
+ok 402 - common_recycle/upgraded
+  ---
+  duration_ms: 15.806
+  type: 'test'
+  ...
+# Subtest: common_adaptation/base
+ok 403 - common_adaptation/base
+  ---
+  duration_ms: 16.7403
+  type: 'test'
+  ...
+# Subtest: common_adaptation/upgraded
+ok 404 - common_adaptation/upgraded
+  ---
+  duration_ms: 16.7138
+  type: 'test'
+  ...
+# Subtest: common_transcendence/base
+ok 405 - common_transcendence/base
+  ---
+  duration_ms: 16.5388
+  type: 'test'
+  ...
+# Subtest: common_transcendence/upgraded
+ok 406 - common_transcendence/upgraded
+  ---
+  duration_ms: 16.2681
+  type: 'test'
+  ...
+# Subtest: common_combat_instinct/base
+ok 407 - common_combat_instinct/base
+  ---
+  duration_ms: 13.7388
+  type: 'test'
+  ...
+# Subtest: common_combat_instinct/upgraded
+ok 408 - common_combat_instinct/upgraded
+  ---
+  duration_ms: 13.1837
+  type: 'test'
+  ...
+# Subtest: common_indomitable_will/base
+ok 409 - common_indomitable_will/base
+  ---
+  duration_ms: 16.677
+  type: 'test'
+  ...
+# Subtest: common_indomitable_will/upgraded
+ok 410 - common_indomitable_will/upgraded
+  ---
+  duration_ms: 18.1772
+  type: 'test'
+  ...
+# Subtest: common_prepared_tactics/base
+ok 411 - common_prepared_tactics/base
+  ---
+  duration_ms: 19.2757
+  type: 'test'
+  ...
+# Subtest: common_prepared_tactics/upgraded
+ok 412 - common_prepared_tactics/upgraded
+  ---
+  duration_ms: 18.2444
+  type: 'test'
+  ...
+# Subtest: disruption/noise
+ok 413 - disruption/noise
+  ---
+  duration_ms: 10.0205
+  type: 'test'
+  ...
+# Subtest: disruption/fragment
+ok 414 - disruption/fragment
+  ---
+  duration_ms: 13.5897
+  type: 'test'
+  ...
+# Subtest: disruption/neural_noise
+ok 415 - disruption/neural_noise
+  ---
+  duration_ms: 9.6351
+  type: 'test'
+  ...
+# Subtest: disruption/unstable_charge
+ok 416 - disruption/unstable_charge
+  ---
+  duration_ms: 15.9411
+  type: 'test'
+  ...
+# Subtest: disruption/corrosion
+ok 417 - disruption/corrosion
+  ---
+  duration_ms: 10.1777
+  type: 'test'
+  ...
+# Subtest: disruption/adhesive
+ok 418 - disruption/adhesive
+  ---
+  duration_ms: 14.6419
+  type: 'test'
+  ...
+# Subtest: disruption/erosion
+ok 419 - disruption/erosion
+  ---
+  duration_ms: 11.5948
+  type: 'test'
+  ...
+# Subtest: disruption/cognitive_lock
+ok 420 - disruption/cognitive_lock
+  ---
+  duration_ms: 8.2731
+  type: 'test'
+  ...
+# Subtest: disruption/polluted_noise
+ok 421 - disruption/polluted_noise
+  ---
+  duration_ms: 15.9757
+  type: 'test'
+  ...
+# Subtest: disruption/polluted_corrosion
+ok 422 - disruption/polluted_corrosion
+  ---
+  duration_ms: 13.3157
+  type: 'test'
+  ...
+# Subtest: OSI-cross-louis-draw-and-baekha-lock
+ok 423 - OSI-cross-louis-draw-and-baekha-lock
+  ---
+  duration_ms: 26.6774
+  type: 'test'
+  ...
+# Subtest: OSI-comms-pending-opening-KO-priority-and-source
+ok 424 - OSI-comms-pending-opening-KO-priority-and-source
+  ---
+  duration_ms: 20.2568
+  type: 'test'
+  ...
+# Subtest: Louis starts with the approved deck, real opening charge, locks, and save continuation
+ok 425 - Louis starts with the approved deck, real opening charge, locks, and save continuation
+  ---
+  duration_ms: 59.6677
+  type: 'test'
+  ...
+# Subtest: Louis shield charge is committed exactly once and mode changes conditional attack hits
+ok 426 - Louis shield charge is committed exactly once and mode changes conditional attack hits
+  ---
+  duration_ms: 64.2556
+  type: 'test'
+  ...
+# Subtest: Borden uses only its approved starter, reserves at commit, and has reproducible 2d6
+ok 427 - Borden uses only its approved starter, reserves at commit, and has reproducible 2d6
+  ---
+  duration_ms: 31.703
+  type: 'test'
+  ...
+# Subtest: Louis deconstruction uses an actual nonfinal card kill and ignores final kill
+ok 428 - Louis deconstruction uses an actual nonfinal card kill and ignores final kill
+  ---
+  duration_ms: 20.7188
+  type: 'test'
+  ...
+# Subtest: Four new operator active abilities use actual engine target contracts and counters
+ok 429 - Four new operator active abilities use actual engine target contracts and counters
+  ---
+  duration_ms: 51.2577
+  type: 'test'
+  ...
+# Subtest: Risha starts with her actual starter and rolls real damage, capped healing and recovery across saves
+ok 430 - Risha starts with her actual starter and rolls real damage, capped healing and recovery across saves
+  ---
+  duration_ms: 46.5218
+  type: 'test'
+  ...
+# Subtest: Each registered companion face executes through an engine-validated diagnostic hand
+ok 431 - Each registered companion face executes through an engine-validated diagnostic hand
+  ---
+  duration_ms: 4121.1144
+  type: 'test'
+  ...
+# Subtest: Sirius actual starting deck generates disruption and exhausts an owned snapshot
+ok 432 - Sirius actual starting deck generates disruption and exhausts an owned snapshot
+  ---
+  duration_ms: 16.6728
+  type: 'test'
+  ...
+# Subtest: G2-D01 opening has one genuine Louis charge event only for genius, without extra RNG on load
+ok 433 - G2-D01 opening has one genuine Louis charge event only for genius, without extra RNG on load
+  ---
+  duration_ms: 24.9138
+  type: 'test'
+  ...
+# Subtest: Rubelia actual starter assigns two spirits to the same ally and consumes independent reactions
+ok 434 - Rubelia actual starter assigns two spirits to the same ally and consumes independent reactions
+  ---
+  duration_ms: 30.6005
+  type: 'test'
+  ...
+# Subtest: Baekha real approved starter enforces quantity before target and returns swords without consuming on invalid input
+ok 435 - Baekha real approved starter enforces quantity before target and returns swords without consuming on invalid input
+  ---
+  duration_ms: 18.9098
+  type: 'test'
+  ...
+# Subtest: Baekha generated Slash stays separate from disruption and records its actual use once
+ok 436 - Baekha generated Slash stays separate from disruption and records its actual use once
+  ---
+  duration_ms: 15.9175
+  type: 'test'
+  ...
+# Subtest: encounter-coverage-integrity
+ok 437 - encounter-coverage-integrity
+  ---
+  duration_ms: 607.2169
+  type: 'test'
+  ...
+# Subtest: trait-armored
+ok 438 - trait-armored
+  ---
+  duration_ms: 29.2927
+  type: 'test'
+  ...
+# Subtest: trait-excited
+ok 439 - trait-excited
+  ---
+  duration_ms: 9.2317
+  type: 'test'
+  ...
+# Subtest: trait-regenerative
+ok 440 - trait-regenerative
+  ---
+  duration_ms: 9.3013
+  type: 'test'
+  ...
+# Subtest: trait-resistant
+ok 441 - trait-resistant
+  ---
+  duration_ms: 37.1663
+  type: 'test'
+  ...
+# Subtest: trait-unstable
+ok 442 - trait-unstable
+  ---
+  duration_ms: 37.4874
+  type: 'test'
+  ...
+# Subtest: trait-accelerated
+ok 443 - trait-accelerated
+  ---
+  duration_ms: 39.3913
+  type: 'test'
+  ...
+# Subtest: trait-guarded
+ok 444 - trait-guarded
+  ---
+  duration_ms: 14.3914
+  type: 'test'
+  ...
+# Subtest: trait-retaliatory
+ok 445 - trait-retaliatory
+  ---
+  duration_ms: 21.9758
+  type: 'test'
+  ...
+# Subtest: pressure-colossus-critical-restore-and-release
+ok 446 - pressure-colossus-critical-restore-and-release
+  ---
+  duration_ms: 55.0273
+  type: 'test'
+  ...
+# Subtest: devouring-lord-qualifying-cancel-absorb-and-revive
+ok 447 - devouring-lord-qualifying-cancel-absorb-and-revive
+  ---
+  duration_ms: 243.8674
+  type: 'test'
+  ...
+# Subtest: deep-conductor-links-immunity-and-delayed-lifecycle
+ok 448 - deep-conductor-links-immunity-and-delayed-lifecycle
+  ---
+  duration_ms: 251.0288
+  type: 'test'
+  ...
+# Subtest: absolute-enforcer-owned-law-violation-and-summon
+ok 449 - absolute-enforcer-owned-law-violation-and-summon
+  ---
+  duration_ms: 90.582
+  type: 'test'
+  ...
+# Subtest: information-corruptor-actual-zones-and-interception
+ok 450 - information-corruptor-actual-zones-and-interception
+  ---
+  duration_ms: 99.1761
+  type: 'test'
+  ...
+# Subtest: avenger-original-qualification-follows-intercept
+ok 451 - avenger-original-qualification-follows-intercept
+  ---
+  duration_ms: 24.2579
+  type: 'test'
+  ...
+# Subtest: broadcast-rank-visible-warning-no-replay-leak-and-restore
+ok 452 - broadcast-rank-visible-warning-no-replay-leak-and-restore
+  ---
+  duration_ms: 191.4051
+  type: 'test'
+  ...
+# Subtest: enemy-duelist
+ok 453 - enemy-duelist
+  ---
+  duration_ms: 18.1258
+  type: 'test'
+  ...
+# Subtest: enemy-ward_carrier
+ok 454 - enemy-ward_carrier
+  ---
+  duration_ms: 17.9149
+  type: 'test'
+  ...
+# Subtest: enemy-fixed_shooter
+ok 455 - enemy-fixed_shooter
+  ---
+  duration_ms: 20.8792
+  type: 'test'
+  ...
+# Subtest: enemy-dormant_sentinel
+ok 456 - enemy-dormant_sentinel
+  ---
+  duration_ms: 24.5079
+  type: 'test'
+  ...
+# Subtest: enemy-mimic
+ok 457 - enemy-mimic
+  ---
+  duration_ms: 31.5012
+  type: 'test'
+  ...
+# Subtest: enemy-overreactor
+ok 458 - enemy-overreactor
+  ---
+  duration_ms: 47.6772
+  type: 'test'
+  ...
+# Subtest: enemy-seal_caster
+ok 459 - enemy-seal_caster
+  ---
+  duration_ms: 30.1023
+  type: 'test'
+  ...
+# Subtest: enemy-reconstructor
+ok 460 - enemy-reconstructor
+  ---
+  duration_ms: 27.4737
+  type: 'test'
+  ...
+# Subtest: enemy-spore
+ok 461 - enemy-spore
+  ---
+  duration_ms: 32.4081
+  type: 'test'
+  ...
+# Subtest: enemy-energy_eater
+ok 462 - enemy-energy_eater
+  ---
+  duration_ms: 18.2951
+  type: 'test'
+  ...
+# Subtest: enemy-pattern_reader
+ok 463 - enemy-pattern_reader
+  ---
+  duration_ms: 20.6706
+  type: 'test'
+  ...
+# Subtest: enemy-resonant_pair
+ok 464 - enemy-resonant_pair
+  ---
+  duration_ms: 20.6165
+  type: 'test'
+  ...
+# Subtest: enemy-armored_sentinel
+ok 465 - enemy-armored_sentinel
+  ---
+  duration_ms: 18.5243
+  type: 'test'
+  ...
+# Subtest: enemy-frenzied_fighter
+ok 466 - enemy-frenzied_fighter
+  ---
+  duration_ms: 30.5767
+  type: 'test'
+  ...
+# Subtest: enemy-adaptive_subject
+ok 467 - enemy-adaptive_subject
+  ---
+  duration_ms: 25.2846
+  type: 'test'
+  ...
+# Subtest: enemy-mind_eroder
+ok 468 - enemy-mind_eroder
+  ---
+  duration_ms: 27.0457
+  type: 'test'
+  ...
+# Subtest: enemy-pressure_gatekeeper
+ok 469 - enemy-pressure_gatekeeper
+  ---
+  duration_ms: 26.4838
+  type: 'test'
+  ...
+# Subtest: enemy-steel_diver
+ok 470 - enemy-steel_diver
+  ---
+  duration_ms: 47.3016
+  type: 'test'
+  ...
+# Subtest: enemy-runaway_capacitor
+ok 471 - enemy-runaway_capacitor
+  ---
+  duration_ms: 37.1115
+  type: 'test'
+  ...
+# Subtest: FB11 asset IDs and battle poses use all six approved identities and seven widgets
+ok 472 - FB11 asset IDs and battle poses use all six approved identities and seven widgets
+  ---
+  duration_ms: 2.1776
+  type: 'test'
+  ...
+# Subtest: FB11 timers start Open, remain independent and stop on missing frames, disable and removal
+ok 473 - FB11 timers start Open, remain independent and stop on missing frames, disable and removal
+  ---
+  duration_ms: 1.8485
+  type: 'test'
+  ...
+# Subtest: FB14 approved innate stack remains above ordinary cards after first draw, no additional shuffle
+ok 474 - FB14 approved innate stack remains above ordinary cards after first draw, no additional shuffle
+  ---
+  duration_ms: 126.2416
+  type: 'test'
+  ...
+# Subtest: FB16 full registry matches approved expression assets and normal opening is saved without a roll
+ok 475 - FB16 full registry matches approved expression assets and normal opening is saved without a roll
+  ---
+  duration_ms: 22.5239
+  type: 'test'
+  ...
+# Subtest: FB17 actual values, target and public replay boundary
+ok 476 - FB17 actual values, target and public replay boundary
+  ---
+  duration_ms: 34.7512
+  type: 'test'
+  ...
+# Subtest: FB14 finite approved summary conversions preserve order and retain complex originals
+ok 477 - FB14 finite approved summary conversions preserve order and retain complex originals
+  ---
+  duration_ms: 1.5393
+  type: 'test'
+  ...
+# Subtest: FB11 presentation family does not infer rarity, audio defaults to an empty adapter
+ok 478 - FB11 presentation family does not infer rarity, audio defaults to an empty adapter
+  ---
+  duration_ms: 1.132
+  type: 'test'
+  ...
+# Subtest: FB06: original 5-way identity routing, exact PNG bytes and role isolation
+ok 479 - FB06: original 5-way identity routing, exact PNG bytes and role isolation
+  ---
+  duration_ms: 25.7199
+  type: 'test'
+  ...
+# Subtest: FB11/F4: active frame priority, same character id for real rear, and published event filter
+ok 480 - FB11/F4: active frame priority, same character id for real rear, and published event filter
+  ---
+  duration_ms: 1.1563
+  type: 'test'
+  ...
+# Subtest: v04 validates ownership, unique definition, absence of migration and no legacy ID promotion
+ok 481 - v04 validates ownership, unique definition, absence of migration and no legacy ID promotion
+  ---
+  duration_ms: 65.32
+  type: 'test'
+  ...
+# Subtest: v04 P02 follows a surviving target actual HP hit and never replays on restore
+ok 482 - v04 P02 follows a surviving target actual HP hit and never replays on restore
+  ---
+  duration_ms: 45.1748
+  type: 'test'
+  ...
+# Subtest: v04 P01 ignores the paid one-point case and adds automatic block after a qualifying skill
+ok 483 - v04 P01 ignores the paid one-point case and adds automatic block after a qualifying skill
+  ---
+  duration_ms: 20.58
+  type: 'test'
+  ...
+# Subtest: v04 opening, second turn, solo qualification and operator support use authoritative state
+ok 484 - v04 opening, second turn, solo qualification and operator support use authoritative state
+  ---
+  duration_ms: 23.2339
+  type: 'test'
+  ...
+# Subtest: v04 P30 uses the actual count of other personal relics
+ok 485 - v04 P30 uses the actual count of other personal relics
+  ---
+  duration_ms: 10.3519
+  type: 'test'
+  ...
+# Subtest: v04 P12 checks the exact opening HP boundary and fires only for an eligible live owner
+ok 486 - v04 P12 checks the exact opening HP boundary and fires only for an eligible live owner
+  ---
+  duration_ms: 6.1307
+  type: 'test'
+  ...
+# Subtest: v04 P04 ignores overhealing and reacts to an actual ally heal from the owner card
+ok 487 - v04 P04 ignores overhealing and reacts to an actual ally heal from the owner card
+  ---
+  duration_ms: 18.2602
+  type: 'test'
+  ...
+# Subtest: v04 P03 and OP04 restore committed reservations and pay out only after the next basic draw
+ok 488 - v04 P03 and OP04 restore committed reservations and pay out only after the next basic draw
+  ---
+  duration_ms: 34.3299
+  type: 'test'
+  ...
+# Subtest: v04 P05 counts a genuine third completed card, including a zero-cost use
+ok 489 - v04 P05 counts a genuine third completed card, including a zero-cost use
+  ---
+  duration_ms: 12.3462
+  type: 'test'
+  ...
+# Subtest: v04 Risha operation advice fires once per actual target and survives a save round trip
+ok 490 - v04 Risha operation advice fires once per actual target and survives a save round trip
+  ---
+  duration_ms: 46.8588
+  type: 'test'
+  ...
+# Subtest: v04 companion louis base approved execution
+ok 491 - v04 companion louis base approved execution
+  ---
+  duration_ms: 27.5724
+  type: 'test'
+  ...
+# Subtest: v04 companion louis upgraded approved execution
+ok 492 - v04 companion louis upgraded approved execution
+  ---
+  duration_ms: 16.6677
+  type: 'test'
+  ...
+# Subtest: v04 companion borden base approved execution
+ok 493 - v04 companion borden base approved execution
+  ---
+  duration_ms: 12.408
+  type: 'test'
+  ...
+# Subtest: v04 companion borden upgraded approved execution
+ok 494 - v04 companion borden upgraded approved execution
+  ---
+  duration_ms: 12.9718
+  type: 'test'
+  ...
+# Subtest: v04 companion risha base approved execution
+ok 495 - v04 companion risha base approved execution
+  ---
+  duration_ms: 15.327
+  type: 'test'
+  ...
+# Subtest: v04 companion risha upgraded approved execution
+ok 496 - v04 companion risha upgraded approved execution
+  ---
+  duration_ms: 29.0425
+  type: 'test'
+  ...
+# Subtest: v04 companion sirius base approved execution
+ok 497 - v04 companion sirius base approved execution
+  ---
+  duration_ms: 16.4599
+  type: 'test'
+  ...
+# Subtest: v04 companion sirius upgraded approved execution
+ok 498 - v04 companion sirius upgraded approved execution
+  ---
+  duration_ms: 43.025
+  type: 'test'
+  ...
+# Subtest: v04 companion rubelia base approved execution
+ok 499 - v04 companion rubelia base approved execution
+  ---
+  duration_ms: 13.7841
+  type: 'test'
+  ...
+# Subtest: v04 companion rubelia upgraded approved execution
+ok 500 - v04 companion rubelia upgraded approved execution
+  ---
+  duration_ms: 18.7136
+  type: 'test'
+  ...
+# Subtest: v04 companion baekha base approved execution
+ok 501 - v04 companion baekha base approved execution
+  ---
+  duration_ms: 14.8956
+  type: 'test'
+  ...
+# Subtest: v04 companion baekha upgraded approved execution
+ok 502 - v04 companion baekha upgraded approved execution
+  ---
+  duration_ms: 13.7632
+  type: 'test'
+  ...
+# Subtest: W02/W04 selected base and upgraded attacks use the matching approved face; invalid selection does not mutate
+ok 503 - W02/W04 selected base and upgraded attacks use the matching approved face; invalid selection does not mutate
+  ---
+  duration_ms: 52.7484
+  type: 'test'
+  ...
+# Subtest: W03/G7-T03 isolated streams and out-of-band presentation; command retry is deterministic
+ok 504 - W03/G7-T03 isolated streams and out-of-band presentation; command retry is deterministic
+  ---
+  duration_ms: 1.3645
+  type: 'test'
+  ...
+# Subtest: W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent
+ok 505 - W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent
+  ---
+  duration_ms: 1.0104
+  type: 'test'
+  ...
+# Subtest: W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection
+ok 506 - W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection
+  ---
+  duration_ms: 39.0147
+  type: 'test'
+  ...
+# Subtest: W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text
+ok 507 - W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text
+  ---
+  duration_ms: 16.5819
+  type: 'test'
+  ...
+# Subtest: W04/W05/W06/W08 official data/asset registration counts and runtime scope remain independent
+ok 508 - W04/W05/W06/W08 official data/asset registration counts and runtime scope remain independent
+  ---
+  duration_ms: 28.9612
+  type: 'test'
+  ...
+# Subtest: W05/G3-PLAN-06 S05 last instance and S06 floor/ancestor/required choice contracts
+ok 509 - W05/G3-PLAN-06 S05 last instance and S06 floor/ancestor/required choice contracts
+  ---
+  duration_ms: 1.4384
+  type: 'test'
+  ...
+# Subtest: W05/G3-PLAN-06 S18 separate candidate and owner validation without special/banned/duplicate grants
+ok 510 - W05/G3-PLAN-06 S18 separate candidate and owner validation without special/banned/duplicate grants
+  ---
+  duration_ms: 0.9321
+  type: 'test'
+  ...
+# Subtest: W06/G4-PLAN-02/04 OP11 0→0 and normal 1→0; two-stage authority and active eligible candidates
+ok 511 - W06/G4-PLAN-02/04 OP11 0→0 and normal 1→0; two-stage authority and active eligible candidates
+  ---
+  duration_ms: 0.8643
+  type: 'test'
+  ...
+# Subtest: W06/G7-T08 approved verbatim communications, same-event selection and settlement rollback
+ok 512 - W06/G7-T08 approved verbatim communications, same-event selection and settlement rollback
+  ---
+  duration_ms: 26.8533
+  type: 'test'
+  ...
+# Subtest: W01/W10/G7-T01 old 260 fixture payloads are readable through the baseline and rejected by the new battle save
+ok 513 - W01/W10/G7-T01 old 260 fixture payloads are readable through the baseline and rejected by the new battle save
+  ---
+  duration_ms: 404.9989
+  type: 'test'
+  ...
+# Subtest: W08/W10/G7-T09 end-turn effects commit once, public cursor resumes from safe snapshot
+ok 514 - W08/W10/G7-T09 end-turn effects commit once, public cursor resumes from safe snapshot
+  ---
+  duration_ms: 37.3297
+  type: 'test'
+  ...
+# Subtest: FB-T03/T04/T05/T06 verified input contract covers 24×2 reachable faces; automatic route ignores the panel
+ok 515 - FB-T03/T04/T05/T06 verified input contract covers 24×2 reachable faces; automatic route ignores the panel
+  ---
+  duration_ms: 31.2438
+  type: 'test'
+  ...
+# Subtest: FB-T09 approved rewind uses a prior CARD selection and an uncancelled save restore preserves its choices
+ok 516 - FB-T09 approved rewind uses a prior CARD selection and an uncancelled save restore preserves its choices
+  ---
+  duration_ms: 11.4883
+  type: 'test'
+  ...
+# Subtest: FB-T10 actual Louis support: +2 even above base, +3 draw, provenance, cooldown, 1→0 and approved comms
+ok 517 - FB-T10 actual Louis support: +2 even above base, +3 draw, provenance, cooldown, 1→0 and approved comms
+  ---
+  duration_ms: 45.4787
+  type: 'test'
+  ...
+# Subtest: W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response
+ok 518 - W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response
+  ---
+  duration_ms: 10.9286
+  type: 'test'
+  ...
+# strength shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# strength event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# strength elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# strength boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# strength treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# prism shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# prism event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# prism elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# prism boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# prism treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# ember shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# ember event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# ember elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# ember boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# ember treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# gravity shop {"offers":1000,"candidates":2000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# gravity event {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# gravity elite {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# gravity boss {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# gravity treasure {"offers":1000,"candidates":3000,"forbidden":0,"owned":0,"duplicates":0,"grants":1000,"wrongGrant":0}
+# Subtest: R01 승인 목록 40종의 ID·표기·희귀도·소유·분류를 대조하고 232판본을 보존한다
+ok 519 - R01 승인 목록 40종의 ID·표기·희귀도·소유·분류를 대조하고 232판본을 보존한다
+  ---
+  duration_ms: 11.9859
+  type: 'test'
+  ...
+# Subtest: R02–R09 다수 보유, 정확한 정체성·계통·배치, 부족과 거래 재검증
+ok 520 - R02–R09 다수 보유, 정확한 정체성·계통·배치, 부족과 거래 재검증
+  ---
+  duration_ms: 14.189
+  type: 'test'
+  ...
+# Subtest: R07–R08 4능력 × 5채널 × 1,000시드 후보와 실제 지급은 부적격·이미 획득·중복 0
+ok 521 - R07–R08 4능력 × 5채널 × 1,000시드 후보와 실제 지급은 부적격·이미 획득·중복 0
+  ---
+  duration_ms: 4710.1234
+  type: 'test'
+  ...
+# Subtest: R25 상점 가격과 맞춤형 교본의 2/1/0장 강화가 원자적이다
+ok 522 - R25 상점 가격과 맞춤형 교본의 2/1/0장 강화가 원자적이다
+  ---
+  duration_ms: 3.0117
+  type: 'test'
+  ...
+# Subtest: R02 파티 공유 정의 여러 개에 동일한 획득·보존 규칙을 적용한다
+ok 523 - R02 파티 공유 정의 여러 개에 동일한 획득·보존 규칙을 적용한다
+  ---
+  duration_ms: 4.4378
+  type: 'test'
+  ...
+# Subtest: R05 네 솔로와 혼합 2–4인 및 후열에서 같은 후보 자격을 공유한다
+ok 524 - R05 네 솔로와 혼합 2–4인 및 후열에서 같은 후보 자격을 공유한다
+  ---
+  duration_ms: 49.2098
+  type: 'test'
+  ...
+# PASS 시드가 같으면 이력과 시작 RNG가 재현된다
+# PASS 조건부 과거 이력: 늦은 발현과 아카데미 수석은 동시에 생성되지 않는다
+# PASS 날짜: 1일 월요일, 11일 목요일, 31일 2월1일 수요일
+# PASS 미해금 저녁 다음은 다음날 아침이고 심야를 사용할 수 없다
+# PASS 심야 해금 시 저녁→심야→다음날 아침 순서로 흐른다
+# PASS 고정 날짜 사건은 해당 시점에 큐에 들어가고 중복 재생되지 않는다
+# PASS 다중 시간대 이동도 고정 사건이 발생하는 시점을 건너뛰지 않는다
+# PASS 구조 선택은 2일 뒤 조건부 연쇄 사건으로 이어지고 한 번만 보상된다
+# PASS F급에서는 동료를 소유해도 편성할 수 없고 주인공은 교전조에 남는다
+# PASS E급은 주인공 포함2명이며 대기 동료 수는 슬롯과 별개다
+# PASS 최대 등급에서 교전5/지원0과 교전1/지원4를 모두 편성할 수 있다
+# PASS 전투 중에는 편성을 변경할 수 없다
+# PASS 일반 동료 생성도 시드로 재현되고 네임드 중복 영입은 비용을 소비하지 않는다
+# PASS 신뢰 경고를 보고 이탈을 선택하면 동료와 편성·고유 카드가 함께 정리된다
+# PASS 이탈한 네임드 동료를 즉시 다시 영입하여 관계 결과를 우회할 수 없다
+# PASS 시설은 진영·해금·비용을 검사하고 카드 강화는 시간대1개를 소비한다
+# PASS 상점 구매는 설명된 카드를 지급하고 시간을 소비하지 않는다
+# PASS 첫 승급은 날짜만으로 일어나지 않고 1회 승리 후 정해진 사건을 거친다
+# PASS 캐릭터별 순발력은 독립적으로 소모된다
+# PASS 전투 시작은 기존 전투를 덮어쓰지 않고 동일 시드의 손패·적 대상을 재현한다
+# PASS 순발력 부족/잘못된 대상/기본행동 재사용은 자원을 소모하지 않는다
+# PASS 공용 카드는 지정한 시전자의 순발력과 방어도에만 적용된다
+# PASS 교전 동료 전술 세트 3장이 추가되고 지원/대기 전환시 제거된다
+# PASS 동료 고유 카드의 잘못된 시전자는 손패와 순발력을 잃지 않는다
+# PASS 교전 인원에 따라 시작 손패는 5~7장으로 제한된다
+# PASS 초근력 전술 세트는 순수한 피해·방어 카드 3장으로 출전하고 개량은 한 장에만 남는다
+# PASS 진행 중인 이전 저장의 시그니처 재사용 수치를 무시하고 손패와 행동 상태를 보존한다
+# PASS 시그니처 명령은 사용할 수 없으며 순발력이나 전투 상태를 바꾸지 않는다
+# PASS 적의 예고 공격은 표시된 대상과 피해량으로 수행된다
+# PASS 적의 무작위 예고 대상은 아군 체력이 달라져도 턴 중에 변경되지 않는다
+# PASS 지원조에는 전투 체력과 순발력이 없고 사용은 인당 전투당 제한된다
+# PASS 지원4명 편성도 팀 전체 턴당2회 제한을 넘지 않는다
+# PASS 전투불능 동료와 종료된 전투에서는 명령을 사용할 수 없다
+# PASS 각 초능력의 기본 공격은 고유 부가 효과를 실제로 적용한다
+# PASS 약화는 예고 피해를 갱신하고 화상은 적 행동 종료 후 감소한다
+# PASS 소멸 복구는 실제 소멸 카드만 반환하며 복구 카드 자신은 소멸한다
+# PASS 20턴의 드로우와 재편 후에도 카드가 증식하거나 손패20장을 넘지 않는다
+# PASS 잔액이 없어도 여러 달을 차감, 미납, 전투 없이 넘긴다
+# PASS 대기 중인 청구와 예방 고지는 제거하고 정상 예약, 납부 기록, 캐릭터는 보존한다
+# PASS 자동·번호 슬롯 원본을 보존하고 손상된 저장을 읽을 때 쓰지 않는다
+# PASS 복원한 징수관 전투는 패배 엔딩과 최초 승리 보상을 마무리한다
+# PASS 징수관 유일 카드는 최초 승리에만 지급되고 일반 보상에 섞이지 않는다
+# PASS 징수관 격파 뒤 예약된 사건, 카드, 히든 엔딩과 자유 활동 분기를 복원한다
+# PASS 전투 보상은 한 번만 지급되고 카드 보상도 한 장만 선택된다
+# PASS 저장/복원은 날짜·관계·덱·경고·이벤트큐·전투와 RNG를 보존한다
+# PASS 브라우저 저장소가 차단되면 실패 이유를 반환하고 메모리 게임은 유지된다
+# PASS 로컬 저장/불러오기는 전체 상태를 복원하고 잘못된 미래 버전을 거부한다
+# PASS 손상된 저장 데이터는 날짜·능력·카드·중복 편성·심야 규칙 검사를 통과하지 못한다
+# PASS 손상된 중첩 전투·이벤트 데이터는 복원 전에 거부된다
+# 49 passed, 0 failed, 49 total
+# Subtest: tests\\rules.test.cjs
+ok 39 - tests\\rules.test.cjs
+  ---
+  duration_ms: 328.9608
+  type: 'test'
+  ...
+# Subtest: 네 지역은 서로 다른 희소 구조이며 모든 기능 장소가 연결되고 무의미한 막다른 보행로가 없다
+ok 526 - 네 지역은 서로 다른 희소 구조이며 모든 기능 장소가 연결되고 무의미한 막다른 보행로가 없다
+  ---
+  duration_ms: 4.1283
+  type: 'test'
+  ...
+# Subtest: 5×7 카메라는 지역 크기와 무관하며 중앙 추적과 지도 경계 제한을 지킨다
+ok 527 - 5×7 카메라는 지역 크기와 무관하며 중앙 추적과 지도 경계 제한을 지킨다
+  ---
+  duration_ms: 1.4686
+  type: 'test'
+  ...
+# Subtest: v2 위치·발견·방문·목적지는 의미가 같은 v3 장소로 변환되고 재저장에 안정적이다
+ok 528 - v2 위치·발견·방문·목적지는 의미가 같은 v3 장소로 변환되고 재저장에 안정적이다
+  ---
+  duration_ms: 77.033
+  type: 'test'
+  ...
+# Subtest: 등록 구역의 별도 승인 원고는 그대로 출력하고 조건부/최초 방문 서술은 구분한다
+ok 529 - 등록 구역의 별도 승인 원고는 그대로 출력하고 조건부/최초 방문 서술은 구분한다
+  ---
+  duration_ms: 1.0142
+  type: 'test'
+  ...
+# Subtest: 목적지는 연결 통로에 표시되고 도달한 뒤 별도 이동해야 하며 동행과 3분 이동을 보존한다
+ok 530 - 목적지는 연결 통로에 표시되고 도달한 뒤 별도 이동해야 하며 동행과 3분 이동을 보존한다
+  ---
+  duration_ms: 3.7773
+  type: 'test'
+  ...
+# Subtest: 장소 승인 원고 변경은 외부 로더에서 감지한다
+ok 531 - 장소 승인 원고 변경은 외부 로더에서 감지한다
+  ---
+  duration_ms: 56.3546
+  type: 'test'
+  ...
+# Subtest: v1의 폐기 좌표와 v2의 10개 슬롯은 현행 위치로 복원되며 현행의 손상 좌표는 거부한다
+ok 532 - v1의 폐기 좌표와 v2의 10개 슬롯은 현행 위치로 복원되며 현행의 손상 좌표는 거부한다
+  ---
+  duration_ms: 3.5938
+  type: 'test'
+  ...
+# Subtest: 프롤로그 v1.3의 13개 장면을 승인 해시 그대로 등록했다
+ok 533 - 프롤로그 v1.3의 13개 장면을 승인 해시 그대로 등록했다
+  ---
+  duration_ms: 115.9112
+  type: 'test'
+  ...
+# Subtest: A/B 선택은 실제 조건을 분기하고 메인과 진영 상태를 독립적으로 저장한다
+ok 534 - A/B 선택은 실제 조건을 분기하고 메인과 진영 상태를 독립적으로 저장한다
+  ---
+  duration_ms: 4.9041
+  type: 'test'
+  ...
+# Subtest: 진영·위치·시간·등급·단서·관계·공개·완료·선택 조건을 조합한다
+ok 535 - 진영·위치·시간·등급·단서·관계·공개·완료·선택 조건을 조합한다
+  ---
+  duration_ms: 1.309
+  type: 'test'
+  ...
+# Subtest: 미작성 장면과 불가능한 다음 장면은 진행을 완료하거나 일부 변경하지 않는다
+ok 536 - 미작성 장면과 불가능한 다음 장면은 진행을 완료하거나 일부 변경하지 않는다
+  ---
+  duration_ms: 5.8382
+  type: 'test'
+  ...
+# Subtest: 잘못된 화자·연결·조건·중복 ID·임의 효과를 배포 전에 거부한다
+ok 537 - 잘못된 화자·연결·조건·중복 ID·임의 효과를 배포 전에 거부한다
+  ---
+  duration_ms: 2.1085
+  type: 'test'
+  ...
+# Subtest: 이름·종족·두 활동명은 독립적으로 공개되며 양 진영에서 같은 과거를 참조한다
+ok 538 - 이름·종족·두 활동명은 독립적으로 공개되며 양 진영에서 같은 과거를 참조한다
+  ---
+  duration_ms: 1.5052
+  type: 'test'
+  ...
+# Subtest: 서술·발화·시스템과 문장 공백·기호를 보존하고 큰따옴표를 한 쌍만 적용한다
+ok 539 - 서술·발화·시스템과 문장 공백·기호를 보존하고 큰따옴표를 한 쌍만 적용한다
+  ---
+  duration_ms: 0.8204
+  type: 'test'
+  ...
+# Subtest: 기존 저장은 story 없이 읽고 10개 슬롯은 현재 장면·조건·선택을 독립 보존한다
+ok 540 - 기존 저장은 story 없이 읽고 10개 슬롯은 현재 장면·조건·선택을 독립 보존한다
+  ---
+  duration_ms: 7.062
+  type: 'test'
+  ...
+# Subtest: 승인 해시는 문장·공백·장면 추가를 감지하며 미등록 원고도 거부한다
+ok 541 - 승인 해시는 문장·공백·장면 추가를 감지하며 미등록 원고도 거부한다
+  ---
+  duration_ms: 212.4709
+  type: 'test'
+  ...
+# Subtest: 외부 JSON 로더는 개발 장면을 일반 모드에서 제외하고 오프라인과 같은 원문을 읽는다
+ok 542 - 외부 JSON 로더는 개발 장면을 일반 모드에서 제외하고 오프라인과 같은 원문을 읽는다
+  ---
+  duration_ms: 65.9595
+  type: 'test'
+  ...
+# Subtest: 외부 승인 파일의 변경은 런타임에서도 거부한다
+ok 543 - 외부 승인 파일의 변경은 런타임에서도 거부한다
+  ---
+  duration_ms: 3.7693
+  type: 'test'
+  ...
+# node:internal/modules/cjs/loader:1568
+#   throw err;
+#   ^
+# Error: Cannot find module 'jsdom'
+# Require stack:
+# [workspace]/tests/ui.test.cjs
+#     at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)
+#     at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+#     at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
+#     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+#     at Module._load (node:internal/modules/cjs/loader:1341:5)
+#     at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+#     at Module.require (node:internal/modules/cjs/loader:1674:12)
+#     at require (node:internal/modules/helpers:157:16)
+# [workspace]/tests/ui.test.cjs
+#     at Module._compile (node:internal/modules/cjs/loader:1929:14) {
+#   code: 'MODULE_NOT_FOUND',
+#   requireStack: [
+# [workspace]/tests/ui.test.cjs
+#   ]
+# }
+# Node.js v24.22.3
+# Subtest: tests\\ui.test.cjs
+not ok 42 - tests\\ui.test.cjs
+  ---
+  duration_ms: 236.126
+  type: 'test'
+  location: 'tests/ui.test.cjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..544
+# tests 544
+# suites 0
+# pass 543
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15764.8691

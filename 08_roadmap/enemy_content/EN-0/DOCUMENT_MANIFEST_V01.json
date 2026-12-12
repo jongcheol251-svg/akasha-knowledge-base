@@ -1,0 +1,154 @@
+{
+  "schema": "EN-NAV-01",
+  "scope": "EN working branch only; navigation metadata, not approval registry",
+  "main_at_snapshot": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "source_snapshot": "7051907826d750de2a73c34051b35acb642b5755",
+  "terminology": "AGENT=에이전트; OPERATOR=오퍼레이터",
+  "runtime": "NOT_RUN",
+  "documents": [
+    {
+      "stage": "EN-0A",
+      "path": "08_roadmap/enemy_content/EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt",
+      "scope": "최초 지시 복구 전문",
+      "status": "HISTORICAL_SOURCE",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "8e9616f73afe4eca293547a3cfeac106a286a6e7",
+      "lines": 904
+    },
+    {
+      "stage": "EN-0A",
+      "path": "08_roadmap/enemy_content/EN_CHATGPT_HANDOFF_V01.md",
+      "scope": "초기 인수인계(최신 체크포인트 우선)",
+      "status": "HISTORICAL_HANDOFF",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "47626863a167d234069e334612ea3115c4897066",
+      "lines": 85
+    },
+    {
+      "stage": "EN-0A",
+      "path": "08_roadmap/enemy_content/EN_PROGRESS_CHECKPOINT_V01.md",
+      "scope": "출처 고정·직접 지시·재개 기록",
+      "status": "LIVE_CHECKPOINT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "28723bb2babe98ca12b0879cc3a6633b4aab0943",
+      "lines": 187
+    },
+    {
+      "stage": "EN-0B",
+      "path": "08_roadmap/enemy_content/EN0B_NORMAL_AUDIT_V01.md",
+      "scope": "일반 적13",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "9e742fd61c71fad5ba094135c04079a89b37b69b",
+      "lines": 89
+    },
+    {
+      "stage": "EN-0B",
+      "path": "08_roadmap/enemy_content/EN0B_ELITE_AUDIT_V01.md",
+      "scope": "엘리트5",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "d8940d191ed60781b54b9bad0abdbca08043317c",
+      "lines": 56
+    },
+    {
+      "stage": "EN-0B",
+      "path": "08_roadmap/enemy_content/EN0B_BOSS_AUDIT_V01.md",
+      "scope": "보스7",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "2ba9c258c22b4152100fa0d344dbdb9d407c85e3",
+      "lines": 121
+    },
+    {
+      "stage": "EN-0B",
+      "path": "08_roadmap/enemy_content/EN0B_MINION_PART_AUDIT_V01.md",
+      "scope": "권속·부위10",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "3c06ee6c5d3bbd52b0bad1e3aa63b7469e954ed0",
+      "lines": 131
+    },
+    {
+      "stage": "EN-0C",
+      "path": "08_roadmap/enemy_content/EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md",
+      "scope": "특성8/추가 상태2/교란12",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "ccbcd79923c6d6a1fff28ed9febdadc1056e46bc",
+      "lines": 177
+    },
+    {
+      "stage": "EN-0D",
+      "path": "08_roadmap/enemy_content/EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md",
+      "scope": "주인공·공용116정의/232판본",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "a7c25eef10919337ba5d797a86f64b9d928dbe9a",
+      "lines": 190
+    },
+    {
+      "stage": "EN-0E",
+      "path": "08_roadmap/enemy_content/EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md",
+      "scope": "동료169/338, 생성2, 패시브24",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "d796ff3ef0046f02225967b2d6cfdeea7e3bf3d3",
+      "lines": 271
+    },
+    {
+      "stage": "EN-0F",
+      "path": "08_roadmap/enemy_content/EN0F_RELIC_AUDIT_V01.md",
+      "scope": "유물109/145",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "03f558e3a8d5c1763dfff71cb4b172f657db0d94",
+      "lines": 318
+    },
+    {
+      "stage": "EN-0F",
+      "path": "08_roadmap/enemy_content/EN0F_OPERATOR_SUPPORT_AUDIT_V01.md",
+      "scope": "오퍼레이터12",
+      "status": "STATIC_AUDIT",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "dd5d1b0a71db64c321c5b5fbac0392e0a640bec8",
+      "lines": 139
+    },
+    {
+      "stage": "EN-0G",
+      "path": "08_roadmap/enemy_content/EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md",
+      "scope": "조우7/위험16/CASE9/35정의",
+      "status": "STATIC_PLAN",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "55450d907358fcc7a675980bffff9f889a9a51b1",
+      "lines": 129
+    },
+    {
+      "stage": "EN-0G",
+      "path": "08_roadmap/enemy_content/EN0G_VALIDATION_PLAN_V01.md",
+      "scope": "E01~48/검수 계획",
+      "status": "STATIC_PLAN",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "171ede52592217d0e7bad77fb294b538bc4da828",
+      "lines": 122
+    },
+    {
+      "stage": "EN-0H",
+      "path": "08_roadmap/enemy_content/EN0H_DIRECTOR_REVIEW_V01.md",
+      "scope": "종합35·우선8·검토7",
+      "status": "REVIEW_PENDING",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "bdc317f5ae9b6ed737233ec92039d8b71783cddb",
+      "lines": 101
+    },
+    {
+      "stage": "EN-1C",
+      "path": "08_roadmap/enemy_content/EN1_BOSS_CONCEPT_WORKSHEET_V01.md",
+      "scope": "기존 15슬롯 워크시트",
+      "status": "HISTORICAL_IDEA",
+      "snapshot_commit": "7051907826d750de2a73c34051b35acb642b5755",
+      "blob": "e2883a59c92d5f5accdd76921bdcf47429c001ad",
+      "lines": 70
+    }
+  ]
+}

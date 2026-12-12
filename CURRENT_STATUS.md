@@ -11,3 +11,7 @@
 **후속 기획(별도 작업선)**　[탐사 이벤트 로드맵](08_roadmap/EXPLORATION_EVENTS_ROADMAP.md) · [v0.6 체크포인트](08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md) · [승인 기록](07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md). 상세10종/승인6종/검토4종. EV-14 보류, v0.6 검토 8건 대기. 기존 REBOOT 04 실행·검수 범위 및 후속 착수 승인 경계 유지.
 
 **검토 경계**　PR15는 별도 개발 검토 브랜치 병합, main과 구분. CCI v0.3/v0.4 원문 미확보; [통합 인계 후보](09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md). W11 BLOCKED. 탐사 기획 후보 정식 채택·자동 색인 검수·병합은 보류.
+
+## EN 적 콘텐츠 · 2026-12-12
+
+[기술 이관 및 재개](08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md) · [검수](08_roadmap/enemy_content/EN-10/EN_VALIDATION.md) · [미결](08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md). 이전 제작 중 표기는 역사 상태다. 제작 보고 318장 실물 확인, 배포 미등록. §74 명칭 정정·EN5 마감·호흡 V04 우선. 로컬 ECI01과 EN 연구 66종 및 조우 83개를 구별한다. W11 차단 유지.

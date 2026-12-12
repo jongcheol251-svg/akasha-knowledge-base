@@ -1,0 +1,139 @@
+{
+  "schema": "EN-NAV-01",
+  "scope": "EN-5 pre-closure immutable research snapshot; closure approval in separate document",
+  "source_snapshot": "cfb92004448f71f08b0d8d9b86e987144fcbf025",
+  "main_at_snapshot": "c870c825876b8770db957d1e1d66e24f0cc3b409",
+  "stage_status": "RESEARCH_OUTPUTS_READY; DIRECTOR_CLOSURE_PENDING_AT_SNAPSHOT",
+  "runtime": "NOT_RUN",
+  "definition_counts": {
+    "normal": 27,
+    "existing_elite": 5,
+    "new_elite": 4,
+    "total_elite": 9,
+    "existing_boss": 7,
+    "new_boss": 8,
+    "total_boss": 15,
+    "base_total": 51,
+    "existing_minion_part": 10,
+    "new_minion_part": 5,
+    "minion_part_research_total": 15,
+    "minion_part_count_final": false
+  },
+  "documents": [
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md",
+      "blob": "137a2a9d3e4acccb4094765260489eefc38e2b88",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_ENCOUNTERS_V01.md",
+      "blob": "9a7cb969cb1b96b255fa3383d23864f6f7e55815",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md",
+      "blob": "c4317fc857cddf945737fa48548da63001bd141c",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md",
+      "blob": "2182f7790e5585670e795720d989ab762f63244f",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_ENCOUNTERS_V01.md",
+      "blob": "097671ec68becf837b2badd38c56235bc9b76445",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md",
+      "blob": "1b800912f3f2272b84ba60b8fd769a69a88c37b2",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md",
+      "blob": "f8dcdc7ef2747f968c826aae1cba2d1a1bce69b8",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md",
+      "blob": "a6a1a226e9e0a244b5b44f2490f4fe8116ba313e",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md",
+      "blob": "9900dce31c66c6c0932cb586d7b667e0e43e86b1",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md",
+      "blob": "7ae2fc2282d56de9be4f9e56a943c35392b1cbd5",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md",
+      "blob": "f4215cb86a2e43b0b593fbd799090e8b7c2fe2f5",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md",
+      "blob": "bba602c8f2c1dfcb8cde493e0ac3a905e2fd778d",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md",
+      "blob": "a9bfdda366d51a6f275edd6ae083d9d29c1d01e9",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md",
+      "blob": "c0b78e9662324bdd800b39a0c305bac3de1244a4",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md",
+      "blob": "f1a822bc85741d09515bc0934c6a25f1a95cd9e1",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md",
+      "blob": "450767357ea928e4689e9ec7d2cec315f93ad354",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md",
+      "blob": "113b9ed57f9c9079a93c927418b6b9fa9625ff30",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md",
+      "blob": "c7781045a04df70e000fa836d2db2cce83731789",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md",
+      "blob": "278c3a8768cb0228562d112a00e8393063b9501e",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md",
+      "blob": "5b12211c6b9a3e3c8bd923cb48761951fa05a4ac",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md",
+      "blob": "00ae76af463a80d4254897fcbdb65b5ce6e9762a",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    },
+    {
+      "path": "08_roadmap/enemy_content/EN-5/README.md",
+      "blob": "2edd7cb5238fa78a9b4a8a6c8ccf4083cacc7577",
+      "snapshot_commit": "cfb92004448f71f08b0d8d9b86e987144fcbf025"
+    }
+  ],
+  "notes": [
+    "Git blob identifiers from repository directory listing, not SHA-256.",
+    "Historical status remains unchanged; see EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md for closure overlay.",
+    "No runtime or balance pass asserted."
+  ]
+}

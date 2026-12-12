@@ -1,0 +1,65 @@
+[
+  {
+    "id": 147,
+    "parent": null,
+    "at": "hpSpent",
+    "turn": 3,
+    "phase": "enemy",
+    "source": "enemy-1",
+    "owner": "enemy-1",
+    "origin": "enemy:absorb",
+    "target": "enemy-1-part-1",
+    "amount": 30,
+    "voluntary": false
+  },
+  {
+    "id": 148,
+    "parent": null,
+    "at": "hpLost",
+    "turn": 3,
+    "phase": "enemy",
+    "source": "enemy-1",
+    "owner": "enemy-1",
+    "origin": "enemy:absorb",
+    "target": "enemy-1-part-1",
+    "amount": 30,
+    "damageType": "cost"
+  },
+  {
+    "id": 149,
+    "parent": null,
+    "at": "defeated",
+    "turn": 3,
+    "phase": "enemy",
+    "source": "enemy-1",
+    "owner": "enemy-1",
+    "origin": "enemy:absorb",
+    "target": "enemy-1-part-1"
+  },
+  {
+    "id": 150,
+    "parent": null,
+    "at": "enemyKilled",
+    "turn": 3,
+    "phase": "enemy",
+    "source": "enemy-1",
+    "owner": "enemy-1",
+    "origin": "enemy:absorb",
+    "target": "enemy-1-part-1",
+    "burn": 0
+  },
+  {
+    "id": 152,
+    "parent": null,
+    "at": "enemyEffect",
+    "turn": 3,
+    "phase": "enemy",
+    "source": "enemy-1",
+    "owner": "enemy-1",
+    "origin": "enemy:absorb",
+    "target": "enemy-1-part-1",
+    "mechanic": "absorb",
+    "amount": 4,
+    "life": 1
+  }
+]
