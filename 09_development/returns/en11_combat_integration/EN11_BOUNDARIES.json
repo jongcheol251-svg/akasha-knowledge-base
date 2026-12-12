@@ -1,0 +1,42 @@
+{
+  "floor": [
+    7,
+    15,
+    22,
+    30,
+    37
+  ],
+  "ceil": [
+    8,
+    15,
+    23,
+    30,
+    38
+  ],
+  "oxygen": [
+    {
+      "id": 35,
+      "parent": null,
+      "at": "specialKO",
+      "turn": 1,
+      "phase": "party",
+      "source": "enemy-1",
+      "owner": "enemy-1",
+      "origin": "enemy:oxygen-ko",
+      "target": "probe-agent-1",
+      "amount": 40,
+      "reason": "oxygen"
+    },
+    {
+      "id": 36,
+      "parent": null,
+      "at": "defeated",
+      "turn": 1,
+      "phase": "party",
+      "source": "enemy-1",
+      "owner": "enemy-1",
+      "origin": "enemy:oxygen-ko",
+      "target": "probe-agent-1"
+    }
+  ]
+}

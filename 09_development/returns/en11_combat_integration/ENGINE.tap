@@ -1,0 +1,682 @@
+TAP version 13
+# Subtest: EN11 registry 35 + 31, 83 layouts, 318 states
+ok 1 - EN11 registry 35 + 31, 83 layouts, 318 states
+  ---
+  duration_ms: 2.0361
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N01
+ok 2 - EN11 layout, intent, first turn and restore L-N01
+  ---
+  duration_ms: 31.3577
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N02
+ok 3 - EN11 layout, intent, first turn and restore L-N02
+  ---
+  duration_ms: 9.9197
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N03
+ok 4 - EN11 layout, intent, first turn and restore L-N03
+  ---
+  duration_ms: 9.1156
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N04
+ok 5 - EN11 layout, intent, first turn and restore L-N04
+  ---
+  duration_ms: 13.2234
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N05
+ok 6 - EN11 layout, intent, first turn and restore L-N05
+  ---
+  duration_ms: 9.1242
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N06
+ok 7 - EN11 layout, intent, first turn and restore L-N06
+  ---
+  duration_ms: 8.8881
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N07
+ok 8 - EN11 layout, intent, first turn and restore L-N07
+  ---
+  duration_ms: 7.6269
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N08
+ok 9 - EN11 layout, intent, first turn and restore L-N08
+  ---
+  duration_ms: 9.7179
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-N09
+ok 10 - EN11 layout, intent, first turn and restore L-N09
+  ---
+  duration_ms: 8.8468
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-E01
+ok 11 - EN11 layout, intent, first turn and restore L-E01
+  ---
+  duration_ms: 10.4224
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-E02
+ok 12 - EN11 layout, intent, first turn and restore L-E02
+  ---
+  duration_ms: 8.2549
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-E03
+ok 13 - EN11 layout, intent, first turn and restore L-E03
+  ---
+  duration_ms: 9.851
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B01
+ok 14 - EN11 layout, intent, first turn and restore L-B01
+  ---
+  duration_ms: 7.7447
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B02
+ok 15 - EN11 layout, intent, first turn and restore L-B02
+  ---
+  duration_ms: 10.3989
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B03
+ok 16 - EN11 layout, intent, first turn and restore L-B03
+  ---
+  duration_ms: 17.8065
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B04
+ok 17 - EN11 layout, intent, first turn and restore L-B04
+  ---
+  duration_ms: 20.1201
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B05
+ok 18 - EN11 layout, intent, first turn and restore L-B05
+  ---
+  duration_ms: 10.8325
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B03/M04
+ok 19 - EN11 layout, intent, first turn and restore L-B03/M04
+  ---
+  duration_ms: 14.4398
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B04/M05
+ok 20 - EN11 layout, intent, first turn and restore L-B04/M05
+  ---
+  duration_ms: 12.2305
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B04/M06
+ok 21 - EN11 layout, intent, first turn and restore L-B04/M06
+  ---
+  duration_ms: 13.971
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B04/M07
+ok 22 - EN11 layout, intent, first turn and restore L-B04/M07
+  ---
+  duration_ms: 13.2585
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B02/M01
+ok 23 - EN11 layout, intent, first turn and restore L-B02/M01
+  ---
+  duration_ms: 7.0604
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore L-B02/M02
+ok 24 - EN11 layout, intent, first turn and restore L-B02/M02
+  ---
+  duration_ms: 8.6104
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N01
+ok 25 - EN11 layout, intent, first turn and restore H-N01
+  ---
+  duration_ms: 6.2959
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N02
+ok 26 - EN11 layout, intent, first turn and restore H-N02
+  ---
+  duration_ms: 5.897
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N03
+ok 27 - EN11 layout, intent, first turn and restore H-N03
+  ---
+  duration_ms: 7.2363
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N04
+ok 28 - EN11 layout, intent, first turn and restore H-N04
+  ---
+  duration_ms: 6.568
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N05
+ok 29 - EN11 layout, intent, first turn and restore H-N05
+  ---
+  duration_ms: 6.7875
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N06
+ok 30 - EN11 layout, intent, first turn and restore H-N06
+  ---
+  duration_ms: 7.025
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N07
+ok 31 - EN11 layout, intent, first turn and restore H-N07
+  ---
+  duration_ms: 6.8567
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N08
+ok 32 - EN11 layout, intent, first turn and restore H-N08
+  ---
+  duration_ms: 9.7502
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-N09
+ok 33 - EN11 layout, intent, first turn and restore H-N09
+  ---
+  duration_ms: 7.9532
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-E01
+ok 34 - EN11 layout, intent, first turn and restore H-E01
+  ---
+  duration_ms: 7.7349
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-E02
+ok 35 - EN11 layout, intent, first turn and restore H-E02
+  ---
+  duration_ms: 7.6338
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-E03
+ok 36 - EN11 layout, intent, first turn and restore H-E03
+  ---
+  duration_ms: 8.5526
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B01
+ok 37 - EN11 layout, intent, first turn and restore H-B01
+  ---
+  duration_ms: 5.9092
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B02
+ok 38 - EN11 layout, intent, first turn and restore H-B02
+  ---
+  duration_ms: 8.9909
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B03
+ok 39 - EN11 layout, intent, first turn and restore H-B03
+  ---
+  duration_ms: 5.6439
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B04
+ok 40 - EN11 layout, intent, first turn and restore H-B04
+  ---
+  duration_ms: 5.9973
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B05
+ok 41 - EN11 layout, intent, first turn and restore H-B05
+  ---
+  duration_ms: 8.8741
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B02/M01
+ok 42 - EN11 layout, intent, first turn and restore H-B02/M01
+  ---
+  duration_ms: 8.2789
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B02/M02
+ok 43 - EN11 layout, intent, first turn and restore H-B02/M02
+  ---
+  duration_ms: 7.4825
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B02/M03
+ok 44 - EN11 layout, intent, first turn and restore H-B02/M03
+  ---
+  duration_ms: 8.3594
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore H-B05/M01
+ok 45 - EN11 layout, intent, first turn and restore H-B05/M01
+  ---
+  duration_ms: 7.2561
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N01
+ok 46 - EN11 layout, intent, first turn and restore Q-N01
+  ---
+  duration_ms: 6.0849
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N02
+ok 47 - EN11 layout, intent, first turn and restore Q-N02
+  ---
+  duration_ms: 7.5264
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N03
+ok 48 - EN11 layout, intent, first turn and restore Q-N03
+  ---
+  duration_ms: 6.6024
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N04
+ok 49 - EN11 layout, intent, first turn and restore Q-N04
+  ---
+  duration_ms: 9.2791
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N05
+ok 50 - EN11 layout, intent, first turn and restore Q-N05
+  ---
+  duration_ms: 7.4869
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N06
+ok 51 - EN11 layout, intent, first turn and restore Q-N06
+  ---
+  duration_ms: 7.0442
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N07
+ok 52 - EN11 layout, intent, first turn and restore Q-N07
+  ---
+  duration_ms: 7.6201
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N08
+ok 53 - EN11 layout, intent, first turn and restore Q-N08
+  ---
+  duration_ms: 9.6657
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-N09
+ok 54 - EN11 layout, intent, first turn and restore Q-N09
+  ---
+  duration_ms: 7.6342
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-E01
+ok 55 - EN11 layout, intent, first turn and restore Q-E01
+  ---
+  duration_ms: 8.0201
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-E02
+ok 56 - EN11 layout, intent, first turn and restore Q-E02
+  ---
+  duration_ms: 7.9346
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-E03
+ok 57 - EN11 layout, intent, first turn and restore Q-E03
+  ---
+  duration_ms: 7.2093
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B01
+ok 58 - EN11 layout, intent, first turn and restore Q-B01
+  ---
+  duration_ms: 7.3298
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B02
+ok 59 - EN11 layout, intent, first turn and restore Q-B02
+  ---
+  duration_ms: 8.3187
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B03
+ok 60 - EN11 layout, intent, first turn and restore Q-B03
+  ---
+  duration_ms: 7.8325
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B04
+ok 61 - EN11 layout, intent, first turn and restore Q-B04
+  ---
+  duration_ms: 10.0051
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B05
+ok 62 - EN11 layout, intent, first turn and restore Q-B05
+  ---
+  duration_ms: 5.8367
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B02/M08
+ok 63 - EN11 layout, intent, first turn and restore Q-B02/M08
+  ---
+  duration_ms: 7.5311
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B02/M09
+ok 64 - EN11 layout, intent, first turn and restore Q-B02/M09
+  ---
+  duration_ms: 8.0624
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B02/M10
+ok 65 - EN11 layout, intent, first turn and restore Q-B02/M10
+  ---
+  duration_ms: 6.1691
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B01/M01
+ok 66 - EN11 layout, intent, first turn and restore Q-B01/M01
+  ---
+  duration_ms: 6.1748
+  type: 'test'
+  ...
+# Subtest: EN11 layout, intent, first turn and restore Q-B04/M01
+ok 67 - EN11 layout, intent, first turn and restore Q-B04/M01
+  ---
+  duration_ms: 9.2414
+  type: 'test'
+  ...
+# Subtest: EN11 M02 0/0/false
+ok 68 - EN11 M02 0/0/false
+  ---
+  duration_ms: 6.9199
+  type: 'test'
+  ...
+# Subtest: EN11 M02 10/0/false
+ok 69 - EN11 M02 10/0/false
+  ---
+  duration_ms: 4.2018
+  type: 'test'
+  ...
+# Subtest: EN11 M02 11/0/false
+ok 70 - EN11 M02 11/0/false
+  ---
+  duration_ms: 3.3521
+  type: 'test'
+  ...
+# Subtest: EN11 M02 0/11/true
+ok 71 - EN11 M02 0/11/true
+  ---
+  duration_ms: 3.568
+  type: 'test'
+  ...
+# Subtest: EN11 M02 0/11/false
+ok 72 - EN11 M02 0/11/false
+  ---
+  duration_ms: 3.2363
+  type: 'test'
+  ...
+# Subtest: EN11 M02 6/5/false
+ok 73 - EN11 M02 6/5/false
+  ---
+  duration_ms: 3.3882
+  type: 'test'
+  ...
+# Subtest: EN11 M02 6/5/true
+ok 74 - EN11 M02 6/5/true
+  ---
+  duration_ms: 3.8896
+  type: 'test'
+  ...
+# Subtest: EN11 M02 11/0/true
+ok 75 - EN11 M02 11/0/true
+  ---
+  duration_ms: 3.441
+  type: 'test'
+  ...
+# Subtest: EN11 M02 destroyed, nonrecursive and no reverse counter
+ok 76 - EN11 M02 destroyed, nonrecursive and no reverse counter
+  ---
+  duration_ms: 9.8284
+  type: 'test'
+  ...
+# Subtest: EN11 M02 indirect does not trigger counter
+ok 77 - EN11 M02 indirect does not trigger counter
+  ---
+  duration_ms: 3.542
+  type: 'test'
+  ...
+# Subtest: EN11 VX06 cap floor
+ok 78 - EN11 VX06 cap floor
+  ---
+  duration_ms: 14.3946
+  type: 'test'
+  ...
+# Subtest: EN11 VX06 cap ceil
+ok 79 - EN11 VX06 cap ceil
+  ---
+  duration_ms: 13.4963
+  type: 'test'
+  ...
+# Subtest: EN11 VX06 indirect shares cap and cannot trigger twice
+ok 80 - EN11 VX06 indirect shares cap and cannot trigger twice
+  ---
+  duration_ms: 6.407
+  type: 'test'
+  ...
+# Subtest: EN11 VX12 burning sacrifice bypasses enemyKilled, wildfire, S17 and Louis
+ok 81 - EN11 VX12 burning sacrifice bypasses enemyKilled, wildfire, S17 and Louis
+  ---
+  duration_ms: 23.5741
+  type: 'test'
+  ...
+# Subtest: EN11 VX12 real card kill with S17 and Louis, final settlement once
+ok 82 - EN11 VX12 real card kill with S17 and Louis, final settlement once
+  ---
+  duration_ms: 13.4153
+  type: 'test'
+  ...
+# Subtest: EN11 VX01 V04 consecutive exemption, rejection separate from end
+ok 83 - EN11 VX01 V04 consecutive exemption, rejection separate from end
+  ---
+  duration_ms: 32.9875
+  type: 'test'
+  ...
+# Subtest: EN11 VX02 captive lock, jail KO and solo fallback
+ok 84 - EN11 VX02 captive lock, jail KO and solo fallback
+  ---
+  duration_ms: 8.7987
+  type: 'test'
+  ...
+# Subtest: EN11 VX03 escape and boss kill same reward key, no synthetic KO
+ok 85 - EN11 VX03 escape and boss kill same reward key, no synthetic KO
+  ---
+  duration_ms: 4.8918
+  type: 'test'
+  ...
+# Subtest: EN11 VX04 mandatory choice restore and duplicate rejection
+ok 86 - EN11 VX04 mandatory choice restore and duplicate rejection
+  ---
+  duration_ms: 15.6242
+  type: 'test'
+  ...
+# Subtest: EN11 VX05 maintenance replaces action without consuming slot
+ok 87 - EN11 VX05 maintenance replaces action without consuming slot
+  ---
+  duration_ms: 7.8251
+  type: 'test'
+  ...
+# Subtest: EN11 VX08 refuge excludes only protected single target
+ok 88 - EN11 VX08 refuge excludes only protected single target
+  ---
+  duration_ms: 7.0612
+  type: 'test'
+  ...
+# Subtest: EN11 VX09 full production consumes three without kill
+ok 89 - EN11 VX09 full production consumes three without kill
+  ---
+  duration_ms: 15.0775
+  type: 'test'
+  ...
+# Subtest: EN11 VX11 mask permutation and reveal
+ok 90 - EN11 VX11 mask permutation and reveal
+  ---
+  duration_ms: 4.9689
+  type: 'test'
+  ...
+# Subtest: EN11 VX13 alternating slots never imply prior effects
+ok 91 - EN11 VX13 alternating slots never imply prior effects
+  ---
+  duration_ms: 1.9651
+  type: 'test'
+  ...
+# Subtest: EN11 portrait persistent variants and all 8 independent part masks
+ok 92 - EN11 portrait persistent variants and all 8 independent part masks
+  ---
+  duration_ms: 6.0884
+  type: 'test'
+  ...
+# Subtest: EN11 VX07 command order and guard-only qualification
+ok 93 - EN11 VX07 command order and guard-only qualification
+  ---
+  duration_ms: 11.1376
+  type: 'test'
+  ...
+# Subtest: EN11 VX10 collapse removes only first qualified attacker locks
+ok 94 - EN11 VX10 collapse removes only first qualified attacker locks
+  ---
+  duration_ms: 11.5603
+  type: 'test'
+  ...
+# Subtest: EN11 VX10 no free play on synthetic full hand of ten retained locks
+ok 95 - EN11 VX10 no free play on synthetic full hand of ten retained locks
+  ---
+  duration_ms: 17.0484
+  type: 'test'
+  ...
+# Subtest: EN11 VX14 real part death and life-link HP exactly once
+ok 96 - EN11 VX14 real part death and life-link HP exactly once
+  ---
+  duration_ms: 6.4273
+  type: 'test'
+  ...
+# Subtest: EN11 VX14 all zones permanently gone until settlement
+ok 97 - EN11 VX14 all zones permanently gone until settlement
+  ---
+  duration_ms: 10.092
+  type: 'test'
+  ...
+# Subtest: EN11 guard is not a kill and critical release is delayed
+ok 98 - EN11 guard is not a kill and critical release is delayed
+  ---
+  duration_ms: 8.7272
+  type: 'test'
+  ...
+# Subtest: EN11 direct area move costs AP once, no card, throw rollback
+ok 99 - EN11 direct area move costs AP once, no card, throw rollback
+  ---
+  duration_ms: 4.9344
+  type: 'test'
+  ...
+# Subtest: EN11 seed and root maturity use owner pile and stable card id
+ok 100 - EN11 seed and root maturity use owner pile and stable card id
+  ---
+  duration_ms: 5.159
+  type: 'test'
+  ...
+# Subtest: EN11 repeated growth and solo equipment fallback
+ok 101 - EN11 repeated growth and solo equipment fallback
+  ---
+  duration_ms: 9.2207
+  type: 'test'
+  ...
+# Subtest: EN11 actual link 50 percent, no recursive transfer
+ok 102 - EN11 actual link 50 percent, no recursive transfer
+  ---
+  duration_ms: 4.4472
+  type: 'test'
+  ...
+# Subtest: EN11 persistent enrollment: malformed ordering, quota or oxygen rejected
+ok 103 - EN11 persistent enrollment: malformed ordering, quota or oxygen rejected
+  ---
+  duration_ms: 4.975
+  type: 'test'
+  ...
+# Subtest: EN11 full-slot refusal and action replacement after real KO
+ok 104 - EN11 full-slot refusal and action replacement after real KO
+  ---
+  duration_ms: 23.2581
+  type: 'test'
+  ...
+# Subtest: EN11 quota exhausted before and after stun, no expansion if killed
+ok 105 - EN11 quota exhausted before and after stun, no expansion if killed
+  ---
+  duration_ms: 12.6738
+  type: 'test'
+  ...
+# Subtest: EN11 M02 weak positive attack and hit counter independent
+ok 106 - EN11 M02 weak positive attack and hit counter independent
+  ---
+  duration_ms: 4.1291
+  type: 'test'
+  ...
+# Subtest: EN11 M02 calculated zero never triggers
+ok 107 - EN11 M02 calculated zero never triggers
+  ---
+  duration_ms: 3.5819
+  type: 'test'
+  ...
+# Subtest: EN11 H-E01 separate strength 0/1/2 variants at next shared turn
+ok 108 - EN11 H-E01 separate strength 0/1/2 variants at next shared turn
+  ---
+  duration_ms: 17.8248
+  type: 'test'
+  ...
+# Subtest: EN11 Q-E01 saturation grants two extra hits, then exhaustion
+ok 109 - EN11 Q-E01 saturation grants two extra hits, then exhaustion
+  ---
+  duration_ms: 8.8487
+  type: 'test'
+  ...
+# Subtest: EN11 H-E02 and S17 part exclusions preserve old engine keys
+ok 110 - EN11 H-E02 and S17 part exclusions preserve old engine keys
+  ---
+  duration_ms: 5.5328
+  type: 'test'
+  ...
+# Subtest: EN11 Q-N03 guard cancels second blow
+ok 111 - EN11 Q-N03 guard cancels second blow
+  ---
+  duration_ms: 5.2439
+  type: 'test'
+  ...
+# Subtest: EN11 direct loss only versus mist, no preview disclosure, public reveal on action
+ok 112 - EN11 direct loss only versus mist, no preview disclosure, public reveal on action
+  ---
+  duration_ms: 4.3799
+  type: 'test'
+  ...
+1..112
+# tests 112
+# suites 0
+# pass 112
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1195.5055

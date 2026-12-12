@@ -276,7 +276,7 @@
 - [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (367)
+## ACTIVE_DEPENDENCY (423)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -570,6 +570,62 @@
 - [09_development/history/reboot04_g3_closeout/CHECKPOINT_FINAL_APPROVED.md](<09_development/history/reboot04_g3_closeout/CHECKPOINT_FINAL_APPROVED.md>) — CHECKPOINT_FINAL_APPROVED.md
 - [09_development/history/reboot04_g3_closeout/SHA256SUMS_FINAL_APPROVED.txt](<09_development/history/reboot04_g3_closeout/SHA256SUMS_FINAL_APPROVED.txt>) — SHA256SUMS_FINAL_APPROVED.txt
 - [09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md](<09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md>) — REBOOT 04-C 카드 자산 감사 마감 v1.2
+- [09_development/returns/en11_combat_integration/BASELINE.tap](<09_development/returns/en11_combat_integration/BASELINE.tap>) — BASELINE.tap
+- [09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv](<09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv>) — EN11_ASSET_MAPPING.csv
+- [09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md](<09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md>) — EN11_ASSET_QC_REPORT.md
+- [09_development/returns/en11_combat_integration/EN11_AXES.csv](<09_development/returns/en11_combat_integration/EN11_AXES.csv>) — EN11_AXES.csv
+- [09_development/returns/en11_combat_integration/EN11_BALANCE_ANALYSIS.md](<09_development/returns/en11_combat_integration/EN11_BALANCE_ANALYSIS.md>) — EN11_BALANCE_ANALYSIS.md
+- [09_development/returns/en11_combat_integration/EN11_BOUNDARIES.cjs](<09_development/returns/en11_combat_integration/EN11_BOUNDARIES.cjs>) — EN11_BOUNDARIES.cjs
+- [09_development/returns/en11_combat_integration/EN11_BOUNDARIES.json](<09_development/returns/en11_combat_integration/EN11_BOUNDARIES.json>) — EN11_BOUNDARIES.json
+- [09_development/returns/en11_combat_integration/EN11_BOUNDARY.csv](<09_development/returns/en11_combat_integration/EN11_BOUNDARY.csv>) — EN11_BOUNDARY.csv
+- [09_development/returns/en11_combat_integration/EN11_CHANGES.csv](<09_development/returns/en11_combat_integration/EN11_CHANGES.csv>) — EN11_CHANGES.csv
+- [09_development/returns/en11_combat_integration/EN11_CHATGPT_HANDOFF.md](<09_development/returns/en11_combat_integration/EN11_CHATGPT_HANDOFF.md>) — EN11_CHATGPT_HANDOFF.md
+- [09_development/returns/en11_combat_integration/EN11_COMPARE.cjs](<09_development/returns/en11_combat_integration/EN11_COMPARE.cjs>) — EN11_COMPARE.cjs
+- [09_development/returns/en11_combat_integration/EN11_COMPARE.json](<09_development/returns/en11_combat_integration/EN11_COMPARE.json>) — EN11_COMPARE.json
+- [09_development/returns/en11_combat_integration/EN11_ENCOUNTER_RESULTS.csv](<09_development/returns/en11_combat_integration/EN11_ENCOUNTER_RESULTS.csv>) — EN11_ENCOUNTER_RESULTS.csv
+- [09_development/returns/en11_combat_integration/EN11_ENEMY_IMPLEMENTATION_MATRIX.csv](<09_development/returns/en11_combat_integration/EN11_ENEMY_IMPLEMENTATION_MATRIX.csv>) — EN11_ENEMY_IMPLEMENTATION_MATRIX.csv
+- [09_development/returns/en11_combat_integration/EN11_ENGINE_ID_REGISTRY.csv](<09_development/returns/en11_combat_integration/EN11_ENGINE_ID_REGISTRY.csv>) — EN11_ENGINE_ID_REGISTRY.csv
+- [09_development/returns/en11_combat_integration/EN11_EVENT_CONTRACT.md](<09_development/returns/en11_combat_integration/EN11_EVENT_CONTRACT.md>) — EN11_EVENT_CONTRACT.md
+- [09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md](<09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md>) — EN11_FINAL_IMPLEMENTATION_REPORT.md
+- [09_development/returns/en11_combat_integration/EN11_MECHANIC_TEST_RESULTS.csv](<09_development/returns/en11_combat_integration/EN11_MECHANIC_TEST_RESULTS.csv>) — EN11_MECHANIC_TEST_RESULTS.csv
+- [09_development/returns/en11_combat_integration/EN11_OPEN_DECISIONS.md](<09_development/returns/en11_combat_integration/EN11_OPEN_DECISIONS.md>) — EN11_OPEN_DECISIONS.md
+- [09_development/returns/en11_combat_integration/EN11_PORTRAIT_STATE_CONTRACT.md](<09_development/returns/en11_combat_integration/EN11_PORTRAIT_STATE_CONTRACT.md>) — EN11_PORTRAIT_STATE_CONTRACT.md
+- [09_development/returns/en11_combat_integration/EN11_REGRESSION_RESULTS.tap](<09_development/returns/en11_combat_integration/EN11_REGRESSION_RESULTS.tap>) — EN11_REGRESSION_RESULTS.tap
+- [09_development/returns/en11_combat_integration/EN11_REQUIREMENT_TRACE.csv](<09_development/returns/en11_combat_integration/EN11_REQUIREMENT_TRACE.csv>) — EN11_REQUIREMENT_TRACE.csv
+- [09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md](<09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md>) — EN11_RESUME_CHECKPOINT.md
+- [09_development/returns/en11_combat_integration/EN11_RUNBOOK.md](<09_development/returns/en11_combat_integration/EN11_RUNBOOK.md>) — EN11_RUNBOOK.md
+- [09_development/returns/en11_combat_integration/EN11_SAMPLES.csv](<09_development/returns/en11_combat_integration/EN11_SAMPLES.csv>) — EN11_SAMPLES.csv
+- [09_development/returns/en11_combat_integration/EN11_SAVE_REPLAY_VALIDATION.md](<09_development/returns/en11_combat_integration/EN11_SAVE_REPLAY_VALIDATION.md>) — EN11_SAVE_REPLAY_VALIDATION.md
+- [09_development/returns/en11_combat_integration/EN11_SOURCE_PROTECTION.csv](<09_development/returns/en11_combat_integration/EN11_SOURCE_PROTECTION.csv>) — EN11_SOURCE_PROTECTION.csv
+- [09_development/returns/en11_combat_integration/EN11_TEXTURES.csv](<09_development/returns/en11_combat_integration/EN11_TEXTURES.csv>) — EN11_TEXTURES.csv
+- [09_development/returns/en11_combat_integration/EN11_WORKSTREAM_RESULTS.csv](<09_development/returns/en11_combat_integration/EN11_WORKSTREAM_RESULTS.csv>) — EN11_WORKSTREAM_RESULTS.csv
+- [09_development/returns/en11_combat_integration/ENGINE.tap](<09_development/returns/en11_combat_integration/ENGINE.tap>) — ENGINE.tap
+- [09_development/returns/en11_combat_integration/edge.json](<09_development/returns/en11_combat_integration/edge.json>) — edge.json
+- [09_development/returns/en11_combat_integration/env-package.json](<09_development/returns/en11_combat_integration/env-package.json>) — env-package.json
+- [09_development/returns/en11_combat_integration/env-pnpm-lock.yaml](<09_development/returns/en11_combat_integration/env-pnpm-lock.yaml>) — env-pnpm-lock.yaml
+- [09_development/returns/en11_combat_integration/http.json](<09_development/returns/en11_combat_integration/http.json>) — http.json
+- [09_development/returns/en11_combat_integration/offline.json](<09_development/returns/en11_combat_integration/offline.json>) — offline.json
+- [09_development/returns/en11_combat_integration/source_delta/EN11_RUNBOOK.md](<09_development/returns/en11_combat_integration/source_delta/EN11_RUNBOOK.md>) — EN11_RUNBOOK.md
+- [09_development/returns/en11_combat_integration/source_delta/dist/en11.css](<09_development/returns/en11_combat_integration/source_delta/dist/en11.css>) — en11.css
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/en11-data.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/en11-data.js>) — en11-data.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/en11-portraits.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/en11-portraits.js>) — en11-portraits.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/en11-ui.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/en11-ui.js>) — en11-ui.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-battle.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-battle.js>) — enemy-battle.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-data.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/enemy-data.js>) — enemy-data.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-battle.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-battle.js>) — reboot04-battle.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-engine.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-engine.js>) — reboot04-engine.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-relics.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-relics.js>) — reboot04-relics.js
+- [09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-transaction.js](<09_development/returns/en11_combat_integration/source_delta/dist/js/reboot04-transaction.js>) — reboot04-transaction.js
+- [09_development/returns/en11_combat_integration/source_delta/scripts/en11-assets.cjs](<09_development/returns/en11_combat_integration/source_delta/scripts/en11-assets.cjs>) — en11-assets.cjs
+- [09_development/returns/en11_combat_integration/source_delta/scripts/en11-build.py](<09_development/returns/en11_combat_integration/source_delta/scripts/en11-build.py>) — en11-build.py
+- [09_development/returns/en11_combat_integration/source_delta/scripts/en11_patch.py](<09_development/returns/en11_combat_integration/source_delta/scripts/en11_patch.py>) — en11_patch.py
+- [09_development/returns/en11_combat_integration/source_delta/scripts/reboot04-build.py](<09_development/returns/en11_combat_integration/source_delta/scripts/reboot04-build.py>) — reboot04-build.py
+- [09_development/returns/en11_combat_integration/source_delta/tests/en11-browser.cjs](<09_development/returns/en11_combat_integration/source_delta/tests/en11-browser.cjs>) — en11-browser.cjs
+- [09_development/returns/en11_combat_integration/source_delta/tests/en11-driver.cjs](<09_development/returns/en11_combat_integration/source_delta/tests/en11-driver.cjs>) — en11-driver.cjs
+- [09_development/returns/en11_combat_integration/source_delta/tests/en11-sample.cjs](<09_development/returns/en11_combat_integration/source_delta/tests/en11-sample.cjs>) — en11-sample.cjs
+- [09_development/returns/en11_combat_integration/source_delta/tests/en11-visual.cjs](<09_development/returns/en11_combat_integration/source_delta/tests/en11-visual.cjs>) — en11-visual.cjs
+- [09_development/returns/en11_combat_integration/source_delta/tests/en11.test.cjs](<09_development/returns/en11_combat_integration/source_delta/tests/en11.test.cjs>) — en11.test.cjs
+- [09_development/returns/en11_combat_integration/web.json](<09_development/returns/en11_combat_integration/web.json>) — web.json
 - [09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md](<09_development/returns/reboot03_2/AKASHA_REBOOT_03_2_IMPLEMENTATION_REPORT_MONITOR_V12.md>) — 먼빛의 항로 · REBOOT 03.2 구현 및 검수 보고서
 - [09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt](<09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_BROWSER.txt>) — FAR_LIGHT_MONITOR_V12_BROWSER.txt
 - [09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_INTEGRITY.json](<09_development/returns/reboot03_2/FAR_LIGHT_MONITOR_V12_INTEGRITY.json>) — FAR_LIGHT_MONITOR_V12_INTEGRITY.json

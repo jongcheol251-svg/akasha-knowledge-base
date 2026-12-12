@@ -15,3 +15,7 @@
 ## EN 적 콘텐츠 · 2026-12-12
 
 [기술 이관 및 재개](08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md) · [검수](08_roadmap/enemy_content/EN-10/EN_VALIDATION.md) · [미결](08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md). 이전 제작 중 표기는 역사 상태다. 제작 보고 318장 실물 확인, 배포 미등록. §74 명칭 정정·EN5 마감·호흡 V04 우선. 로컬 ECI01과 EN 연구 66종 및 조우 83개를 구별한다. W11 차단 유지.
+
+## EN-11 전투 통합 개발 후보
+
+[EN 연구 자료](08_roadmap/enemy_content/EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv) · [실제 구현 및 검수](09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md) · [재개 지점](09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md). 83개 연구 조우를 시험실에서 실행했다. 개별 기믹·저장 크기·배치 검토가 남아 EN-11은 PARTIAL, W11은 BLOCKED다. EN-10 당시 실측과 승인 이력을 보존한다.

@@ -1,0 +1,113 @@
+﻿case,scope,assertion,actual,seed,source,evidence
+T001,catalog,"EN11 registry 35 + 31, 83 layouts, 318 states",PASS,241202,tests/en11.test.cjs,ENGINE.tap #1
+T002,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #2
+T003,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #3
+T004,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #4
+T005,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #5
+T006,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #6
+T007,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N06",PASS,241202,tests/en11.test.cjs,ENGINE.tap #7
+T008,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N07",PASS,241202,tests/en11.test.cjs,ENGINE.tap #8
+T009,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N08",PASS,241202,tests/en11.test.cjs,ENGINE.tap #9
+T010,layout+roundtrip,"EN11 layout, intent, first turn and restore L-N09",PASS,241202,tests/en11.test.cjs,ENGINE.tap #10
+T011,layout+roundtrip,"EN11 layout, intent, first turn and restore L-E01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #11
+T012,layout+roundtrip,"EN11 layout, intent, first turn and restore L-E02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #12
+T013,layout+roundtrip,"EN11 layout, intent, first turn and restore L-E03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #13
+T014,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #14
+T015,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #15
+T016,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #16
+T017,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #17
+T018,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #18
+T019,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B03/M04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #19
+T020,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B04/M05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #20
+T021,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B04/M06",PASS,241202,tests/en11.test.cjs,ENGINE.tap #21
+T022,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B04/M07",PASS,241202,tests/en11.test.cjs,ENGINE.tap #22
+T023,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B02/M01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #23
+T024,layout+roundtrip,"EN11 layout, intent, first turn and restore L-B02/M02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #24
+T025,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #25
+T026,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #26
+T027,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #27
+T028,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #28
+T029,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #29
+T030,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N06",PASS,241202,tests/en11.test.cjs,ENGINE.tap #30
+T031,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N07",PASS,241202,tests/en11.test.cjs,ENGINE.tap #31
+T032,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N08",PASS,241202,tests/en11.test.cjs,ENGINE.tap #32
+T033,layout+roundtrip,"EN11 layout, intent, first turn and restore H-N09",PASS,241202,tests/en11.test.cjs,ENGINE.tap #33
+T034,layout+roundtrip,"EN11 layout, intent, first turn and restore H-E01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #34
+T035,layout+roundtrip,"EN11 layout, intent, first turn and restore H-E02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #35
+T036,layout+roundtrip,"EN11 layout, intent, first turn and restore H-E03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #36
+T037,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #37
+T038,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #38
+T039,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #39
+T040,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #40
+T041,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #41
+T042,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B02/M01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #42
+T043,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B02/M02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #43
+T044,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B02/M03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #44
+T045,layout+roundtrip,"EN11 layout, intent, first turn and restore H-B05/M01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #45
+T046,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #46
+T047,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #47
+T048,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #48
+T049,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #49
+T050,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #50
+T051,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N06",PASS,241202,tests/en11.test.cjs,ENGINE.tap #51
+T052,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N07",PASS,241202,tests/en11.test.cjs,ENGINE.tap #52
+T053,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N08",PASS,241202,tests/en11.test.cjs,ENGINE.tap #53
+T054,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-N09",PASS,241202,tests/en11.test.cjs,ENGINE.tap #54
+T055,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-E01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #55
+T056,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-E02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #56
+T057,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-E03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #57
+T058,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #58
+T059,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B02",PASS,241202,tests/en11.test.cjs,ENGINE.tap #59
+T060,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B03",PASS,241202,tests/en11.test.cjs,ENGINE.tap #60
+T061,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B04",PASS,241202,tests/en11.test.cjs,ENGINE.tap #61
+T062,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B05",PASS,241202,tests/en11.test.cjs,ENGINE.tap #62
+T063,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B02/M08",PASS,241202,tests/en11.test.cjs,ENGINE.tap #63
+T064,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B02/M09",PASS,241202,tests/en11.test.cjs,ENGINE.tap #64
+T065,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B02/M10",PASS,241202,tests/en11.test.cjs,ENGINE.tap #65
+T066,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B01/M01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #66
+T067,layout+roundtrip,"EN11 layout, intent, first turn and restore Q-B04/M01",PASS,241202,tests/en11.test.cjs,ENGINE.tap #67
+T068,focused,EN11 M02 0/0/false,PASS,241202,tests/en11.test.cjs,ENGINE.tap #68
+T069,focused,EN11 M02 10/0/false,PASS,241202,tests/en11.test.cjs,ENGINE.tap #69
+T070,focused,EN11 M02 11/0/false,PASS,241202,tests/en11.test.cjs,ENGINE.tap #70
+T071,focused,EN11 M02 0/11/true,PASS,241202,tests/en11.test.cjs,ENGINE.tap #71
+T072,focused,EN11 M02 0/11/false,PASS,241202,tests/en11.test.cjs,ENGINE.tap #72
+T073,focused,EN11 M02 6/5/false,PASS,241202,tests/en11.test.cjs,ENGINE.tap #73
+T074,focused,EN11 M02 6/5/true,PASS,241202,tests/en11.test.cjs,ENGINE.tap #74
+T075,focused,EN11 M02 11/0/true,PASS,241202,tests/en11.test.cjs,ENGINE.tap #75
+T076,focused,"EN11 M02 destroyed, nonrecursive and no reverse counter",PASS,241202,tests/en11.test.cjs,ENGINE.tap #76
+T077,focused,EN11 M02 indirect does not trigger counter,PASS,241202,tests/en11.test.cjs,ENGINE.tap #77
+T078,focused,EN11 VX06 cap floor,PASS,241202,tests/en11.test.cjs,ENGINE.tap #78
+T079,focused,EN11 VX06 cap ceil,PASS,241202,tests/en11.test.cjs,ENGINE.tap #79
+T080,focused,EN11 VX06 indirect shares cap and cannot trigger twice,PASS,241202,tests/en11.test.cjs,ENGINE.tap #80
+T081,focused,"EN11 VX12 burning sacrifice bypasses enemyKilled, wildfire, S17 and Louis",PASS,241202,tests/en11.test.cjs,ENGINE.tap #81
+T082,focused,"EN11 VX12 real card kill with S17 and Louis, final settlement once",PASS,241202,tests/en11.test.cjs,ENGINE.tap #82
+T083,focused,"EN11 VX01 V04 consecutive exemption, rejection separate from end",PASS,241202,tests/en11.test.cjs,ENGINE.tap #83
+T084,focused,"EN11 VX02 captive lock, jail KO and solo fallback",PASS,241202,tests/en11.test.cjs,ENGINE.tap #84
+T085,focused,"EN11 VX03 escape and boss kill same reward key, no synthetic KO",PASS,241202,tests/en11.test.cjs,ENGINE.tap #85
+T086,focused,EN11 VX04 mandatory choice restore and duplicate rejection,PASS,241202,tests/en11.test.cjs,ENGINE.tap #86
+T087,focused,EN11 VX05 maintenance replaces action without consuming slot,PASS,241202,tests/en11.test.cjs,ENGINE.tap #87
+T088,focused,EN11 VX08 refuge excludes only protected single target,PASS,241202,tests/en11.test.cjs,ENGINE.tap #88
+T089,focused,EN11 VX09 full production consumes three without kill,PASS,241202,tests/en11.test.cjs,ENGINE.tap #89
+T090,focused,EN11 VX11 mask permutation and reveal,PASS,241202,tests/en11.test.cjs,ENGINE.tap #90
+T091,focused,EN11 VX13 alternating slots never imply prior effects,PASS,241202,tests/en11.test.cjs,ENGINE.tap #91
+T092,focused,EN11 portrait persistent variants and all 8 independent part masks,PASS,241202,tests/en11.test.cjs,ENGINE.tap #92
+T093,focused,EN11 VX07 command order and guard-only qualification,PASS,241202,tests/en11.test.cjs,ENGINE.tap #93
+T094,focused,EN11 VX10 collapse removes only first qualified attacker locks,PASS,241202,tests/en11.test.cjs,ENGINE.tap #94
+T095,focused,EN11 VX10 no free play on synthetic full hand of ten retained locks,PASS,241202,tests/en11.test.cjs,ENGINE.tap #95
+T096,focused,EN11 VX14 real part death and life-link HP exactly once,PASS,241202,tests/en11.test.cjs,ENGINE.tap #96
+T097,focused,EN11 VX14 all zones permanently gone until settlement,PASS,241202,tests/en11.test.cjs,ENGINE.tap #97
+T098,focused,EN11 guard is not a kill and critical release is delayed,PASS,241202,tests/en11.test.cjs,ENGINE.tap #98
+T099,focused,"EN11 direct area move costs AP once, no card, throw rollback",PASS,241202,tests/en11.test.cjs,ENGINE.tap #99
+T100,focused,EN11 seed and root maturity use owner pile and stable card id,PASS,241202,tests/en11.test.cjs,ENGINE.tap #100
+T101,focused,EN11 repeated growth and solo equipment fallback,PASS,241202,tests/en11.test.cjs,ENGINE.tap #101
+T102,focused,"EN11 actual link 50 percent, no recursive transfer",PASS,241202,tests/en11.test.cjs,ENGINE.tap #102
+T103,focused,"EN11 persistent enrollment: malformed ordering, quota or oxygen rejected",PASS,241202,tests/en11.test.cjs,ENGINE.tap #103
+T104,focused,EN11 full-slot refusal and action replacement after real KO,PASS,241202,tests/en11.test.cjs,ENGINE.tap #104
+T105,focused,"EN11 quota exhausted before and after stun, no expansion if killed",PASS,241202,tests/en11.test.cjs,ENGINE.tap #105
+T106,focused,EN11 M02 weak positive attack and hit counter independent,PASS,241202,tests/en11.test.cjs,ENGINE.tap #106
+T107,focused,EN11 M02 calculated zero never triggers,PASS,241202,tests/en11.test.cjs,ENGINE.tap #107
+T108,focused,EN11 H-E01 separate strength 0/1/2 variants at next shared turn,PASS,241202,tests/en11.test.cjs,ENGINE.tap #108
+T109,focused,"EN11 Q-E01 saturation grants two extra hits, then exhaustion",PASS,241202,tests/en11.test.cjs,ENGINE.tap #109
+T110,focused,EN11 H-E02 and S17 part exclusions preserve old engine keys,PASS,241202,tests/en11.test.cjs,ENGINE.tap #110
+T111,focused,EN11 Q-N03 guard cancels second blow,PASS,241202,tests/en11.test.cjs,ENGINE.tap #111
+T112,focused,"EN11 direct loss only versus mist, no preview disclosure, public reveal on action",PASS,241202,tests/en11.test.cjs,ENGINE.tap #112
