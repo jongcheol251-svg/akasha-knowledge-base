@@ -1,0 +1,8 @@
+BASE overlap 0
+A 14481 overlap 0
+B 7632 overlap 0
+C 5855 overlap 0
+AB 14481 7632 overlap 3989
+AC 14481 5855 overlap 3069
+BC 7632 5855 overlap 2111
+ABC 14481 7632 5855 overlap 5793

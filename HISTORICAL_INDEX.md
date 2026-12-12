@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## HISTORICAL (813)
+## HISTORICAL (882)
 
 - [01_canon/original/귀 황국.pages.txt](<01_canon/original/귀 황국.pages.txt>) — 귀 황국.pdf 페이지별 텍스트
 - [01_canon/original/난쟁이.pages.txt](<01_canon/original/난쟁이.pages.txt>) — 난쟁이.pdf 페이지별 텍스트
@@ -719,6 +719,75 @@
 - [08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_B_COMPARE.md](<08_roadmap/REBOOT_04_R_R2_REVIEW_ROUND2_B_COMPARE.md>) — AKASHA PROJECT — R2 추가 독립 평가 B
 - [08_roadmap/REBOOT_04_R_R2_ROUND2_SYNTHESIS_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R2_ROUND2_SYNTHESIS_DRAFT_V01.md>) — REBOOT 04-R R2 — 2차 독립 비교평가 종합 및 최종 마감 제안 v0.1
 - [08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_DESCRIPTION_AUDIT_DRAFT_V01.md>) — REBOOT 04-R R6-3 — 유물 109종 효과 설명문 정합성 검토안 v0.1
+- [08_roadmap/enemy_content/EN-0/DOCUMENT_MANIFEST_V01.json](<08_roadmap/enemy_content/EN-0/DOCUMENT_MANIFEST_V01.json>) — DOCUMENT_MANIFEST_V01.json
+- [08_roadmap/enemy_content/EN-1/DOCUMENT_MANIFEST_V01.json](<08_roadmap/enemy_content/EN-1/DOCUMENT_MANIFEST_V01.json>) — DOCUMENT_MANIFEST_V01.json
+- [08_roadmap/enemy_content/EN-10/engine.log](<08_roadmap/enemy_content/EN-10/engine.log>) — engine.log
+- [08_roadmap/enemy_content/EN-2/DOCUMENT_MANIFEST_V01.json](<08_roadmap/enemy_content/EN-2/DOCUMENT_MANIFEST_V01.json>) — DOCUMENT_MANIFEST_V01.json
+- [08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V01.csv](<08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V01.csv>) — EN2E_ENEMY_NAMING_CANDIDATES_V01.csv
+- [08_roadmap/enemy_content/EN-3/DOCUMENT_MANIFEST_V01.json](<08_roadmap/enemy_content/EN-3/DOCUMENT_MANIFEST_V01.json>) — DOCUMENT_MANIFEST_V01.json
+- [08_roadmap/enemy_content/EN-4/DOCUMENT_MANIFEST_V01.json](<08_roadmap/enemy_content/EN-4/DOCUMENT_MANIFEST_V01.json>) — DOCUMENT_MANIFEST_V01.json
+- [08_roadmap/enemy_content/EN-5/DOCUMENT_MANIFEST_V01.json](<08_roadmap/enemy_content/EN-5/DOCUMENT_MANIFEST_V01.json>) — DOCUMENT_MANIFEST_V01.json
+- [08_roadmap/enemy_content/EN-8/H_B01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_B01_PROMPTS_V01.md>) — H_B01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_B02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_B02_PROMPTS_V01.md>) — H_B02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_B03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_B03_PROMPTS_V01.md>) — H_B03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_B04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_B04_PROMPTS_V01.md>) — H_B04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_B05_M01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_B05_M01_PROMPTS_V01.md>) — H_B05_M01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_B05_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_B05_PROMPTS_V01.md>) — H_B05_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_E01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_E01_PROMPTS_V01.md>) — H_E01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_E02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_E02_PROMPTS_V01.md>) — H_E02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_E03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_E03_PROMPTS_V01.md>) — H_E03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N01_PROMPTS_V01.md>) — H_N01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N02_PROMPTS_V01.md>) — H_N02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N03_PROMPTS_V01.md>) — H_N03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N04_PROMPTS_V01.md>) — H_N04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N05_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N05_PROMPTS_V01.md>) — H_N05_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N06_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N06_PROMPTS_V01.md>) — H_N06_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N07_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N07_PROMPTS_V01.md>) — H_N07_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N08_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N08_PROMPTS_V01.md>) — H_N08_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/H_N09_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/H_N09_PROMPTS_V01.md>) — H_N09_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B01_PROMPTS_V01.md>) — L_B01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B02_MINION_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B02_MINION_PROMPTS_V01.md>) — L_B02_MINION_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B02_PROMPTS_V01.md>) — L_B02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B03_M04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B03_M04_PROMPTS_V01.md>) — L_B03_M04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B03_PROMPTS_V01.md>) — L_B03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B04_MINION_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B04_MINION_PROMPTS_V01.md>) — L_B04_MINION_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B04_PROMPTS_V01.md>) — L_B04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_B05_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_B05_PROMPTS_V01.md>) — L_B05_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_E01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_E01_PROMPTS_V01.md>) — L_E01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_E02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_E02_PROMPTS_V01.md>) — L_E02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_E03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_E03_PROMPTS_V01.md>) — L_E03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N01_BASE_PROMPT_V01.md](<08_roadmap/enemy_content/EN-8/L_N01_BASE_PROMPT_V01.md>) — L_N01_BASE_PROMPT_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N02_BASE_PROMPT_V01.md](<08_roadmap/enemy_content/EN-8/L_N02_BASE_PROMPT_V01.md>) — L_N02_BASE_PROMPT_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N03_BASE_PROMPT_V01.md](<08_roadmap/enemy_content/EN-8/L_N03_BASE_PROMPT_V01.md>) — L_N03_BASE_PROMPT_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_N04_PROMPTS_V01.md>) — L_N04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N05_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_N05_PROMPTS_V01.md>) — L_N05_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N06_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_N06_PROMPTS_V01.md>) — L_N06_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N07_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_N07_PROMPTS_V01.md>) — L_N07_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N08_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_N08_PROMPTS_V01.md>) — L_N08_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/L_N09_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/L_N09_PROMPTS_V01.md>) — L_N09_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B01_M01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B01_M01_PROMPTS_V01.md>) — Q_B01_M01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B01_PROMPTS_V01.md>) — Q_B01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B02_M08_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B02_M08_PROMPTS_V01.md>) — Q_B02_M08_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B02_M09_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B02_M09_PROMPTS_V01.md>) — Q_B02_M09_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B02_M10_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B02_M10_PROMPTS_V01.md>) — Q_B02_M10_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B02_PROMPTS_V01.md>) — Q_B02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B03_PROMPTS_V01.md>) — Q_B03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B04_M01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B04_M01_PROMPTS_V01.md>) — Q_B04_M01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B04_PROMPTS_V01.md>) — Q_B04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_B05_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_B05_PROMPTS_V01.md>) — Q_B05_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_E01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_E01_PROMPTS_V01.md>) — Q_E01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_E02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_E02_PROMPTS_V01.md>) — Q_E02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_E03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_E03_PROMPTS_V01.md>) — Q_E03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N01_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N01_PROMPTS_V01.md>) — Q_N01_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N02_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N02_PROMPTS_V01.md>) — Q_N02_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N03_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N03_PROMPTS_V01.md>) — Q_N03_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N04_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N04_PROMPTS_V01.md>) — Q_N04_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N05_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N05_PROMPTS_V01.md>) — Q_N05_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N06_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N06_PROMPTS_V01.md>) — Q_N06_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N07_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N07_PROMPTS_V01.md>) — Q_N07_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N08_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N08_PROMPTS_V01.md>) — Q_N08_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN-8/Q_N09_PROMPTS_V01.md](<08_roadmap/enemy_content/EN-8/Q_N09_PROMPTS_V01.md>) — Q_N09_PROMPTS_V01.md
+- [08_roadmap/enemy_content/EN_CHATGPT_HANDOFF_V01.md](<08_roadmap/enemy_content/EN_CHATGPT_HANDOFF_V01.md>) — EN_CHATGPT_HANDOFF_V01.md
 - [09_development/CODEX_CONTENT_DELTA.md](<09_development/CODEX_CONTENT_DELTA.md>) — Codex 동기화 준비 메모 — 체크포인트 (착수 지시 아님)
 - [09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md](<09_development/checkpoint/CODEX_IMPLEMENTATION_DIRECTIVE_v1.2_FAR_LIGHT.md>) — CODEX IMPLEMENTATION DIRECTIVE — FAR LIGHT v1.2
 - [09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md](<09_development/checkpoint/CODEX_REBOOT_03_2_MONITOR_V12_DIRECTIVE.md>) — REBOOT 03.2 — TYPOGRAPHY & PLANET INTRODUCTION

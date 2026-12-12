@@ -1,0 +1,210 @@
+[
+  {
+    "mode": "partKO",
+    "bossLoss": 0,
+    "agentLoss": 0,
+    "log": [
+      {
+        "id": 34,
+        "parent": 33,
+        "at": "attackHit",
+        "turn": 1,
+        "phase": "party",
+        "source": "probe-agent-1",
+        "owner": "probe-agent-1",
+        "origin": "card:common_heavy_strike",
+        "target": "enemy-1",
+        "amount": 11,
+        "pierced": 0,
+        "blockAbsorbed": 11,
+        "afterglowAbsorbed": 0,
+        "hpLost": 0,
+        "calculated": 11,
+        "overkill": 0
+      }
+    ]
+  },
+  {
+    "mode": "glow",
+    "bossLoss": 0,
+    "agentLoss": 3,
+    "log": [
+      {
+        "id": 23,
+        "parent": 22,
+        "at": "attackHit",
+        "turn": 1,
+        "phase": "party",
+        "source": "probe-agent-1",
+        "owner": "probe-agent-1",
+        "origin": "card:common_heavy_strike",
+        "target": "enemy-1",
+        "amount": 11,
+        "pierced": 0,
+        "blockAbsorbed": 0,
+        "afterglowAbsorbed": 11,
+        "hpLost": 0,
+        "calculated": 11,
+        "overkill": 0
+      },
+      {
+        "id": 26,
+        "parent": null,
+        "at": "hpLost",
+        "turn": 1,
+        "phase": "party",
+        "source": "enemy-1",
+        "owner": "enemy-1",
+        "origin": "enemy:diver-counter",
+        "target": "probe-agent-1",
+        "amount": 3,
+        "damageType": "indirect"
+      },
+      {
+        "id": 27,
+        "parent": null,
+        "at": "enemyEffect",
+        "turn": 1,
+        "phase": "party",
+        "source": "enemy-1",
+        "owner": "enemy-1",
+        "origin": "enemy:diver-counter",
+        "target": "probe-agent-1",
+        "mechanic": "diver-counter",
+        "amount": 3,
+        "life": 1
+      }
+    ]
+  },
+  {
+    "mode": "mixed",
+    "bossLoss": 0,
+    "agentLoss": 3,
+    "log": [
+      {
+        "id": 23,
+        "parent": 22,
+        "at": "attackHit",
+        "turn": 1,
+        "phase": "party",
+        "source": "probe-agent-1",
+        "owner": "probe-agent-1",
+        "origin": "card:common_heavy_strike",
+        "target": "enemy-1",
+        "amount": 11,
+        "pierced": 0,
+        "blockAbsorbed": 6,
+        "afterglowAbsorbed": 5,
+        "hpLost": 0,
+        "calculated": 11,
+        "overkill": 0
+      },
+      {
+        "id": 28,
+        "parent": null,
+        "at": "hpLost",
+        "turn": 1,
+        "phase": "party",
+        "source": "enemy-1",
+        "owner": "enemy-1",
+        "origin": "enemy:diver-counter",
+        "target": "probe-agent-1",
+        "amount": 3,
+        "damageType": "indirect"
+      },
+      {
+        "id": 29,
+        "parent": null,
+        "at": "enemyEffect",
+        "turn": 1,
+        "phase": "party",
+        "source": "enemy-1",
+        "owner": "enemy-1",
+        "origin": "enemy:diver-counter",
+        "target": "probe-agent-1",
+        "mechanic": "diver-counter",
+        "amount": 3,
+        "life": 1
+      }
+    ]
+  },
+  {
+    "mode": "reverse",
+    "bossLoss": 0,
+    "agentLoss": 0,
+    "log": [
+      {
+        "id": 37,
+        "parent": null,
+        "at": "enemyEffect",
+        "turn": 1,
+        "phase": 1,
+        "source": "enemy-1",
+        "owner": "enemy-1",
+        "origin": "enemy-action",
+        "target": "probe-agent-2",
+        "mechanic": "action",
+        "amount": 0,
+        "life": 1,
+        "action": "attack",
+        "chosen": null
+      },
+      {
+        "id": 38,
+        "parent": 37,
+        "at": "attackHit",
+        "turn": 1,
+        "phase": "enemy",
+        "source": "enemy-1",
+        "owner": "enemy-1",
+        "origin": "enemy-action",
+        "target": "probe-agent-2",
+        "amount": 18,
+        "pierced": 0,
+        "blockAbsorbed": 18,
+        "afterglowAbsorbed": 0,
+        "hpLost": 0,
+        "calculated": 18,
+        "overkill": 0
+      }
+    ]
+  },
+  {
+    "mode": "cap",
+    "bossLoss": 8,
+    "agentLoss": 0,
+    "log": [
+      {
+        "id": 20,
+        "parent": 19,
+        "at": "attackHit",
+        "turn": 1,
+        "phase": "party",
+        "source": "probe-agent-1",
+        "owner": "probe-agent-1",
+        "origin": "card:common_heavy_strike",
+        "target": "enemy-1",
+        "amount": 8,
+        "pierced": 0,
+        "blockAbsorbed": 0,
+        "afterglowAbsorbed": 0,
+        "hpLost": 8,
+        "calculated": 8,
+        "overkill": 0
+      },
+      {
+        "id": 23,
+        "parent": 19,
+        "at": "hpLost",
+        "turn": 1,
+        "phase": "party",
+        "source": "probe-agent-1",
+        "owner": "probe-agent-1",
+        "origin": "card:common_heavy_strike",
+        "target": "enemy-1",
+        "amount": 8,
+        "damageType": "attack"
+      }
+    ]
+  }
+]

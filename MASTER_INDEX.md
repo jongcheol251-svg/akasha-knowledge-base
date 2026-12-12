@@ -4,7 +4,7 @@
 
 [전체 문서 ID](MASTER_INDEX.json) · [파일별 분류 근거](FILE_CLASSIFICATION_MANIFEST.csv) · [현행 색인](MASTER_INDEX.md) · [역사 색인](HISTORICAL_INDEX.md)
 
-## ACTIVE (260)
+## ACTIVE (269)
 
 - [.gitattributes](<.gitattributes>) — .gitattributes
 - [01_canon/AKASHA_MASTER_CANON.md](<01_canon/AKASHA_MASTER_CANON.md>) — 최신 확정 세계관 및 서사 (창작자 전용, 스포일러)
@@ -99,6 +99,15 @@
 - [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04.csv>) — REBOOT_04_R_R6_RELIC_ASSET_REGISTRY_APPROVED_V04
 - [08_roadmap/RESUME.md](<08_roadmap/RESUME.md>) — 새 ChatGPT 채팅용 재개 지시서 — 04-G
 - [08_roadmap/TASK_CONTEXT_GUIDE.md](<08_roadmap/TASK_CONTEXT_GUIDE.md>) — 작업별 선택 열람
+- [08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md](<08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md>) — EN_INTEGRATION_REPORT.md
+- [08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md](<08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md>) — EN_OPEN_DECISIONS.md
+- [08_roadmap/enemy_content/EN-10/EN_PORTRAIT_STATE_CONTRACT.md](<08_roadmap/enemy_content/EN-10/EN_PORTRAIT_STATE_CONTRACT.md>) — EN_PORTRAIT_STATE_CONTRACT.md
+- [08_roadmap/enemy_content/EN-10/EN_VALIDATION.md](<08_roadmap/enemy_content/EN-10/EN_VALIDATION.md>) — EN_VALIDATION.md
+- [08_roadmap/enemy_content/EN-2/EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md](<08_roadmap/enemy_content/EN-2/EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md>) — EN2E_DIRECTOR_NAMING_OVERRIDE_V02.md
+- [08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V02.csv](<08_roadmap/enemy_content/EN-2/EN2E_ENEMY_NAMING_CANDIDATES_V02.csv>) — EN2E_ENEMY_NAMING_CANDIDATES_V02.csv
+- [08_roadmap/enemy_content/EN-9/EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md](<08_roadmap/enemy_content/EN-9/EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md>) — EN9_CODEX_COMBAT_CONTENT_HANDOFF_V01.md
+- [08_roadmap/enemy_content/EN-9/EN9_ENEMY_DEFINITION_CROSSWALK_V01.md](<08_roadmap/enemy_content/EN-9/EN9_ENEMY_DEFINITION_CROSSWALK_V01.md>) — EN9_ENEMY_DEFINITION_CROSSWALK_V01.md
+- [08_roadmap/enemy_content/EN_PROGRESS_CHECKPOINT_V01.md](<08_roadmap/enemy_content/EN_PROGRESS_CHECKPOINT_V01.md>) — EN_PROGRESS_CHECKPOINT_V01.md
 - [09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md](<09_development/returns/RELIC_ASSET_REPOSITORY_REGISTRATION_REPORT_V01.md>) — 유물 저장소 등록 보고서 v0.1
 - [09_development/returns/reboot04_g2/G1_KB_REGISTRATION_VALIDATION_V01.json](<09_development/returns/reboot04_g2/G1_KB_REGISTRATION_VALIDATION_V01.json>) — G1_KB_REGISTRATION_VALIDATION_V01.json
 - [09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv](<09_development/returns/reboot04_g2/G2_CARD_VARIANT_MAPPING_V01.csv>) — G2_CARD_VARIANT_MAPPING_V01.csv
@@ -267,7 +276,7 @@
 - [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (254)
+## ACTIVE_DEPENDENCY (367)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -435,6 +444,119 @@
 - [08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_RELIC_ASSET_DESIGN_DRAFT_V01.md>) — REBOOT 04-R R6-4 — 유물 외형·NovelAI 제작 및 자산화 검토안 v0.1
 - [08_roadmap/REBOOT_04_R_R6_RELIC_NAME_REVIEW_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_RELIC_NAME_REVIEW_DRAFT_V01.md>) — REBOOT 04-R R6-4 유물 명칭 개선 검토안 v0.1
 - [08_roadmap/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_DRAFT_V01.md](<08_roadmap/REBOOT_04_R_R6_VISUAL_NAMES_AND_GROUP_MERGE_DRAFT_V01.md>) — REBOOT 04-R R6-4 — 실물 기준 명칭 및 분류 통합 검토안
+- [08_roadmap/enemy_content/EN-0/README.md](<08_roadmap/enemy_content/EN-0/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-1/EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md](<08_roadmap/enemy_content/EN-1/EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md>) — EN1A_PLANET_ECOLOGY_COMBAT_DIRECTION_V01.md
+- [08_roadmap/enemy_content/EN-1/EN1B_PLANET_ALLOCATION_ROSTER_V01.md](<08_roadmap/enemy_content/EN-1/EN1B_PLANET_ALLOCATION_ROSTER_V01.md>) — EN1B_PLANET_ALLOCATION_ROSTER_V01.md
+- [08_roadmap/enemy_content/EN-1/EN1C_BENCHMARK_RESEARCH_V01.md](<08_roadmap/enemy_content/EN-1/EN1C_BENCHMARK_RESEARCH_V01.md>) — EN1C_BENCHMARK_RESEARCH_V01.md
+- [08_roadmap/enemy_content/EN-1/EN1C_BOSS_EXPERIENCE_MATRIX_V01.md](<08_roadmap/enemy_content/EN-1/EN1C_BOSS_EXPERIENCE_MATRIX_V01.md>) — EN1C_BOSS_EXPERIENCE_MATRIX_V01.md
+- [08_roadmap/enemy_content/EN-1/EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md](<08_roadmap/enemy_content/EN-1/EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md>) — EN1D_ENCOUNTER_EXPLORATION_INTEGRATION_V01.md
+- [08_roadmap/enemy_content/EN-1/README.md](<08_roadmap/enemy_content/EN-1/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-10/ABSORB.json](<08_roadmap/enemy_content/EN-10/ABSORB.json>) — ABSORB.json
+- [08_roadmap/enemy_content/EN-10/BOUNDARIES.json](<08_roadmap/enemy_content/EN-10/BOUNDARIES.json>) — BOUNDARIES.json
+- [08_roadmap/enemy_content/EN-10/ECI01_DIRECT.json](<08_roadmap/enemy_content/EN-10/ECI01_DIRECT.json>) — ECI01_DIRECT.json
+- [08_roadmap/enemy_content/EN-10/EN_ASSET_INVENTORY.csv](<08_roadmap/enemy_content/EN-10/EN_ASSET_INVENTORY.csv>) — EN_ASSET_INVENTORY.csv
+- [08_roadmap/enemy_content/EN-10/EN_DETAIL_LOCATORS.csv](<08_roadmap/enemy_content/EN-10/EN_DETAIL_LOCATORS.csv>) — EN_DETAIL_LOCATORS.csv
+- [08_roadmap/enemy_content/EN-10/EN_ENCOUNTER_VALIDATION_RESULTS.csv](<08_roadmap/enemy_content/EN-10/EN_ENCOUNTER_VALIDATION_RESULTS.csv>) — EN_ENCOUNTER_VALIDATION_RESULTS.csv
+- [08_roadmap/enemy_content/EN-10/EN_ENEMY_ID_NAME_MAPPING.csv](<08_roadmap/enemy_content/EN-10/EN_ENEMY_ID_NAME_MAPPING.csv>) — EN_ENEMY_ID_NAME_MAPPING.csv
+- [08_roadmap/enemy_content/EN-10/EN_LOCAL_BUILD.csv](<08_roadmap/enemy_content/EN-10/EN_LOCAL_BUILD.csv>) — EN_LOCAL_BUILD.csv
+- [08_roadmap/enemy_content/EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv](<08_roadmap/enemy_content/EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv>) — EN_MECHANIC_IMPLEMENTATION_TRACE.csv
+- [08_roadmap/enemy_content/EN-10/EN_REFERENCE_REVIEW.csv](<08_roadmap/enemy_content/EN-10/EN_REFERENCE_REVIEW.csv>) — EN_REFERENCE_REVIEW.csv
+- [08_roadmap/enemy_content/EN-10/EN_SOURCE_PROTECTION.csv](<08_roadmap/enemy_content/EN-10/EN_SOURCE_PROTECTION.csv>) — EN_SOURCE_PROTECTION.csv
+- [08_roadmap/enemy_content/EN-10/EN_TEST_LINKS.csv](<08_roadmap/enemy_content/EN-10/EN_TEST_LINKS.csv>) — EN_TEST_LINKS.csv
+- [08_roadmap/enemy_content/EN-10/M02.json](<08_roadmap/enemy_content/EN-10/M02.json>) — M02.json
+- [08_roadmap/enemy_content/EN-10/REGRESSION.tap](<08_roadmap/enemy_content/EN-10/REGRESSION.tap>) — REGRESSION.tap
+- [08_roadmap/enemy_content/EN-10/REVIEW.tap](<08_roadmap/enemy_content/EN-10/REVIEW.tap>) — REVIEW.tap
+- [08_roadmap/enemy_content/EN-10/map.py](<08_roadmap/enemy_content/EN-10/map.py>) — map.py
+- [08_roadmap/enemy_content/EN-10/probe.cjs](<08_roadmap/enemy_content/EN-10/probe.cjs>) — probe.cjs
+- [08_roadmap/enemy_content/EN-10/qc.py](<08_roadmap/enemy_content/EN-10/qc.py>) — qc.py
+- [08_roadmap/enemy_content/EN-10/review.test.cjs](<08_roadmap/enemy_content/EN-10/review.test.cjs>) — review.test.cjs
+- [08_roadmap/enemy_content/EN-10/zones.txt](<08_roadmap/enemy_content/EN-10/zones.txt>) — zones.txt
+- [08_roadmap/enemy_content/EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md](<08_roadmap/enemy_content/EN-2/EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md>) — EL04_COGNITIVE_LOCK_COUNTERPLAY_IDEA_V01.md
+- [08_roadmap/enemy_content/EN-2/EN2A_NORMAL_IDENTITY_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-2/EN2A_NORMAL_IDENTITY_REDESIGN_V01.md>) — EN2A_NORMAL_IDENTITY_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-2/EN2B_ELITE_IDENTITY_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-2/EN2B_ELITE_IDENTITY_REDESIGN_V01.md>) — EN2B_ELITE_IDENTITY_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-2/EN2C_BOSS_IDENTITY_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-2/EN2C_BOSS_IDENTITY_REDESIGN_V01.md>) — EN2C_BOSS_IDENTITY_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-2/EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-2/EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md>) — EN2D_MINION_PART_IDENTITY_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-2/EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md](<08_roadmap/enemy_content/EN-2/EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md>) — EN2E_NAMING_AND_IDENTITY_REVIEW_V01.md
+- [08_roadmap/enemy_content/EN-2/README.md](<08_roadmap/enemy_content/EN-2/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-3/EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md](<08_roadmap/enemy_content/EN-3/EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md>) — EL01_DAMAGE_LIMIT_DIRECTOR_OVERRIDE_V02.md
+- [08_roadmap/enemy_content/EN-3/EN3A_NORMAL_MECHANIC_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-3/EN3A_NORMAL_MECHANIC_REDESIGN_V01.md>) — EN3A_NORMAL_MECHANIC_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3B_ELITE_MECHANIC_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-3/EN3B_ELITE_MECHANIC_REDESIGN_V01.md>) — EN3B_ELITE_MECHANIC_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3C_BOSS_MECHANIC_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-3/EN3C_BOSS_MECHANIC_REDESIGN_V01.md>) — EN3C_BOSS_MECHANIC_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md](<08_roadmap/enemy_content/EN-3/EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md>) — EN3D_MINION_PART_MECHANIC_REDESIGN_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md](<08_roadmap/enemy_content/EN-3/EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md>) — EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md](<08_roadmap/enemy_content/EN-3/EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md>) — EN3E_MECHANIC_INTEGRATION_REVIEW_DRAFT_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md](<08_roadmap/enemy_content/EN-3/EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md>) — EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3E_P1_FINAL_RECOMMENDATIONS_V01.md](<08_roadmap/enemy_content/EN-3/EN3E_P1_FINAL_RECOMMENDATIONS_V01.md>) — EN3E_P1_FINAL_RECOMMENDATIONS_V01.md
+- [08_roadmap/enemy_content/EN-3/EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md](<08_roadmap/enemy_content/EN-3/EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md>) — EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md
+- [08_roadmap/enemy_content/EN-3/README.md](<08_roadmap/enemy_content/EN-3/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-4/EN4A_LUANA_NORMAL_ENEMIES_V01.md](<08_roadmap/enemy_content/EN-4/EN4A_LUANA_NORMAL_ENEMIES_V01.md>) — EN4A_LUANA_NORMAL_ENEMIES_V01.md
+- [08_roadmap/enemy_content/EN-4/EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md](<08_roadmap/enemy_content/EN-4/EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md>) — EN4B_HAVENRIDGE_NORMAL_ENEMIES_V01.md
+- [08_roadmap/enemy_content/EN-4/EN4C_QINGHE_NORMAL_ENEMIES_V01.md](<08_roadmap/enemy_content/EN-4/EN4C_QINGHE_NORMAL_ENEMIES_V01.md>) — EN4C_QINGHE_NORMAL_ENEMIES_V01.md
+- [08_roadmap/enemy_content/EN-4/EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md](<08_roadmap/enemy_content/EN-4/EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md>) — EN4D_NORMAL_ENCOUNTER_INTEGRATION_V01.md
+- [08_roadmap/enemy_content/EN-4/EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md](<08_roadmap/enemy_content/EN-4/EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md>) — EN4_DIRECTOR_RESEARCH_CLOSURE_V01.md
+- [08_roadmap/enemy_content/EN-4/EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md](<08_roadmap/enemy_content/EN-4/EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md>) — EN4_ENCOUNTER_FIRST_DIRECTOR_GUIDANCE_V01.md
+- [08_roadmap/enemy_content/EN-4/Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md](<08_roadmap/enemy_content/EN-4/Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md>) — Q_N09_BRISTLE_FORAGER_DIRECTOR_DIRECTION_V02.md
+- [08_roadmap/enemy_content/EN-4/README.md](<08_roadmap/enemy_content/EN-4/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md](<08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md>) — EN5A_LUANA_ELITE_DIRECTOR_FEEDBACK_V02.md
+- [08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_ENCOUNTERS_V01.md](<08_roadmap/enemy_content/EN-5/EN5A_LUANA_ELITE_ENCOUNTERS_V01.md>) — EN5A_LUANA_ELITE_ENCOUNTERS_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md](<08_roadmap/enemy_content/EN-5/EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md>) — EN5B_HAVENRIDGE_ELITE_ENCOUNTERS_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md](<08_roadmap/enemy_content/EN-5/EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md>) — EN5C_QINGHE_ELITE_ENCOUNTERS_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_ENCOUNTERS_V01.md](<08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_ENCOUNTERS_V01.md>) — EN5D_LUANA_BOSS_ENCOUNTERS_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md](<08_roadmap/enemy_content/EN-5/EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md>) — EN5D_LUANA_BOSS_RULES_REDESIGN_V02.md
+- [08_roadmap/enemy_content/EN-5/EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md](<08_roadmap/enemy_content/EN-5/EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md>) — EN5E_HAVENRIDGE_PRODUCTION_BOSS_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md](<08_roadmap/enemy_content/EN-5/EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md>) — EN5F1_QINGHE_DIVINER_CURSE_CHOICES_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md](<08_roadmap/enemy_content/EN-5/EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md>) — EN5F2_QINGHE_BOSS_EXCLUSIVE_RULES_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md](<08_roadmap/enemy_content/EN-5/EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md>) — EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md](<08_roadmap/enemy_content/EN-5/EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md>) — EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md
+- [08_roadmap/enemy_content/EN-5/EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md](<08_roadmap/enemy_content/EN-5/EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md>) — EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md](<08_roadmap/enemy_content/EN-5/EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md>) — EN5_BOSS_RULES_CROSS_GENRE_RESEARCH_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md](<08_roadmap/enemy_content/EN-5/EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md>) — EN5_DIRECTOR_RESEARCH_CLOSURE_V01.md
+- [08_roadmap/enemy_content/EN-5/EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md](<08_roadmap/enemy_content/EN-5/EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md>) — EN5_ELITE_BOSS_ESCALATION_DIRECTOR_GUIDANCE_V01.md
+- [08_roadmap/enemy_content/EN-5/H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md](<08_roadmap/enemy_content/EN-5/H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md>) — H_B05_RUNAWAY_PRODUCTION_DIRECTOR_GUIDANCE_V01.md
+- [08_roadmap/enemy_content/EN-5/H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md](<08_roadmap/enemy_content/EN-5/H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md>) — H_E03_MAINTENANCE_CONTROLLER_ESCALATION_V02.md
+- [08_roadmap/enemy_content/EN-5/L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md](<08_roadmap/enemy_content/EN-5/L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md>) — L_B05_BREATH_DEPLETION_KO_DIRECTOR_DIRECTION_V03.md
+- [08_roadmap/enemy_content/EN-5/L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md](<08_roadmap/enemy_content/EN-5/L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md>) — L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md
+- [08_roadmap/enemy_content/EN-5/L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md](<08_roadmap/enemy_content/EN-5/L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md>) — L_E03_DUAL_MANTLE_DIRECTOR_APPROVAL_V03.md
+- [08_roadmap/enemy_content/EN-5/Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md](<08_roadmap/enemy_content/EN-5/Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md>) — Q_B01_Q_B03_CAPTIVITY_PURSUIT_REDESIGN_V02.md
+- [08_roadmap/enemy_content/EN-5/Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md](<08_roadmap/enemy_content/EN-5/Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md>) — Q_B03_EQUAL_REWARD_DIRECTOR_APPROVAL_V03.md
+- [08_roadmap/enemy_content/EN-5/Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md](<08_roadmap/enemy_content/EN-5/Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md>) — Q_B05_DIVINER_EARLY_CURSE_DIRECTOR_DIRECTION_V02.md
+- [08_roadmap/enemy_content/EN-5/README.md](<08_roadmap/enemy_content/EN-5/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md](<08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md>) — EN6A_ENCOUNTER_BALANCE_BASELINE_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_REGISTRY_V01.md](<08_roadmap/enemy_content/EN-6/EN6A_ENCOUNTER_REGISTRY_V01.md>) — EN6A_ENCOUNTER_REGISTRY_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6B_LUANA_ENCOUNTER_DESIGN_V01.md](<08_roadmap/enemy_content/EN-6/EN6B_LUANA_ENCOUNTER_DESIGN_V01.md>) — EN6B_LUANA_ENCOUNTER_DESIGN_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md](<08_roadmap/enemy_content/EN-6/EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md>) — EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md](<08_roadmap/enemy_content/EN-6/EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md>) — EN6D_QINGHE_ENCOUNTER_DESIGN_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md](<08_roadmap/enemy_content/EN-6/EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md>) — EN6E_ENCOUNTER_VALIDATION_CROSSWALK_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md](<08_roadmap/enemy_content/EN-6/EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md>) — EN6E_REPRODUCIBLE_VALIDATION_SPEC_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6E_VALIDATION_EXPECTED_EVENTS_V01.md](<08_roadmap/enemy_content/EN-6/EN6E_VALIDATION_EXPECTED_EVENTS_V01.md>) — EN6E_VALIDATION_EXPECTED_EVENTS_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md](<08_roadmap/enemy_content/EN-6/EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md>) — EN6F_DIRECTOR_RESEARCH_CLOSURE_V01.md
+- [08_roadmap/enemy_content/EN-6/EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md](<08_roadmap/enemy_content/EN-6/EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md>) — EN6_ENEMY_FIRST_DIRECTOR_GUIDANCE_V01.md
+- [08_roadmap/enemy_content/EN-6/README.md](<08_roadmap/enemy_content/EN-6/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-7/EN7A_VISUAL_ASSET_STANDARD_V01.md](<08_roadmap/enemy_content/EN-7/EN7A_VISUAL_ASSET_STANDARD_V01.md>) — EN7A_VISUAL_ASSET_STANDARD_V01.md
+- [08_roadmap/enemy_content/EN-7/EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md](<08_roadmap/enemy_content/EN-7/EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md>) — EN7B_LUANA_IDENTITY_VISUAL_DESIGN_V01.md
+- [08_roadmap/enemy_content/EN-7/EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md](<08_roadmap/enemy_content/EN-7/EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md>) — EN7C_HAVENRIDGE_IDENTITY_VISUAL_DESIGN_V01.md
+- [08_roadmap/enemy_content/EN-7/EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md](<08_roadmap/enemy_content/EN-7/EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md>) — EN7D_QINGHE_IDENTITY_VISUAL_DESIGN_V01.md
+- [08_roadmap/enemy_content/EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md](<08_roadmap/enemy_content/EN-7/EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md>) — EN7E_ASSET_REQUIREMENTS_MATRIX_V01.md
+- [08_roadmap/enemy_content/EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md](<08_roadmap/enemy_content/EN-7/EN7E_VISUAL_PRODUCTION_PLAN_V01.md>) — EN7E_VISUAL_PRODUCTION_PLAN_V01.md
+- [08_roadmap/enemy_content/EN-7/EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md](<08_roadmap/enemy_content/EN-7/EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md>) — EN7_DIRECTOR_RESEARCH_CLOSURE_V01.md
+- [08_roadmap/enemy_content/EN-7/README.md](<08_roadmap/enemy_content/EN-7/README.md>) — README.md
+- [08_roadmap/enemy_content/EN-8/EN8_ENEMY_ZIP_VISUAL_QC_V01.md](<08_roadmap/enemy_content/EN-8/EN8_ENEMY_ZIP_VISUAL_QC_V01.md>) — EN8_ENEMY_ZIP_VISUAL_QC_V01.md
+- [08_roadmap/enemy_content/EN0B_BOSS_AUDIT_V01.md](<08_roadmap/enemy_content/EN0B_BOSS_AUDIT_V01.md>) — EN0B_BOSS_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0B_ELITE_AUDIT_V01.md](<08_roadmap/enemy_content/EN0B_ELITE_AUDIT_V01.md>) — EN0B_ELITE_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0B_MINION_PART_AUDIT_V01.md](<08_roadmap/enemy_content/EN0B_MINION_PART_AUDIT_V01.md>) — EN0B_MINION_PART_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0B_NORMAL_AUDIT_V01.md](<08_roadmap/enemy_content/EN0B_NORMAL_AUDIT_V01.md>) — EN0B_NORMAL_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md](<08_roadmap/enemy_content/EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md>) — EN0C_TRAIT_STATUS_DISRUPTION_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md](<08_roadmap/enemy_content/EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md>) — EN0D_PROTAGONIST_COMMON_CARD_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md](<08_roadmap/enemy_content/EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md>) — EN0E_COMPANION_CARD_PASSIVE_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0F_OPERATOR_SUPPORT_AUDIT_V01.md](<08_roadmap/enemy_content/EN0F_OPERATOR_SUPPORT_AUDIT_V01.md>) — EN0F_OPERATOR_SUPPORT_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0F_RELIC_AUDIT_V01.md](<08_roadmap/enemy_content/EN0F_RELIC_AUDIT_V01.md>) — EN0F_RELIC_AUDIT_V01.md
+- [08_roadmap/enemy_content/EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md](<08_roadmap/enemy_content/EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md>) — EN0G_ENCOUNTER_RISK_INTEGRATION_V01.md
+- [08_roadmap/enemy_content/EN0G_VALIDATION_PLAN_V01.md](<08_roadmap/enemy_content/EN0G_VALIDATION_PLAN_V01.md>) — EN0G_VALIDATION_PLAN_V01.md
+- [08_roadmap/enemy_content/EN0H_DIRECTOR_REVIEW_V01.md](<08_roadmap/enemy_content/EN0H_DIRECTOR_REVIEW_V01.md>) — EN0H_DIRECTOR_REVIEW_V01.md
+- [08_roadmap/enemy_content/EN1_BOSS_CONCEPT_WORKSHEET_V01.md](<08_roadmap/enemy_content/EN1_BOSS_CONCEPT_WORKSHEET_V01.md>) — EN1_BOSS_CONCEPT_WORKSHEET_V01.md
+- [08_roadmap/enemy_content/EN8_IMAGE_PRODUCTION_HANDOFF_V01.md](<08_roadmap/enemy_content/EN8_IMAGE_PRODUCTION_HANDOFF_V01.md>) — EN8_IMAGE_PRODUCTION_HANDOFF_V01.md
+- [08_roadmap/enemy_content/EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt](<08_roadmap/enemy_content/EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt>) — EN_INITIAL_DIRECTOR_INSTRUCTIONS_RECOVERED.txt
+- [08_roadmap/enemy_content/README.md](<08_roadmap/enemy_content/README.md>) — README.md
 - [09_development/BUILD_REPORT.md](<09_development/BUILD_REPORT.md>) — 지식베이스 구축·검수 보고서
 - [09_development/KB_REVIEW_FOLLOWUP.md](<09_development/KB_REVIEW_FOLLOWUP.md>) — 지식베이스 검토 후속 조치
 - [09_development/KB_V11_BUILD_REPORT.md](<09_development/KB_V11_BUILD_REPORT.md>) — KB v1.1 구축·검수 보고서

@@ -93,3 +93,7 @@ ACTIVE는 파일의 조회 상태다. 동일 파일에서도 아래 조항별로
 |---|---|---|
 | [G8-FINAL-01~03](07_approvals/REBOOT_04_G_G8_FINAL_IMPLEMENTATION_APPROVED_V01.md) §1~2 · [실제 구현 지시](09_development/checkpoint/REBOOT_04_CODEX_IMPLEMENTATION_DIRECTIVE_V01.md) | G0~G8 기획 마감. 앞의 G8 초안 검토 대기·실제 구현 승인 대기를 채택·구현 승인으로 오버레이 | 기존 초안과 산출물의 원래 DRAFT/DESIGN_REVIEW_ONLY/NOT_RUN 기록과 정책 보존. PR #13 승인/병합은 신규 PR에 적용하지 않는다 |
 | [실제 검수 결과](09_development/returns/reboot04_implementation/IMPLEMENTATION_VALIDATION_REPORT.md) · [W01~W11 실측](09_development/returns/reboot04_implementation/WORKSTREAM_RESULTS.csv) | 기준 MONITOR 보호 및 별도 개발 후보. 공식 서체4종 실장·G6-PLAN-05 후보 PASS, 적 1024×1024 원본 공간 확인 | W02~W08 일부 및 W10 통합 미완료, W11 완료 차단. 적 예시 제외 및 전환 연구 대기. 실제 출시와 REBOOT 05 별도 승인 |
+
+## EN 적 콘텐츠 · 2026-12-12
+
+[기술 이관 및 재개](08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md) · [검수](08_roadmap/enemy_content/EN-10/EN_VALIDATION.md) · [미결](08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md). 이전 제작 중 표기는 역사 상태다. 제작 보고 318장 실물 확인, 배포 미등록. §74 명칭 정정·EN5 마감·호흡 V04 우선. 로컬 ECI01과 EN 연구 66종 및 조우 83개를 구별한다. W11 차단 유지.

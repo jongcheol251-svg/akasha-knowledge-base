@@ -7,3 +7,7 @@
 5. **탐사 이벤트 기획 세션인 경우** [후속 로드맵](EXPLORATION_EVENTS_ROADMAP.md) → [승인 기록](../07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md) → [공통 기획](EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md) → [헤이븐리지 사건 상세](EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md). v0.6 미승인 8건 검토부터 재개. 기존 REBOOT 04 실제 구현 작업선 및 승인 범위는 변경하지 않는다.
 
 6. [탐사 이벤트 병합 전 통합 인계 후보](../09_development/returns/exploration_event_kb_review_20261206/ROADMAP_INTEGRATION_CHECKPOINT.md) 및 [검수 상태](../09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md). PR15/CCI 개발 트랙 별도. CCI 원문 확인 및 KB 자동 검수 전 병합 금지.
+
+## EN 적 콘텐츠 · 2026-12-12
+
+[기술 이관 및 재개](enemy_content/EN-10/EN_INTEGRATION_REPORT.md) · [검수](enemy_content/EN-10/EN_VALIDATION.md) · [미결](enemy_content/EN-10/EN_OPEN_DECISIONS.md). 이전 제작 중 표기는 역사 상태다. 제작 보고 318장 실물 확인, 배포 미등록. §74 명칭 정정·EN5 마감·호흡 V04 우선. 로컬 ECI01과 EN 연구 66종 및 조우 83개를 구별한다. W11 차단 유지.

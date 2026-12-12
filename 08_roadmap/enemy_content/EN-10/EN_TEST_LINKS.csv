@@ -1,0 +1,109 @@
+source,line,original_condition,EN_execution
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,38,"| E01 | 카탈로그/ID 전수 | 적13+5+7+10=35, 특성8, 상태2, 교란12; 제외 목록 미등록, 일반 획득형/유물 수 유지 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,39,"| E02 | 면역4에 화상5 1회, 화상1 4회(별개 케이스) | 각각 면역3/0, 화상0; 다섯 번째 사건만 성공, 결속 등 방지 사건 불발 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,40,"| E03 | 기절 저항+면역, 면역 보유 중 화상 틱/규약/교란 | 기존 저항 순서, 틱/규약/교란 면역 미소비 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,41,"| E04 | 가시3+2, 양수 3타, 완막·관통 포함 | 생존 완료 시 15 간접, 가시5 유지, 다음 상대 턴 종료 전량 만료 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,42,"| E05 | 가시가 있는 대상 치명타/0계산 피해/간접, 양쪽 가시 | 치명타 발동, 0/간접 미발동, 재귀 없음, 양측 KO 결과 명시 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,43,"| E06 | 침잠, 기본3/최대4, 면역·정화·중복·추가 순발력 | 충전2/3, 감소폭1, 정화 최대치 복원/자동 지급0, 기존 초과 정책 보존 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,44,"| E07 | 결투가 첫 공격 6+6 vs 4+4, 완막/복제/두 번째 카드 | 실제 HP 합12이면 취약1, 합8이면 B6, 카드 도중 반응 없음, 두 번째 무반응 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,45,"| E08 | 역장3에 양수 3타/간접/완막 | 최대1 제한 후 방어, 양수 타격마다1 차감, 간접 무차감, 소진 무방비2 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,46,"| E09 | 사격수 완막 다중/일부 HP 피해, 휴면 피격/2턴 | 완막만 취약2, 다음 플레이어 턴 유효; 휴면 기상 A14 예고 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,47,"| E10 | 모방 3가지 카드 분류/미사용 턴, 과잉 반응 개인4/8회 | 각 지정 효과, 비공격 보너스 턴 한정, 카드 수 개인 집계/복제 제외 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,48,"| E11 | 봉인자 상단 잡음2 및 사망, 재구성체 HP30%/기절 | 정상 드로우 방해, 생성 유지; 면역4+회복15 정화 예약 1회, 면역 재충전 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,49,"| E12 | 포자체 기절/KO, 에너지 포식 흡수/방어/공격 | 살아 있으면 종료 부식1; 턴당 최대3, 공격 후 초기화, 기절시 예약 보존 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,50,"| E13 | 패턴 해석 기본+강화/개인별, 추적자 동률·유인 | 같은 정의 반복 B4, 타인 별도; 지정 대상에게만 +5, 유인 정상 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,51,"| E14 | 공명 양방향·치명타·연결 사망·단독 | 실제 HP 손실 floor(50%) 1회, 재귀 없음, 재연결 없음, 단독 거부 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,52,"| E15 | 특성8 각각 및 복합, 카운트/발동 범위 | 설계 수치, 고유 기믹 보존, 중복 없음, 정식 조우 미변경 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,53,"| E16 | 장갑3에 방어 파괴/자연 소실/관통 | 파괴만 장갑 감소, 소진 공격+20%, 간접 우회 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,54,"| E17 | 광란 5타 도달, 폭주 기절, 탈진 | 폭주 예고, 성공 후 탈진+50% 및 카운트 초기화, 기본 순환 복귀 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,55,"| E18 | 적응형 피해 우세/동률/0, 턴 전환 | 해당 내성35% 교체, 동률 없음, 무피해 근력1 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,56,"| E19 | 정신 침식자 유지 교란10 및 손패 초과 | 드로우0, 사용 불가, 무료 해제 없음, 턴 종료/패배 가능 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,57,"| E20 | 거상 1/3/5턴 HP0, 적 턴 DoT 치명, 가시 | 축압4/12/20(정상 생존 기준), 새 온전한 준비 턴, 치명 가시, 승리 보류 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,58,"| E21 | 거상 임계 저장 복원·완막·전열 전멸 | 방출 1회만, 방어 가능, 정상 최종 KO/패배 정산 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,59,"| E22 | 수문장 압력 0/1/2/4/5/6 및 교란·복제 | 저/중/고 예고, 범위 제한, 정상 사용만 카운트 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,60,"| E23 | 잠수자 부위별 파괴 및 본체 KO | 감소/반격/+3 각각 소실, 남은 부위 정지, 중복 보상 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,61,"| E24 | 축전기 전력9/10, 완막/간접, 과부하+기절 | 임계에서 자해20 및 행동 스킵, 전력0, 순환 및 저항 정상 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,62,"| E25 | 포식 지정 전·후·다른 권속 처치, DoT/가시 처치 | 지정 대상 선처치만 흡수 취소 및 기절 시도, 재지정 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,63,"| E26 | 포식 흡수 성공·마지막 흡수 | 즉사/근력4, 예약 A9×3 먼저, 이후 전원 부활 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,64,"| E27 | 포식 권속 전멸→부활 기절→재시도→반복 | 부재 동안 재시도, 최대HP30 세 체, 새 생명 주기, 새 권속 즉시 행동 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,65,"| E28 | 포식 본체 집중 KO/예약 대기 KO | 남은 권속 정지·예약 폐기, 승리 1회 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,66,"| E29 | 심해 본체 모든 피해·강제 HP 손실·상태 시도 | 링크 외 HP 감소0, 상태 성공0, 면역 횟수 소비 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,67,"| E30 | 심해 권속 HP8에서 25 피해 등 과잉/광역 동시 KO | 해당 최대HP만 링크 손실, 생명 주기당 1회, P1 본체120 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,68,"| E31 | 심해 P1 마지막 권속 플레이어 N턴 KO | 적 N 기존 행동, N+1 부활 예고·실행, N+2 정상 P2, P2 전멸 승리·재부활 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,69,"| E32 | 심해 적 턴 마지막 권속 KO/부활 저장 | 다음 새 턴 예고, 정해진 전환 1회, 복원 동일 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,70,"| E33 | 심해 집중 지휘 세 종류·두 페이즈·대상 KO/기절 | 지정 타격/광역/침잠 정확, 대체 선정·강화 이월 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,71,"| E34 | 집행관 네 규약/광역 포함/준수 불가능 손패 | 위반 정확, 규약 배정 허용, 사용 가능, 상태 면역·정화 무관 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,72,"| E35 | 집행 위반 두 번/감시 KO/본체 KO/당사자 KO | 턴당 1회, 지정 스냅샷 정책, 보스 KO시 집행 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,73,"| E36 | 규약 전원 준수/미사용/기절/KO, 소환체 부재 | 전원 카드1+위반0만 취약 보상, 대상 제한 미배정 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,74,"| E37 | 집행관 공격↔소환, 빈 슬롯/만석/예고 중 KO | 권속1 우선, 만석 근력2, 슬롯 생기면 소환 예고 갱신 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,75,"| E38 | 집행관 세 종류·시드·권속 행동·P2 전환 | 생존 중복 제한 시험, 새 권속 행동 대기, 교대 보존, 예고 재현 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,76,"| E39 | 정보 오염체 생성 3슬롯 및 실제 공격 대상 | 모두 공격 병행, 1코스트/소멸/비유지, 손패 생성, 유인 실제 대상 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,77,"| E40 | 정보 포식 정상8+교란3, 손패/다른 더미 교란, 재섞기 | 기본15, 다른 영역 제외, 공격 직전 실제 C 사용 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,78,"| E41 | 교란 사용/미사용/외부 버림·소멸·휘발·유지/종료 효과 | 사용 불가 검증, 유료 소멸1회, 종료 효과 후 정리, 신규 상태 즉시 틱 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,79,"| E42 | 생성 상단/하단/무작위/손패 초과, 저장 및 전투 종료 | 위치·시드·인스턴스 재현, 초과 버림, 종료 정리 소멸 후크0 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,80,"| E43 | 전술 재편·최후의 수단·적응·폐열·잔여 전력·임기응변·대용량 메모리 | 기존 카드/유물 효과 범위 정확, 교란과 생성에 따른 합법 시너지 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,81,"| E44 | 4능력 자원/이중 연산 코어/가시·면역·링크 연계 | 카드 횟수 중복0, 정당한 타격/자원/상태 계산, 루프 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,82,"| E45 | 시드 동일 명령·중간 저장 재개, 예고 조회·실패 명령 | 상태/행동/통계 동일, 실패 원자성·RNG 무변경 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,83,"| E46 | 적 고정 편성에 파티1~4/레벨·KO 변경 | 스탯·조우 사후 스케일링 없음, 후열 피격/덱/에너지 생성 없음 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,84,"| E47 | 기존 공통/능력/공용/유물/소유권/레벨업/정식 캠페인 회귀 | 선행 테스트 그대로 성공 또는 미완료 사실 보고, 승인 원고/레거시/저장 보존 |",NOT_RUN
+03_systems/original/stage02_docs/enemies-v1.0/AKASHA_CODEX_02B_ENEMY_IMPLEMENTATION_REQUEST.md,85,"| E48 | 웹 모듈 및 네트워크 차단 단일 HTML | 개발 적·예고·저장·실제 카드 플레이, 봉쇄 턴 종료, 기존 시작/프롤로그 정상 |",NOT_RUN
+EN3_DIRECTOR_RESEARCH_CLOSURE_V01.md,7,"- EN-T01~10 및 IE01~12/P0-T01~12, 역사 G-OPEN-15/Q01~18, 기존 검수군은 EN-6/EN-10 및 04-G 기술 이관 대상. 요청 문서는 실제 전송/실행 아님. 실제 NOT_RUN. 전수 원문/전체 KB SHA-256/런타임 검증 미완료. main/승인 원본/코드/자산/공식 색인 불변.",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,12,"| EN-T01 | P0 | M02 반격 방향 | enemy-data.js/enemy-battle.js 및 피해 resolver 실제 경로·행·버전, 본체가 받는/가하는 양수 완막 각각 조건, 방어/잔광/0/면역/간접/모듈 KO, 실제 원형과 P0 A후보 차이 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,13,"| EN-T02 | P0 | EL01 피해 상한 | G1 피해 훅, 일반 방어/잔광 이후 상한→치명 방지→실제 손실, 공격/간접/HP 비용/최대HP 구분, 턴 공유·내림 최소1/상한100% 후보, 실제 코드 현행 미구현이면 명시 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,14,"| EN-T03 | P0 | EL04 B2 | 임계/새 턴 드로우 완료·예약·활성·만료·실제 양수 직접 공격·필수 반응·치명/KO, 자기 손패 스냅샷/시리우스·P06·SIR02/변환·정비, 카드 존/대량 소멸 큐 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,15,"| EN-T04 | P0 | KO/권속/링크/정산 | 실제 KO·흡수·정지·B05 링크 및 B04/B05 부활과 B06 신규 소환, 정의/논리 ID/생명주기, 해체 분석 첫 처치 및 와일드파이어 적격, S17 보상 대상 제외, P21 순서 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,16,"| EN-T05 | P0 | 규약/카드 완료 | 직접/무료 실제 자식/복제/독립 볼트/지원/취소·중단 사건, B06 분류·실제 표적·중첩 부모/자식 완료·집행1회/준수, N01/N05/N06/N11/B01 연결 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,17,"| EN-T06 | P1 | G-OPEN-15 역사 수치 | B03 HP160/185, M06 P1 6/8 vs5/7 및 P2 8/11 vs7/10, 원본 데이터/변경 프리셋/실제 MONITOR·지휘 별도, 역사 Q01~18 유지 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,18,"| EN-T07 | P1 | N04/05/06/10/11/EL03/M03/07/09 비교 훅 | 실제 표적/양수·HP·일반 방어/예약·기절/정지, 기존 A와 B 각각 독립 가능 여부, UI 예고 및 저장 필드 후보, 구현 전 선택 요청 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,19,"| EN-T08 | P1 | 카드·패시브·유물·지원 전수 사건 | G2 285+생성2/표시584/교란12·패시브24, G3 109, G4 12 기존 매핑별 관련 적 ID/사건/예외/미발견 ID/법적 조합. 미대조 행 명시, 구40 자동 계승 금지 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,20,"| EN-T09 | P1 | 저장/RNG/예고/F5 | 실제 순서와 표시, 선택·취소·미리보기 무RNG, 부활/규약/예약/누적/처치 멱등, 속도·스킵 무상태 변경, 구 저장과 신 스키마 분리 |",NOT_RUN
+EN3E_CODEX_TECHNICAL_REVIEW_REQUEST_V01.md,21,"| EN-T10 | P1 | 조우/탐사·KB | 정확 지도/철수/실제 보상 계약 및 시험층 대조, EN-6 별도; EN manifest·상대경로·blob/SHA-256 검증, maintenance/en-kb-validation 병합 필요 여부 별도 보고 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,93,"| P0-T01 | EL01 내림/올림, HP75/낮은HP, 실제 상한 소진/미달·회복 | p/S/L/예약 1회, 라운드 경계 및 저장 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,94,| P0-T02 | 상한 앞 일반 방어/잔광·방어 무시·간접·치명 방지·가시 | 상한 차단/실제 HP·흡수/양수 사건 분리 |,NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,95,"| P0-T03 | EL04 임계77/38, 무봉쇄 예약 병합, 최초 봉쇄 시작, 활성 만료 | B1/B2 별도, 무료 해제 없음 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,96,"| P0-T04 | EL04 직접/자동/독립/완막/치명, 소멸3·P06·SIR02·시리우스 | 자기 손패만, 실제 소멸/반응·KO/전투 종료, 저장 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,97,"| P0-T05 | M02 양방향/완막·부분·0·간접/부위 KO | 구 실제 코드 증거 및 A안 비교, 재귀/전담 제외 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,98,| P0-T06 | B04 지정 권속 카드/자연 DoT/가시 KO·희생·정지 | 흡수 취소/기절과 처치 보상 분리 |,NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,99,"| P0-T07 | B04/B05 부활 전후 최초 기록, B06 신규 소환 | 해체 분석 첫 실제 KO 해석 비교, 부활과 신규 생성 구별 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,100,"| P0-T08 | 와일드파이어 잔여12/소비0·복수 비율·면역·플래시포인트 | 실제 KO와 희생/정지, 반응 재귀·최종 종료 |",NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,101,| P0-T09 | B05 P1/P2 링크·최종 보상·S17 | 링크1회/이중 DPS 금지/최종 적격 정산 |,NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,102,| P0-T10 | B06 직접/무료 자식 공격/만검귀일/복제/지원 | 위반·직접 준수·실제 완료 카운터 분리 |,NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,103,| P0-T11 | B06 중첩 완료와 감시·당사자·본체 KO | 기본량 캡처/집행 생존 재검사/개인 턴1회 |,NOT_RUN
+EN3E_P0_EVENT_CONTRACT_REVIEW_V01.md,104,"| P0-T12 | 전체 4능력 단독·1~4인, 지원0/유물0 및 합법적 적격 보유, 동일 비용·성장·seed | 실제 승패, 턴, HP/방어/드로우/AP/지원·탐사, 반복 수급 및 역할 강제 여부 |",NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,50,"| BG-T01 | P0 | 기존 G1 순서/필수 반응/전멸·KO/정지/희생/생명 링크/실제 처치 | B02/04/05/06, 모든 신규 권속 및 Q-B03 |",NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,51,| BG-T02 | P0 | 호흡 강제KO·기존 치명방지·동시 고갈/특수 종료·기존 정산 | L-B05 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,52,| BG-T03 | P0 | 비KO 감금/조작·표적·AP/드로우/지원·비상 해제 및 실제 KO/부활 경계 | Q-B01 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,53,| BG-T04 | P0 | 비KO 성공·기존 전멸 우선·정상 보상 동일/실제 처치 분리·정산1회/지도 | Q-B03 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,54,| BG-T05 | P0 | 필수 선택 안전 저장·재개/멱등·단계 시점·실제 비용/기본 드로우 및 약화 | Q-B05 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,55,| BG-T06 | P1 | 보스 전용 비카드 명령·개인/공동 AP 및 구역 부분 광역 | L-B01/L-B05/Q-B03 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,56,| BG-T07 | P1 | 실제 카드 생성·변환·소멸·복제·정화 및 기존 반응/상한 | L-B02/B07 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,57,| BG-T08 | P1 | 실제 적 슬롯/독립 인스턴스·행동 시작 지연·희생 합산·안개 표시 순열/F5 정보 | H-B05/Q-B04/Q-B01 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,58,| BG-T09 | P1 | 기존 P0 미결 M02 방향/EL01·04/B06 자동 카드/루이·들불·S17 등 교차 | 기존7 및 새 전투 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,59,| BG-T10 | P1 | 신규 T 단계 훅/기절·시드·저장/롤백/예고·승인 출처 버전 및 구 저장 | 전체15 |,NOT_RUN
+EN5G_BOSS_RULES_INTEGRATION_REVIEW_V01.md,60,"| BG-T11 | P2 | 4능력 솔로/1~4·유물0/지원0/적격, 정상/지연/파밍, 조우별 전술·난도/HP/AP/턴/KO/탐사 비용 | 전체15 |",NOT_RUN
+EN5H_ELITE_DIRECTOR_APPROVAL_FEEDBACK_V02.md,51,"- EH-T01~11 기존 유지, 승인/직접 변경에 따라 EH-T02(피난 고정/해제 경계), T04(근력 부여), T06(행동 대체 정비), T08(2단계 교란·반복 해소)을 갱신. 4능력 솔로/1~4 동일 seed/성장·지원0/유물0/정상/지연10·15·20·파밍/KO/AP/HP/턴/탐사 비용. 새 기술 훅 및 실제 전투 NOT_RUN. 기존 조우/보스/권속/공식 원본/코드/자산/main 불변. 정비 V03 검토 및 변경된 시험값 검토 후 EN-5 연구 종합 마감, EN-6 이관. 전체 KB SHA-256/실제 전수 검수/Codex 전송 없음.",NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,70,| EH-T01 | EL03 시작/현재 내성·반대 실제HP/동률·0/간접/종료 틱/정상 해제/다음 예약 |,NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,71,| EH-T02 | 묵각 지역 프리셋·피난 표적 HP비율/동률·단일 직접 공격 적격/완막 양수·광역/자동·해제·본체 KO/기절·무한 회복/교착 |,NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,72,"| EH-T03~05 | 수막 V03 및 EL01/05 직접/확정 핵심 회귀, 현행 P0 및 지연 위험; 승인 기믹 미변경 |",NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,73,| EH-T06 | 정비 두 별도 카드 완료 순서·동일 AoE 1단계/다인·정지·기절·정비 예산/P·실제 피해/예고 |,NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,74,| EH-T07 | 광란 포화/추가 타격 최대2/시간+1·탈진/기절·가시/실제 HP/정상 완료·연타와 단일 편향 |,NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,75,| EH-T08 | B2 vs 반복 창·실제 생성/보류/만료·소멸 반응/손패10·완전 봉쇄/자원 파밍 및 후반 HOLD |,NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,76,| EH-T09 | 지휘 표적/마지막 실제 공격 완료·표적 예약 충돌/seed/유인·전담/고정 타격/기절·KO/예고 |,NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,77,"| EH-T10 | 4능력 솔로/1~4 동일 조우/seed/성장·지원0/유물0·정상/10·15·20턴 지연·자원파밍·첫KO/HP/AP/턴/탐사 비용, 다역할·동종 3~4체와 독립 카운터/승패 |",NOT_RUN
+EN5H_ELITE_EXCLUSIVE_RULES_REVIEW_V01.md,78,"| EH-T11 | 기존 승인·G1/F3/D05/P0/EN-T/G-OPEN·G2/G3/G4 카드/유물/지원, 단일 표적 적격/실제 사건/단계·저장·F5/멱등/실패 롤백, 보스 규칙과 중복 및 UI |",NOT_RUN
+L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md,19,"- L-B05-V4-T01 고정 +3/최대8/최대치 사용, 실제 AP·중복/실패/롤백; T02 현재/다음 면제·연속 사용/독립/무이월 및 수위 성장·기절; T03 고갈 동시 KO/미사용 예약 폐기·본체 KO/전멸/저장 재개/예고; T04 4능력 솔로/1~4·지원0/유물0·정상/지연, 조기/후기/고수위 대비 정책과 회복량 비교. 기존 V3-T01~05, BG-T02/06/10/11, BR-L03 최신 기대 적용. [VX01 갱신](../EN-6/EN6E_VALIDATION_EXPECTED_EVENTS_V01.md), BC5-L04~06. 모든 NOT_RUN. 정식 수치/배치·엔진/코드/자산/main 불변.",NOT_RUN
+EN6C_HAVENRIDGE_ENCOUNTER_DESIGN_V01.md,45,"- E02 HP95 치명 타격 후 다음 새 플레이어 단계 온전히 제공한 뒤 축압 방출. 준비 턴에 다른 독립 적은 정상 위협, 해당 단계 전체를 무료 휴식으로 만들지 않음. 실제 KO 전 임계 상태 및 가시/전멸/정산 경계, H-C06 vs EC5-H05에서 첫 치명 시점 및 나머지 적 선처치 비교. 축압 +4 시험, 원문 확정 기믹 보존.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,79,"- VX01 호흡 V04 (BC5-L04, BG-T02): [최신 직접 지시 및 계약](../EN-5/L_B05_BREATH_RECOVERY_NEXT_TURN_PROTECTION_V04.md). O8, 초기 감소1/2/3/1/2/3, 본체 생존·기절/기타 반응 없음. 미사용 O7/5/2/1/0(5번째 특수 KO). 2번째 시작 O7에 1AP 사용→8→종료6, 3번째 감소3 면제→6. 4번째 시작 O2 사용→5→4, 5번째 면제→4. 5번째 시작 O1 사용→4→2, 6번째 면제→2. 4·5번째 연속 사용이면 O4/7/7, 현재 면제 소비와 다음 예약 독립. 최대 O8 사용 가능, 단계 내 중복/AP부족/KO/조작불가/실패 시 비용·상태 변화0. 후반 d4 O1에서 사용해도 O0 KO(현재 감소), 미래 면제 무효. 독립·무이월·저장/재개, 본체 KO 종료 및 이전 고갈 KO 복구 없음, 기존 치명 방지/정산 기술 미결. 기존 V03 최대회복 및 O6 기대는 4bfbf5fefb7066967d3287eb8cd900d4baa52a89 역사. L-B05-V4-T01~04 및 기존 검수 NOT_RUN.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,80,"- VX02 감금(BC5-Q03, BG-T03): 1생존→감옥 생성0·대체 공격; 2생존→정상 첫 슬롯 감옥1/포로1, 구출 후 HP·카드 보존, 놓친 AP/드로우 미지급 주안, 다음 정상 시작 1회. 포로 HP0, 마지막 자유 생존 KO, 본체 KO, 동일 사건 재개·동시 전멸은 별도 대조. 비상 해제는 실제 감옥 KO 아님.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,81,"- VX03 추격(BC5-Q05, BG-T04): 거리21/남은 AP1/공동 사용<2/생존자1+에서 퇴로 확보 확정→거리24, 필수 반응 및 기존 승패 확인 후 비KO 성공, 정산1회; 별도 같은 시작 보상 상태/seed의 처치 경로와 기본 보상/진행·풀/지급량 동일. 실제 처치 요구 효과의 가짜 KO 금지. 실패/취소 거리/AP/사용수 변화0, 실제 HP12 문턱 전후 접근1 차이, 기절 시 접근 없음.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,82,"- VX04 흉조(BC5-Q01, BG-T05): 1적 단계 자기 보호2+B12, 정상 기절 없음. 플레이어2 시작 선택 요청, 카드/기본 드로우 전에 선택 확정; 선택 없는 일반 진행 금지. 저장/로드 후 같은 후보/요청 ID, 선택 한 번만 누적. 이후 별도 적 공격12, 3/4 적 공격14/AoE7+무방비1, 플레이어5 새 선택. 실제 단계 스케줄 기절 포함; 첫 방호 스킵 영구 만료. C11~33 실제 효과/누적 및 기존 정화/면역/비용·0AP 별도.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,83,"- VX05 정비(EC5-H03, EH-T06): 초기 두 N07 B5 이후 E03 지시가 유효하고 지정 장비 생존, 다음 단계 원래 A7×2 대신 정상 회복14(결손 상한), 다른 N07 공격14 및 지휘기12 기본합26, 비교40. 원래 슬롯 미소비·다음 적 단계 정상 재개, 회복0도 대체. 본체 KO 전에 이미 정비한 효과 소급 취소 없음.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,84,"- VX06 피해 한계(EC5-H04, EH-T04/P01): HP75, 내림 비교, 과량 실제 피해 유도(합성 단위 입력) 및 다음 정상 라운드 확대. 남은 HP68/53/31/1/0, 근력0/1/2/3/4(해제 없음). 다른 AGENT 공격/간접·회복/최대HP 변경·치명 방지·100% 상한·저장 시험. 정수/포함 범위 미결은 별도 후보.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,85,"- VX07 협공(EC5-Q01, EH-T09): k0, 선봉6 정상 완료 실제 HP1+→후속 자체9+지휘4, 본체10, 기본합29. 선봉 양수 유효 완막이면 자체 협공9 유지 가능/지휘0, 합25. 원표적 공동 갱신과 실제 전담을 분리, Q-N05 고정 예약 덮어쓰기 금지.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,86,"- VX08 피난(EC5-L01, EH-T02): 동료 A HP12/30, B HP40/52, 본체 생존, A 지정. 본체 실제 공격/기절 후에도 A 직접 단일 공격 불가, 비용0/카드 이동0; 광역/간접 정상, 본체 KO 후 제한 폐기. 다음 단계 최저 비율 재평가.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,87,"- VX09 생산(BC5-H01, BG-T08): q1, 개전0, 정상 단계1/2/3 점유1/2/3, 4 시작 만석이면 희생3 후 합산 AoE24, 신규 생산0. 4 전 권속 하나 실제 KO면 빈칸 생산으로 예고 갱신. 새 권속은 생성 적 단계 공격 없음. 희생은 실제 처치 아님.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,88,"- VX10 완전 봉쇄(EC5-Q05, EH-T08): 실제 생성 양수→다음 시작 후 손패 봉쇄 보유 창, 첫 적격 실제 공격 완료자의 봉쇄만 소멸. 두번째 사용 거절/미사용 만료·보류·병합, 공격 카드0/손패10·지원0 조합의 진행 가능성. 실제 영구 교착이면 FAIL/정식 배치 HOLD, 임의 자동 해제/무료 공격 도입 금지.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,89,"- VX11 표적 은폐(BC5-Q06, BG-T08): 고정 seed 순열, 조회·취소·로드 정체 미누출/재추첨0, 실제 효과 해결에서 해당 개체 공개·정상 피해, 본체 확인 시 전체 공개. 분신 갱신 정지에 KO 보상 없음.",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,90,"- VX12 정산(V-COMMON/BG-T01): 실제 공격/간접 KO vs 희생 vs 정지 vs 링크/부활 vs 비KO 성공의 사건 종류·귀속·정산1회, 동시 전멸 패배 및 필수 반응. 실제 적격 U(루이·들불)와 S17/최종 회복 경계 대조. ",NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,91,- VX13 동종 교대(ED4-L02/ED4-H03/ED4-Q01/02): 개체 모두 정상 생존·보정 없음. 기본 공격 합 동기/교대 각각 0/21/27 vs16/16/16; 0/42/27 vs23/23/23; 15/18/0 vs11/11/11; 20/24/0 vs16/17/11. 실제 타격/가시/방어 결과 별도. 시작 슬롯이 선행 예약을 소급 생성하지 않음.,NOT_RUN
+EN6E_VALIDATION_EXPECTED_EVENTS_V01.md,92,"- VX14 기존 보스 링크/부위(BC6-L01/02/H02/Q01): 본체/권속 실제 KO·정지·부활·희생, 예약/권속 소환 및 규약 자동 카드·실제 비용의 경계를 원문과 비교. M02 U는 해결 전 기대값 선택 금지, BG-B01~05 미채택 비교 분리.",NOT_RUN

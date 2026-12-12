@@ -37,3 +37,7 @@
 - [로드맵·재개 순서](08_roadmap/EXPLORATION_EVENTS_ROADMAP.md) · [총감독 승인 기록](07_approvals/EXPLORATION_EVENTS_V01_V05_APPROVAL_RECORD.md) · [공통 기획](08_roadmap/EXPLORATION_EVENTS_V06_DESIGN_CHECKPOINT.md) · [헤이븐리지 10종 상세](08_roadmap/EXPLORATION_EVENTS_HAVENRIDGE_V06_CONTENT.md). 6종 승인/4종 검토, EV-14 보류, v0.6 검토 대기. 기존 실행 범위 변경 없음.
 
 - [탐사 이벤트 통합 검토](09_development/returns/exploration_event_kb_review_20261206/PR16_PR17_INTEGRATION_REVIEW.md) · [검수 상태](09_development/returns/exploration_event_kb_review_20261206/MERGE_READINESS_REPORT.md). 정식 채택·병합 보류.
+
+## EN 적 콘텐츠 · 2026-12-12
+
+[기술 이관 및 재개](08_roadmap/enemy_content/EN-10/EN_INTEGRATION_REPORT.md) · [검수](08_roadmap/enemy_content/EN-10/EN_VALIDATION.md) · [미결](08_roadmap/enemy_content/EN-10/EN_OPEN_DECISIONS.md). 이전 제작 중 표기는 역사 상태다. 제작 보고 318장 실물 확인, 배포 미등록. §74 명칭 정정·EN5 마감·호흡 V04 우선. 로컬 ECI01과 EN 연구 66종 및 조우 83개를 구별한다. W11 차단 유지.
