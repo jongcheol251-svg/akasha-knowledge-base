@@ -30,3 +30,6 @@ same mist valley creature reference, fully identity-obscured silhouette, single 
 multiple creatures, duplicate body, humanoid ghost, human face, human clothing, angel wings, bat wings, dragon wings, fungal growth, mushrooms, rock armor, mechanical parts, oversized eyes, glowing eyes, horns, excessive magic circles, excessive motion blur, full scene fog, background landscape, gore, chibi, photorealistic, 3d render, blurry pixels, cropped body, scenery, text, watermark
 ```
 - 총감독 다음 진행 지시. Q-B03 실제 제작 완료 명시/실물 미확인. §71 추가 포트레잇 집계 및 일괄 QC 유지. main/공식 원문/코드/자산 변경 없음. 다음 Q-B04/M01 안개 분신.
+
+## V02 — BLINK 제작 제외
+- 총감독 직접 지시: 눈이 너무 작아서 BLINK는 제작하지 않음. 본체 현재 제작 요구 BASE/HIT/KO/RENEW/MASKED 5슬롯, 기존 6슬롯 역사 보존. 미식별 공용 MASKED 계약 유지. 실제 파일 수/최종 QC 미확인. §71 추가 포트레잇 집계 방침 유지. 공식 요구표/main/코드/자산 변경 없음.
