@@ -1,0 +1,16 @@
+
+.ri-form,.ri-orders{display:flex;align-items:center;flex-wrap:wrap;gap:8px;color:#d4e4ed}
+.ri-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(134px,1fr));padding:14px;background:#0e1a28;border:1px solid #34536a}
+.ri-form label{display:grid;gap:5px;font-size:13px;min-width:0;color:#a6bfd4}
+.ri-form label:first-child,.ri-form .ri-status{grid-column:1/-1}
+.ri-form select,.ri-form input{min-width:0;width:100%;font:inherit;background:#142536;color:#ebf6fc;border:1px solid #425d71;padding:7px}
+.ri-form button.ri-launch{color:#0b1b29;background:#8fe3d9;font-weight:700;min-height:40px}
+.ri-status{margin:0;color:#f6c27c;font-size:13px}
+.ri-orders{padding:6px 10px;border-left:2px solid #8bdacc;background:#122232;font-size:14px}
+.ri-orders strong{font-family:D2Coding,monospace;color:#8fe3d9}
+.r04-enemy .r04-enemy-portrait img{display:block;object-fit:contain;aspect-ratio:1}
+.r04-enemy .r04-enemy-portrait:has(img)::before,.r04-enemy .r04-enemy-portrait:has(img)::after{display:none}
+.ri-zone{display:grid;place-items:center;height:100%;color:#efc88b;font-size:15px}
+
+.ri-drop:not([hidden]){position:fixed;top:38%;left:50%;transform:translateX(-50%);z-index:500;background:#102633f7;color:#a0f5e1;padding:18px 30px;border:2px dashed #78dbbe;text-align:center;font-weight:bold;white-space:nowrap}
+.ri-drop[data-over=true]{background:#225348;border-style:solid}

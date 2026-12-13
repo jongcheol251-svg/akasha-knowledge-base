@@ -1937,6 +1937,11 @@
       "scope": "총감독 승인 이후 REBOOT 04 실제 구현 지시와 고정 근거"
     },
     {
+      "path": "09_development/checkpoint/REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md",
+      "status": "ACTIVE",
+      "scope": "총감독 통합 개발 착수 지시 · 출시 승인 제외"
+    },
+    {
       "path": "09_development/history/reboot04_g1/AKASHA_G1_SOURCE_RECOVERY_V01.zip",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G1 원문 복구 ZIP. 답변 원문 14건과 승인 이력 발췌 및 색인 원본"
@@ -2650,6 +2655,686 @@
       "path": "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "G8 기술 통합 검토 또는 G7 KB 등록 검증"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/BC5-L04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/BC5-Q01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/BC5-Q05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/BC6-H02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/BC6-L02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/EC5-H04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/EC5-Q05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/L-C01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_BASELINE_COMPARISON.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_DEPENDENCIES.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_ENCOUNTER_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_ENEMY_INTEGRATION_MATRIX.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_INTEGRATION_REPORT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_I_STAGE_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_OPEN_DECISIONS.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_REQUIREMENT_TRACE.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_RESUME_CHECKPOINT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_SAVE_VALIDATION.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_SOURCE_CHANGES.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_UI_FEATURE_PARITY.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_WORKSTREAM_RESULTS.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/REGRESSION.tap",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-H01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-H02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-L01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-L02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-Q01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-04A.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-04B.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/H-C01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/H-C02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/H-C03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/H-C04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/H-C05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/H-C06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/L-C01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/L-C02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/L-C03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/L-C04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/L-C05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/L-C06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C01.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C02.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C04.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C05.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C06.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/baseline.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/capacity.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/risks-before.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/events/risks.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/extra.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/input.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/mobile.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/offline.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/oxygen.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/REBOOT_04_LEGACY_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/REBOOT_04_RUNBOOK.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/integration.css",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-app.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-battle.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-transaction.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-ui.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/scripts/reboot04-build.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated-capacity.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated-risks.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated.test.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-browser.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-extra.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-http_check.py",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-input.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-sweep.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-visual.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/sweep.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/visual.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/web.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
+    },
+    {
+      "path": "09_development/returns/reboot04_i_combat_integration/zoom.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "04-I 통합 전투 개발 검토 자료 · 정식 사양 미승인"
     },
     {
       "path": "09_development/returns/reboot04_implementation/ACCEPTANCE_EXECUTION_TRACE.csv",

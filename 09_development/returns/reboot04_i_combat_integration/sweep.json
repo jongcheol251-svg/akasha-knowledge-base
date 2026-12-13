@@ -1,0 +1,1054 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "sweep",
+  "errors": [],
+  "rows": [
+    {
+      "id": "L-C01",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/L-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "L-C02",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-N01_SLEEP.png",
+        "en11/L-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n웅크린 산짐승\n\nHP 36 / 36\n\n방어도 0\n\n휴면\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "L-C03",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-N04_BASE.png",
+        "en11/L-N06_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n피어나는 균사\n\nHP 50 / 50\n\n방어도 0\n\n면역 4\n공격 11 · 검증 에이전트 2\n차광막 운반기\n\nHP 42 / 42\n\n방어도 0\n\n덮개 배치"
+    },
+    {
+      "id": "L-C04",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-N05_BASE.png",
+        "en11/L-N06_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n철먹이 버섯\n\nHP 46 / 46\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n차광막 운반기\n\nHP 42 / 42\n\n방어도 0\n\n덮개 배치"
+    },
+    {
+      "id": "L-C05",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-N09_BASE.png",
+        "en11/L-E02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n피난\n공격 7 · 검증 에이전트 2\n묵각 숲지기\n\nHP 82 / 82\n\n방어도 0\n\n공격 16 · 주인공"
+    },
+    {
+      "id": "L-C06",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-N08_BASE.png",
+        "en11/L-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n동수하초\n\nHP 68 / 68\n\n방어도 0\n\n연결\n공격 13 · 주인공\n긴귀 굴사냥꾼\n\nHP 52 / 52\n\n방어도 0\n\n연결\n방어 5 · 자신"
+    },
+    {
+      "id": "H-C01",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/H-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n고정식 천공기\n\nHP 24 / 24\n\n방어도 0\n\n공격 8 · 검증 에이전트 2"
+    },
+    {
+      "id": "H-C02",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/H-N01_BASE.png",
+        "en11/H-N06_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n보호막 운반기\n\nHP 30 / 30\n\n방어도 0\n\n역장 3\n공격 7 · 검증 에이전트 2\n먼지등 짐승\n\nHP 34 / 34\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "H-C03",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/H-N03_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n진동 감지기\n\nHP 42 / 42\n\n방어도 0\n\n공격 9 · 검증 에이전트 2\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신"
+    },
+    {
+      "id": "H-C04",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/H-N04_BASE.png",
+        "en11/H-N01_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n전파 간섭기\n\nHP 44 / 44\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n보호막 운반기\n\nHP 30 / 30\n\n방어도 0\n\n역장 3\n공격 7 · 주인공"
+    },
+    {
+      "id": "H-C05",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/H-N05_BASE.png",
+        "en11/H-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n잔류 전력 수집가\n\nHP 65 / 65\n\n방어도 0\n\n공격 14 · 검증 에이전트 2\n보강판 정비기\n\nHP 58 / 58\n\n방어도 0\n\n공격 10 · 주인공"
+    },
+    {
+      "id": "H-C06",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/H-E02_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n숨을 참는 것\n\nHP 95 / 95\n\n방어도 0\n\n축압 4\n축압 및 방어\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신"
+    },
+    {
+      "id": "Q-C01",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-N01_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n길목의 검객\n\nHP 32 / 32\n\n방어도 0\n\n공격 8 · 검증 에이전트 2"
+    },
+    {
+      "id": "Q-C02",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N06_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 에이전트 2\n돌비늘 산짐승\n\nHP 38 / 38\n\n방어도 0\n\n방어 6 · 자신"
+    },
+    {
+      "id": "Q-C03",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/Q-N02_BASE.png",
+        "en11/Q-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n응수 전문가\n\nHP 48 / 48\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n기다리는 고수\n\nHP 60 / 60\n\n방어도 0\n\n공격 12 · 주인공"
+    },
+    {
+      "id": "Q-C04",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 5 · 주인공"
+    },
+    {
+      "id": "Q-C05",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/Q-N04_BLINK.png",
+        "en11/Q-N08_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n상처 추적자\n\nHP 58 / 58\n\n방어도 0\n\n공격 12 · 검증 에이전트 2\n운송 제동기\n\nHP 50 / 50\n\n방어도 0\n\n방어 7 · 자신"
+    },
+    {
+      "id": "Q-C06",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/Q-E02_BASE.png",
+        "en11/Q-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n생각을 묶는 자\n\nHP 110 / 110\n\n방어도 0\n\n공격 3 · 아군 전체\n응수 전문가\n\nHP 48 / 48\n\n방어도 0\n\n공격 8 · 주인공"
+    },
+    {
+      "id": "EC4-L-01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N09_BASE.png",
+        "en11/L-N09_BASE.png",
+        "en11/L-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n공격 7 · 검증 에이전트 2\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n공격 7 · 주인공\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n공격 7 · "
+    },
+    {
+      "id": "EC4-L-02",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N02_BASE.png",
+        "en11/L-N02_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신"
+    },
+    {
+      "id": "EC4-L-03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N06_BASE.png",
+        "en11/L-N05_BASE.png",
+        "en11/L-N04_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n차광막 운반기\n\nHP 42 / 42\n\n방어도 0\n\n덮개 배치\n철먹이 버섯\n\nHP 46 / 46\n\n방어도 0\n\n공격 8 · 주인공\n피어나는 균사\n\nHP 50 / 50\n\n방어도 0\n\n면역 4\n공격 11 · 검증 에이전트 2"
+    },
+    {
+      "id": "EC4-L-04",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-E02_BASE.png",
+        "en11/L-N09_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n묵각 숲지기\n\nHP 82 / 82\n\n방어도 0\n\n공격 16 · 검증 에이전트 2\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n피난\n공격 7 · 주인공\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 ·"
+    },
+    {
+      "id": "EC4-H-01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N06_BASE.png",
+        "en11/H-N06_BASE.png",
+        "en11/H-N06_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n먼지등 짐승\n\nHP 34 / 34\n\n방어도 0\n\n방어 4 · 자신\n먼지등 짐승\n\nHP 34 / 34\n\n방어도 0\n\n방어 4 · 자신\n먼지등 짐승\n\nHP 34 / 34\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "EC4-H-02",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n진동 감지기\n\nHP 42 / 42\n\n방어도 0\n\n공격 9 · 검증 에이전트 2"
+    },
+    {
+      "id": "EC4-H-03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N08_BASE.png",
+        "en11/H-N09_BASE.png",
+        "en11/H-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n작업 경보기\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n보강판 정비기\n\nHP 58 / 58\n\n방어도 0\n\n공격 10 · 주인공\n잔류 전력 수집가\n\nHP 65 / 65\n\n방어도 0\n\n공격 14 · 검증 에이전트"
+    },
+    {
+      "id": "EC4-H-04",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-E02_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N08_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n숨을 참는 것\n\nHP 95 / 95\n\n방어도 0\n\n축압 4\n축압 및 방어\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n작업 경보기\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "EC4-Q-01",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 에이전트 2\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 주인공\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 "
+    },
+    {
+      "id": "EC4-Q-02",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N06_BASE.png",
+        "en11/Q-N09_BASE.png",
+        "en11/Q-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n돌비늘 산짐승\n\nHP 38 / 38\n\n방어도 0\n\n방어 6 · 자신\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 5 · 주인공\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 5 · 검증 에이전트 2"
+    },
+    {
+      "id": "EC4-Q-03",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n바위발 사냥개\n\nHP 24"
+    },
+    {
+      "id": "EC4-Q-04",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N08_BASE.png",
+        "en11/Q-E03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n운송 제동기\n\nHP 50 / 50\n\n방어도 0\n\n방어 7 · 자신\n긴갈기 사냥대장\n\nHP "
+    },
+    {
+      "id": "ED4-L-01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N01_SLEEP.png",
+        "en11/L-N01_SLEEP.png",
+        "en11/L-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n웅크린 산짐승\n\nHP 36 / 36\n\n방어도 0\n\n휴면\n웅크린 산짐승\n\nHP 36 / 36\n\n방어도 0\n\n휴면\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "ED4-L-02",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N03_BASE.png",
+        "en11/L-N03_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n공격 7 · 주인공\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n공격 9 · 검증 에이전트 2"
+    },
+    {
+      "id": "ED4-L-03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N05_BASE.png",
+        "en11/L-N05_BASE.png",
+        "en11/L-N06_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n철먹이 버섯\n\nHP 46 / 46\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n철먹이 버섯\n\nHP 46 / 46\n\n방어도 0\n\n공격 8 · 주인공\n차광막 운반기\n\nHP 42 / 42\n\n방어도 0\n\n덮개 배치"
+    },
+    {
+      "id": "ED4-L-04",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-N08_BASE.png",
+        "en11/L-N07_BASE.png",
+        "en11/L-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n동수하초\n\nHP 68 / 68\n\n방어도 0\n\n연결\n공격 13 · 주인공\n긴귀 굴사냥꾼\n\nHP 52 / 52\n\n방어도 0\n\n방어 5 · 자신\n긴귀 굴사냥꾼\n\nHP 52 / 52\n\n방어도 0\n\n연결\n방어 5 · 자신"
+    },
+    {
+      "id": "ED4-H-01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N01_BASE.png",
+        "en11/H-N02_BASE.png",
+        "en11/H-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n보호막 운반기\n\nHP 30 / 30\n\n방어도 0\n\n역장 3\n공격 7 · 검증 에이전트 2\n고정식 천공기\n\nHP 24 / 24\n\n방어도 0\n\n공격 8 · 주인공\n고정식 천공기\n\nHP 24 / 24\n\n방어도 0\n\n공격 8 "
+    },
+    {
+      "id": "ED4-H-02",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N04_BASE.png",
+        "en11/H-N08_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n전파 간섭기\n\nHP 44 / 44\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n작업 경보기\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신"
+    },
+    {
+      "id": "ED4-H-03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n공격 7×2 · 주인공\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n공격 9 · 검증 에이전트 2"
+    },
+    {
+      "id": "ED4-H-04",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-N09_BASE.png",
+        "en11/H-N09_BASE.png",
+        "en11/H-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n보강판 정비기\n\nHP 58 / 58\n\n방어도 0\n\n공격 10 · 검증 에이전트 2\n보강판 정비기\n\nHP 58 / 58\n\n방어도 0\n\n공격 10 · 주인공\n잔류 전력 수집가\n\nHP 65 / 65\n\n방어도 0\n\n공격 14 "
+    },
+    {
+      "id": "ED4-Q-01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N09_BASE.png",
+        "en11/Q-N09_BASE.png",
+        "en11/Q-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 5 · 검증 에이전트 2\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 3×2 · 주인공\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n방어 4 · 자"
+    },
+    {
+      "id": "ED4-Q-02",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N09_BASE.png",
+        "en11/Q-N09_BASE.png",
+        "en11/Q-N09_BASE.png",
+        "en11/Q-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 5 · 검증 에이전트 2\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 3×2 · 주인공\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n방어 4 · 자"
+    },
+    {
+      "id": "ED4-Q-03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N01_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n길목의 검객\n\nHP 32 / 32\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 주인공\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 에"
+    },
+    {
+      "id": "ED4-Q-04A",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N02_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n응수 전문가\n\nHP 48 / 48\n\n방어도 0\n\n공격 8 · 검증 에이전트 2\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 주인공\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 에"
+    },
+    {
+      "id": "ED4-Q-04B",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N03_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n기다리는 고수\n\nHP 60 / 60\n\n방어도 0\n\n공격 12 · 검증 에이전트 2\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 주인공\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증"
+    },
+    {
+      "id": "ED4-Q-05",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N04_BASE.png",
+        "en11/Q-N08_BASE.png",
+        "en11/Q-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n상처 추적자\n\nHP 58 / 58\n\n방어도 0\n\n공격 12 · 검증 에이전트 2\n운송 제동기\n\nHP 50 / 50\n\n방어도 0\n\n방어 7 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "EC5-L01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-E02_BASE.png",
+        "en11/L-N03_BASE.png",
+        "en11/L-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n묵각 숲지기\n\nHP 82 / 82\n\n방어도 0\n\n공격 16 · 검증 에이전트 2\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n피난\n방어 10 · 자신\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n공격 7 · "
+    },
+    {
+      "id": "EC5-L02",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/L-E02_BASE.png",
+        "en11/L-N03_BASE.png",
+        "en11/L-N09_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n묵각 숲지기\n\nHP 82 / 82\n\n방어도 0\n\n공격 16 · 검증 에이전트 2\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n피난\n방어 10 · 자신\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n공격 7 · "
+    },
+    {
+      "id": "EC5-L03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-E03_BASE.png",
+        "en11/L-N07_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n수막 등지기\n\nHP 78 / 78\n\n방어도 0\n\n공격 12 · 검증 에이전트 2\n긴귀 굴사냥꾼\n\nHP 52 / 52\n\n방어도 0\n\n방어 5 · 자신\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신"
+    },
+    {
+      "id": "EC5-L04",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/L-E03_BASE.png",
+        "en11/L-N07_BASE.png",
+        "en11/L-N03_BASE.png",
+        "en11/L-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n수막 등지기\n\nHP 78 / 78\n\n방어도 0\n\n공격 12 · 검증 에이전트 2\n긴귀 굴사냥꾼\n\nHP 52 / 52\n\n방어도 0\n\n방어 5 · 자신\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신\n열"
+    },
+    {
+      "id": "EC5-L05",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-E01_RES_ATTACK.png",
+        "en11/L-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n허물갈이\n\nHP 140 / 140\n\n방어도 0\n\n공격 16 · 검증 에이전트 2\n열매주머니 짐승\n\nHP 34 / 34\n\n방어도 0\n\n공격 7 · 주인공"
+    },
+    {
+      "id": "EC5-L06",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/L-N02_BASE.png",
+        "en11/L-N02_BASE.png",
+        "en11/L-N03_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신\n접시등 짐승\n\nHP 3"
+    },
+    {
+      "id": "EC5-H01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-E03_BASE.png",
+        "en11/H-N09_BASE.png",
+        "en11/H-N08_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n정비 지휘기\n\nHP 88 / 88\n\n방어도 0\n\n공격 10 · 검증 에이전트 2\n보강판 정비기\n\nHP 58 / 58\n\n방어도 0\n\n공격 10 · 주인공\n작업 경보기\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "EC5-H02",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/H-E03_BASE.png",
+        "en11/H-N05_BASE.png",
+        "en11/H-N09_BASE.png",
+        "en11/H-N08_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n정비 지휘기\n\nHP 88 / 88\n\n방어도 0\n\n공격 10 · 검증 에이전트 2\n잔류 전력 수집가\n\nHP 65 / 65\n\n방어도 0\n\n공격 14 · 주인공\n보강판 정비기\n\nHP 58 / 58\n\n방어도 0\n\n공격 10 ·"
+    },
+    {
+      "id": "EC5-H03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-E03_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n정비 지휘기\n\nHP 88 / 88\n\n방어도 0\n\n공격 10 · 검증 에이전트 2\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신"
+    },
+    {
+      "id": "EC5-H04",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-E01_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n아이언 이터\n\nHP 75 / 75\n\n방어도 0\n\n허용 0 / 7\n방어 12 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신"
+    },
+    {
+      "id": "EC5-H05",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/H-E02_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N08_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n숨을 참는 것\n\nHP 95 / 95\n\n방어도 0\n\n축압 4\n축압 및 방어\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n작업 경보기\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "EC5-H06",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N03_BASE.png",
+        "en11/H-N08_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n쌍날 파쇄기\n\nHP 48 / 48\n\n방어도 0\n\n방어 5 · 자신\n진동 감지기\n\nHP 42 / 42\n\n방어도 0\n\n공격 9 · 검증 에이전트 2\n작업 경"
+    },
+    {
+      "id": "EC5-Q01",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N07_BLINK.png",
+        "en11/Q-E03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n긴갈기 사냥대장\n\nHP 86 / 86\n\n방어도 0\n\n방어 7 · 자신"
+    },
+    {
+      "id": "EC5-Q02",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N08_BASE.png",
+        "en11/Q-E03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n운송 제동기\n\nHP 50 / 50\n\n방어도 0\n\n방어 7 · 자신\n긴갈기 사냥대장\n\nHP "
+    },
+    {
+      "id": "EC5-Q03",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-E03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 에이전트 2\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 주인공\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n긴갈"
+    },
+    {
+      "id": "EC5-Q04",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-E01_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n성난 바위뿔\n\nHP 90 / 90\n\n방어도 0\n\n공격 5×2 · 검증 에이전트 2\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n가시털 채집쥐\n\nHP 22 / 22\n\n방어도 0\n\n공격 5 · 검증 에이"
+    },
+    {
+      "id": "EC5-Q05",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/Q-E02_BASE.png",
+        "en11/Q-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n생각을 묶는 자\n\nHP 110 / 110\n\n방어도 0\n\n공격 3 · 아군 전체\n응수 전문가\n\nHP 48 / 48\n\n방어도 0\n\n공격 8 · 주인공"
+    },
+    {
+      "id": "EC5-Q06",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N07_BASE.png",
+        "en11/Q-N05_BASE.png",
+        "en11/Q-N09_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n안개사냥꾼\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n바위발 사냥개\n\nHP 24 / 24\n\n방어도 0\n\n공격 6 · 검증 에이전트 2\n가시털 채"
+    },
+    {
+      "id": "BC5-L01",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/L-B01_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n거암뿔\n\nHP 120 / 120\n\n방어도 0\n\n돌진"
+    },
+    {
+      "id": "BC5-L02",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-B01_BASE.png",
+        "en11/L-N02_BASE.png",
+        "en11/L-N02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n거암뿔\n\nHP 120 / 120\n\n방어도 0\n\n돌진\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신\n삽뿔 짐승\n\nHP 32 / 32\n\n방어도 0\n\n방어 4 · 자신"
+    },
+    {
+      "id": "BC5-L03",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-B02_BASE.png",
+        "en11/L-M01_BASE.png",
+        "en11/L-M02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n뿌리 어미\n\nHP 176 / 176\n\n방어도 0\n\n파종\n수액주머니\n\nHP 28 / 28\n\n방어도 0\n\n부속 개체\n방어 5 · 자신\n포자봉오리\n\nHP 24 / 24\n\n방어도 0\n\n부속 개체\n공격 5 · 검증 에이전트 2"
+    },
+    {
+      "id": "BC5-L04",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/L-B05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n큰물주머니\n\nHP 190 / 190\n\n방어도 0\n\n공격 10 · 검증 에이전트 2"
+    },
+    {
+      "id": "BC5-L05",
+      "units": 2,
+      "visible": 2,
+      "expected": 2,
+      "images": [
+        "en11/L-B05_BASE.png",
+        "en11/L-N07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n큰물주머니\n\nHP 190 / 190\n\n방어도 0\n\n공격 10 · 검증 에이전트 2\n긴귀 굴사냥꾼\n\nHP 52 / 52\n\n방어도 0\n\n방어 5 · 자신"
+    },
+    {
+      "id": "BC5-L06",
+      "units": 3,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/L-B05_BASE.png",
+        "en11/L-N03_BASE.png",
+        "en11/L-N03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n큰물주머니\n\nHP 190 / 190\n\n방어도 0\n\n공격 10 · 검증 에이전트 2\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신\n접시등 짐승\n\nHP 30 / 30\n\n방어도 0\n\n방어 10 · 자신"
+    },
+    {
+      "id": "BC5-H01",
+      "units": 4,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/H-B05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n끊임없는 생산\n\nHP 180 / 180\n\n방어도 0\n\n생산"
+    },
+    {
+      "id": "BC5-H02",
+      "units": 4,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/H-B05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n끊임없는 생산\n\nHP 180 / 180\n\n방어도 0\n\n생산"
+    },
+    {
+      "id": "BC5-Q01",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-B05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n흉조를 읊는 도술사\n\nHP 190 / 190\n\n방어도 0\n\n개전 방호\n상태 2 · 자신\n방어 12 · 자신"
+    },
+    {
+      "id": "BC5-Q02",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-B05_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n흉조를 읊는 도술사\n\nHP 190 / 190\n\n방어도 0\n\n개전 방호\n상태 2 · 자신\n방어 12 · 자신"
+    },
+    {
+      "id": "BC5-Q03",
+      "units": 2,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-B01_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n속박의 집행자\n\nHP 125 / 125\n\n방어도 0\n\n감금"
+    },
+    {
+      "id": "BC5-Q04",
+      "units": 2,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-B01_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n속박의 집행자\n\nHP 125 / 125\n\n방어도 0\n\n감금"
+    },
+    {
+      "id": "BC5-Q05",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-B03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n산길의 추격자\n\nHP 180 / 180\n\n방어도 0\n\n공격 16 · 검증 에이전트 2"
+    },
+    {
+      "id": "BC5-Q06",
+      "units": 4,
+      "visible": 3,
+      "expected": 3,
+      "images": [
+        "en11/Q-B04_MASKED.png",
+        "en11/Q-B04_MASKED.png",
+        "en11/Q-B04_MASKED.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n안개 속 형상\nHP ? / ?\n미식별\n안개 속 형상\nHP ? / ?\n미식별\n안개 속 형상\nHP ? / ?\n미식별"
+    },
+    {
+      "id": "BC6-L01",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/L-B03_BASE.png",
+        "en11/L-M04_BASE.png",
+        "en11/L-M04_BASE.png",
+        "en11/L-M04_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n굶주린 숲의 왕\n\nHP 220 / 220\n\n방어도 0\n\n공격 14 · 검증 에이전트 2\n양분 나르는 공생체\n\nHP 30 / 30\n\n방어도 0\n\n부속 개체\n공격 7 · 주인공\n양분 나르는 공생체\n\nHP 30 / 30\n\n방"
+    },
+    {
+      "id": "BC6-L02",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/L-B04_BASE.png",
+        "en11/L-M05_BASE.png",
+        "en11/L-M06_BASE.png",
+        "en11/L-M07_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n세 뿌리의 심장\n\nHP 240 / 240\n\n방어도 0\n\n직접 피해 면역\n취약 1 · 아군 전체\n몰아치는 균사체\n\nHP 50 / 50\n\n방어도 0\n\n부속 개체\n공격 18 · 주인공\n충격을 퍼뜨리는 균사체\n\nHP 40 / "
+    },
+    {
+      "id": "BC6-H01",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/H-B01_MID.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n땅울림\n\nHP 80 / 80\n\n방어도 0\n\n압력 3\n공격 12 · 검증 에이전트 2"
+    },
+    {
+      "id": "BC6-H02",
+      "units": 4,
+      "visible": 4,
+      "expected": 4,
+      "images": [
+        "en11/H-B02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n평지 제작자\n\nHP 150 / 150\n\n방어도 0\n\n공격 15 · 검증 에이전트 2\n충격 흡수판\n구역 A\n\nHP 25 / 25\n\n방어도 0\n\n부속 개체\n대기\n충격 대응 장치\n구역 B\n\nHP 20 / 20\n\n방어도 0\n\n"
+    },
+    {
+      "id": "BC6-H03",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/H-B03_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n끝 없는 발전\n\nHP 160 / 160\n\n방어도 0\n\n방전\n공격 5 · 아군 전체"
+    },
+    {
+      "id": "BC6-H04",
+      "units": 1,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/H-B04_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n메아리\n\nHP 250 / 250\n\n방어도 0\n\n정보 감염\n공격 6 · 아군 전체"
+    },
+    {
+      "id": "BC6-Q01",
+      "units": 4,
+      "visible": 1,
+      "expected": 1,
+      "images": [
+        "en11/Q-B02_BASE.png"
+      ],
+      "slots": 15,
+      "text": "적 전술 정보\n철의 감독관\n\nHP 280 / 280\n\n방어도 0\n\n공격 18 · 검증 에이전트 2"
+    }
+  ],
+  "fonts": {
+    "IBM Plex Sans KR": 1,
+    "D2Coding": 1,
+    "Chakra Petch": 1,
+    "Noto Serif KR": 1
+  }
+}

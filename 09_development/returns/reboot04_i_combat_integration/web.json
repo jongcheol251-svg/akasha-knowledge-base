@@ -1,0 +1,300 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "web",
+  "errors": [],
+  "rows": [
+    {
+      "id": "L-C01",
+      "n": 1,
+      "images": [
+        "en11/L-N02_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "result": "win",
+      "turn": 5,
+      "settlement": {
+        "kind": "win",
+        "baseReward": "L-C01",
+        "count": 1
+      }
+    },
+    {
+      "id": "BC6-H02",
+      "n": 4,
+      "images": [
+        "en11/H-B02_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "part": true,
+      "result": "win",
+      "turn": 5,
+      "settlement": {
+        "kind": "win",
+        "baseReward": "BC6-H02",
+        "count": 1
+      }
+    },
+    {
+      "id": "BC5-L04",
+      "n": 2,
+      "images": [
+        "en11/L-B05_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "result": "loss",
+      "turn": 6,
+      "settlement": {
+        "kind": "loss",
+        "baseReward": null,
+        "count": 1
+      }
+    },
+    {
+      "id": "EC5-H04",
+      "n": 2,
+      "images": [
+        "en11/H-E01_BASE.png",
+        "en11/H-N07_BASE.png",
+        "en11/H-N07_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "part": true,
+      "result": "loss",
+      "turn": 6,
+      "settlement": {
+        "kind": "loss",
+        "baseReward": null,
+        "count": 1
+      }
+    },
+    {
+      "id": "EC5-Q05",
+      "n": 2,
+      "images": [
+        "en11/Q-E02_BASE.png",
+        "en11/Q-N02_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "blockGained",
+        "enemyEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "result": "loss",
+      "turn": 8,
+      "settlement": {
+        "kind": "loss",
+        "baseReward": null,
+        "count": 1
+      }
+    },
+    {
+      "id": "BC5-Q05",
+      "n": 4,
+      "images": [
+        "en11/Q-B03_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "part": true,
+      "result": "win",
+      "turn": 4,
+      "settlement": {
+        "kind": "win",
+        "baseReward": "BC5-Q05",
+        "count": 1
+      }
+    },
+    {
+      "id": "BC6-L02",
+      "n": 4,
+      "images": [
+        "en11/L-B04_BASE.png",
+        "en11/L-M05_BASE.png",
+        "en11/L-M06_BASE.png",
+        "en11/L-M07_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "part": true,
+      "wave2": true,
+      "result": "loss",
+      "turn": 9,
+      "settlement": {
+        "kind": "loss",
+        "baseReward": null,
+        "count": 1
+      }
+    },
+    {
+      "id": "BC5-Q01",
+      "n": 2,
+      "images": [
+        "en11/Q-B05_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true,
+      "result": "loss",
+      "turn": 9,
+      "settlement": {
+        "kind": "loss",
+        "baseReward": null,
+        "count": 1
+      }
+    },
+    {
+      "id": "BC5-Q06",
+      "n": 2,
+      "images": [
+        "en11/Q-B04_MASKED.png",
+        "en11/Q-B04_MASKED.png",
+        "en11/Q-B04_MASKED.png"
+      ],
+      "slots": 15
+    }
+  ],
+  "fonts": {
+    "IBM Plex Sans KR": 1,
+    "D2Coding": 1,
+    "Chakra Petch": 1,
+    "Noto Serif KR": 1
+  }
+}

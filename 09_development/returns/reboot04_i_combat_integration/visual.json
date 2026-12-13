@@ -1,0 +1,141 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "visual",
+  "errors": [],
+  "rows": [],
+  "fonts": {
+    "IBM Plex Sans KR": 1,
+    "D2Coding": 1,
+    "Chakra Petch": 1,
+    "Noto Serif KR": 1
+  },
+  "frames": [
+    [
+      1026.8000000000466,
+      "en11/L-N02_HIT.png"
+    ],
+    [
+      1026.9000000001397,
+      "en11/L-N02_HIT.png"
+    ],
+    [
+      1026.9000000001397,
+      "en11/L-N02_HIT.png"
+    ],
+    [
+      1026.9000000001397,
+      "en11/L-N02_HIT.png"
+    ],
+    [
+      1026.9000000001397,
+      "en11/L-N02_HIT.png"
+    ],
+    [
+      1143.9000000001397,
+      "en11/L-N02_BASE.png"
+    ],
+    [
+      4203.800000000047,
+      "en11/L-N02_BLINK.png"
+    ],
+    [
+      4296.5,
+      "en11/L-N02_BASE.png"
+    ]
+  ],
+  "hit": [
+    {
+      "id": 20,
+      "parent": 19,
+      "at": "attackHit",
+      "turn": 1,
+      "phase": "party",
+      "source": "probe-agent-1",
+      "owner": "probe-agent-1",
+      "origin": "card:common_flurry",
+      "target": "enemy-1",
+      "amount": 2,
+      "pierced": 0,
+      "blockAbsorbed": 0,
+      "afterglowAbsorbed": 0,
+      "capBlocked": 0,
+      "hpLost": 2,
+      "calculated": 2,
+      "overkill": 0
+    },
+    {
+      "id": 25,
+      "parent": 19,
+      "at": "attackHit",
+      "turn": 1,
+      "phase": "party",
+      "source": "probe-agent-1",
+      "owner": "probe-agent-1",
+      "origin": "card:common_flurry",
+      "target": "enemy-1",
+      "amount": 2,
+      "pierced": 0,
+      "blockAbsorbed": 0,
+      "afterglowAbsorbed": 0,
+      "capBlocked": 0,
+      "hpLost": 2,
+      "calculated": 2,
+      "overkill": 0
+    },
+    {
+      "id": 30,
+      "parent": 19,
+      "at": "attackHit",
+      "turn": 1,
+      "phase": "party",
+      "source": "probe-agent-1",
+      "owner": "probe-agent-1",
+      "origin": "card:common_flurry",
+      "target": "enemy-1",
+      "amount": 2,
+      "pierced": 0,
+      "blockAbsorbed": 0,
+      "afterglowAbsorbed": 0,
+      "capBlocked": 0,
+      "hpLost": 2,
+      "calculated": 2,
+      "overkill": 0
+    },
+    {
+      "id": 35,
+      "parent": 19,
+      "at": "attackHit",
+      "turn": 1,
+      "phase": "party",
+      "source": "probe-agent-1",
+      "owner": "probe-agent-1",
+      "origin": "card:common_flurry",
+      "target": "enemy-1",
+      "amount": 2,
+      "pierced": 0,
+      "blockAbsorbed": 0,
+      "afterglowAbsorbed": 0,
+      "capBlocked": 0,
+      "hpLost": 2,
+      "calculated": 2,
+      "overkill": 0
+    }
+  ],
+  "mask": [
+    [
+      "veil-0",
+      "안개 속 형상\nHP ? / ?\n미식별\n대상 선택",
+      "en11/Q-B04_MASKED.png"
+    ],
+    [
+      "veil-1",
+      "안개 속 형상\nHP ? / ?\n미식별\n대상 선택",
+      "en11/Q-B04_MASKED.png"
+    ],
+    [
+      "veil-2",
+      "안개 속 형상\nHP ? / ?\n미식별\n대상 선택",
+      "en11/Q-B04_MASKED.png"
+    ]
+  ]
+}

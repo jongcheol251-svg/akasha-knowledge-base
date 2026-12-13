@@ -1,0 +1,131 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "extra",
+  "errors": [],
+  "rows": [
+    {
+      "id": "BC5-L04",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 72
+    },
+    {
+      "id": "L-C01",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 61
+    },
+    {
+      "id": "BC6-H02",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 79
+    },
+    {
+      "id": "EC5-H04",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 71
+    },
+    {
+      "id": "EC5-Q05",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 89
+    },
+    {
+      "id": "BC5-Q05",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 70
+    },
+    {
+      "id": "BC6-L02",
+      "old": true,
+      "direct": true,
+      "rng": true,
+      "turn": 2,
+      "events": 104
+    },
+    {
+      "id": "EC5-Q05",
+      "fixture": "lock",
+      "usable": 0
+    },
+    {
+      "id": "Q-C06",
+      "fixture": "lock",
+      "usable": 0
+    },
+    {
+      "j": 0,
+      "from": 1,
+      "to": 2
+    },
+    {
+      "j": 1,
+      "from": 2,
+      "to": 3
+    },
+    {
+      "j": 2,
+      "from": 3,
+      "to": 4
+    },
+    {
+      "j": 3,
+      "from": 4,
+      "to": 1
+    },
+    {
+      "j": 4,
+      "from": 1,
+      "to": 2
+    },
+    {
+      "j": 5,
+      "from": 2,
+      "to": 3
+    }
+  ],
+  "fonts": {
+    "IBM Plex Sans KR": 1,
+    "D2Coding": 1,
+    "Chakra Petch": 1,
+    "Noto Serif KR": 1
+  },
+  "team": [
+    "probe-agent-1",
+    "borden",
+    "risha",
+    "baekha"
+  ],
+  "rear": [
+    "louis"
+  ],
+  "support": [
+    {
+      "id": 36,
+      "parent": null,
+      "at": "supportUsed",
+      "turn": 1,
+      "phase": "party",
+      "source": "probe-operator-louis",
+      "owner": "probe-operator-louis",
+      "origin": "support:louis-active",
+      "target": "probe-agent-1"
+    }
+  ]
+}

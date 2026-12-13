@@ -19,3 +19,9 @@
 ## EN-11 전투 통합 개발 후보
 
 [EN 연구 자료](08_roadmap/enemy_content/EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv) · [실제 구현 및 검수](09_development/returns/en11_combat_integration/EN11_FINAL_IMPLEMENTATION_REPORT.md) · [재개 지점](09_development/returns/en11_combat_integration/EN11_RESUME_CHECKPOINT.md). 83개 연구 조우를 시험실에서 실행했다. 개별 기믹·저장 크기·배치 검토가 남아 EN-11은 PARTIAL, W11은 BLOCKED다. EN-10 당시 실측과 승인 이력을 보존한다.
+
+## REBOOT 04-I · 2026-12-13
+
+PR #20 일반 병합 7bd32ae로 EN-11 기술 자료를 인수했다. 기존 전술 단말기에서 연구 전투를 실행한다. [착수 지시](09_development/checkpoint/REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md) · [통합 검수](09_development/returns/reboot04_i_combat_integration/REBOOT_04_INTEGRATION_REPORT.md) · [재개](09_development/returns/reboot04_i_combat_integration/REBOOT_04_RESUME_CHECKPOINT.md).
+
+I0 PASS, I1~I6 PARTIAL. W01·W09 기존 PASS 유지, 이번 서체 검사는 일부다. W02~W08·W10 및 EN-11 PARTIAL, W11 BLOCKED. D01~16 미결. 정식 배치·출시·후속 개발 미승인.
