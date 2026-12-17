@@ -1,0 +1,991 @@
+[
+ {
+  "seed": 241202,
+  "changes": [],
+  "commands": [
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-5",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-7",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-1"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-3",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "endTurn"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-4",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   }
+  ],
+  "max": 60,
+  "result": "win"
+ },
+ {
+  "seed": 241203,
+  "changes": [
+   "cx2-baekha-c34-def",
+   "upgrade:cx2-baekha-c05-def",
+   "fl_relic_r4_ba03"
+  ],
+  "commands": [
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-4",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-1"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-3",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "endTurn"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-5",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:4",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-7",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   }
+  ],
+  "max": 58,
+  "result": "win"
+ },
+ {
+  "seed": 241204,
+  "changes": [
+   "cx2-baekha-c35-def",
+   "upgrade:cx2-baekha-c05-def",
+   "fl_relic_r4_ba01"
+  ],
+  "commands": [
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-4",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-7",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-1"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "endTurn"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-5",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   }
+  ],
+  "max": 55,
+  "result": "win"
+ },
+ {
+  "seed": 241205,
+  "changes": [
+   "cx2-risha-c35-def",
+   "fl_relic_r4_ri03"
+  ],
+  "commands": [
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-7",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-7",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-1"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-3",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "endTurn"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-5",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-4",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   }
+  ],
+  "max": 58,
+  "result": "win"
+ },
+ {
+  "seed": 241206,
+  "changes": [
+   "cx2-louis-c39-def",
+   "fl_relic_r4_l01"
+  ],
+  "commands": [
+   {
+    "type": "choice",
+    "request": "charge-probe-agent-3",
+    "option": "combat"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-1"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-3",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "endTurn"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-4",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-5",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-7",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-2",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   }
+  ],
+  "max": 70,
+  "result": "win"
+ },
+ {
+  "seed": 241207,
+  "changes": [
+   "cx2-baekha-c36-def",
+   "fl_relic_r4_l03"
+  ],
+  "commands": [
+   {
+    "type": "choice",
+    "request": "charge-probe-agent-3",
+    "option": "combat"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-0",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-4",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-5",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:2",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-3"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-3",
+    "cardId": "probe-agent-3-card-1",
+    "targetId": "enemy-1",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-2"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-2",
+    "cardId": "probe-agent-2-card-7",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-1"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-0",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-1",
+    "cardId": "probe-agent-1-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "endTurn"
+   },
+   {
+    "type": "select",
+    "actorId": "probe-agent-4"
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "generated:3",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   },
+   {
+    "type": "play",
+    "actorId": "probe-agent-4",
+    "cardId": "probe-agent-4-card-1",
+    "targetId": "enemy-2",
+    "cx": {
+     "mode": "combat"
+    }
+   }
+  ],
+  "max": 60,
+  "result": "win"
+ }
+]

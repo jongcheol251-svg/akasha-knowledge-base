@@ -1,0 +1,4346 @@
+{
+ "status": "DESIGN_LOCKED",
+ "registered": false,
+ "runtime": "NOT_RUN",
+ "actual": null,
+ "seed": "CX-TECH-03_STATIC_DESIGN_v0.1/CX_ID_RULESET_PROPOSAL.json",
+ "sha256": "4804b234e392c4e057a26e35d0f8ad9491c1d82365354bba9a69a0e1e198c0f0",
+ "ruleset": "far-light-reboot04-cx-v2",
+ "storage": "akasha-far-light-reboot04-cx-v2",
+ "schema": 2,
+ "namespace": "ruleset + type + owner + id. 구 전용 유물과 패시브 키는 유지하고 효과 구독표는 별개. 인스턴스는 run 내 독립 순번. 판본은 명시 매핑만 허용.",
+ "checks": {
+  "files": 397,
+  "normalized_prefix": [],
+  "legacy17": [
+   {
+    "id": "prism_relay",
+    "source": "dist/js/battle-prism.js:L33",
+    "other": "dist/js/data.js:L324",
+    "ruleset": "dev-battle-prism-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "prism_edge",
+    "source": "dist/js/battle-prism.js:L36",
+    "other": "dist/js/data.js:L323",
+    "ruleset": "dev-battle-prism-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "bulwark",
+    "source": "dist/js/battle-prism.js:L38",
+    "other": "dist/js/data.js:L262",
+    "ruleset": "dev-battle-prism-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "prism_reserve",
+    "source": "dist/js/battle-prism.js:L40",
+    "other": "dist/js/data.js:L322",
+    "ruleset": "dev-battle-prism-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "shieldcast",
+    "source": "dist/js/battle-prism.js:L46",
+    "other": "dist/js/data.js:L263",
+    "ruleset": "dev-battle-prism-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "prism_guard",
+    "source": "dist/js/battle-prism.js:L54",
+    "other": "dist/js/data.js:L84",
+    "ruleset": "dev-battle-prism-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_strike",
+    "source": "dist/js/battle-strength.js:L24",
+    "other": "dist/js/data.js:L71",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_guard",
+    "source": "dist/js/battle-strength.js:L25",
+    "other": "dist/js/data.js:L73",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_drive",
+    "source": "dist/js/battle-strength.js:L26",
+    "other": "dist/js/data.js:L72",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_flurry",
+    "source": "dist/js/battle-strength.js:L31",
+    "other": "dist/js/data.js:L294",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_counter",
+    "source": "dist/js/battle-strength.js:L33",
+    "other": "dist/js/data.js:L296",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_rush",
+    "source": "dist/js/battle-strength.js:L35",
+    "other": "dist/js/data.js:L304",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_fault",
+    "source": "dist/js/battle-strength.js:L37",
+    "other": "dist/js/data.js:L298",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_crack",
+    "source": "dist/js/battle-strength.js:L39",
+    "other": "dist/js/data.js:L300",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_brace",
+    "source": "dist/js/battle-strength.js:L41",
+    "other": "dist/js/data.js:L302",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_finish",
+    "source": "dist/js/battle-strength.js:L43",
+    "other": "dist/js/data.js:L308",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   },
+   {
+    "id": "strength_limit",
+    "source": "dist/js/battle-strength.js:L51",
+    "other": "dist/js/data.js:L306",
+    "ruleset": "dev-battle-strength-v02",
+    "collision": false,
+    "policy": "기존 양쪽 보전, 규칙별 조회"
+   }
+  ],
+  "internal": 608,
+  "casefold": 608,
+  "local_external_count": 2348,
+  "overlap": [],
+  "H_json_prefix": [],
+  "dynamic": "F9–12 고정 frontline- 접두와 cx2- 교집합 없음. B274–278 입력 카드군·G2·fixture와 유물·지원·EN11 등록 키 대조. E191–201의 외부 입력은 승인된 규칙별 등록표 내 존재·타입 확인 후 허용. 사용자 지정·미제공 외부 배포 레지스트리는 관측 불가. 등록 직전 병합 결과 목록 해시·중복·타입 교차 검증 전 쓰기 금지.",
+  "changes": [],
+  "art_static": {
+   "MATCH": 242
+  }
+ },
+ "definitions": [
+  {
+   "ref": "CX-RI-C01",
+   "owner": "risha",
+   "name": "장검 공격",
+   "definition": "cx2-risha-c01-def",
+   "data": "cx2-risha-c01-data",
+   "rule": "cx2-risha-c01-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 3,
+   "legacy": "frontline-risha-sword",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C02",
+   "owner": "risha",
+   "name": "결속 방패",
+   "definition": "cx2-risha-c02-def",
+   "data": "cx2-risha-c02-data",
+   "rule": "cx2-risha-c02-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 2,
+   "legacy": "frontline-risha-bond-shield",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C03",
+   "owner": "risha",
+   "name": "회복의 일격",
+   "definition": "cx2-risha-c03-def",
+   "data": "cx2-risha-c03-data",
+   "rule": "cx2-risha-c03-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-healing-strike",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C04",
+   "owner": "risha",
+   "name": "흔들리지 않는 자세",
+   "definition": "cx2-risha-c04-def",
+   "data": "cx2-risha-c04-data",
+   "rule": "cx2-risha-c04-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-unwavering",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C05",
+   "owner": "risha",
+   "name": "전열 압박",
+   "definition": "cx2-risha-c05-def",
+   "data": "cx2-risha-c05-data",
+   "rule": "cx2-risha-c05-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-pressure",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C06",
+   "owner": "risha",
+   "name": "도발",
+   "definition": "cx2-risha-c06-def",
+   "data": "cx2-risha-c06-data",
+   "rule": "cx2-risha-c06-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 1,
+   "legacy": "frontline-risha-taunt",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C07",
+   "owner": "risha",
+   "name": "굳건한 의지",
+   "definition": "cx2-risha-c07-def",
+   "data": "cx2-risha-c07-data",
+   "rule": "cx2-risha-c07-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-steady-will",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C08",
+   "owner": "risha",
+   "name": "동료의 방패",
+   "definition": "cx2-risha-c08-def",
+   "data": "cx2-risha-c08-data",
+   "rule": "cx2-risha-c08-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 1,
+   "legacy": "frontline-risha-ally-shield",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C09",
+   "owner": "risha",
+   "name": "생명력 활성화",
+   "definition": "cx2-risha-c09-def",
+   "data": "cx2-risha-c09-data",
+   "rule": "cx2-risha-c09-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-vitality",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C10",
+   "owner": "risha",
+   "name": "무리한 돌격",
+   "definition": "cx2-risha-c10-def",
+   "data": "cx2-risha-c10-data",
+   "rule": "cx2-risha-c10-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-reckless-charge",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C11",
+   "owner": "risha",
+   "name": "신경 가속",
+   "definition": "cx2-risha-c11-def",
+   "data": "cx2-risha-c11-data",
+   "rule": "cx2-risha-c11-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-neural-accelerate",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C12",
+   "owner": "risha",
+   "name": "기회 포착",
+   "definition": "cx2-risha-c12-def",
+   "data": "cx2-risha-c12-data",
+   "rule": "cx2-risha-c12-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-seize-chance",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C13",
+   "owner": "risha",
+   "name": "무지개 방패 투척",
+   "definition": "cx2-risha-c13-def",
+   "data": "cx2-risha-c13-data",
+   "rule": "cx2-risha-c13-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 1,
+   "legacy": "frontline-risha-rainbow-shield",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C14",
+   "owner": "risha",
+   "name": "방패 회수",
+   "definition": "cx2-risha-c14-def",
+   "data": "cx2-risha-c14-data",
+   "rule": "cx2-risha-c14-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 1,
+   "legacy": "frontline-risha-shield-recall",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C15",
+   "owner": "risha",
+   "name": "방패 강타",
+   "definition": "cx2-risha-c15-def",
+   "data": "cx2-risha-c15-data",
+   "rule": "cx2-risha-c15-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-shield-bash",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C16",
+   "owner": "risha",
+   "name": "수호자의 태세",
+   "definition": "cx2-risha-c16-def",
+   "data": "cx2-risha-c16-data",
+   "rule": "cx2-risha-c16-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C17",
+   "owner": "risha",
+   "name": "대신 맞겠습니다",
+   "definition": "cx2-risha-c17-def",
+   "data": "cx2-risha-c17-data",
+   "rule": "cx2-risha-c17-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-intercept",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C18",
+   "owner": "risha",
+   "name": "몸을 던져서라도",
+   "definition": "cx2-risha-c18-def",
+   "data": "cx2-risha-c18-data",
+   "rule": "cx2-risha-c18-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-throw-self",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C19",
+   "owner": "risha",
+   "name": "사력을 다해",
+   "definition": "cx2-risha-c19-def",
+   "data": "cx2-risha-c19-data",
+   "rule": "cx2-risha-c19-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-desperate",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C20",
+   "owner": "risha",
+   "name": "강한 육체",
+   "definition": "cx2-risha-c20-def",
+   "data": "cx2-risha-c20-data",
+   "rule": "cx2-risha-c20-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-strong-body",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C21",
+   "owner": "risha",
+   "name": "고통을 딛고",
+   "definition": "cx2-risha-c21-def",
+   "data": "cx2-risha-c21-data",
+   "rule": "cx2-risha-c21-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-overcome-pain",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C22",
+   "owner": "risha",
+   "name": "응급 회복",
+   "definition": "cx2-risha-c22-def",
+   "data": "cx2-risha-c22-data",
+   "rule": "cx2-risha-c22-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-emergency-recover",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C23",
+   "owner": "risha",
+   "name": "자가 치유 촉진",
+   "definition": "cx2-risha-c23-def",
+   "data": "cx2-risha-c23-data",
+   "rule": "cx2-risha-c23-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-self-healing",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C24",
+   "owner": "risha",
+   "name": "재생 촉진",
+   "definition": "cx2-risha-c24-def",
+   "data": "cx2-risha-c24-data",
+   "rule": "cx2-risha-c24-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-regen-boost",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C25",
+   "owner": "risha",
+   "name": "아직 쓰러지지 않아요",
+   "definition": "cx2-risha-c25-def",
+   "data": "cx2-risha-c25-data",
+   "rule": "cx2-risha-c25-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-still-standing",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C26",
+   "owner": "risha",
+   "name": "흔들림 없는 전진",
+   "definition": "cx2-risha-c26-def",
+   "data": "cx2-risha-c26-data",
+   "rule": "cx2-risha-c26-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-steady-advance",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C27",
+   "owner": "risha",
+   "name": "이제 괜찮아요",
+   "definition": "cx2-risha-c27-def",
+   "data": "cx2-risha-c27-data",
+   "rule": "cx2-risha-c27-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-now-okay",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C28",
+   "owner": "risha",
+   "name": "뒤엉킴",
+   "definition": "cx2-risha-c28-def",
+   "data": "cx2-risha-c28-data",
+   "rule": "cx2-risha-c28-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C29",
+   "owner": "risha",
+   "name": "한계를 넘어서",
+   "definition": "cx2-risha-c29-def",
+   "data": "cx2-risha-c29-data",
+   "rule": "cx2-risha-c29-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-beyond-limits",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C30",
+   "owner": "risha",
+   "name": "지켜낸 대가",
+   "definition": "cx2-risha-c30-def",
+   "data": "cx2-risha-c30-data",
+   "rule": "cx2-risha-c30-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C31",
+   "owner": "risha",
+   "name": "무지개 궤적",
+   "definition": "cx2-risha-c31-def",
+   "data": "cx2-risha-c31-data",
+   "rule": "cx2-risha-c31-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C32",
+   "owner": "risha",
+   "name": "신경 과부하",
+   "definition": "cx2-risha-c32-def",
+   "data": "cx2-risha-c32-data",
+   "rule": "cx2-risha-c32-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C33",
+   "owner": "risha",
+   "name": "과생명",
+   "definition": "cx2-risha-c33-def",
+   "data": "cx2-risha-c33-data",
+   "rule": "cx2-risha-c33-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-overlife",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C34",
+   "owner": "risha",
+   "name": "지켜야 할 것들",
+   "definition": "cx2-risha-c34-def",
+   "data": "cx2-risha-c34-data",
+   "rule": "cx2-risha-c34-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-things-to-protect",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C35",
+   "owner": "risha",
+   "name": "신경 임플란트",
+   "definition": "cx2-risha-c35-def",
+   "data": "cx2-risha-c35-data",
+   "rule": "cx2-risha-c35-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-neural-implant",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C36",
+   "owner": "risha",
+   "name": "다시 일어서는 힘",
+   "definition": "cx2-risha-c36-def",
+   "data": "cx2-risha-c36-data",
+   "rule": "cx2-risha-c36-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-rise-strength",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C37",
+   "owner": "risha",
+   "name": "다시 일어서겠습니다",
+   "definition": "cx2-risha-c37-def",
+   "data": "cx2-risha-c37-data",
+   "rule": "cx2-risha-c37-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-rise-again",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C38",
+   "owner": "risha",
+   "name": "불굴의 연격",
+   "definition": "cx2-risha-c38-def",
+   "data": "cx2-risha-c38-data",
+   "rule": "cx2-risha-c38-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-risha-indomitable-combo",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C39",
+   "owner": "risha",
+   "name": "모두 제 뒤로!",
+   "definition": "cx2-risha-c39-def",
+   "data": "cx2-risha-c39-data",
+   "rule": "cx2-risha-c39-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C40",
+   "owner": "risha",
+   "name": "불굴의 돌파",
+   "definition": "cx2-risha-c40-def",
+   "data": "cx2-risha-c40-data",
+   "rule": "cx2-risha-c40-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO01",
+   "owner": "louis",
+   "name": "번개의 창",
+   "definition": "cx2-louis-c01-def",
+   "data": "cx2-louis-c01-data",
+   "rule": "cx2-louis-c01-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 3,
+   "legacy": "frontline-louis-spear",
+   "registered": false
+  },
+  {
+   "ref": "LO02",
+   "owner": "louis",
+   "name": "이능 방패",
+   "definition": "cx2-louis-c02-def",
+   "data": "cx2-louis-c02-data",
+   "rule": "cx2-louis-c02-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 3,
+   "legacy": "frontline-louis-shield",
+   "registered": false
+  },
+  {
+   "ref": "LO03",
+   "owner": "louis",
+   "name": "마력 유도",
+   "definition": "cx2-louis-c03-def",
+   "data": "cx2-louis-c03-data",
+   "rule": "cx2-louis-c03-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 1,
+   "legacy": "frontline-louis-channel",
+   "registered": false
+  },
+  {
+   "ref": "LO04",
+   "owner": "louis",
+   "name": "볼트, 부탁해!",
+   "definition": "cx2-louis-c04-def",
+   "data": "cx2-louis-c04-data",
+   "rule": "cx2-louis-c04-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 1,
+   "legacy": "frontline-louis-request",
+   "registered": false
+  },
+  {
+   "ref": "LO05",
+   "owner": "louis",
+   "name": "고속 충전",
+   "definition": "cx2-louis-c05-def",
+   "data": "cx2-louis-c05-data",
+   "rule": "cx2-louis-c05-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-fast-charge",
+   "registered": false
+  },
+  {
+   "ref": "LO06",
+   "owner": "louis",
+   "name": "비상용 배터리",
+   "definition": "cx2-louis-c06-def",
+   "data": "cx2-louis-c06-data",
+   "rule": "cx2-louis-c06-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-backup-battery",
+   "registered": false
+  },
+  {
+   "ref": "LO07",
+   "owner": "louis",
+   "name": "잔류 전력",
+   "definition": "cx2-louis-c07-def",
+   "data": "cx2-louis-c07-data",
+   "rule": "cx2-louis-c07-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-residual-power",
+   "registered": false
+  },
+  {
+   "ref": "LO08",
+   "owner": "louis",
+   "name": "보호의 팔찌",
+   "definition": "cx2-louis-c08-def",
+   "data": "cx2-louis-c08-data",
+   "rule": "cx2-louis-c08-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-bracelet",
+   "registered": false
+  },
+  {
+   "ref": "LO09",
+   "owner": "louis",
+   "name": "안전 방전",
+   "definition": "cx2-louis-c09-def",
+   "data": "cx2-louis-c09-data",
+   "rule": "cx2-louis-c09-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO10",
+   "owner": "louis",
+   "name": "마력 안정화",
+   "definition": "cx2-louis-c10-def",
+   "data": "cx2-louis-c10-data",
+   "rule": "cx2-louis-c10-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO11",
+   "owner": "louis",
+   "name": "예비 전원",
+   "definition": "cx2-louis-c11-def",
+   "data": "cx2-louis-c11-data",
+   "rule": "cx2-louis-c11-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO12",
+   "owner": "louis",
+   "name": "스크류드라이버",
+   "definition": "cx2-louis-c12-def",
+   "data": "cx2-louis-c12-data",
+   "rule": "cx2-louis-c12-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-screwdriver",
+   "registered": false
+  },
+  {
+   "ref": "LO13",
+   "owner": "louis",
+   "name": "전격 돌진",
+   "definition": "cx2-louis-c13-def",
+   "data": "cx2-louis-c13-data",
+   "rule": "cx2-louis-c13-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-lightning-rush",
+   "registered": false
+  },
+  {
+   "ref": "LO14",
+   "owner": "louis",
+   "name": "전광석화",
+   "definition": "cx2-louis-c14-def",
+   "data": "cx2-louis-c14-data",
+   "rule": "cx2-louis-c14-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-flash-bolt",
+   "registered": false
+  },
+  {
+   "ref": "LO15",
+   "owner": "louis",
+   "name": "번개 송곳니",
+   "definition": "cx2-louis-c15-def",
+   "data": "cx2-louis-c15-data",
+   "rule": "cx2-louis-c15-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-bolt-fang",
+   "registered": false
+  },
+  {
+   "ref": "LO16",
+   "owner": "louis",
+   "name": "연쇄 번개",
+   "definition": "cx2-louis-c16-def",
+   "data": "cx2-louis-c16-data",
+   "rule": "cx2-louis-c16-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-chain-lightning",
+   "registered": false
+  },
+  {
+   "ref": "LO17",
+   "owner": "louis",
+   "name": "스파크 폭발",
+   "definition": "cx2-louis-c17-def",
+   "data": "cx2-louis-c17-data",
+   "rule": "cx2-louis-c17-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-spark-burst",
+   "registered": false
+  },
+  {
+   "ref": "LO18",
+   "owner": "louis",
+   "name": "볼트, 마음껏 뛰어놀아!",
+   "definition": "cx2-louis-c18-def",
+   "data": "cx2-louis-c18-data",
+   "rule": "cx2-louis-c18-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-bolt-play",
+   "registered": false
+  },
+  {
+   "ref": "LO19",
+   "owner": "louis",
+   "name": "출력 조정",
+   "definition": "cx2-louis-c19-def",
+   "data": "cx2-louis-c19-data",
+   "rule": "cx2-louis-c19-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO20",
+   "owner": "louis",
+   "name": "초고압 전격",
+   "definition": "cx2-louis-c20-def",
+   "data": "cx2-louis-c20-data",
+   "rule": "cx2-louis-c20-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO21",
+   "owner": "louis",
+   "name": "뇌광 난무",
+   "definition": "cx2-louis-c21-def",
+   "data": "cx2-louis-c21-data",
+   "rule": "cx2-louis-c21-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO22",
+   "owner": "louis",
+   "name": "초과 출력",
+   "definition": "cx2-louis-c22-def",
+   "data": "cx2-louis-c22-data",
+   "rule": "cx2-louis-c22-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO23",
+   "owner": "louis",
+   "name": "마법 미사일",
+   "definition": "cx2-louis-c23-def",
+   "data": "cx2-louis-c23-data",
+   "rule": "cx2-louis-c23-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-magic-missile",
+   "registered": false
+  },
+  {
+   "ref": "LO24",
+   "owner": "louis",
+   "name": "마공학적 해체",
+   "definition": "cx2-louis-c24-def",
+   "data": "cx2-louis-c24-data",
+   "rule": "cx2-louis-c24-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-arcane-dismantle",
+   "registered": false
+  },
+  {
+   "ref": "LO25",
+   "owner": "louis",
+   "name": "정령 방호",
+   "definition": "cx2-louis-c25-def",
+   "data": "cx2-louis-c25-data",
+   "rule": "cx2-louis-c25-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-spirit-ward",
+   "registered": false
+  },
+  {
+   "ref": "LO26",
+   "owner": "louis",
+   "name": "보조 연산",
+   "definition": "cx2-louis-c26-def",
+   "data": "cx2-louis-c26-data",
+   "rule": "cx2-louis-c26-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-aux-computation",
+   "registered": false
+  },
+  {
+   "ref": "LO27",
+   "owner": "louis",
+   "name": "전력 공급",
+   "definition": "cx2-louis-c27-def",
+   "data": "cx2-louis-c27-data",
+   "rule": "cx2-louis-c27-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-power-supply",
+   "registered": false
+  },
+  {
+   "ref": "LO28",
+   "owner": "louis",
+   "name": "마력 증폭",
+   "definition": "cx2-louis-c28-def",
+   "data": "cx2-louis-c28-data",
+   "rule": "cx2-louis-c28-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO29",
+   "owner": "louis",
+   "name": "전술 분석 회로",
+   "definition": "cx2-louis-c29-def",
+   "data": "cx2-louis-c29-data",
+   "rule": "cx2-louis-c29-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO30",
+   "owner": "louis",
+   "name": "초과 전력 공급",
+   "definition": "cx2-louis-c30-def",
+   "data": "cx2-louis-c30-data",
+   "rule": "cx2-louis-c30-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO31",
+   "owner": "louis",
+   "name": "강제 성능 증폭",
+   "definition": "cx2-louis-c31-def",
+   "data": "cx2-louis-c31-data",
+   "rule": "cx2-louis-c31-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO32",
+   "owner": "louis",
+   "name": "광역 증폭 회로",
+   "definition": "cx2-louis-c32-def",
+   "data": "cx2-louis-c32-data",
+   "rule": "cx2-louis-c32-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO33",
+   "owner": "louis",
+   "name": "마력 조율",
+   "definition": "cx2-louis-c33-def",
+   "data": "cx2-louis-c33-data",
+   "rule": "cx2-louis-c33-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO34",
+   "owner": "louis",
+   "name": "전술 교신",
+   "definition": "cx2-louis-c34-def",
+   "data": "cx2-louis-c34-data",
+   "rule": "cx2-louis-c34-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO35",
+   "owner": "louis",
+   "name": "회로 교란",
+   "definition": "cx2-louis-c35-def",
+   "data": "cx2-louis-c35-data",
+   "rule": "cx2-louis-c35-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO36",
+   "owner": "louis",
+   "name": "교차 전격",
+   "definition": "cx2-louis-c36-def",
+   "data": "cx2-louis-c36-data",
+   "rule": "cx2-louis-c36-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-cross-shock",
+   "registered": false
+  },
+  {
+   "ref": "LO37",
+   "owner": "louis",
+   "name": "완전 동기화",
+   "definition": "cx2-louis-c37-def",
+   "data": "cx2-louis-c37-data",
+   "rule": "cx2-louis-c37-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-full-sync",
+   "registered": false
+  },
+  {
+   "ref": "LO38",
+   "owner": "louis",
+   "name": "모든 톱니바퀴는 맞물린다!",
+   "definition": "cx2-louis-c38-def",
+   "data": "cx2-louis-c38-data",
+   "rule": "cx2-louis-c38-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-louis-all-gears",
+   "registered": false
+  },
+  {
+   "ref": "LO39",
+   "owner": "louis",
+   "name": "교대 운용",
+   "definition": "cx2-louis-c39-def",
+   "data": "cx2-louis-c39-data",
+   "rule": "cx2-louis-c39-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "LO40",
+   "owner": "louis",
+   "name": "한계 출력 해방",
+   "definition": "cx2-louis-c40-def",
+   "data": "cx2-louis-c40-data",
+   "rule": "cx2-louis-c40-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA01",
+   "owner": "baekha",
+   "name": "장검 공격",
+   "definition": "cx2-baekha-c01-def",
+   "data": "cx2-baekha-c01-data",
+   "rule": "cx2-baekha-c01-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 2,
+   "legacy": "frontline-baekha-sword",
+   "registered": false
+  },
+  {
+   "ref": "BA02",
+   "owner": "baekha",
+   "name": "검술 방어",
+   "definition": "cx2-baekha-c02-def",
+   "data": "cx2-baekha-c02-data",
+   "rule": "cx2-baekha-c02-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 2,
+   "legacy": "frontline-baekha-sword-guard",
+   "registered": false
+  },
+  {
+   "ref": "BA03",
+   "owner": "baekha",
+   "name": "어검 전개",
+   "definition": "cx2-baekha-c03-def",
+   "data": "cx2-baekha-c03-data",
+   "rule": "cx2-baekha-c03-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-deploy",
+   "registered": false
+  },
+  {
+   "ref": "BA04",
+   "owner": "baekha",
+   "name": "어검 연격",
+   "definition": "cx2-baekha-c04-def",
+   "data": "cx2-baekha-c04-data",
+   "rule": "cx2-baekha-c04-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 2,
+   "legacy": "frontline-baekha-strike",
+   "registered": false
+  },
+  {
+   "ref": "BA05",
+   "owner": "baekha",
+   "name": "어검방진",
+   "definition": "cx2-baekha-c05-def",
+   "data": "cx2-baekha-c05-data",
+   "rule": "cx2-baekha-c05-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "EXCLUDE",
+   "starter": 2,
+   "legacy": "frontline-baekha-formation",
+   "registered": false
+  },
+  {
+   "ref": "BA06",
+   "owner": "baekha",
+   "name": "기동 검격",
+   "definition": "cx2-baekha-c06-def",
+   "data": "cx2-baekha-c06-data",
+   "rule": "cx2-baekha-c06-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-mobile-strike",
+   "registered": false
+  },
+  {
+   "ref": "BA07",
+   "owner": "baekha",
+   "name": "부유 준비",
+   "definition": "cx2-baekha-c07-def",
+   "data": "cx2-baekha-c07-data",
+   "rule": "cx2-baekha-c07-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-levitation",
+   "registered": false
+  },
+  {
+   "ref": "BA08",
+   "owner": "baekha",
+   "name": "호위검",
+   "definition": "cx2-baekha-c08-def",
+   "data": "cx2-baekha-c08-data",
+   "rule": "cx2-baekha-c08-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA09",
+   "owner": "baekha",
+   "name": "응전 태세",
+   "definition": "cx2-baekha-c09-def",
+   "data": "cx2-baekha-c09-data",
+   "rule": "cx2-baekha-c09-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA10",
+   "owner": "baekha",
+   "name": "검진 압박",
+   "definition": "cx2-baekha-c10-def",
+   "data": "cx2-baekha-c10-data",
+   "rule": "cx2-baekha-c10-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-sword-pressure",
+   "registered": false
+  },
+  {
+   "ref": "BA11",
+   "owner": "baekha",
+   "name": "발도",
+   "definition": "cx2-baekha-c11-def",
+   "data": "cx2-baekha-c11-data",
+   "rule": "cx2-baekha-c11-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-draw-sword",
+   "registered": false
+  },
+  {
+   "ref": "BA12",
+   "owner": "baekha",
+   "name": "검의 속삭임",
+   "definition": "cx2-baekha-c12-def",
+   "data": "cx2-baekha-c12-data",
+   "rule": "cx2-baekha-c12-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-whisper",
+   "registered": false
+  },
+  {
+   "ref": "BA13",
+   "owner": "baekha",
+   "name": "쾌검(快劍)",
+   "definition": "cx2-baekha-c13-def",
+   "data": "cx2-baekha-c13-data",
+   "rule": "cx2-baekha-c13-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-quick-sword",
+   "registered": false
+  },
+  {
+   "ref": "BA14",
+   "owner": "baekha",
+   "name": "연마",
+   "definition": "cx2-baekha-c14-def",
+   "data": "cx2-baekha-c14-data",
+   "rule": "cx2-baekha-c14-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA15",
+   "owner": "baekha",
+   "name": "파검(破劍)",
+   "definition": "cx2-baekha-c15-def",
+   "data": "cx2-baekha-c15-data",
+   "rule": "cx2-baekha-c15-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA16",
+   "owner": "baekha",
+   "name": "검세 정돈",
+   "definition": "cx2-baekha-c16-def",
+   "data": "cx2-baekha-c16-data",
+   "rule": "cx2-baekha-c16-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-order-blades",
+   "registered": false
+  },
+  {
+   "ref": "BA17",
+   "owner": "baekha",
+   "name": "호신발도",
+   "definition": "cx2-baekha-c17-def",
+   "data": "cx2-baekha-c17-data",
+   "rule": "cx2-baekha-c17-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA18",
+   "owner": "baekha",
+   "name": "검기 흡수",
+   "definition": "cx2-baekha-c18-def",
+   "data": "cx2-baekha-c18-data",
+   "rule": "cx2-baekha-c18-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA19",
+   "owner": "baekha",
+   "name": "쌍검 전개",
+   "definition": "cx2-baekha-c19-def",
+   "data": "cx2-baekha-c19-data",
+   "rule": "cx2-baekha-c19-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-dual-deploy",
+   "registered": false
+  },
+  {
+   "ref": "BA20",
+   "owner": "baekha",
+   "name": "호위 검진",
+   "definition": "cx2-baekha-c20-def",
+   "data": "cx2-baekha-c20-data",
+   "rule": "cx2-baekha-c20-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-escort-form",
+   "registered": false
+  },
+  {
+   "ref": "BA21",
+   "owner": "baekha",
+   "name": "검의 장막",
+   "definition": "cx2-baekha-c21-def",
+   "data": "cx2-baekha-c21-data",
+   "rule": "cx2-baekha-c21-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-sword-curtain",
+   "registered": false
+  },
+  {
+   "ref": "BA22",
+   "owner": "baekha",
+   "name": "삼재검진",
+   "definition": "cx2-baekha-c22-def",
+   "data": "cx2-baekha-c22-data",
+   "rule": "cx2-baekha-c22-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-triple-form",
+   "registered": false
+  },
+  {
+   "ref": "BA23",
+   "owner": "baekha",
+   "name": "반진(反陣)",
+   "definition": "cx2-baekha-c23-def",
+   "data": "cx2-baekha-c23-data",
+   "rule": "cx2-baekha-c23-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA24",
+   "owner": "baekha",
+   "name": "검진 확산",
+   "definition": "cx2-baekha-c24-def",
+   "data": "cx2-baekha-c24-data",
+   "rule": "cx2-baekha-c24-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA25",
+   "owner": "baekha",
+   "name": "반격의 기세",
+   "definition": "cx2-baekha-c25-def",
+   "data": "cx2-baekha-c25-data",
+   "rule": "cx2-baekha-c25-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA26",
+   "owner": "baekha",
+   "name": "귀검(歸劍)",
+   "definition": "cx2-baekha-c26-def",
+   "data": "cx2-baekha-c26-data",
+   "rule": "cx2-baekha-c26-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-return-sword",
+   "registered": false
+  },
+  {
+   "ref": "BA27",
+   "owner": "baekha",
+   "name": "섬광(閃光)",
+   "definition": "cx2-baekha-c27-def",
+   "data": "cx2-baekha-c27-data",
+   "rule": "cx2-baekha-c27-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-flash",
+   "registered": false
+  },
+  {
+   "ref": "BA28",
+   "owner": "baekha",
+   "name": "검로 읽기",
+   "definition": "cx2-baekha-c28-def",
+   "data": "cx2-baekha-c28-data",
+   "rule": "cx2-baekha-c28-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-read-blade",
+   "registered": false
+  },
+  {
+   "ref": "BA29",
+   "owner": "baekha",
+   "name": "혈흔(血痕)",
+   "definition": "cx2-baekha-c29-def",
+   "data": "cx2-baekha-c29-data",
+   "rule": "cx2-baekha-c29-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA30",
+   "owner": "baekha",
+   "name": "검기 호신",
+   "definition": "cx2-baekha-c30-def",
+   "data": "cx2-baekha-c30-data",
+   "rule": "cx2-baekha-c30-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA31",
+   "owner": "baekha",
+   "name": "회선검(回旋劍)",
+   "definition": "cx2-baekha-c31-def",
+   "data": "cx2-baekha-c31-data",
+   "rule": "cx2-baekha-c31-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA32",
+   "owner": "baekha",
+   "name": "청명의 침식",
+   "definition": "cx2-baekha-c32-def",
+   "data": "cx2-baekha-c32-data",
+   "rule": "cx2-baekha-c32-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA33",
+   "owner": "baekha",
+   "name": "청명검(淸明劍)",
+   "definition": "cx2-baekha-c33-def",
+   "data": "cx2-baekha-c33-data",
+   "rule": "cx2-baekha-c33-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-bright-sword",
+   "registered": false
+  },
+  {
+   "ref": "BA34",
+   "owner": "baekha",
+   "name": "천검무(千劍舞)",
+   "definition": "cx2-baekha-c34-def",
+   "data": "cx2-baekha-c34-data",
+   "rule": "cx2-baekha-c34-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA35",
+   "owner": "baekha",
+   "name": "만검귀일(萬劍歸一)",
+   "definition": "cx2-baekha-c35-def",
+   "data": "cx2-baekha-c35-data",
+   "rule": "cx2-baekha-c35-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-all-swords",
+   "registered": false
+  },
+  {
+   "ref": "BA36",
+   "owner": "baekha",
+   "name": "회류(回流)",
+   "definition": "cx2-baekha-c36-def",
+   "data": "cx2-baekha-c36-data",
+   "rule": "cx2-baekha-c36-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-circulation",
+   "registered": false
+  },
+  {
+   "ref": "BA37",
+   "owner": "baekha",
+   "name": "굳건한 검진",
+   "definition": "cx2-baekha-c37-def",
+   "data": "cx2-baekha-c37-data",
+   "rule": "cx2-baekha-c37-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-firm-form",
+   "registered": false
+  },
+  {
+   "ref": "BA38",
+   "owner": "baekha",
+   "name": "진악산장의 수호검",
+   "definition": "cx2-baekha-c38-def",
+   "data": "cx2-baekha-c38-data",
+   "rule": "cx2-baekha-c38-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA39",
+   "owner": "baekha",
+   "name": "진악산장류 · 어검진",
+   "definition": "cx2-baekha-c39-def",
+   "data": "cx2-baekha-c39-data",
+   "rule": "cx2-baekha-c39-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-jina-array",
+   "registered": false
+  },
+  {
+   "ref": "BA40",
+   "owner": "baekha",
+   "name": "반격의 검흔",
+   "definition": "cx2-baekha-c40-def",
+   "data": "cx2-baekha-c40-data",
+   "rule": "cx2-baekha-c40-rule",
+   "policy": "BASE_UPGRADE_SHARED",
+   "acquisition": "OTHER_FILTERS_APPLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  },
+  {
+   "ref": "BA-G01",
+   "owner": "baekha",
+   "name": "참",
+   "definition": "cx2-baekha-g01-def",
+   "data": "cx2-baekha-g01-data",
+   "rule": "cx2-baekha-g01-rule",
+   "policy": "GENERATED_SINGLE",
+   "acquisition": "GENERATE_ONLY",
+   "starter": 0,
+   "legacy": "frontline-baekha-slash",
+   "registered": false
+  },
+  {
+   "ref": "LO-G01",
+   "owner": "louis",
+   "name": "과충전",
+   "definition": "cx2-louis-g01-def",
+   "data": "cx2-louis-g01-data",
+   "rule": "cx2-louis-g01-rule",
+   "policy": "GENERATED_SINGLE",
+   "acquisition": "GENERATE_ONLY",
+   "starter": 0,
+   "legacy": null,
+   "registered": false
+  }
+ ],
+ "variants": [
+  {
+   "ref": "CX-RI-C01",
+   "definition": "cx2-risha-c01-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c01-face-base",
+   "art": "art-sha256:c881b788cf222fe5400d0fdca95a6858150844413fa009e17d9f4182e850ad9f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C01",
+   "definition": "cx2-risha-c01-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c01-face-upgraded",
+   "art": "art-sha256:c881b788cf222fe5400d0fdca95a6858150844413fa009e17d9f4182e850ad9f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C02",
+   "definition": "cx2-risha-c02-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c02-face-base",
+   "art": "art-sha256:5bc7cd8d6be1b9b17cb1a435f3b04d9bd1c49d550014c07a3e0db6e1a53e802e",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C02",
+   "definition": "cx2-risha-c02-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c02-face-upgraded",
+   "art": "art-sha256:5bc7cd8d6be1b9b17cb1a435f3b04d9bd1c49d550014c07a3e0db6e1a53e802e",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C03",
+   "definition": "cx2-risha-c03-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c03-face-base",
+   "art": "art-sha256:bd79b37cc2ce71a7c7a87febd795eefafc6f6f53e925f2a5d7565ffc83117c73",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C03",
+   "definition": "cx2-risha-c03-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c03-face-upgraded",
+   "art": "art-sha256:bd79b37cc2ce71a7c7a87febd795eefafc6f6f53e925f2a5d7565ffc83117c73",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C04",
+   "definition": "cx2-risha-c04-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c04-face-base",
+   "art": "art-sha256:78a7c602db8f3f659287d528400443de65ffc05d6b97ad78dea4a86c145d52c8",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C04",
+   "definition": "cx2-risha-c04-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c04-face-upgraded",
+   "art": "art-sha256:78a7c602db8f3f659287d528400443de65ffc05d6b97ad78dea4a86c145d52c8",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C05",
+   "definition": "cx2-risha-c05-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c05-face-base",
+   "art": "art-sha256:9e171a8e0f2463d61b7f3c263a5087f43fcd20333c33212b902ea288d8bb1136",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C05",
+   "definition": "cx2-risha-c05-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c05-face-upgraded",
+   "art": "art-sha256:9e171a8e0f2463d61b7f3c263a5087f43fcd20333c33212b902ea288d8bb1136",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C06",
+   "definition": "cx2-risha-c06-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c06-face-base",
+   "art": "art-sha256:cb87d353ea7531f9b0f2611d1b6038e2daa25833072007e7fa4f34ef5acd1b11",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C06",
+   "definition": "cx2-risha-c06-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c06-face-upgraded",
+   "art": "art-sha256:cb87d353ea7531f9b0f2611d1b6038e2daa25833072007e7fa4f34ef5acd1b11",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C07",
+   "definition": "cx2-risha-c07-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c07-face-base",
+   "art": "art-sha256:66ffb67b4175f43a8dd48569ffd7b56beda9845f9dfb37b20cc3d3157f4eccdd",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C07",
+   "definition": "cx2-risha-c07-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c07-face-upgraded",
+   "art": "art-sha256:66ffb67b4175f43a8dd48569ffd7b56beda9845f9dfb37b20cc3d3157f4eccdd",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C08",
+   "definition": "cx2-risha-c08-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c08-face-base",
+   "art": "art-sha256:c1ff8e798386fbb7d81e5ffd8d41bcfe64916e55608061d4a1cc3dffa6452d61",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C08",
+   "definition": "cx2-risha-c08-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c08-face-upgraded",
+   "art": "art-sha256:c1ff8e798386fbb7d81e5ffd8d41bcfe64916e55608061d4a1cc3dffa6452d61",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C09",
+   "definition": "cx2-risha-c09-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c09-face-base",
+   "art": "art-sha256:743a982a91880fef3546976c1990714d09b1c3e06f8e34a5a975e49335dc19bc",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C09",
+   "definition": "cx2-risha-c09-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c09-face-upgraded",
+   "art": "art-sha256:743a982a91880fef3546976c1990714d09b1c3e06f8e34a5a975e49335dc19bc",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C10",
+   "definition": "cx2-risha-c10-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c10-face-base",
+   "art": "art-sha256:99f209b34ce0d2f860ff774c40144d273b0bddb25ac50a3e0b54c4dce944b8b8",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C10",
+   "definition": "cx2-risha-c10-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c10-face-upgraded",
+   "art": "art-sha256:99f209b34ce0d2f860ff774c40144d273b0bddb25ac50a3e0b54c4dce944b8b8",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C11",
+   "definition": "cx2-risha-c11-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c11-face-base",
+   "art": "art-sha256:ce15a4ca919804434ad3a4b1afbf87b5a600c661457e397d82bdca0cc7d4540c",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C11",
+   "definition": "cx2-risha-c11-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c11-face-upgraded",
+   "art": "art-sha256:ce15a4ca919804434ad3a4b1afbf87b5a600c661457e397d82bdca0cc7d4540c",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C12",
+   "definition": "cx2-risha-c12-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c12-face-base",
+   "art": "art-sha256:0fbec1b3524f58f01519ea2eacc6e6dfd68f898620ec1ccd355de9128890ea8a",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C12",
+   "definition": "cx2-risha-c12-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c12-face-upgraded",
+   "art": "art-sha256:0fbec1b3524f58f01519ea2eacc6e6dfd68f898620ec1ccd355de9128890ea8a",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C13",
+   "definition": "cx2-risha-c13-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c13-face-base",
+   "art": "art-sha256:d6166e9d3c052b5a77d0a5bcf494a148c20340b3961f4e25be526c92b4584913",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C13",
+   "definition": "cx2-risha-c13-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c13-face-upgraded",
+   "art": "art-sha256:d6166e9d3c052b5a77d0a5bcf494a148c20340b3961f4e25be526c92b4584913",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C14",
+   "definition": "cx2-risha-c14-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c14-face-base",
+   "art": "art-sha256:111e9b7b18877a0bd91e4c330bdcb57467ad26ba1356caa8b6d256dc5f38d85d",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C14",
+   "definition": "cx2-risha-c14-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c14-face-upgraded",
+   "art": "art-sha256:111e9b7b18877a0bd91e4c330bdcb57467ad26ba1356caa8b6d256dc5f38d85d",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C15",
+   "definition": "cx2-risha-c15-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c15-face-base",
+   "art": "art-sha256:4432a2ef7cbbe02a8058a4645c1197a0f4b087034820a42b62056aefa85c3ace",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C15",
+   "definition": "cx2-risha-c15-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c15-face-upgraded",
+   "art": "art-sha256:4432a2ef7cbbe02a8058a4645c1197a0f4b087034820a42b62056aefa85c3ace",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C16",
+   "definition": "cx2-risha-c16-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c16-face-base",
+   "art": "art-sha256:84143da61a39bb8f66ee3ec1eb7eba5b4e7da9e46c47f2f2c09775e83efab9c9",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C16",
+   "definition": "cx2-risha-c16-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c16-face-upgraded",
+   "art": "art-sha256:84143da61a39bb8f66ee3ec1eb7eba5b4e7da9e46c47f2f2c09775e83efab9c9",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C17",
+   "definition": "cx2-risha-c17-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c17-face-base",
+   "art": "art-sha256:9e2f655cc520fd692cae4f0bebfc86ced74a161ccdbb700c7008c3e8f5d79cce",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C17",
+   "definition": "cx2-risha-c17-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c17-face-upgraded",
+   "art": "art-sha256:9e2f655cc520fd692cae4f0bebfc86ced74a161ccdbb700c7008c3e8f5d79cce",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C18",
+   "definition": "cx2-risha-c18-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c18-face-base",
+   "art": "art-sha256:6eee438dc4b121ad0f6ea402f8f02a017da32f174b60bc7be2d03a02386b605c",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C18",
+   "definition": "cx2-risha-c18-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c18-face-upgraded",
+   "art": "art-sha256:6eee438dc4b121ad0f6ea402f8f02a017da32f174b60bc7be2d03a02386b605c",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C19",
+   "definition": "cx2-risha-c19-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c19-face-base",
+   "art": "art-sha256:4413093960b5453176dd73b344c252523a84b26907c1149365a1f524aabe88d2",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C19",
+   "definition": "cx2-risha-c19-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c19-face-upgraded",
+   "art": "art-sha256:4413093960b5453176dd73b344c252523a84b26907c1149365a1f524aabe88d2",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C20",
+   "definition": "cx2-risha-c20-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c20-face-base",
+   "art": "art-sha256:ad07ad71685df075b801eba426e929e02285755850ccc64ce2a1cd31ed7df27f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C20",
+   "definition": "cx2-risha-c20-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c20-face-upgraded",
+   "art": "art-sha256:ad07ad71685df075b801eba426e929e02285755850ccc64ce2a1cd31ed7df27f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C21",
+   "definition": "cx2-risha-c21-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c21-face-base",
+   "art": "art-sha256:3dbfe7fd62e793ba71035577c588b0e5b179a7a4041fe1d0271941e2e160b0c4",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C21",
+   "definition": "cx2-risha-c21-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c21-face-upgraded",
+   "art": "art-sha256:3dbfe7fd62e793ba71035577c588b0e5b179a7a4041fe1d0271941e2e160b0c4",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C22",
+   "definition": "cx2-risha-c22-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c22-face-base",
+   "art": "art-sha256:02eb921e6383cb5c85cb9f396a0066db1d3f12e98f30703692f63e0d353c2f32",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C22",
+   "definition": "cx2-risha-c22-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c22-face-upgraded",
+   "art": "art-sha256:02eb921e6383cb5c85cb9f396a0066db1d3f12e98f30703692f63e0d353c2f32",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C23",
+   "definition": "cx2-risha-c23-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c23-face-base",
+   "art": "art-sha256:3e8dd916f590c61aa16a48ea541a5dbcefea6a61b351e93e6d5acfc98ef9d31b",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C23",
+   "definition": "cx2-risha-c23-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c23-face-upgraded",
+   "art": "art-sha256:3e8dd916f590c61aa16a48ea541a5dbcefea6a61b351e93e6d5acfc98ef9d31b",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C24",
+   "definition": "cx2-risha-c24-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c24-face-base",
+   "art": "art-sha256:85c866143fd55b3fcadc8787cc74178cdcb6890f50fa74d304c20fb54314d57c",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C24",
+   "definition": "cx2-risha-c24-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c24-face-upgraded",
+   "art": "art-sha256:85c866143fd55b3fcadc8787cc74178cdcb6890f50fa74d304c20fb54314d57c",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C25",
+   "definition": "cx2-risha-c25-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c25-face-base",
+   "art": "art-sha256:6d3e04b559230259f41be65933843f65c3857b4b40242387576c6606822ffd26",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C25",
+   "definition": "cx2-risha-c25-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c25-face-upgraded",
+   "art": "art-sha256:6d3e04b559230259f41be65933843f65c3857b4b40242387576c6606822ffd26",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C26",
+   "definition": "cx2-risha-c26-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c26-face-base",
+   "art": "art-sha256:ee8588bd2df6b53c0a371676e62c76eff7dea570058d1bd4a4367316d71ae86a",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C26",
+   "definition": "cx2-risha-c26-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c26-face-upgraded",
+   "art": "art-sha256:ee8588bd2df6b53c0a371676e62c76eff7dea570058d1bd4a4367316d71ae86a",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C27",
+   "definition": "cx2-risha-c27-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c27-face-base",
+   "art": "art-sha256:e288d6bcd176aab5113d321594715baa371ddb8d2503eeaf31e91c8114078721",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C27",
+   "definition": "cx2-risha-c27-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c27-face-upgraded",
+   "art": "art-sha256:e288d6bcd176aab5113d321594715baa371ddb8d2503eeaf31e91c8114078721",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C28",
+   "definition": "cx2-risha-c28-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c28-face-base",
+   "art": "art-sha256:f68900e87bf8762a705b784d28895b32aae6bb8beec2873958017fb05665421f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C28",
+   "definition": "cx2-risha-c28-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c28-face-upgraded",
+   "art": "art-sha256:f68900e87bf8762a705b784d28895b32aae6bb8beec2873958017fb05665421f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C29",
+   "definition": "cx2-risha-c29-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c29-face-base",
+   "art": "art-sha256:99adc0ef69841480e9fced406ca4540fb6c55e3a0a61655df4e6ad7aacafff18",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C29",
+   "definition": "cx2-risha-c29-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c29-face-upgraded",
+   "art": "art-sha256:99adc0ef69841480e9fced406ca4540fb6c55e3a0a61655df4e6ad7aacafff18",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C30",
+   "definition": "cx2-risha-c30-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c30-face-base",
+   "art": "art-sha256:7af9d9933b39fc50e1768e20ae13afbce54771689268257026cbb73d08d77a02",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C30",
+   "definition": "cx2-risha-c30-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c30-face-upgraded",
+   "art": "art-sha256:7af9d9933b39fc50e1768e20ae13afbce54771689268257026cbb73d08d77a02",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C31",
+   "definition": "cx2-risha-c31-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c31-face-base",
+   "art": "art-sha256:acf8faaf4aaa991eb321a7987c031fbb57e29cc9a359f6bc3cc54f318a5c9e23",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C31",
+   "definition": "cx2-risha-c31-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c31-face-upgraded",
+   "art": "art-sha256:acf8faaf4aaa991eb321a7987c031fbb57e29cc9a359f6bc3cc54f318a5c9e23",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C32",
+   "definition": "cx2-risha-c32-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c32-face-base",
+   "art": "art-sha256:f62db98300741cdf82a7e69a615289fa22c0b9d479473d214868abbc021bcd54",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C32",
+   "definition": "cx2-risha-c32-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c32-face-upgraded",
+   "art": "art-sha256:f62db98300741cdf82a7e69a615289fa22c0b9d479473d214868abbc021bcd54",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C33",
+   "definition": "cx2-risha-c33-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c33-face-base",
+   "art": "art-sha256:24d797e481c16fbba4abf86caf5aed24007530c8b7ac05fcecd15336ae923f33",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C33",
+   "definition": "cx2-risha-c33-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c33-face-upgraded",
+   "art": "art-sha256:24d797e481c16fbba4abf86caf5aed24007530c8b7ac05fcecd15336ae923f33",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C34",
+   "definition": "cx2-risha-c34-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c34-face-base",
+   "art": "art-sha256:6d1d24c10c8aa8c9f52998d8941f98a0664be02458037d676d74e09df0a524cf",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C34",
+   "definition": "cx2-risha-c34-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c34-face-upgraded",
+   "art": "art-sha256:6d1d24c10c8aa8c9f52998d8941f98a0664be02458037d676d74e09df0a524cf",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C35",
+   "definition": "cx2-risha-c35-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c35-face-base",
+   "art": "art-sha256:f8bc812bbd2d057f87fd3b75d06f3b053bc555cca0f4363b3475e5e7359801b3",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C35",
+   "definition": "cx2-risha-c35-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c35-face-upgraded",
+   "art": "art-sha256:f8bc812bbd2d057f87fd3b75d06f3b053bc555cca0f4363b3475e5e7359801b3",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C36",
+   "definition": "cx2-risha-c36-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c36-face-base",
+   "art": "art-sha256:a07ea315999618dedd8a9e613456d4015570e5b2bb6ce949516d1602a3d8ce73",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C36",
+   "definition": "cx2-risha-c36-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c36-face-upgraded",
+   "art": "art-sha256:a07ea315999618dedd8a9e613456d4015570e5b2bb6ce949516d1602a3d8ce73",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C37",
+   "definition": "cx2-risha-c37-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c37-face-base",
+   "art": "art-sha256:7e8ca6a5d73fe5388d48e74215842614ab37075ae9c593e505cb8b349bc98b7f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C37",
+   "definition": "cx2-risha-c37-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c37-face-upgraded",
+   "art": "art-sha256:7e8ca6a5d73fe5388d48e74215842614ab37075ae9c593e505cb8b349bc98b7f",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C38",
+   "definition": "cx2-risha-c38-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c38-face-base",
+   "art": "art-sha256:3520a1b4942773b4e5e2cdc758dcd1442eac5eb730b01ea3e57c424b11fc7f46",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C38",
+   "definition": "cx2-risha-c38-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c38-face-upgraded",
+   "art": "art-sha256:3520a1b4942773b4e5e2cdc758dcd1442eac5eb730b01ea3e57c424b11fc7f46",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C39",
+   "definition": "cx2-risha-c39-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c39-face-base",
+   "art": "art-sha256:acd3a9e733cec1f88c6be57601020c6bdac8c50bf8e28bee20edd5e3fea360b2",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C39",
+   "definition": "cx2-risha-c39-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c39-face-upgraded",
+   "art": "art-sha256:acd3a9e733cec1f88c6be57601020c6bdac8c50bf8e28bee20edd5e3fea360b2",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C40",
+   "definition": "cx2-risha-c40-def",
+   "owner": "risha",
+   "variant": "base",
+   "id": "cx2-risha-c40-face-base",
+   "art": "art-sha256:089ed4727e48739abfa0eb31d3bf847e1fce576a256c4b4f5f07cab132b06f6d",
+   "registered": false
+  },
+  {
+   "ref": "CX-RI-C40",
+   "definition": "cx2-risha-c40-def",
+   "owner": "risha",
+   "variant": "upgraded",
+   "id": "cx2-risha-c40-face-upgraded",
+   "art": "art-sha256:089ed4727e48739abfa0eb31d3bf847e1fce576a256c4b4f5f07cab132b06f6d",
+   "registered": false
+  },
+  {
+   "ref": "LO01",
+   "definition": "cx2-louis-c01-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c01-face-base",
+   "art": "art-sha256:d7bc31f48fea60e7f688884ebbfea39ed40ede1f364f0e33a7985e529572017a",
+   "registered": false
+  },
+  {
+   "ref": "LO01",
+   "definition": "cx2-louis-c01-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c01-face-upgraded",
+   "art": "art-sha256:d7bc31f48fea60e7f688884ebbfea39ed40ede1f364f0e33a7985e529572017a",
+   "registered": false
+  },
+  {
+   "ref": "LO02",
+   "definition": "cx2-louis-c02-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c02-face-base",
+   "art": "art-sha256:ee3e0b45c28cb5156cb550fb019ae2631f8d6114b7fa53e1d7d67b99f6790a56",
+   "registered": false
+  },
+  {
+   "ref": "LO02",
+   "definition": "cx2-louis-c02-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c02-face-upgraded",
+   "art": "art-sha256:ee3e0b45c28cb5156cb550fb019ae2631f8d6114b7fa53e1d7d67b99f6790a56",
+   "registered": false
+  },
+  {
+   "ref": "LO03",
+   "definition": "cx2-louis-c03-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c03-face-base",
+   "art": "art-sha256:2d70559353d6a3344ad0df04c7107c6d87a20bca97180ab4d5ddcd50723e36e2",
+   "registered": false
+  },
+  {
+   "ref": "LO03",
+   "definition": "cx2-louis-c03-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c03-face-upgraded",
+   "art": "art-sha256:2d70559353d6a3344ad0df04c7107c6d87a20bca97180ab4d5ddcd50723e36e2",
+   "registered": false
+  },
+  {
+   "ref": "LO04",
+   "definition": "cx2-louis-c04-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c04-face-base",
+   "art": "art-sha256:20ccf083806d6805ed9d5e834ede5c58d2628f23fa9cf461b945032600e2a32b",
+   "registered": false
+  },
+  {
+   "ref": "LO04",
+   "definition": "cx2-louis-c04-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c04-face-upgraded",
+   "art": "art-sha256:20ccf083806d6805ed9d5e834ede5c58d2628f23fa9cf461b945032600e2a32b",
+   "registered": false
+  },
+  {
+   "ref": "LO05",
+   "definition": "cx2-louis-c05-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c05-face-base",
+   "art": "art-sha256:8ea390115761ab715b73f1c3411f2a8375f64fcbb202ccad68942edb0dc881c1",
+   "registered": false
+  },
+  {
+   "ref": "LO05",
+   "definition": "cx2-louis-c05-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c05-face-upgraded",
+   "art": "art-sha256:8ea390115761ab715b73f1c3411f2a8375f64fcbb202ccad68942edb0dc881c1",
+   "registered": false
+  },
+  {
+   "ref": "LO06",
+   "definition": "cx2-louis-c06-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c06-face-base",
+   "art": "art-sha256:8e04fc91379d2ef6818a446babd4d3a59d128459dc27af73d96ccf82f6731b62",
+   "registered": false
+  },
+  {
+   "ref": "LO06",
+   "definition": "cx2-louis-c06-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c06-face-upgraded",
+   "art": "art-sha256:8e04fc91379d2ef6818a446babd4d3a59d128459dc27af73d96ccf82f6731b62",
+   "registered": false
+  },
+  {
+   "ref": "LO07",
+   "definition": "cx2-louis-c07-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c07-face-base",
+   "art": "art-sha256:9014187616b1a97ff74be980e230216c7d2ac4bf2bbe167461acb435aa75052e",
+   "registered": false
+  },
+  {
+   "ref": "LO07",
+   "definition": "cx2-louis-c07-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c07-face-upgraded",
+   "art": "art-sha256:9014187616b1a97ff74be980e230216c7d2ac4bf2bbe167461acb435aa75052e",
+   "registered": false
+  },
+  {
+   "ref": "LO08",
+   "definition": "cx2-louis-c08-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c08-face-base",
+   "art": "art-sha256:fb97c171b290ae500f8afd4a24b2765087716e233f06dce85dbac390c26341cb",
+   "registered": false
+  },
+  {
+   "ref": "LO08",
+   "definition": "cx2-louis-c08-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c08-face-upgraded",
+   "art": "art-sha256:fb97c171b290ae500f8afd4a24b2765087716e233f06dce85dbac390c26341cb",
+   "registered": false
+  },
+  {
+   "ref": "LO09",
+   "definition": "cx2-louis-c09-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c09-face-base",
+   "art": "art-sha256:ea5f501c00d455649954a9c173adcf1b801f80d3323f32ff738f7f2e817527c3",
+   "registered": false
+  },
+  {
+   "ref": "LO09",
+   "definition": "cx2-louis-c09-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c09-face-upgraded",
+   "art": "art-sha256:ea5f501c00d455649954a9c173adcf1b801f80d3323f32ff738f7f2e817527c3",
+   "registered": false
+  },
+  {
+   "ref": "LO10",
+   "definition": "cx2-louis-c10-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c10-face-base",
+   "art": "art-sha256:667a1b3728bfd9d70eaf1ab07842c08d224ecc24abf0dba23f9d5a0462d64c01",
+   "registered": false
+  },
+  {
+   "ref": "LO10",
+   "definition": "cx2-louis-c10-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c10-face-upgraded",
+   "art": "art-sha256:667a1b3728bfd9d70eaf1ab07842c08d224ecc24abf0dba23f9d5a0462d64c01",
+   "registered": false
+  },
+  {
+   "ref": "LO11",
+   "definition": "cx2-louis-c11-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c11-face-base",
+   "art": "art-sha256:dd4e53ce527260426d0b3c701c66646d6c5c6d4ab334090213775f15a9b41e2d",
+   "registered": false
+  },
+  {
+   "ref": "LO11",
+   "definition": "cx2-louis-c11-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c11-face-upgraded",
+   "art": "art-sha256:dd4e53ce527260426d0b3c701c66646d6c5c6d4ab334090213775f15a9b41e2d",
+   "registered": false
+  },
+  {
+   "ref": "LO12",
+   "definition": "cx2-louis-c12-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c12-face-base",
+   "art": "art-sha256:98f2872230661cffd8b7d9b00a963496a432bd832c32f78251353cfe4c6bc3c0",
+   "registered": false
+  },
+  {
+   "ref": "LO12",
+   "definition": "cx2-louis-c12-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c12-face-upgraded",
+   "art": "art-sha256:98f2872230661cffd8b7d9b00a963496a432bd832c32f78251353cfe4c6bc3c0",
+   "registered": false
+  },
+  {
+   "ref": "LO13",
+   "definition": "cx2-louis-c13-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c13-face-base",
+   "art": "art-sha256:6d9526dc98ebcf48d7d272fc985d62b8fb97b5cfa6bea7d1913c25ae3dfb908d",
+   "registered": false
+  },
+  {
+   "ref": "LO13",
+   "definition": "cx2-louis-c13-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c13-face-upgraded",
+   "art": "art-sha256:6d9526dc98ebcf48d7d272fc985d62b8fb97b5cfa6bea7d1913c25ae3dfb908d",
+   "registered": false
+  },
+  {
+   "ref": "LO14",
+   "definition": "cx2-louis-c14-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c14-face-base",
+   "art": "art-sha256:e55fb63de6f5cbc34fca3c511f3b123063ecbf83da4d384af36a5e35f2ee27e5",
+   "registered": false
+  },
+  {
+   "ref": "LO14",
+   "definition": "cx2-louis-c14-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c14-face-upgraded",
+   "art": "art-sha256:e55fb63de6f5cbc34fca3c511f3b123063ecbf83da4d384af36a5e35f2ee27e5",
+   "registered": false
+  },
+  {
+   "ref": "LO15",
+   "definition": "cx2-louis-c15-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c15-face-base",
+   "art": "art-sha256:f7af590feeb88a97b7ca5a565ed698abd1fbb1356c508112b664bf739979070e",
+   "registered": false
+  },
+  {
+   "ref": "LO15",
+   "definition": "cx2-louis-c15-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c15-face-upgraded",
+   "art": "art-sha256:f7af590feeb88a97b7ca5a565ed698abd1fbb1356c508112b664bf739979070e",
+   "registered": false
+  },
+  {
+   "ref": "LO16",
+   "definition": "cx2-louis-c16-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c16-face-base",
+   "art": "art-sha256:d24b71c206345e96b67efa593fcc0bfd5c549b8099c7eadb815413da04e02fc3",
+   "registered": false
+  },
+  {
+   "ref": "LO16",
+   "definition": "cx2-louis-c16-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c16-face-upgraded",
+   "art": "art-sha256:d24b71c206345e96b67efa593fcc0bfd5c549b8099c7eadb815413da04e02fc3",
+   "registered": false
+  },
+  {
+   "ref": "LO17",
+   "definition": "cx2-louis-c17-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c17-face-base",
+   "art": "art-sha256:36f3128a7db33cd2b6bc6b9db036b66a1fb9ca2f5bde788829ee39026f413411",
+   "registered": false
+  },
+  {
+   "ref": "LO17",
+   "definition": "cx2-louis-c17-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c17-face-upgraded",
+   "art": "art-sha256:36f3128a7db33cd2b6bc6b9db036b66a1fb9ca2f5bde788829ee39026f413411",
+   "registered": false
+  },
+  {
+   "ref": "LO18",
+   "definition": "cx2-louis-c18-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c18-face-base",
+   "art": "art-sha256:f8fb9cb86a6cb4a441fb67cde12f452f8ed3efa214a96bc877cb46298d6cd4b2",
+   "registered": false
+  },
+  {
+   "ref": "LO18",
+   "definition": "cx2-louis-c18-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c18-face-upgraded",
+   "art": "art-sha256:f8fb9cb86a6cb4a441fb67cde12f452f8ed3efa214a96bc877cb46298d6cd4b2",
+   "registered": false
+  },
+  {
+   "ref": "LO19",
+   "definition": "cx2-louis-c19-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c19-face-base",
+   "art": "art-sha256:598b50ed917b1e4ac0811be99409816c7bf712f3a3b28a1abb222c74d01e9793",
+   "registered": false
+  },
+  {
+   "ref": "LO19",
+   "definition": "cx2-louis-c19-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c19-face-upgraded",
+   "art": "art-sha256:598b50ed917b1e4ac0811be99409816c7bf712f3a3b28a1abb222c74d01e9793",
+   "registered": false
+  },
+  {
+   "ref": "LO20",
+   "definition": "cx2-louis-c20-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c20-face-base",
+   "art": "art-sha256:fe9089cc52c16dec16b7080c8b863c1f7433b04518daf621d4d05ad6b32ffc43",
+   "registered": false
+  },
+  {
+   "ref": "LO20",
+   "definition": "cx2-louis-c20-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c20-face-upgraded",
+   "art": "art-sha256:fe9089cc52c16dec16b7080c8b863c1f7433b04518daf621d4d05ad6b32ffc43",
+   "registered": false
+  },
+  {
+   "ref": "LO21",
+   "definition": "cx2-louis-c21-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c21-face-base",
+   "art": "art-sha256:fc9e83db03391ce368bac28863dbb16926d8ff5868542f688cb0204873e77014",
+   "registered": false
+  },
+  {
+   "ref": "LO21",
+   "definition": "cx2-louis-c21-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c21-face-upgraded",
+   "art": "art-sha256:fc9e83db03391ce368bac28863dbb16926d8ff5868542f688cb0204873e77014",
+   "registered": false
+  },
+  {
+   "ref": "LO22",
+   "definition": "cx2-louis-c22-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c22-face-base",
+   "art": "art-sha256:e1899971a4cc92cdad631c1550743ba122ddc20a661d321d139397584dc01a41",
+   "registered": false
+  },
+  {
+   "ref": "LO22",
+   "definition": "cx2-louis-c22-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c22-face-upgraded",
+   "art": "art-sha256:e1899971a4cc92cdad631c1550743ba122ddc20a661d321d139397584dc01a41",
+   "registered": false
+  },
+  {
+   "ref": "LO23",
+   "definition": "cx2-louis-c23-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c23-face-base",
+   "art": "art-sha256:bb129442e580b592d97b7cc083f4ce5334778ac42f1a668aec7d0355e0c9ac68",
+   "registered": false
+  },
+  {
+   "ref": "LO23",
+   "definition": "cx2-louis-c23-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c23-face-upgraded",
+   "art": "art-sha256:bb129442e580b592d97b7cc083f4ce5334778ac42f1a668aec7d0355e0c9ac68",
+   "registered": false
+  },
+  {
+   "ref": "LO24",
+   "definition": "cx2-louis-c24-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c24-face-base",
+   "art": "art-sha256:756e1e0fbb2f1134d2b6098159b2830829975118cd9e8f62feafdbd2ede20b8b",
+   "registered": false
+  },
+  {
+   "ref": "LO24",
+   "definition": "cx2-louis-c24-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c24-face-upgraded",
+   "art": "art-sha256:756e1e0fbb2f1134d2b6098159b2830829975118cd9e8f62feafdbd2ede20b8b",
+   "registered": false
+  },
+  {
+   "ref": "LO25",
+   "definition": "cx2-louis-c25-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c25-face-base",
+   "art": "art-sha256:1e2526bf92e2128e72e25be13ed07cc329baaf48da134b8b23ca3808beb9b698",
+   "registered": false
+  },
+  {
+   "ref": "LO25",
+   "definition": "cx2-louis-c25-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c25-face-upgraded",
+   "art": "art-sha256:1e2526bf92e2128e72e25be13ed07cc329baaf48da134b8b23ca3808beb9b698",
+   "registered": false
+  },
+  {
+   "ref": "LO26",
+   "definition": "cx2-louis-c26-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c26-face-base",
+   "art": "art-sha256:7c84a0f9d6819bcaa24b60b0e43ba2cc6fce55e032b2f6f18d2b0e72531a2267",
+   "registered": false
+  },
+  {
+   "ref": "LO26",
+   "definition": "cx2-louis-c26-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c26-face-upgraded",
+   "art": "art-sha256:7c84a0f9d6819bcaa24b60b0e43ba2cc6fce55e032b2f6f18d2b0e72531a2267",
+   "registered": false
+  },
+  {
+   "ref": "LO27",
+   "definition": "cx2-louis-c27-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c27-face-base",
+   "art": "art-sha256:a8aa1113b8c36c690062dc4e47b08975840c859b0b43f98da49c9fcd14efcfc8",
+   "registered": false
+  },
+  {
+   "ref": "LO27",
+   "definition": "cx2-louis-c27-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c27-face-upgraded",
+   "art": "art-sha256:a8aa1113b8c36c690062dc4e47b08975840c859b0b43f98da49c9fcd14efcfc8",
+   "registered": false
+  },
+  {
+   "ref": "LO28",
+   "definition": "cx2-louis-c28-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c28-face-base",
+   "art": "art-sha256:a6b2cf58d15be5ab5a6c0cebdcf373eb22ed5a0088c8390f797394b82648c085",
+   "registered": false
+  },
+  {
+   "ref": "LO28",
+   "definition": "cx2-louis-c28-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c28-face-upgraded",
+   "art": "art-sha256:a6b2cf58d15be5ab5a6c0cebdcf373eb22ed5a0088c8390f797394b82648c085",
+   "registered": false
+  },
+  {
+   "ref": "LO29",
+   "definition": "cx2-louis-c29-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c29-face-base",
+   "art": "art-sha256:623d5d40620e6896ef1ec7dd2595ae4df63ee2b1725f9efdd148e4e7821e39ec",
+   "registered": false
+  },
+  {
+   "ref": "LO29",
+   "definition": "cx2-louis-c29-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c29-face-upgraded",
+   "art": "art-sha256:623d5d40620e6896ef1ec7dd2595ae4df63ee2b1725f9efdd148e4e7821e39ec",
+   "registered": false
+  },
+  {
+   "ref": "LO30",
+   "definition": "cx2-louis-c30-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c30-face-base",
+   "art": "art-sha256:57b73d39fb651d9abc5060464a764f6492866c620e6ad38339fc1e5bd185ad97",
+   "registered": false
+  },
+  {
+   "ref": "LO30",
+   "definition": "cx2-louis-c30-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c30-face-upgraded",
+   "art": "art-sha256:57b73d39fb651d9abc5060464a764f6492866c620e6ad38339fc1e5bd185ad97",
+   "registered": false
+  },
+  {
+   "ref": "LO31",
+   "definition": "cx2-louis-c31-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c31-face-base",
+   "art": "art-sha256:a0ca88781ec1a7dd2d4141c52b816af65eb93cad5ff55889e36d3f64837255dd",
+   "registered": false
+  },
+  {
+   "ref": "LO31",
+   "definition": "cx2-louis-c31-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c31-face-upgraded",
+   "art": "art-sha256:a0ca88781ec1a7dd2d4141c52b816af65eb93cad5ff55889e36d3f64837255dd",
+   "registered": false
+  },
+  {
+   "ref": "LO32",
+   "definition": "cx2-louis-c32-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c32-face-base",
+   "art": "art-sha256:fbeaecaf9eb85c0872fdb3d18bdd875bb249ba33dde1e7390687f3498464da41",
+   "registered": false
+  },
+  {
+   "ref": "LO32",
+   "definition": "cx2-louis-c32-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c32-face-upgraded",
+   "art": "art-sha256:fbeaecaf9eb85c0872fdb3d18bdd875bb249ba33dde1e7390687f3498464da41",
+   "registered": false
+  },
+  {
+   "ref": "LO33",
+   "definition": "cx2-louis-c33-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c33-face-base",
+   "art": "art-sha256:dd91470f57ddc209b4ddb26ffa879dfcfa13274f101d5bfc90648825a8ad5ee2",
+   "registered": false
+  },
+  {
+   "ref": "LO33",
+   "definition": "cx2-louis-c33-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c33-face-upgraded",
+   "art": "art-sha256:dd91470f57ddc209b4ddb26ffa879dfcfa13274f101d5bfc90648825a8ad5ee2",
+   "registered": false
+  },
+  {
+   "ref": "LO34",
+   "definition": "cx2-louis-c34-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c34-face-base",
+   "art": "art-sha256:53e038f2a7e86ee823963ac50b92aadd2b4d0219f40fedb6998898d90ef86163",
+   "registered": false
+  },
+  {
+   "ref": "LO34",
+   "definition": "cx2-louis-c34-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c34-face-upgraded",
+   "art": "art-sha256:53e038f2a7e86ee823963ac50b92aadd2b4d0219f40fedb6998898d90ef86163",
+   "registered": false
+  },
+  {
+   "ref": "LO35",
+   "definition": "cx2-louis-c35-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c35-face-base",
+   "art": "art-sha256:b91db1dcd8dec7d406578d9e086118271166678cfa4a2b1560c85aba8bb5f680",
+   "registered": false
+  },
+  {
+   "ref": "LO35",
+   "definition": "cx2-louis-c35-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c35-face-upgraded",
+   "art": "art-sha256:b91db1dcd8dec7d406578d9e086118271166678cfa4a2b1560c85aba8bb5f680",
+   "registered": false
+  },
+  {
+   "ref": "LO36",
+   "definition": "cx2-louis-c36-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c36-face-base",
+   "art": "art-sha256:ff32d5abe7361546d118bc65b972888bd089f6b3de84f967a3467c769af1f1e3",
+   "registered": false
+  },
+  {
+   "ref": "LO36",
+   "definition": "cx2-louis-c36-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c36-face-upgraded",
+   "art": "art-sha256:ff32d5abe7361546d118bc65b972888bd089f6b3de84f967a3467c769af1f1e3",
+   "registered": false
+  },
+  {
+   "ref": "LO37",
+   "definition": "cx2-louis-c37-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c37-face-base",
+   "art": "art-sha256:2b882a1d99412ae66d4c74501d70f660b075c9cc5fc4844f133d5958aec8212a",
+   "registered": false
+  },
+  {
+   "ref": "LO37",
+   "definition": "cx2-louis-c37-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c37-face-upgraded",
+   "art": "art-sha256:2b882a1d99412ae66d4c74501d70f660b075c9cc5fc4844f133d5958aec8212a",
+   "registered": false
+  },
+  {
+   "ref": "LO38",
+   "definition": "cx2-louis-c38-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c38-face-base",
+   "art": "art-sha256:b90b91cf1143634edbbd3870162c97e1df219d72b1dd78e96ec301a8927611be",
+   "registered": false
+  },
+  {
+   "ref": "LO38",
+   "definition": "cx2-louis-c38-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c38-face-upgraded",
+   "art": "art-sha256:b90b91cf1143634edbbd3870162c97e1df219d72b1dd78e96ec301a8927611be",
+   "registered": false
+  },
+  {
+   "ref": "LO39",
+   "definition": "cx2-louis-c39-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c39-face-base",
+   "art": "art-sha256:76988da5b1c342a6902b2d0548c078d4e588c65df3de39d605b44189092b9259",
+   "registered": false
+  },
+  {
+   "ref": "LO39",
+   "definition": "cx2-louis-c39-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c39-face-upgraded",
+   "art": "art-sha256:76988da5b1c342a6902b2d0548c078d4e588c65df3de39d605b44189092b9259",
+   "registered": false
+  },
+  {
+   "ref": "LO40",
+   "definition": "cx2-louis-c40-def",
+   "owner": "louis",
+   "variant": "base",
+   "id": "cx2-louis-c40-face-base",
+   "art": "art-sha256:1a298fc49b1c295d62368547b076bd325f84e578f91789e03f8b1d2d2b092c02",
+   "registered": false
+  },
+  {
+   "ref": "LO40",
+   "definition": "cx2-louis-c40-def",
+   "owner": "louis",
+   "variant": "upgraded",
+   "id": "cx2-louis-c40-face-upgraded",
+   "art": "art-sha256:1a298fc49b1c295d62368547b076bd325f84e578f91789e03f8b1d2d2b092c02",
+   "registered": false
+  },
+  {
+   "ref": "BA01",
+   "definition": "cx2-baekha-c01-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c01-face-base",
+   "art": "art-sha256:73f5ab1737bdc90bd6abb34f970b8b8f5172606c822eb61458690f30ce43ee65",
+   "registered": false
+  },
+  {
+   "ref": "BA01",
+   "definition": "cx2-baekha-c01-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c01-face-upgraded",
+   "art": "art-sha256:73f5ab1737bdc90bd6abb34f970b8b8f5172606c822eb61458690f30ce43ee65",
+   "registered": false
+  },
+  {
+   "ref": "BA02",
+   "definition": "cx2-baekha-c02-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c02-face-base",
+   "art": "art-sha256:926ceb1e91bcea8b8405b793c4c5d28c8264d6958a63f014008973509b4583e4",
+   "registered": false
+  },
+  {
+   "ref": "BA02",
+   "definition": "cx2-baekha-c02-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c02-face-upgraded",
+   "art": "art-sha256:926ceb1e91bcea8b8405b793c4c5d28c8264d6958a63f014008973509b4583e4",
+   "registered": false
+  },
+  {
+   "ref": "BA03",
+   "definition": "cx2-baekha-c03-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c03-face-base",
+   "art": "art-sha256:d2dacc0f92d01b20eda31b67cdee094996ea508d7c723187dd365cadda356117",
+   "registered": false
+  },
+  {
+   "ref": "BA03",
+   "definition": "cx2-baekha-c03-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c03-face-upgraded",
+   "art": "art-sha256:d2dacc0f92d01b20eda31b67cdee094996ea508d7c723187dd365cadda356117",
+   "registered": false
+  },
+  {
+   "ref": "BA04",
+   "definition": "cx2-baekha-c04-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c04-face-base",
+   "art": "art-sha256:dab34ff663c68c9b0e75e74e609162a70c97cdbb0662bf7819a91cb02a9042a5",
+   "registered": false
+  },
+  {
+   "ref": "BA04",
+   "definition": "cx2-baekha-c04-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c04-face-upgraded",
+   "art": "art-sha256:dab34ff663c68c9b0e75e74e609162a70c97cdbb0662bf7819a91cb02a9042a5",
+   "registered": false
+  },
+  {
+   "ref": "BA05",
+   "definition": "cx2-baekha-c05-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c05-face-base",
+   "art": "art-sha256:21395c678ced2fc2c2364c9d6794a5af805006c534113fd7ce0f5eb3526fabfd",
+   "registered": false
+  },
+  {
+   "ref": "BA05",
+   "definition": "cx2-baekha-c05-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c05-face-upgraded",
+   "art": "art-sha256:21395c678ced2fc2c2364c9d6794a5af805006c534113fd7ce0f5eb3526fabfd",
+   "registered": false
+  },
+  {
+   "ref": "BA06",
+   "definition": "cx2-baekha-c06-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c06-face-base",
+   "art": "art-sha256:dd09267a0c1238c982306ea02a2897d51279ac0bf1f9dedf351405ebec59c8c3",
+   "registered": false
+  },
+  {
+   "ref": "BA06",
+   "definition": "cx2-baekha-c06-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c06-face-upgraded",
+   "art": "art-sha256:dd09267a0c1238c982306ea02a2897d51279ac0bf1f9dedf351405ebec59c8c3",
+   "registered": false
+  },
+  {
+   "ref": "BA07",
+   "definition": "cx2-baekha-c07-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c07-face-base",
+   "art": "art-sha256:e0b23ca0c3b38fd0afba6b91aeab59d9c6bff1c548f6480f983010e6a5262bdc",
+   "registered": false
+  },
+  {
+   "ref": "BA07",
+   "definition": "cx2-baekha-c07-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c07-face-upgraded",
+   "art": "art-sha256:e0b23ca0c3b38fd0afba6b91aeab59d9c6bff1c548f6480f983010e6a5262bdc",
+   "registered": false
+  },
+  {
+   "ref": "BA08",
+   "definition": "cx2-baekha-c08-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c08-face-base",
+   "art": "art-sha256:346f4877c12a0e7de8b46380a076b82853f3b74d04bd27002d0fa3a6858a8472",
+   "registered": false
+  },
+  {
+   "ref": "BA08",
+   "definition": "cx2-baekha-c08-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c08-face-upgraded",
+   "art": "art-sha256:346f4877c12a0e7de8b46380a076b82853f3b74d04bd27002d0fa3a6858a8472",
+   "registered": false
+  },
+  {
+   "ref": "BA09",
+   "definition": "cx2-baekha-c09-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c09-face-base",
+   "art": "art-sha256:e5ebaaa6281b3399b42dbec954dcc28638a62baa7c6661f69700dac105c8d0ce",
+   "registered": false
+  },
+  {
+   "ref": "BA09",
+   "definition": "cx2-baekha-c09-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c09-face-upgraded",
+   "art": "art-sha256:e5ebaaa6281b3399b42dbec954dcc28638a62baa7c6661f69700dac105c8d0ce",
+   "registered": false
+  },
+  {
+   "ref": "BA10",
+   "definition": "cx2-baekha-c10-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c10-face-base",
+   "art": "art-sha256:4860b9bc191402323853bd510f590e57da7bab99346c525c14e5da8ffdfbdc84",
+   "registered": false
+  },
+  {
+   "ref": "BA10",
+   "definition": "cx2-baekha-c10-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c10-face-upgraded",
+   "art": "art-sha256:4860b9bc191402323853bd510f590e57da7bab99346c525c14e5da8ffdfbdc84",
+   "registered": false
+  },
+  {
+   "ref": "BA11",
+   "definition": "cx2-baekha-c11-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c11-face-base",
+   "art": "art-sha256:19086a81d72a1ff6034b14d09b290a5691e1f96b722422de630bb036f3621d28",
+   "registered": false
+  },
+  {
+   "ref": "BA11",
+   "definition": "cx2-baekha-c11-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c11-face-upgraded",
+   "art": "art-sha256:19086a81d72a1ff6034b14d09b290a5691e1f96b722422de630bb036f3621d28",
+   "registered": false
+  },
+  {
+   "ref": "BA12",
+   "definition": "cx2-baekha-c12-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c12-face-base",
+   "art": "art-sha256:dfa8d8e868f65297c2f9a93306ccc7a611d6ad335dc0fb94c962445e584babde",
+   "registered": false
+  },
+  {
+   "ref": "BA12",
+   "definition": "cx2-baekha-c12-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c12-face-upgraded",
+   "art": "art-sha256:dfa8d8e868f65297c2f9a93306ccc7a611d6ad335dc0fb94c962445e584babde",
+   "registered": false
+  },
+  {
+   "ref": "BA13",
+   "definition": "cx2-baekha-c13-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c13-face-base",
+   "art": "art-sha256:748a9eb5e48850296c77645156068ff536f001038c15542ca6f36147d14faf6b",
+   "registered": false
+  },
+  {
+   "ref": "BA13",
+   "definition": "cx2-baekha-c13-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c13-face-upgraded",
+   "art": "art-sha256:748a9eb5e48850296c77645156068ff536f001038c15542ca6f36147d14faf6b",
+   "registered": false
+  },
+  {
+   "ref": "BA14",
+   "definition": "cx2-baekha-c14-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c14-face-base",
+   "art": "art-sha256:e4c2ca5cc746f527be2e20a5623dff23aa0e89f02418c7f2a813f5cdbbdce917",
+   "registered": false
+  },
+  {
+   "ref": "BA14",
+   "definition": "cx2-baekha-c14-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c14-face-upgraded",
+   "art": "art-sha256:e4c2ca5cc746f527be2e20a5623dff23aa0e89f02418c7f2a813f5cdbbdce917",
+   "registered": false
+  },
+  {
+   "ref": "BA15",
+   "definition": "cx2-baekha-c15-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c15-face-base",
+   "art": "art-sha256:9f5fecd441a5f20ace82c2d0a6dd9196455606aff59d40b4018a65b922705977",
+   "registered": false
+  },
+  {
+   "ref": "BA15",
+   "definition": "cx2-baekha-c15-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c15-face-upgraded",
+   "art": "art-sha256:9f5fecd441a5f20ace82c2d0a6dd9196455606aff59d40b4018a65b922705977",
+   "registered": false
+  },
+  {
+   "ref": "BA16",
+   "definition": "cx2-baekha-c16-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c16-face-base",
+   "art": "art-sha256:d947d2461c4d4cdfc0c89fc88d11f4b40448127d79b9c2b0f7c2776ae84022a7",
+   "registered": false
+  },
+  {
+   "ref": "BA16",
+   "definition": "cx2-baekha-c16-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c16-face-upgraded",
+   "art": "art-sha256:d947d2461c4d4cdfc0c89fc88d11f4b40448127d79b9c2b0f7c2776ae84022a7",
+   "registered": false
+  },
+  {
+   "ref": "BA17",
+   "definition": "cx2-baekha-c17-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c17-face-base",
+   "art": "art-sha256:2afe609fbe523334b509c962ecf0d7d51d894b7d42807d542de404d09e4f5854",
+   "registered": false
+  },
+  {
+   "ref": "BA17",
+   "definition": "cx2-baekha-c17-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c17-face-upgraded",
+   "art": "art-sha256:2afe609fbe523334b509c962ecf0d7d51d894b7d42807d542de404d09e4f5854",
+   "registered": false
+  },
+  {
+   "ref": "BA18",
+   "definition": "cx2-baekha-c18-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c18-face-base",
+   "art": "art-sha256:31c27a52a14975821ae52e03e4e9640730fa9788289a9903311756a48022f2e3",
+   "registered": false
+  },
+  {
+   "ref": "BA18",
+   "definition": "cx2-baekha-c18-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c18-face-upgraded",
+   "art": "art-sha256:31c27a52a14975821ae52e03e4e9640730fa9788289a9903311756a48022f2e3",
+   "registered": false
+  },
+  {
+   "ref": "BA19",
+   "definition": "cx2-baekha-c19-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c19-face-base",
+   "art": "art-sha256:7eae8212b84e0ceef4f8e3a7a8ffd614eea012b4151ea5f889a9efa589db7fc0",
+   "registered": false
+  },
+  {
+   "ref": "BA19",
+   "definition": "cx2-baekha-c19-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c19-face-upgraded",
+   "art": "art-sha256:7eae8212b84e0ceef4f8e3a7a8ffd614eea012b4151ea5f889a9efa589db7fc0",
+   "registered": false
+  },
+  {
+   "ref": "BA20",
+   "definition": "cx2-baekha-c20-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c20-face-base",
+   "art": "art-sha256:48d00605827481aaf77f44a0c341ddf301822e267184bb338cd490bdda24ec3c",
+   "registered": false
+  },
+  {
+   "ref": "BA20",
+   "definition": "cx2-baekha-c20-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c20-face-upgraded",
+   "art": "art-sha256:48d00605827481aaf77f44a0c341ddf301822e267184bb338cd490bdda24ec3c",
+   "registered": false
+  },
+  {
+   "ref": "BA21",
+   "definition": "cx2-baekha-c21-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c21-face-base",
+   "art": "art-sha256:5ff17cf97ad1925f32edb6daffc7666211b913179a81d91443d8d949c7900813",
+   "registered": false
+  },
+  {
+   "ref": "BA21",
+   "definition": "cx2-baekha-c21-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c21-face-upgraded",
+   "art": "art-sha256:5ff17cf97ad1925f32edb6daffc7666211b913179a81d91443d8d949c7900813",
+   "registered": false
+  },
+  {
+   "ref": "BA22",
+   "definition": "cx2-baekha-c22-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c22-face-base",
+   "art": "art-sha256:f2f44b3dc52321afdf9641a669a87888664587d9a93f950e173b8e2c5a641841",
+   "registered": false
+  },
+  {
+   "ref": "BA22",
+   "definition": "cx2-baekha-c22-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c22-face-upgraded",
+   "art": "art-sha256:f2f44b3dc52321afdf9641a669a87888664587d9a93f950e173b8e2c5a641841",
+   "registered": false
+  },
+  {
+   "ref": "BA23",
+   "definition": "cx2-baekha-c23-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c23-face-base",
+   "art": "art-sha256:0e99e6aa9e16ff2acb452210651c8c677d07acc67a9ea8d92602d152a0c895d1",
+   "registered": false
+  },
+  {
+   "ref": "BA23",
+   "definition": "cx2-baekha-c23-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c23-face-upgraded",
+   "art": "art-sha256:0e99e6aa9e16ff2acb452210651c8c677d07acc67a9ea8d92602d152a0c895d1",
+   "registered": false
+  },
+  {
+   "ref": "BA24",
+   "definition": "cx2-baekha-c24-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c24-face-base",
+   "art": "art-sha256:6f7b6532c84d303aa47d5cffcae3b8f47119a4cc5b9afc3c86684daadfc3de38",
+   "registered": false
+  },
+  {
+   "ref": "BA24",
+   "definition": "cx2-baekha-c24-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c24-face-upgraded",
+   "art": "art-sha256:6f7b6532c84d303aa47d5cffcae3b8f47119a4cc5b9afc3c86684daadfc3de38",
+   "registered": false
+  },
+  {
+   "ref": "BA25",
+   "definition": "cx2-baekha-c25-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c25-face-base",
+   "art": "art-sha256:cd123e89a5d2c3649df3d09d326d8cf76d29c9f981b109ec75c749a7ddced765",
+   "registered": false
+  },
+  {
+   "ref": "BA25",
+   "definition": "cx2-baekha-c25-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c25-face-upgraded",
+   "art": "art-sha256:cd123e89a5d2c3649df3d09d326d8cf76d29c9f981b109ec75c749a7ddced765",
+   "registered": false
+  },
+  {
+   "ref": "BA26",
+   "definition": "cx2-baekha-c26-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c26-face-base",
+   "art": "art-sha256:5ddfc8c622e08b484b98c2bd360be1a2753860cd8da5e12a1a2b2a95db344216",
+   "registered": false
+  },
+  {
+   "ref": "BA26",
+   "definition": "cx2-baekha-c26-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c26-face-upgraded",
+   "art": "art-sha256:5ddfc8c622e08b484b98c2bd360be1a2753860cd8da5e12a1a2b2a95db344216",
+   "registered": false
+  },
+  {
+   "ref": "BA27",
+   "definition": "cx2-baekha-c27-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c27-face-base",
+   "art": "art-sha256:aa6ab4a8cd7178cb9d1d508f49182b749ec2eae186a8fe5984490483e9e10bf8",
+   "registered": false
+  },
+  {
+   "ref": "BA27",
+   "definition": "cx2-baekha-c27-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c27-face-upgraded",
+   "art": "art-sha256:aa6ab4a8cd7178cb9d1d508f49182b749ec2eae186a8fe5984490483e9e10bf8",
+   "registered": false
+  },
+  {
+   "ref": "BA28",
+   "definition": "cx2-baekha-c28-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c28-face-base",
+   "art": "art-sha256:3fb0ccd9563ed9a23f674a2ffb37b3cbf3cc1d2a929e51abcc40710bd3453a62",
+   "registered": false
+  },
+  {
+   "ref": "BA28",
+   "definition": "cx2-baekha-c28-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c28-face-upgraded",
+   "art": "art-sha256:3fb0ccd9563ed9a23f674a2ffb37b3cbf3cc1d2a929e51abcc40710bd3453a62",
+   "registered": false
+  },
+  {
+   "ref": "BA29",
+   "definition": "cx2-baekha-c29-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c29-face-base",
+   "art": "art-sha256:c97685507a7df4dc901cd1454884953d0c35a1ada7468a5b15f7846724939f39",
+   "registered": false
+  },
+  {
+   "ref": "BA29",
+   "definition": "cx2-baekha-c29-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c29-face-upgraded",
+   "art": "art-sha256:c97685507a7df4dc901cd1454884953d0c35a1ada7468a5b15f7846724939f39",
+   "registered": false
+  },
+  {
+   "ref": "BA30",
+   "definition": "cx2-baekha-c30-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c30-face-base",
+   "art": "art-sha256:2cc2aadac259b3f33f83a13509d7d6702e76c2be74bf742652bf141cd1f9debe",
+   "registered": false
+  },
+  {
+   "ref": "BA30",
+   "definition": "cx2-baekha-c30-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c30-face-upgraded",
+   "art": "art-sha256:2cc2aadac259b3f33f83a13509d7d6702e76c2be74bf742652bf141cd1f9debe",
+   "registered": false
+  },
+  {
+   "ref": "BA31",
+   "definition": "cx2-baekha-c31-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c31-face-base",
+   "art": "art-sha256:691d2f5332741b6b4fe3edb813d9d08671b78fd5853f64c3b42eacb0a92aecb9",
+   "registered": false
+  },
+  {
+   "ref": "BA31",
+   "definition": "cx2-baekha-c31-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c31-face-upgraded",
+   "art": "art-sha256:691d2f5332741b6b4fe3edb813d9d08671b78fd5853f64c3b42eacb0a92aecb9",
+   "registered": false
+  },
+  {
+   "ref": "BA32",
+   "definition": "cx2-baekha-c32-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c32-face-base",
+   "art": "art-sha256:8a239550bb884d04b0368f9279da2cfd28c855d29969a7767bd8dc896da77f84",
+   "registered": false
+  },
+  {
+   "ref": "BA32",
+   "definition": "cx2-baekha-c32-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c32-face-upgraded",
+   "art": "art-sha256:8a239550bb884d04b0368f9279da2cfd28c855d29969a7767bd8dc896da77f84",
+   "registered": false
+  },
+  {
+   "ref": "BA33",
+   "definition": "cx2-baekha-c33-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c33-face-base",
+   "art": "art-sha256:8e41dd3e2e9b5af550862103af292b7f7c3547b0bd3458e4af7b6bd7ba9a4cad",
+   "registered": false
+  },
+  {
+   "ref": "BA33",
+   "definition": "cx2-baekha-c33-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c33-face-upgraded",
+   "art": "art-sha256:8e41dd3e2e9b5af550862103af292b7f7c3547b0bd3458e4af7b6bd7ba9a4cad",
+   "registered": false
+  },
+  {
+   "ref": "BA34",
+   "definition": "cx2-baekha-c34-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c34-face-base",
+   "art": "art-sha256:eb17630f62a264bc0f0e46942035ac66c102fc341efe713f6c731a7d0e55d721",
+   "registered": false
+  },
+  {
+   "ref": "BA34",
+   "definition": "cx2-baekha-c34-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c34-face-upgraded",
+   "art": "art-sha256:eb17630f62a264bc0f0e46942035ac66c102fc341efe713f6c731a7d0e55d721",
+   "registered": false
+  },
+  {
+   "ref": "BA35",
+   "definition": "cx2-baekha-c35-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c35-face-base",
+   "art": "art-sha256:77f1f4bca7c95cb6919b1d384defaae112ea512c0c306ab569097415ffef3d00",
+   "registered": false
+  },
+  {
+   "ref": "BA35",
+   "definition": "cx2-baekha-c35-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c35-face-upgraded",
+   "art": "art-sha256:77f1f4bca7c95cb6919b1d384defaae112ea512c0c306ab569097415ffef3d00",
+   "registered": false
+  },
+  {
+   "ref": "BA36",
+   "definition": "cx2-baekha-c36-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c36-face-base",
+   "art": "art-sha256:3136c659696db8ad68d058322f7ce591a0a20f251af40d147c4b3737bc088f3a",
+   "registered": false
+  },
+  {
+   "ref": "BA36",
+   "definition": "cx2-baekha-c36-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c36-face-upgraded",
+   "art": "art-sha256:3136c659696db8ad68d058322f7ce591a0a20f251af40d147c4b3737bc088f3a",
+   "registered": false
+  },
+  {
+   "ref": "BA37",
+   "definition": "cx2-baekha-c37-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c37-face-base",
+   "art": "art-sha256:6267ca80fa2325f5ef9adaa71e7c745765e54ab7e3fa117bce793843d8e29293",
+   "registered": false
+  },
+  {
+   "ref": "BA37",
+   "definition": "cx2-baekha-c37-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c37-face-upgraded",
+   "art": "art-sha256:6267ca80fa2325f5ef9adaa71e7c745765e54ab7e3fa117bce793843d8e29293",
+   "registered": false
+  },
+  {
+   "ref": "BA38",
+   "definition": "cx2-baekha-c38-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c38-face-base",
+   "art": "art-sha256:3138752226bb135d95d5cbdf088bac08e60c4a415c47c9ec576d68b27999160e",
+   "registered": false
+  },
+  {
+   "ref": "BA38",
+   "definition": "cx2-baekha-c38-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c38-face-upgraded",
+   "art": "art-sha256:3138752226bb135d95d5cbdf088bac08e60c4a415c47c9ec576d68b27999160e",
+   "registered": false
+  },
+  {
+   "ref": "BA39",
+   "definition": "cx2-baekha-c39-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c39-face-base",
+   "art": "art-sha256:6b8edbaf43998743270099c466e0a4fa8314dead0504c58f03c7824a7aeb7c02",
+   "registered": false
+  },
+  {
+   "ref": "BA39",
+   "definition": "cx2-baekha-c39-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c39-face-upgraded",
+   "art": "art-sha256:6b8edbaf43998743270099c466e0a4fa8314dead0504c58f03c7824a7aeb7c02",
+   "registered": false
+  },
+  {
+   "ref": "BA40",
+   "definition": "cx2-baekha-c40-def",
+   "owner": "baekha",
+   "variant": "base",
+   "id": "cx2-baekha-c40-face-base",
+   "art": "art-sha256:23452a3e19363889f5dae027a38c401079f4173498ed526a9f75872cccf78abd",
+   "registered": false
+  },
+  {
+   "ref": "BA40",
+   "definition": "cx2-baekha-c40-def",
+   "owner": "baekha",
+   "variant": "upgraded",
+   "id": "cx2-baekha-c40-face-upgraded",
+   "art": "art-sha256:23452a3e19363889f5dae027a38c401079f4173498ed526a9f75872cccf78abd",
+   "registered": false
+  },
+  {
+   "ref": "BA-G01",
+   "definition": "cx2-baekha-g01-def",
+   "owner": "baekha",
+   "variant": "generated",
+   "id": "cx2-baekha-g01-face-generated",
+   "art": "art-sha256:a2ef22e3543aaf2dd1b1c36edcef8d50e3c5b725a02f0ee3389b28fd02d0c288",
+   "registered": false
+  },
+  {
+   "ref": "LO-G01",
+   "definition": "cx2-louis-g01-def",
+   "owner": "louis",
+   "variant": "generated",
+   "id": "cx2-louis-g01-face-generated",
+   "art": "art-sha256:f34c3935b04e6500159fbb2cbfb2e0e654eda017277ad9e31aaee74dc40d97ef",
+   "registered": false
+  }
+ ],
+ "passives": [
+  {
+   "ref": "RI.P01",
+   "owner": "risha",
+   "passive": "resolve",
+   "name": "수호자의 각오",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 72,
+    "line_end": 72,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    16
+   ],
+   "prior": "유인 상태에서 공격으로 HP 피해를 받으면 공격한 적에게 약화 1.",
+   "source": "FINAL L46 + v1.2",
+   "locked_group": "- 패시브: 수호자의 각오(유인/전담 실제 HP 손실 후 생존, 공격당 끈기1·적 약화2); 헌신(첫 대체 방어 카드로 실제 방어 증가, 소지 보호1·끈기1/미소지 재생2); 강인한 생명력(개전 재생3, 지난 실제 회복5 드로우1/10 추가 근력1); 불굴의 끈기(개전4, 턴 첫 실제 카드 소비 누적4 드로우1). 이전 기본 패시브/효과 이중 적용 금지.",
+   "effect": "유인/전담 실손 생존·공격당 끈기1 약화2",
+   "registered": false
+  },
+  {
+   "ref": "RI.P02",
+   "owner": "risha",
+   "passive": "devotion",
+   "name": "헌신",
+   "default": true,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 72,
+    "line_end": 72,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    15
+   ],
+   "prior": "끈기를 한 번에 3 이상 소비할 때마다 보호 1.",
+   "source": "FINAL L46 + v1.2",
+   "locked_group": "- 패시브: 수호자의 각오(유인/전담 실제 HP 손실 후 생존, 공격당 끈기1·적 약화2); 헌신(첫 대체 방어 카드로 실제 방어 증가, 소지 보호1·끈기1/미소지 재생2); 강인한 생명력(개전 재생3, 지난 실제 회복5 드로우1/10 추가 근력1); 불굴의 끈기(개전4, 턴 첫 실제 카드 소비 누적4 드로우1). 이전 기본 패시브/효과 이중 적용 금지.",
+   "effect": "첫 대체 방어 실증가 시 소지 보호1 끈기1/미소지 재생2",
+   "registered": false
+  },
+  {
+   "ref": "RI.P03",
+   "owner": "risha",
+   "passive": "resilience",
+   "name": "강인한 생명력",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 72,
+    "line_end": 72,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    17
+   ],
+   "prior": "턴 시작 시 지난 라운드에 HP를 10 이상 회복했다면 드로우 1.",
+   "source": "FINAL L46 + v1.2",
+   "locked_group": "- 패시브: 수호자의 각오(유인/전담 실제 HP 손실 후 생존, 공격당 끈기1·적 약화2); 헌신(첫 대체 방어 카드로 실제 방어 증가, 소지 보호1·끈기1/미소지 재생2); 강인한 생명력(개전 재생3, 지난 실제 회복5 드로우1/10 추가 근력1); 불굴의 끈기(개전4, 턴 첫 실제 카드 소비 누적4 드로우1). 이전 기본 패시브/효과 이중 적용 금지.",
+   "effect": "개전 재생3·지난 회복5 드로우1/10 근력1 추가",
+   "registered": false
+  },
+  {
+   "ref": "RI.P04",
+   "owner": "risha",
+   "passive": "unbroken",
+   "name": "불굴의 끈기",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 72,
+    "line_end": 72,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    14
+   ],
+   "prior": "전투 시작 시 끈기 4 획득.",
+   "source": "FINAL L46 + v1.2",
+   "locked_group": "- 패시브: 수호자의 각오(유인/전담 실제 HP 손실 후 생존, 공격당 끈기1·적 약화2); 헌신(첫 대체 방어 카드로 실제 방어 증가, 소지 보호1·끈기1/미소지 재생2); 강인한 생명력(개전 재생3, 지난 실제 회복5 드로우1/10 추가 근력1); 불굴의 끈기(개전4, 턴 첫 실제 카드 소비 누적4 드로우1). 이전 기본 패시브/효과 이중 적용 금지.",
+   "effect": "개전4·턴 첫 실제 소비 누적4 드로우1",
+   "registered": false
+  },
+  {
+   "ref": "LO.P01",
+   "owner": "louis",
+   "passive": "genius",
+   "name": "천재 마공학자",
+   "default": true,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 580,
+    "line_end": 580,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    10
+   ],
+   "prior": "전투 시작 시 충전.",
+   "source": "FINAL L54 + v1.2",
+   "locked_group": "- P01 천재 마공학자: 턴 최초 양수 비용 직접 충전 -1; F03 위치 기존 P22 등 할인 뒤 최저0 전. 자연0/명시 무료/이미0/취소 미소비. P02 장난꾸러기 볼트: 전투 모드 절반 소비. P03 효율적인 마력 운용: 지원 모드에서 타인별 최초 실제 양수 증폭 부여 드로우1, 기회 선소비; 카드 출처로 승격 금지. P04 완벽한 호흡: 턴 두 번째 다른 모드 추가 활성. 실제 효과/경계는 채택 원문 우선.",
+   "effect": "첫 양수 직접 충전 할인1",
+   "registered": false
+  },
+  {
+   "ref": "LO.P02",
+   "owner": "louis",
+   "passive": "mischief",
+   "name": "장난꾸러기 볼트",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 580,
+    "line_end": 580,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    12
+   ],
+   "prior": "전투 모드에서 볼트의 공격 타격당 피해 +1.",
+   "source": "FINAL L54 + v1.2",
+   "locked_group": "- P01 천재 마공학자: 턴 최초 양수 비용 직접 충전 -1; F03 위치 기존 P22 등 할인 뒤 최저0 전. 자연0/명시 무료/이미0/취소 미소비. P02 장난꾸러기 볼트: 전투 모드 절반 소비. P03 효율적인 마력 운용: 지원 모드에서 타인별 최초 실제 양수 증폭 부여 드로우1, 기회 선소비; 카드 출처로 승격 금지. P04 완벽한 호흡: 턴 두 번째 다른 모드 추가 활성. 실제 효과/경계는 채택 원문 우선.",
+   "effect": "전투/양쪽 F02 올림 절반",
+   "registered": false
+  },
+  {
+   "ref": "LO.P03",
+   "owner": "louis",
+   "passive": "efficiency",
+   "name": "효율적인 마력 운용",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 580,
+    "line_end": 580,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    11
+   ],
+   "prior": "충전 상태에서 방어도 획득량 +1.",
+   "source": "FINAL L54 + v1.2",
+   "locked_group": "- P01 천재 마공학자: 턴 최초 양수 비용 직접 충전 -1; F03 위치 기존 P22 등 할인 뒤 최저0 전. 자연0/명시 무료/이미0/취소 미소비. P02 장난꾸러기 볼트: 전투 모드 절반 소비. P03 효율적인 마력 운용: 지원 모드에서 타인별 최초 실제 양수 증폭 부여 드로우1, 기회 선소비; 카드 출처로 승격 금지. P04 완벽한 호흡: 턴 두 번째 다른 모드 추가 활성. 실제 효과/경계는 채택 원문 우선.",
+   "effect": "지원 포함 타인별 첫 양수 증폭 기회 선소비·드로우1",
+   "registered": false
+  },
+  {
+   "ref": "LO.P04",
+   "owner": "louis",
+   "passive": "harmony",
+   "name": "완벽한 호흡",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 580,
+    "line_end": 580,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    13
+   ],
+   "prior": "대기 상태에서 충전 시 드로우 1.",
+   "source": "FINAL L54 + v1.2",
+   "locked_group": "- P01 천재 마공학자: 턴 최초 양수 비용 직접 충전 -1; F03 위치 기존 P22 등 할인 뒤 최저0 전. 자연0/명시 무료/이미0/취소 미소비. P02 장난꾸러기 볼트: 전투 모드 절반 소비. P03 효율적인 마력 운용: 지원 모드에서 타인별 최초 실제 양수 증폭 부여 드로우1, 기회 선소비; 카드 출처로 승격 금지. P04 완벽한 호흡: 턴 두 번째 다른 모드 추가 활성. 실제 효과/경계는 채택 원문 우선.",
+   "effect": "턴 두 번째 다른 모드 추가 활성",
+   "registered": false
+  },
+  {
+   "ref": "BA.P01",
+   "owner": "baekha",
+   "passive": "experienced",
+   "name": "숙련된 어검술",
+   "default": true,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 175,
+    "line_end": 175,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    2
+   ],
+   "prior": "전투 시작 시 소드캐리어 1개 전개.",
+   "source": "FINAL L66 + v1.2",
+   "locked_group": "- P1 숙련된 어검술: 적 턴 가시 실제 반격한 서로 다른 아군 수만큼 다음 턴 추가. P2 유려한 검무: 실제 사용 참 소멸 후 턴1 뽑을 더미 최상단 적격 참 직접 이동(후보/공간 없으면 기회 유지); BA03 먼저. P3 숙련된 어검방진: 첫 소비+단일 아군 가시 강제 유인(광역/무자원 제외), 추가 선택 없음. P4 청명검의 주인: 새 키워드 종류 최초 등록마다 참2 손패 생성, 이미 등록/새 참에 자동 적용/같은 종류 가산 제외.",
+   "effect": "적 턴 가시 실반격 아군 고유 수만큼 다음 턴 추가",
+   "registered": false
+  },
+  {
+   "ref": "BA.P02",
+   "owner": "baekha",
+   "passive": "dance",
+   "name": "유려한 검무",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 175,
+    "line_end": 175,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    3
+   ],
+   "prior": "소드캐리어를 3개 회수할 때마다 드로우 1.",
+   "source": "FINAL L66 + v1.2",
+   "locked_group": "- P1 숙련된 어검술: 적 턴 가시 실제 반격한 서로 다른 아군 수만큼 다음 턴 추가. P2 유려한 검무: 실제 사용 참 소멸 후 턴1 뽑을 더미 최상단 적격 참 직접 이동(후보/공간 없으면 기회 유지); BA03 먼저. P3 숙련된 어검방진: 첫 소비+단일 아군 가시 강제 유인(광역/무자원 제외), 추가 선택 없음. P4 청명검의 주인: 새 키워드 종류 최초 등록마다 참2 손패 생성, 이미 등록/새 참에 자동 적용/같은 종류 가산 제외.",
+   "effect": "실사용 참 소멸 뒤 BA03 후 턴1 최상단 적격 참 직접 이동, 불가 시 기회 유지",
+   "registered": false
+  },
+  {
+   "ref": "BA.P03",
+   "owner": "baekha",
+   "passive": "warden",
+   "name": "숙련된 어검방진",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 175,
+    "line_end": 175,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    4
+   ],
+   "prior": "소드캐리어를 방어 배치할 때 배치 수량 1개당 대상에게 방어도 +1.",
+   "source": "FINAL L66 + v1.2",
+   "locked_group": "- P1 숙련된 어검술: 적 턴 가시 실제 반격한 서로 다른 아군 수만큼 다음 턴 추가. P2 유려한 검무: 실제 사용 참 소멸 후 턴1 뽑을 더미 최상단 적격 참 직접 이동(후보/공간 없으면 기회 유지); BA03 먼저. P3 숙련된 어검방진: 첫 소비+단일 아군 가시 강제 유인(광역/무자원 제외), 추가 선택 없음. P4 청명검의 주인: 새 키워드 종류 최초 등록마다 참2 손패 생성, 이미 등록/새 참에 자동 적용/같은 종류 가산 제외.",
+   "effect": "첫 소비+단일 아군 가시 강제 유인",
+   "registered": false
+  },
+  {
+   "ref": "BA.P04",
+   "owner": "baekha",
+   "passive": "master",
+   "name": "청명검의 주인",
+   "default": false,
+   "proof": {
+    "source_path": "dist/js/reboot04-frontline.js",
+    "line_start": 175,
+    "line_end": 175,
+    "sha256": "8419362460726a3f3ec71b92dca69dde54c921d18a79b164d5ece202a5b5ff68",
+    "blob_if_known": "e6417cfd1cdadfc7f6f45320c956bd5c05977347",
+    "commit_if_known": null
+   },
+   "binding": true,
+   "G2": [
+    5
+   ],
+   "prior": "참의 타격당 피해 +2.",
+   "source": "FINAL L66 + v1.2",
+   "locked_group": "- P1 숙련된 어검술: 적 턴 가시 실제 반격한 서로 다른 아군 수만큼 다음 턴 추가. P2 유려한 검무: 실제 사용 참 소멸 후 턴1 뽑을 더미 최상단 적격 참 직접 이동(후보/공간 없으면 기회 유지); BA03 먼저. P3 숙련된 어검방진: 첫 소비+단일 아군 가시 강제 유인(광역/무자원 제외), 추가 선택 없음. P4 청명검의 주인: 새 키워드 종류 최초 등록마다 참2 손패 생성, 이미 등록/새 참에 자동 적용/같은 종류 가산 제외.",
+   "effect": "최초 키워드 종류 등록마다 참2 손패 생성",
+   "registered": false
+  }
+ ],
+ "relics": [
+  {
+   "id": "fl_relic_r4_l01",
+   "owner": "louis",
+   "code": "L01",
+   "old_code": "L01",
+   "old_lines": [
+    3,
+    578
+   ],
+   "effect_group": "LO-04 기본 드로우 후 L01 충전→L03 턴 첫 실제 충전 전투 자기 A4/지원 타인별 A2(양쪽 모두)→P03. L02 최초 대기 이탈 제외, 전환·모드 추가 예약 후 정상 완료 드로우. LO-02 중단·손패10 경계 유지. 구 효과 격리.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_l02",
+   "owner": "louis",
+   "code": "L02",
+   "old_code": "L02",
+   "old_lines": [
+    3,
+    99,
+    585
+   ],
+   "effect_group": "LO-04 기본 드로우 후 L01 충전→L03 턴 첫 실제 충전 전투 자기 A4/지원 타인별 A2(양쪽 모두)→P03. L02 최초 대기 이탈 제외, 전환·모드 추가 예약 후 정상 완료 드로우. LO-02 중단·손패10 경계 유지. 구 효과 격리.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_l03",
+   "owner": "louis",
+   "code": "L03",
+   "old_code": "L03",
+   "old_lines": [
+    3,
+    99,
+    587
+   ],
+   "effect_group": "LO-04 기본 드로우 후 L01 충전→L03 턴 첫 실제 충전 전투 자기 A4/지원 타인별 A2(양쪽 모두)→P03. L02 최초 대기 이탈 제외, 전환·모드 추가 예약 후 정상 완료 드로우. LO-02 중단·손패10 경계 유지. 구 효과 격리.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_ri01",
+   "owner": "risha",
+   "code": "RI01",
+   "old_code": "RI01",
+   "old_lines": [
+    3,
+    25,
+    534
+   ],
+   "effect_group": "- RI01 첫 실제 보호 증가 끈기2, RI02 자기 카드로 타인별 실제 보호 부여/연장 재생1 턴3, RI03 실제 카드 소비량 회복(실제 HP 증가 턴5, 생존·전투 지속). 효과 유지. 오퍼레이터 기존 서로의 방패/수호자의 조언 유지.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_ri02",
+   "owner": "risha",
+   "code": "RI02",
+   "old_code": "RI02",
+   "old_lines": [
+    3,
+    25,
+    70,
+    71,
+    98,
+    99,
+    518
+   ],
+   "effect_group": "- RI01 첫 실제 보호 증가 끈기2, RI02 자기 카드로 타인별 실제 보호 부여/연장 재생1 턴3, RI03 실제 카드 소비량 회복(실제 HP 증가 턴5, 생존·전투 지속). 효과 유지. 오퍼레이터 기존 서로의 방패/수호자의 조언 유지.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_ri03",
+   "owner": "risha",
+   "code": "RI03",
+   "old_code": "RI03",
+   "old_lines": [
+    3,
+    25,
+    70,
+    98,
+    99,
+    526
+   ],
+   "effect_group": "- RI01 첫 실제 보호 증가 끈기2, RI02 자기 카드로 타인별 실제 보호 부여/연장 재생1 턴3, RI03 실제 카드 소비량 회복(실제 HP 증가 턴5, 생존·전투 지속). 효과 유지. 오퍼레이터 기존 서로의 방패/수호자의 조언 유지.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_ba01",
+   "owner": "baekha",
+   "code": "BA01",
+   "old_code": "BA01",
+   "old_lines": [
+    3,
+    472
+   ],
+   "effect_group": "- BA01 첫 턴 충전+2, BA02 첫 소비 가시 카드의 실제 모든 수혜자 보호1, BA03 직접 참 전체 연쇄 실제 소멸 후 뽑을 더미 상단 참1 생성(턴1), P2보다 먼저. 기존 ID·아트 유지. 후열 현장 정비/자원 감별 유지.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_ba02",
+   "owner": "baekha",
+   "code": "BA02",
+   "old_code": "BA02",
+   "old_lines": [
+    3,
+    99,
+    763
+   ],
+   "effect_group": "- BA01 첫 턴 충전+2, BA02 첫 소비 가시 카드의 실제 모든 수혜자 보호1, BA03 직접 참 전체 연쇄 실제 소멸 후 뽑을 더미 상단 참1 생성(턴1), P2보다 먼저. 기존 ID·아트 유지. 후열 현장 정비/자원 감별 유지.",
+   "registered": false
+  },
+  {
+   "id": "fl_relic_r4_ba03",
+   "owner": "baekha",
+   "code": "BA03",
+   "old_code": "BA03",
+   "old_lines": [
+    3,
+    99,
+    682
+   ],
+   "effect_group": "- BA01 첫 턴 충전+2, BA02 첫 소비 가시 카드의 실제 모든 수혜자 보호1, BA03 직접 참 전체 연쇄 실제 소멸 후 뽑을 더미 상단 참1 생성(턴1), P2보다 먼저. 기존 ID·아트 유지. 후열 현장 정비/자원 감별 유지.",
+   "registered": false
+  }
+ ]
+}

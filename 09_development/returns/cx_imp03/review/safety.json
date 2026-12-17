@@ -1,0 +1,71 @@
+{
+ "M02": [
+  [
+   "m02",
+   4,
+   0
+  ],
+  [
+   "louis-charge",
+   23,
+   0
+  ],
+  [
+   "p13",
+   29,
+   2
+  ]
+ ],
+ "M04": [
+  [
+   "m04",
+   4,
+   0
+  ],
+  [
+   "louis-charge",
+   20,
+   0
+  ],
+  [
+   "p13",
+   26,
+   2
+  ]
+ ],
+ "boundary": [
+  4095,
+  4096,
+  "누적 4,096 처리단위를 초과했습니다."
+ ],
+ "sync": [
+  0,
+  2
+ ],
+ "high": [
+  {
+   "n": 35,
+   "probe": 1022,
+   "result": null,
+   "last": 1021,
+   "used": 4094,
+   "firstRejected": 1022
+  },
+  {
+   "n": 5,
+   "probe": 4091,
+   "result": null,
+   "last": 4089,
+   "used": 4096,
+   "firstRejected": 4090
+  },
+  {
+   "n": 41,
+   "probe": 583,
+   "result": null,
+   "last": 582,
+   "used": 4090,
+   "firstRejected": 583
+  }
+ ]
+}

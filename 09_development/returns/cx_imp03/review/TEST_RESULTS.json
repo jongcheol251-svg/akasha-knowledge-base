@@ -1,0 +1,1103 @@
+{
+ "html": "be487c3099475ae98c78604b61cd4ccf74f7bdbeb10a23f061e9935d257e866b",
+ "command": "node integrate.cjs",
+ "tests": {
+  "map.cjs": {
+   "expected": "win, settle, next entry, turn 2, restore",
+   "actual": [
+    true,
+    141,
+    "241202/1/177/150/normal/duelist",
+    2,
+    true
+   ]
+  },
+  "savecheck.cjs": {
+   "version": "159.0.4402.55",
+   "race": [
+    "세대 충돌 · 다른 탭의 저장을 보존했습니다.",
+    {
+     "ack": true,
+     "size": 3583,
+     "quality": true,
+     "token": "985c59cf-2033-4950-93b3-34e01d2044fc",
+     "generation": 1
+    }
+   ],
+   "restore": {
+    "equal": true,
+    "stale": true,
+    "verified": {
+     "ack": false,
+     "size": 3645,
+     "quality": true,
+     "token": "e58ddbc5-6b8e-4319-823d-dd7c62d55ad3",
+     "generation": 2
+    },
+    "quota": "QuotaExceededError",
+    "preserved": true,
+    "previous": true
+   },
+   "deleted": "세대 충돌 · 다른 탭의 저장을 보존했습니다.",
+   "outside": "세대 충돌 · 다른 탭의 저장을 보존했습니다.",
+   "before": 1,
+   "after": 2
+  },
+  "clauses.cjs": [
+   {
+    "id": "RI-01",
+    "expected": [
+     1,
+     3
+    ],
+    "actual": [
+     1,
+     3
+    ],
+    "matched": true
+   },
+   {
+    "id": "RI-02",
+    "expected": [
+     5,
+     58
+    ],
+    "actual": [
+     5,
+     58
+    ],
+    "matched": true
+   },
+   {
+    "id": "RI-03",
+    "expected": [
+     0,
+     0
+    ],
+    "actual": [
+     0,
+     0
+    ],
+    "matched": true
+   },
+   {
+    "id": "RI-04",
+    "expected": [
+     "statusApplied",
+     "energyGained",
+     "healed"
+    ],
+    "actual": [
+     "statusApplied",
+     "energyGained",
+     "healed"
+    ],
+    "matched": true
+   },
+   {
+    "id": "LO-01",
+    "expected": [
+     3,
+     true
+    ],
+    "actual": [
+     3,
+     true
+    ],
+    "matched": true
+   },
+   {
+    "id": "LO-02",
+    "expected": [
+     false,
+     true
+    ],
+    "actual": [
+     false,
+     true
+    ],
+    "matched": true
+   },
+   {
+    "id": "LO-03",
+    "expected": [
+     4,
+     3
+    ],
+    "actual": [
+     4,
+     3
+    ],
+    "matched": true
+   },
+   {
+    "id": "LO-04",
+    "expected": [
+     0,
+     2
+    ],
+    "actual": [
+     0,
+     2
+    ],
+    "matched": true
+   },
+   {
+    "id": "BA-01",
+    "expected": [
+     15,
+     15,
+     15
+    ],
+    "actual": [
+     15,
+     15,
+     15
+    ],
+    "matched": true
+   },
+   {
+    "id": "KW-01",
+    "expected": [
+     3,
+     1
+    ],
+    "actual": [
+     3,
+     1
+    ],
+    "matched": true
+   },
+   {
+    "id": "KW-02",
+    "expected": [
+     37,
+     9
+    ],
+    "actual": [
+     37,
+     9
+    ],
+    "matched": true
+   }
+  ],
+  "contracts.cjs": {
+   "F02": "ok",
+   "BA35": "ok",
+   "BA05": "ok",
+   "KW": "ok",
+   "LO39": "ok",
+   "RI21": "ok",
+   "RI04": "ok",
+   "epoch": "ok",
+   "legacy": "ok",
+   "budget": "ok"
+  },
+  "growth.cjs": {
+   "seeds": "241202–241207",
+   "actual": [
+    "win",
+    "win",
+    "win",
+    "win",
+    "win",
+    "win"
+   ]
+  },
+  "safety.cjs": {
+   "M02": [
+    [
+     "m02",
+     4,
+     0
+    ],
+    [
+     "louis-charge",
+     23,
+     0
+    ],
+    [
+     "p13",
+     29,
+     2
+    ]
+   ],
+   "M04": [
+    [
+     "m04",
+     4,
+     0
+    ],
+    [
+     "louis-charge",
+     20,
+     0
+    ],
+    [
+     "p13",
+     26,
+     2
+    ]
+   ],
+   "boundary": [
+    4095,
+    4096,
+    "누적 4,096 처리단위를 초과했습니다."
+   ],
+   "sync": [
+    0,
+    2
+   ],
+   "high": [
+    {
+     "n": 35,
+     "probe": 1022,
+     "result": null,
+     "last": 1021,
+     "used": 4094,
+     "firstRejected": 1022
+    },
+    {
+     "n": 5,
+     "probe": 4091,
+     "result": null,
+     "last": 4089,
+     "used": 4096,
+     "firstRejected": 4090
+    },
+    {
+     "n": 41,
+     "probe": 583,
+     "result": null,
+     "last": 582,
+     "used": 4090,
+     "firstRejected": 583
+    }
+   ]
+  },
+  "branches.cjs": {
+   "expected": 17,
+   "count": 17
+  },
+  "variants.cjs": {
+   "expected": 242,
+   "count": 242
+  },
+  "runs.cjs": {
+   "max": 142,
+   "plays": 3245,
+   "summary": {
+    "Nwin": 111,
+    "Nloss": 2,
+    "Rwin": 16
+   },
+   "failures": 0
+  },
+  "legacy.cjs": [
+   [
+    241,
+    "PASS"
+   ],
+   [
+    385,
+    "PASS"
+   ],
+   [
+    386,
+    "PASS"
+   ],
+   [
+    412,
+    "PASS"
+   ],
+   [
+    628,
+    "PASS"
+   ],
+   [
+    629,
+    "PASS"
+   ],
+   [
+    630,
+    "PASS"
+   ],
+   [
+    641,
+    "PASS"
+   ]
+  ],
+  "node --test base/tests/story.test.cjs": "11/11 story.txt",
+  "node base/tests/ui.test.cjs": "NOT_RUN jsdom"
+ },
+ "firstFailure": {
+  "enemy": "L-C05",
+  "seed": 241236,
+  "research": false,
+  "max": 6,
+  "bytes": 0,
+  "played": 0,
+  "passives": [
+   "resilience",
+   "efficiency",
+   "warden"
+  ],
+  "error": "피난 중"
+ },
+ "retry": {
+  "enemy": "L-C05",
+  "seed": 241236,
+  "research": false,
+  "max": 76,
+  "bytes": 15055,
+  "played": 21,
+  "passives": [
+   "resilience",
+   "efficiency",
+   "warden"
+  ],
+  "turn": 2,
+  "result": "win"
+ },
+ "effects": [
+  [
+   "P01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P05",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P06",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P07",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P08",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P08",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P09",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P10",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P10",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P11",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P12",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P13",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P14",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P14",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P15",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P16",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P16",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P17",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P18",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P19",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P20",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P20",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P21",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P22",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P22",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P23",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P23",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P24",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P25",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P26",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P26",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P27",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P27",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P28",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "P29",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P30",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P31",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "P32",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "S01",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S02",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S03",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S04",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S05",
+   "D_EXPEDITION",
+   true
+  ],
+  [
+   "S06",
+   "D_EXPEDITION",
+   true
+  ],
+  [
+   "S07",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S08",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "S09",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "S10",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "S11",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S12",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S13",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S14",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S15",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "S16",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "S17",
+   "EN11_ONLY",
+   true
+  ],
+  [
+   "S17",
+   "EN11_ONLY",
+   true
+  ],
+  [
+   "S18",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S19",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S19",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S20",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "S20",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "M01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "M01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "M02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "M03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "M04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "M04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "H01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "H02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "H03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "H04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "H04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "H04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "N01",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "N02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "N03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "N04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "N04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "N04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "Q01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "Q02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "Q03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "Q04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "Q04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "W01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "W01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "W02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "W03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "W04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "W04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C02",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "C03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "C04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "L01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "L02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "L03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "L03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "R01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "R02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "R03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "R03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "B01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "B02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "B03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "SIR01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "SIR02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "SIR03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "RI01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "RI02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "RI03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "BA01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "BA02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "BA03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "AG01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "AG02",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "AG03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "AG03",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "AG04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP01",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP02",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP03",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP04",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP05",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP06",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP06",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP07",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP08",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP09",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP09",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP10",
+   "NO_R_GATE",
+   true
+  ],
+  [
+   "OP11",
+   "R_ELIGIBLE",
+   true
+  ],
+  [
+   "OP11",
+   "R_ELIGIBLE",
+   true
+  ]
+ ],
+ "support": [
+  "OP",
+  "OP_PASSIVE",
+  "OP",
+  "OUTSIDE_BATTLE",
+  "OP",
+  "OUTSIDE_BATTLE",
+  "OP",
+  "OP_PASSIVE",
+  "OP",
+  "OP_PASSIVE",
+  "OP",
+  "OUTSIDE_BATTLE"
+ ]
+}
