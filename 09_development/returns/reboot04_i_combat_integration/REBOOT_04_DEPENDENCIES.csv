@@ -1,0 +1,9 @@
+﻿feature,entry,logic,boundary
+타이틀,scripts/reboot04-build.py,reboot04-app.js → Reboot04UI.mount,모드와 등록 정보
+시작,newBattle,Reboot04Battle.start → encounterLineup,연구 프리셋만 EN11.enc
+카드,openCard / endPointer,cardInfo → resolveCard,선택과 비용은 확정 시 재검사
+명령,commit,dispatch → reboot04-engine.js → enemy-battle.js,enAction 및 choice
+유물과 지원,beginSupport,reboot04-relics.js / reboot04-frontline.js,기존 적격 조건
+연출,persist → redraw,publicBoard / en11-portraits.js / reboot04-effects.js,소비 커서와 타이머
+저장,writeSlot,reboot04-transaction.js → validateSlot,키와 전투 유형 분리
+정산,finish,scripts/en11_patch.py → settlement,시험 키만 기록

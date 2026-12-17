@@ -1,0 +1,36 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "input",
+  "errors": [],
+  "rows": [],
+  "fonts": {
+    "IBM Plex Sans KR": 1,
+    "D2Coding": 1,
+    "Chakra Petch": 1,
+    "Noto Serif KR": 1
+  },
+  "neutral": [
+    {
+      "id": 19,
+      "parent": null,
+      "at": "cardPlayed",
+      "turn": 1,
+      "phase": "party",
+      "source": "probe-agent-1",
+      "owner": "probe-agent-1",
+      "origin": "card:common_first_aid",
+      "target": "probe-agent-1",
+      "card": "probe-agent-1-card-6",
+      "definition": "common_first_aid",
+      "actualCost": 1,
+      "originalCost": 1
+    }
+  ],
+  "cursor": {
+    "after": 17,
+    "until": 56
+  },
+  "speeds": "PASS",
+  "broken": "Expected property name or '}' in JSON at position 1 (line 1 column 2)",
+  "isolation": "PASS"
+}

@@ -1,0 +1,16 @@
+﻿feature,status,behavior,evidence
+타이틀,PASS,기존 게임과 개발 도구 유지. 연구 전투 버튼 추가,input.json
+전술 8영역,PARTIAL,동일 mount와 단말기. 호흡 등은 전장에 조건부 노출,web-BC5-L04.png
+15슬롯,PASS,손패 10과 기존 명령 5 유지. 83개 확인,sweep.json
+10종 위젯,PARTIAL,기존 위젯 재사용. 10종 전수 조합 미검수,extra-team.png
+AGENT 2×2,PASS,1·2·4인과 개별 전환,web.json
+OPERATOR,PARTIAL,루이 발동과 대상 선택 확인. 전 지원 조합 미검증,extra.json
+카드 및 강화 정보,PARTIAL,기존 판본 표시. 584판본 실화면 미검증,REGRESSION.tap
+적 선택 및 드래그,PASS,L-C01 열상 드롭과 엔진 상태 대조,web.json
+아군·자신·공용,PARTIAL,지원 아군 선택 및 응급처치 AUTO 중립 드롭. 무작위 광역 미검증,input.json
+흉조,PASS,필수 선택 직전 저장 및 불러오기 후 선택,mobile-BC5-Q01-choice.png
+키보드와 터치,PARTIAL,Enter 턴 종료와 Esc 입력. 모바일 카드 사용 및 선택. 전체 단축키 미검증,mobile.json
+자동 및 수동 저장,PARTIAL,기존 슬롯 화면과 별도 키. 손상 저장 거절. 10개 동시 포화 미검사,input.json
+재생,PASS,커서 복원 및 속도별 동일 상태 확인,input.json
+포트레잇,PARTIAL,지속·일시 전환과 구역·가면. 전 상태 전수 미검수,visual.json
+연구 전투 UI,PASS,공통 전투 화면으로만 진입. 기존 연구실 스크립트 미로드,integrated.test.cjs

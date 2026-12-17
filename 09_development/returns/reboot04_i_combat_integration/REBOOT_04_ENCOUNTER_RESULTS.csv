@@ -1,0 +1,84 @@
+﻿id,region,group,composition,goal,acceptance,seed,engine,turn,net,settlement,peak,UI_start,visible,slots,UI_end,UI_turn,evidence,prior_reason
+L-C01,L-R01/1,BASE,L-N02,초기 돌진,PARTIAL,241202,win,1,0,1,27794,PASS,1,15,win,5,events/L-C01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+L-C02,L-R01/2,COMPARE,L-N01+L-N02,기상과 돌진,PARTIAL,241202,win,2,0,1,17113,PASS,2,15,NOT_RUN,,events/L-C02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+L-C03,L-R03/2,COMPARE,L-N04+L-N06,임계 회복과 방호,PARTIAL,241202,win,4,10,1,17415,PASS,2,15,NOT_RUN,,events/L-C03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+L-C04,L-R03/3,COMPARE,L-N05+L-N06,부식과 방호,PARTIAL,241202,win,2,0,1,17086,PASS,2,15,NOT_RUN,,events/L-C04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+L-C05,L-R02/3,STRESS,L-N09+L-E02,피난·무한 회복 최신,PARTIAL,241202,win,3,35,1,17060,PASS,2,15,NOT_RUN,,events/L-C05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+L-C06,L-R04/3,HOLD,L-N08+L-N07,링크 상대 적격 확인,BLOCKED,241202,win,3,28,1,17289,PASS,2,15,NOT_RUN,,events/L-C06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+H-C01,H-R01/1,BASE,H-N02,완막 조건,PARTIAL,241202,win,1,0,1,27808,PASS,1,15,NOT_RUN,,events/H-C01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+H-C02,H-R01/2,COMPARE,H-N01+H-N06,역장과 정화,PARTIAL,241202,win,2,0,1,17096,PASS,2,15,NOT_RUN,,events/H-C02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+H-C03,H-R03/2,COMPARE,H-N03+H-N07,측정/차폐,PARTIAL,241202,win,3,14,1,17108,PASS,2,15,NOT_RUN,,events/H-C03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+H-C04,H-R02/3,COMPARE,H-N04+H-N01,"잡음/역장, 기존 층 충돌",PARTIAL,241202,win,2,7,1,17168,PASS,2,15,NOT_RUN,,events/H-C04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+H-C05,H-R04/3,COMPARE,H-N05+H-N09,방어 잔량/유한 보강판,PARTIAL,241202,win,4,26,1,17136,PASS,2,15,NOT_RUN,,events/H-C05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+H-C06,H-R03/3,STRESS,H-E02+H-N07,치명 후 준비 턴,PARTIAL,241202,win,5,47,1,18448,PASS,2,15,NOT_RUN,,events/H-C06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+Q-C01,Q-R01/1,BASE,Q-N01,첫 공격 카드,PARTIAL,241202,win,1,0,1,28175,PASS,1,15,NOT_RUN,,events/Q-C01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+Q-C02,Q-R01/2,COMPARE,Q-N05+Q-N06,추격/강공 저지,PARTIAL,241202,win,2,0,1,17039,PASS,2,15,NOT_RUN,,events/Q-C02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+Q-C03,Q-R03/3,HOLD,Q-N02+Q-N03,제한축 중첩,BLOCKED,241202,win,3,32,1,17166,PASS,2,15,NOT_RUN,,events/Q-C03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+Q-C04,Q-R02/3,COMPARE,Q-N07+Q-N09,협공/가시,PARTIAL,241202,win,2,5,1,17163,PASS,2,15,NOT_RUN,,events/Q-C04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+Q-C05,Q-R04/3,COMPARE,Q-N04+Q-N08,추적/부분 방어 무시,PARTIAL,241202,win,3,27,1,17138,PASS,2,15,NOT_RUN,,events/Q-C05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+Q-C06,Q-R03/3,STRESS_HOLD,Q-E02+Q-N02,EC5-Q05 동일 구성의 역사 시험,BLOCKED,241202,win,4,34,1,17396,PASS,2,15,NOT_RUN,,events/Q-C06.json,합성 10장 봉쇄
+EC4-L-01,L-R01/2,COMPARE,L-N09×3,저장량 개별,PARTIAL,241202,win,3,26,1,20091,PASS,3,15,NOT_RUN,,events/EC4-L-01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-L-02,L-R01/2,COMPARE,L-N02×2+L-N03,강공/외피,PARTIAL,241202,win,3,7,1,20175,PASS,3,15,NOT_RUN,,events/EC4-L-02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-L-03,L-R03/3,COMPARE,L-N06+L-N05+L-N04,부식·면역·방호,PARTIAL,241202,win,5,27,1,20494,PASS,3,15,NOT_RUN,,events/EC4-L-03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-L-04,L-R02/3,HISTORICAL_LINK,L-E02+L-N09+L-N03,EC5-L01 구체화,PARTIAL,241202,win,4,51,1,20128,PASS,3,15,NOT_RUN,,events/EC4-L-04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-H-01,H-R01/2,COMPARE,H-N06×3,정화 개별,PARTIAL,241202,win,3,11,1,20136,PASS,3,15,NOT_RUN,,events/EC4-H-01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-H-02,H-R03/2~3,COMPARE,H-N07×2+H-N03,측정/파쇄,PARTIAL,241202,win,4,36,1,20175,PASS,3,15,NOT_RUN,,events/EC4-H-02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-H-03,H-R04/3,COMPARE,H-N08+H-N09+H-N05,경보/방호,PARTIAL,241202,win,5,64,1,20170,PASS,3,15,NOT_RUN,,events/EC4-H-03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-H-04,H-R03/3,HISTORICAL_LINK,H-E02+H-N07+H-N08,EC5-H05 구체화,PARTIAL,241202,win,5,56,1,19946,PASS,3,15,NOT_RUN,,events/EC4-H-04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-Q-01,Q-R01/2,COMPARE,Q-N05×4,집중 추격 고점,PARTIAL,241202,win,4,42,1,22965,PASS,4,15,NOT_RUN,,events/EC4-Q-01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-Q-02,Q-R01/2,COMPARE,Q-N06+Q-N09×2,방어 파괴/가시 교대,PARTIAL,241202,win,3,16,1,20289,PASS,3,15,NOT_RUN,,events/EC4-Q-02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-Q-03,Q-R02/3,COMPARE,Q-N07×3+Q-N05,공격 ledger,PARTIAL,241202,win,4,27,1,23166,PASS,4,15,NOT_RUN,,events/EC4-Q-03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC4-Q-04,Q-R04/3,HISTORICAL_LINK,Q-E03+Q-N07×2+Q-N08,EC5-Q02 구체화,PARTIAL,241202,win,6,31,1,23202,PASS,4,15,NOT_RUN,,events/EC4-Q-04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-L-01,L-R01/2,COMPARE,L-N01×2+L-N02,기상 분산,PARTIAL,241202,win,3,26,1,20187,PASS,3,15,NOT_RUN,,events/ED4-L-01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-L-02,L-R02/3,COMPARE,"L-N03×3 [0,1,2]",외피 교대/재사용,PARTIAL,241202,win,3,16,1,20175,PASS,3,15,NOT_RUN,,events/ED4-L-02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-L-03,L-R03/3,COMPARE,L-N05×2+L-N06,부식 중첩,PARTIAL,241202,win,4,12,1,20165,PASS,3,15,NOT_RUN,,events/ED4-L-03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-L-04,L-R04/3,HOLD,L-N08+L-N07×2,링크 대상,BLOCKED,241202,win,4,57,1,20357,PASS,3,15,NOT_RUN,,events/ED4-L-04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-H-01,H-R01/2,COMPARE,H-N01+H-N02×2,역장/천공기 교대,PARTIAL,241202,win,3,26,1,20209,PASS,3,15,NOT_RUN,,events/ED4-H-01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-H-02,H-R02/3,COMPARE,H-N04+H-N08+H-N07,잡음/경보,PARTIAL,241202,win,4,26,1,20199,PASS,3,15,NOT_RUN,,events/ED4-H-02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-H-03,H-R03/3,COMPARE,"H-N07×3 [0,1,2]",차폐 예약 없음 초기값,PARTIAL,241202,win,4,46,1,20172,PASS,3,15,NOT_RUN,,events/ED4-H-03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-H-04,H-R04/3,COMPARE,H-N09×2+H-N05,보강판 개별,PARTIAL,241202,loss,6,100,1,20214,PASS,3,15,NOT_RUN,,events/ED4-H-04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-Q-01,Q-R01/2,COMPARE,"Q-N09×3 [0,1,2]",가시 교대,PARTIAL,241202,win,3,13,1,20346,PASS,3,15,NOT_RUN,,events/ED4-Q-01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-Q-02,Q-R02/3,COMPARE,"Q-N09×4 [0,1,2,0]",가시 교대 대형,PARTIAL,241202,win,4,26,1,23465,PASS,4,15,NOT_RUN,,events/ED4-Q-02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-Q-03,Q-R01/2,COMPARE,Q-N01+Q-N05×2,첫 공격 조건,PARTIAL,241202,win,3,21,1,20095,PASS,3,15,NOT_RUN,,events/ED4-Q-03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-Q-04A,Q-R03/2~3,COMPARE,Q-N02+Q-N05×2,응수,PARTIAL,241202,win,3,27,1,20095,PASS,3,15,NOT_RUN,,events/ED4-Q-04A.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-Q-04B,Q-R03/3,COMPARE,Q-N03+Q-N05×2,"04A 대체, 중첩 금지",PARTIAL,241202,win,3,33,1,20046,PASS,3,15,NOT_RUN,,events/ED4-Q-04B.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+ED4-Q-05,Q-R04/3,COMPARE,Q-N04+Q-N08+Q-N07,추적/협공,PARTIAL,241202,win,4,41,1,20205,PASS,3,15,NOT_RUN,,events/ED4-Q-05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-L01,L-R02/3,COMPARE,L-E02+지역 짐승2 (V02 R2),"피난 고정, 142~186, 186 STRESS",PARTIAL,241202,win,4,50,1,20126,PASS,3,15,NOT_RUN,,events/EC5-L01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-L02,L-R02/3,COMPARE,L-E02+지역 짐승3 (V02 R3),"피난 고정, 172~238, 216~238 STRESS",PARTIAL,241202,loss,5,100,1,23188,PASS,4,15,NOT_RUN,,events/EC5-L02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-L03,L-R04/3,COMPARE,L-E03+L-N07+L-N03,수막 V03,PARTIAL,241202,win,5,50,1,20101,PASS,3,15,NOT_RUN,,events/EC5-L03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-L04,L-R04/3,COMPARE,L-E03+L-N07+L-N03+L-N09,"수막 순환, 재사용",PARTIAL,241202,loss,5,100,1,23135,PASS,4,15,NOT_RUN,,events/EC5-L04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-L05,L-R03/3,COMPARE,L-E01+L-N09,내성 틈,PARTIAL,241202,loss,6,100,1,20180,PASS,2,15,NOT_RUN,,events/EC5-L05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-L06,L-R01/2 또는 R02/3,GRADE_HOLD,L-N02×2+L-N03×2,일반 정의만 엘리트급 후보,BLOCKED,241202,win,4,23,1,23235,PASS,4,15,NOT_RUN,,events/EC5-L06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-H01,H-R04/3,COMPARE,H-E03+H-N09+H-N08,정비 V03 행동 대체,PARTIAL,241202,win,5,58,1,20083,PASS,3,15,NOT_RUN,,events/EC5-H01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-H02,H-R04/3,STRESS,H-E03+H-N05+H-N09+H-N08,방호/경보/정비 중첩,PARTIAL,241202,win,7,91,1,24140,PASS,4,15,NOT_RUN,,events/EC5-H02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-H03,H-R04/3,COMPARE,H-E03+H-N07×2,정비 V03/슬롯 교대,PARTIAL,241202,loss,8,100,1,21720,PASS,3,15,NOT_RUN,,events/EC5-H03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-H04,H-R03/3,COMPARE,H-E01+H-N07×2,피해 상한 확대·근력,PARTIAL,241202,loss,6,100,1,21940,PASS,3,15,loss,6,events/EC5-H04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-H05,H-R03/3,COMPARE,H-E02+H-N07+H-N08,축압/준비 턴,PARTIAL,241202,win,5,56,1,19944,PASS,3,15,NOT_RUN,,events/EC5-H05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-H06,H-R03/3,GRADE_HOLD,H-N07×2+H-N03+H-N08,일반 정의만 엘리트급 후보,BLOCKED,241202,win,5,45,1,23201,PASS,4,15,NOT_RUN,,events/EC5-H06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-Q01,Q-R04/3 또는 R02,COMPARE,Q-E03+Q-N07×2,공동 표적/협공,PARTIAL,241202,win,4,10,1,20118,PASS,3,15,NOT_RUN,,events/EC5-Q01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-Q02,Q-R04/3,STRESS,Q-E03+Q-N07×2+Q-N08,기계 비지휘/공존 근거,PARTIAL,241202,win,6,31,1,23200,PASS,4,15,NOT_RUN,,events/EC5-Q02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-Q03,Q-R04/3 또는 R02,COMPARE,Q-E03+Q-N05×2+Q-N07,고유 표적 우선,PARTIAL,241202,win,5,33,1,23045,PASS,4,15,NOT_RUN,,events/EC5-Q03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-Q04,Q-R02/3,COMPARE,Q-E01+Q-N07+Q-N09,폭주/탈진/가시,PARTIAL,241202,win,4,50,1,20175,PASS,3,15,NOT_RUN,,events/EC5-Q04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+EC5-Q05,Q-R03/3,STRESS_HOLD,Q-E02+Q-N02,"교란2단계, 완전 봉쇄",BLOCKED,241202,win,4,34,1,17400,PASS,2,15,loss,8,events/EC5-Q05.json,합성 10장 봉쇄
+EC5-Q06,Q-R02/3,GRADE_HOLD,Q-N07×2+Q-N05+Q-N09,일반 정의만 엘리트급 후보,BLOCKED,241202,win,4,30,1,23222,PASS,4,15,NOT_RUN,,events/EC5-Q06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-L01,L-R01/2,COMPARE,L-B01,구역 V02,PARTIAL,241202,win,3,28,1,13952,PASS,1,15,NOT_RUN,,events/BC5-L01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-L02,L-R01/2,STRESS,L-B01+L-N02×2,구역 전체 직접 공격 제약,PARTIAL,241202,win,5,66,1,20076,PASS,3,15,NOT_RUN,,events/BC5-L02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-L03,L-R03/3,COMPARE,L-B02+수액주머니+포자봉오리,"번식/성숙, 본체 KO 정지",PARTIAL,241202,win,5,55,1,20105,PASS,3,15,NOT_RUN,,events/BC5-L03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-L04,L-R04/3,TECH_HOLD,L-B05,호흡0 KO,BLOCKED,241202,win,5,44,1,17684,PASS,1,15,loss,6,events/BC5-L04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-L05,L-R04/3,STRESS_HOLD,L-B05+L-N07,호흡 및 혼합 종료,BLOCKED,241202,win,10,96,1,26432,PASS,2,15,NOT_RUN,,events/BC5-L05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-L06,L-R04/3,STRESS_HOLD,L-B05+L-N03×2,호흡/외피 교대,BLOCKED,241202,loss,6,100,1,21252,PASS,3,15,NOT_RUN,,events/BC5-L06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-H01,H-R02/3,TECH_HOLD,H-B05 (개전 권속0),무한 생산/희생,BLOCKED,241202,win,4,21,1,22667,PASS,1,15,NOT_RUN,,events/BC5-H01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-H02,H-R04/3,ALTERNATE,H-B05 (개전 권속0),동일 정의 지역 대안,PARTIAL,241202,win,4,21,1,22667,PASS,1,15,NOT_RUN,,events/BC5-H02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-Q01,Q-R03/3,TECH_HOLD,Q-B05,도술사 2/5/8턴 선택,BLOCKED,241202,win,5,46,1,18860,PASS,1,15,loss,9,events/BC5-Q01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-Q02,Q-R04/3,ALTERNATE,Q-B05,동일 정의 지역 대안,PARTIAL,241202,win,5,46,1,18864,PASS,1,15,NOT_RUN,,events/BC5-Q02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-Q03,Q-R01/2,TECH_HOLD,Q-B01 (개전 감옥0),"감금 V02, 솔로 금지",BLOCKED,241202,win,4,18,1,16943,PASS,1,15,NOT_RUN,,events/BC5-Q03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-Q04,Q-R03/3,ALTERNATE,Q-B01 (개전 감옥0),동일 정의 지역 대안,PARTIAL,241202,win,4,18,1,16943,PASS,1,15,NOT_RUN,,events/BC5-Q04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-Q05,Q-R04/3,TECH_HOLD,Q-B03,처치/비KO 탈출 동일 보상,BLOCKED,241202,win,4,48,1,15699,PASS,1,15,win,4,events/BC5-Q05.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC5-Q06,Q-R02/3,TECH_HOLD,Q-B04+안개 분신×2,표시 순열/갱신,BLOCKED,241202,win,4,56,1,23043,PASS,3,15,NOT_RUN,,events/BC5-Q06.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-L01,L-R02/3,TECH_HOLD,L-B03+M04×3,지정 희생/반복 부활,BLOCKED,241202,loss,4,100,1,23204,PASS,4,15,NOT_RUN,,events/BC6-L01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-L02,L-R02/3,TECH_HOLD,L-B04+M05+M06+M07,링크 두 웨이브,BLOCKED,241202,loss,3,100,1,23262,PASS,4,15,loss,9,events/BC6-L02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-H01,H-R01/2,COMPARE,H-B01,"압력, BG-B01 별도 비교",PARTIAL,241202,win,2,32,1,13857,PASS,1,15,NOT_RUN,,events/BC6-H01.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-H02,H-R02/3,TECH_HOLD,H-B02+M01+M02+M03,부위 제거/M02 U,BLOCKED,241202,win,5,66,1,22784,PASS,4,15,win,5,events/BC6-H02.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-H03,H-R02/3,COMPARE,H-B03,"과부하, HP160/185 역사",PARTIAL,241202,win,4,35,1,15519,PASS,1,15,NOT_RUN,,events/BC6-H03.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-H04,H-R02/3,COMPARE,H-B04,교란 실제 discard,PARTIAL,241202,win,6,74,1,21752,PASS,1,15,NOT_RUN,,events/BC6-H04.json,연구 전용 · 개별 기대 사건 및 배치 미확정
+BC6-Q01,Q-R03/3,TECH_HOLD,Q-B02 (개전 권속0),규약/소환/P0,BLOCKED,241202,loss,5,100,1,23640,PASS,1,15,NOT_RUN,,events/BC6-Q01.json,연구 전용 · 개별 기대 사건 및 배치 미확정

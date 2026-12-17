@@ -1,0 +1,65 @@
+{
+  "version": "158.0.8127.108",
+  "mode": "mobile",
+  "errors": [],
+  "rows": [
+    {
+      "id": "BC5-L04",
+      "n": 2,
+      "images": [
+        "en11/L-B05_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true
+    },
+    {
+      "id": "BC5-Q01",
+      "n": 2,
+      "images": [
+        "en11/Q-B05_BASE.png"
+      ],
+      "slots": 15,
+      "card": "probe-agent-1-card-2",
+      "events": [
+        "energySpent",
+        "cardPlayed",
+        "attackHit",
+        "enDamage",
+        "damageDealt",
+        "damageTaken",
+        "hpLost",
+        "statusApplied",
+        "knotStatus",
+        "attackCompleted",
+        "resourceChanged",
+        "tacticEffect",
+        "cardDiscarded"
+      ],
+      "equal": true,
+      "restored": true
+    }
+  ],
+  "fonts": {
+    "IBM Plex Sans KR": 1,
+    "D2Coding": 1,
+    "Chakra Petch": 1,
+    "Noto Serif KR": 1
+  }
+}

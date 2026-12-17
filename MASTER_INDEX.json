@@ -7391,7 +7391,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "dbbd5e6495d2fb25bbf87813aaa9e1745152f7c7fef879177ad1a40aae9f3632",
+    "derived_sha256": "f65eb8300664e93ce49ac07eeddff76108266accdcde1553d019899acfbe3b95",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -7602,6 +7602,26 @@
     "approval": "관리 색인",
     "version": "",
     "source": "08_roadmap/enemy_content/EN_PROGRESS_CHECKPOINT_V01.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8f45448dca396a3d11ce",
+    "path": "09_development/checkpoint/REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "title": "REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE",
+    "keywords": [
+      "REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/checkpoint/REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",
@@ -8388,7 +8408,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "ca183d7879acc8c406ab4a2115d57c343c3037bf90d89918ad61c693dcf40611",
+    "derived_sha256": "c64e9b3654ef86163445a64b797ca25bd28d20ea613c7a502d801b7d77080d92",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8593,7 +8613,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "1234e864e55cc5b962072100f0584444a92d8c9ec6ec6b8dbed2327415768cf9",
+    "derived_sha256": "4e2e2648ef40188bbf392f6a3aa2aac4efa1308f7cc8178e2680618813775c66",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -23428,6 +23448,2726 @@
     "approval": "관리 색인",
     "version": "",
     "source": "09_development/returns/reboot04_g8/G8_SOURCE_COVERAGE_MATRIX_V01.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-53fbcb0cd4380edd9fd1",
+    "path": "09_development/returns/reboot04_i_combat_integration/BC5-L04.json",
+    "title": "BC5-L04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/BC5-L04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-040d3703873176dc10b2",
+    "path": "09_development/returns/reboot04_i_combat_integration/BC5-Q01.json",
+    "title": "BC5-Q01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/BC5-Q01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7596be676119c0ed703d",
+    "path": "09_development/returns/reboot04_i_combat_integration/BC5-Q05.json",
+    "title": "BC5-Q05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/BC5-Q05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-410a196ef50f572feb17",
+    "path": "09_development/returns/reboot04_i_combat_integration/BC6-H02.json",
+    "title": "BC6-H02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-H02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/BC6-H02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-508fed5d20416d6e5016",
+    "path": "09_development/returns/reboot04_i_combat_integration/BC6-L02.json",
+    "title": "BC6-L02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-L02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/BC6-L02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e4a11f2d47425d322647",
+    "path": "09_development/returns/reboot04_i_combat_integration/EC5-H04.json",
+    "title": "EC5-H04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/EC5-H04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-038472578bbbc103770a",
+    "path": "09_development/returns/reboot04_i_combat_integration/EC5-Q05.json",
+    "title": "EC5-Q05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/EC5-Q05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-01e66a613a0f17664614",
+    "path": "09_development/returns/reboot04_i_combat_integration/L-C01.json",
+    "title": "L-C01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/L-C01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-13c8b537cd03be0395ca",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_BASELINE_COMPARISON.csv",
+    "title": "REBOOT_04_BASELINE_COMPARISON.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_BASELINE_COMPARISON.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_BASELINE_COMPARISON.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4bf3506c257958d31518",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_DEPENDENCIES.csv",
+    "title": "REBOOT_04_DEPENDENCIES.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_DEPENDENCIES.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_DEPENDENCIES.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6cd459147a7f01e531b7",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_ENCOUNTER_RESULTS.csv",
+    "title": "REBOOT_04_ENCOUNTER_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_ENCOUNTER_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_ENCOUNTER_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a16ceaeb22b2f0625936",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_ENEMY_INTEGRATION_MATRIX.csv",
+    "title": "REBOOT_04_ENEMY_INTEGRATION_MATRIX.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_ENEMY_INTEGRATION_MATRIX.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_ENEMY_INTEGRATION_MATRIX.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-22a059297e037da5bb9f",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_INTEGRATION_REPORT.md",
+    "title": "REBOOT_04_INTEGRATION_REPORT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_INTEGRATION_REPORT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_INTEGRATION_REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-50a5323cfc5fc174de94",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_I_STAGE_RESULTS.csv",
+    "title": "REBOOT_04_I_STAGE_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_I_STAGE_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_I_STAGE_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d2946172cb3d2cc664e6",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_OPEN_DECISIONS.md",
+    "title": "REBOOT_04_OPEN_DECISIONS.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_OPEN_DECISIONS.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_OPEN_DECISIONS.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6ba19df9561ab1541e98",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_REQUIREMENT_TRACE.csv",
+    "title": "REBOOT_04_REQUIREMENT_TRACE.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_REQUIREMENT_TRACE.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_REQUIREMENT_TRACE.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ccd763fb279191bd7f1a",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_RESUME_CHECKPOINT.md",
+    "title": "REBOOT_04_RESUME_CHECKPOINT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_RESUME_CHECKPOINT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_RESUME_CHECKPOINT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-25bb3e57259ee3f0d6b0",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_RUNBOOK.md",
+    "title": "REBOOT_04_RUNBOOK.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_RUNBOOK.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_RUNBOOK.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d872e80d2a7696b31483",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_SAVE_VALIDATION.md",
+    "title": "REBOOT_04_SAVE_VALIDATION.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_SAVE_VALIDATION.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_SAVE_VALIDATION.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-65cd61c245b17a813561",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_SOURCE_CHANGES.csv",
+    "title": "REBOOT_04_SOURCE_CHANGES.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_SOURCE_CHANGES.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_SOURCE_CHANGES.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d6bd6dc1236c1a337131",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_UI_FEATURE_PARITY.csv",
+    "title": "REBOOT_04_UI_FEATURE_PARITY.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_UI_FEATURE_PARITY.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_UI_FEATURE_PARITY.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-95345033e51fbb4fbc45",
+    "path": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_WORKSTREAM_RESULTS.csv",
+    "title": "REBOOT_04_WORKSTREAM_RESULTS.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_WORKSTREAM_RESULTS.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REBOOT_04_WORKSTREAM_RESULTS.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ed64a5d69c1362a6b9b1",
+    "path": "09_development/returns/reboot04_i_combat_integration/REGRESSION.tap",
+    "title": "REGRESSION.tap",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REGRESSION.tap"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/REGRESSION.tap",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0d75298818985db99c12",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-H01.json",
+    "title": "BC5-H01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-H01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-H01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-dfccd0c804d5727d49f2",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-H02.json",
+    "title": "BC5-H02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-H02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-H02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-be871e2a9a07a67bba71",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L01.json",
+    "title": "BC5-L01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-L01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7fb8d4548a53cf1e18eb",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L02.json",
+    "title": "BC5-L02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-L02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b2604bbcc3937bdab265",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L03.json",
+    "title": "BC5-L03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-L03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b6e530e1708ab62624b7",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L04.json",
+    "title": "BC5-L04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-L04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-36e71cbf3c4bbc4aaf8a",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L05.json",
+    "title": "BC5-L05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-L05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b418d1f0ffc53514e5b9",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-L06.json",
+    "title": "BC5-L06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-L06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-L06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-87b1b46a1b3674848dba",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q01.json",
+    "title": "BC5-Q01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7763fc60d8144de2c40e",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q02.json",
+    "title": "BC5-Q02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-018dd329fd639c8ffe27",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q03.json",
+    "title": "BC5-Q03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3ce960203ea7fd4f2771",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q04.json",
+    "title": "BC5-Q04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0a4e405e61dcfe2205bc",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q05.json",
+    "title": "BC5-Q05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6b2c56e6a85de7406809",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q06.json",
+    "title": "BC5-Q06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC5-Q06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC5-Q06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-dd07bce0aa31ee681294",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H01.json",
+    "title": "BC6-H01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-H01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-H01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a4127b8f0877ba8a0990",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H02.json",
+    "title": "BC6-H02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-H02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-H02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e13dcb5ee3cda6297c7f",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H03.json",
+    "title": "BC6-H03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-H03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-H03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-57e537635e289b59fd6c",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-H04.json",
+    "title": "BC6-H04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-H04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-H04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-62a2ca3be97854d26d93",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-L01.json",
+    "title": "BC6-L01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-L01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-L01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4893e4dd8568f161c030",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-L02.json",
+    "title": "BC6-L02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-L02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-L02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-748798b1e831e4f2a2b7",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/BC6-Q01.json",
+    "title": "BC6-Q01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BC6-Q01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/BC6-Q01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-58724f80326588f68d34",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-01.json",
+    "title": "EC4-H-01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-H-01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-71bb9a69981450878b2e",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-02.json",
+    "title": "EC4-H-02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-H-02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c4cb185c9b6525b3cb6f",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-03.json",
+    "title": "EC4-H-03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-H-03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-62b8a0e708a2cb28ea95",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-04.json",
+    "title": "EC4-H-04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-H-04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-H-04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-11cd456c2db9edb0bf46",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-01.json",
+    "title": "EC4-L-01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-L-01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-cecc1a483fc57ebfb5b5",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-02.json",
+    "title": "EC4-L-02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-L-02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-59c597c376cc51b9c8d5",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-03.json",
+    "title": "EC4-L-03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-L-03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-948f56354a3c68ebd1b3",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-04.json",
+    "title": "EC4-L-04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-L-04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-L-04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1317ebaa0bc798c7cfdc",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-01.json",
+    "title": "EC4-Q-01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-Q-01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-613bd1aa3dfaf66e9d5e",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-02.json",
+    "title": "EC4-Q-02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-Q-02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e010c50f708e765c5c61",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-03.json",
+    "title": "EC4-Q-03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-Q-03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-aea3c600b57f6987cc87",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-04.json",
+    "title": "EC4-Q-04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC4-Q-04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC4-Q-04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b6cbc29f935acee773b5",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H01.json",
+    "title": "EC5-H01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-H01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d583d5ea8bb7bc972ca8",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H02.json",
+    "title": "EC5-H02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-H02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f0b7fb0f71175e103ce7",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H03.json",
+    "title": "EC5-H03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-H03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b0de58a1decd0949b962",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H04.json",
+    "title": "EC5-H04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-H04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b867de21ab81b231b893",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H05.json",
+    "title": "EC5-H05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-H05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0c0a89a8020f04705f7a",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-H06.json",
+    "title": "EC5-H06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-H06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-H06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fe6b24fd117fd2e4765d",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L01.json",
+    "title": "EC5-L01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-L01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-L01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d703f62d2d0d62c080ae",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L02.json",
+    "title": "EC5-L02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-L02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-L02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4202674e1820cacca8a6",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L03.json",
+    "title": "EC5-L03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-L03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-L03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-0f7cce1ddab5fbc59a3c",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L04.json",
+    "title": "EC5-L04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-L04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-L04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c9a07e23393a5535e6fe",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L05.json",
+    "title": "EC5-L05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-L05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-L05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-84648adbbc408676b9af",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-L06.json",
+    "title": "EC5-L06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-L06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-L06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-de732f95c10a98563b0d",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q01.json",
+    "title": "EC5-Q01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fdef394049f386d61f3e",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q02.json",
+    "title": "EC5-Q02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-856f37f3cd3f12dacdd1",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q03.json",
+    "title": "EC5-Q03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-33754bd855375b82455a",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q04.json",
+    "title": "EC5-Q04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6477e5a22fffb75ab2a9",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q05.json",
+    "title": "EC5-Q05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-18236683f52857853d34",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q06.json",
+    "title": "EC5-Q06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "EC5-Q06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/EC5-Q06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7438e5cc9d06806998c3",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-01.json",
+    "title": "ED4-H-01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-H-01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c8588d61ae97def5c0fd",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-02.json",
+    "title": "ED4-H-02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-H-02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-073307662dde1a22a328",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-03.json",
+    "title": "ED4-H-03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-H-03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-aabbeead50f54c865239",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-04.json",
+    "title": "ED4-H-04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-H-04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-H-04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e004eb25e13e34298ede",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-01.json",
+    "title": "ED4-L-01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-L-01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3687f3daa936744ea640",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-02.json",
+    "title": "ED4-L-02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-L-02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7edc98894d8edcf734e0",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-03.json",
+    "title": "ED4-L-03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-L-03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d7c7cc2f2a7e483622f2",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-04.json",
+    "title": "ED4-L-04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-L-04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-L-04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-193cd12000dd217a626a",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-01.json",
+    "title": "ED4-Q-01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-Q-01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5a09eb56e397a5f175ea",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-02.json",
+    "title": "ED4-Q-02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-Q-02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3bcf37c2e9648991a988",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-03.json",
+    "title": "ED4-Q-03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-Q-03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d3a79d306b1f79b9526a",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-04A.json",
+    "title": "ED4-Q-04A.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-Q-04A.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-04A.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1af6b893f22a4814a2f6",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-04B.json",
+    "title": "ED4-Q-04B.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-Q-04B.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-04B.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d05aa148fe5334693284",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-05.json",
+    "title": "ED4-Q-05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ED4-Q-05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/ED4-Q-05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fcc783b95e29cef22783",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/H-C01.json",
+    "title": "H-C01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H-C01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/H-C01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b20f97c23faaf2844e84",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/H-C02.json",
+    "title": "H-C02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H-C02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/H-C02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9964f99452b498b6134d",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/H-C03.json",
+    "title": "H-C03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H-C03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/H-C03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a9dc4c4e3c3dbe00f68c",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/H-C04.json",
+    "title": "H-C04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H-C04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/H-C04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d92ba75566f56147fc49",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/H-C05.json",
+    "title": "H-C05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H-C05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/H-C05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-10ec25c19d904e4529a9",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/H-C06.json",
+    "title": "H-C06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "H-C06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/H-C06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c7330e00aa83d7efd5cb",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/L-C01.json",
+    "title": "L-C01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/L-C01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e95ad167f7c1593f46e2",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/L-C02.json",
+    "title": "L-C02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/L-C02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b8e0ff0210b5ceec5aaa",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/L-C03.json",
+    "title": "L-C03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/L-C03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1517b851690e60149ea8",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/L-C04.json",
+    "title": "L-C04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/L-C04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8d55871f838abb503b64",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/L-C05.json",
+    "title": "L-C05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/L-C05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-fe12f0917c1fb1d53d14",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/L-C06.json",
+    "title": "L-C06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "L-C06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/L-C06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3f7ee8b4168e3df725de",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C01.json",
+    "title": "Q-C01.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q-C01.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/Q-C01.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-06f3d238a23d5a3398ff",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C02.json",
+    "title": "Q-C02.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q-C02.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/Q-C02.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-48575fa5bc2dd999579f",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C03.json",
+    "title": "Q-C03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q-C03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/Q-C03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d8b318db48a202b08b1a",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C04.json",
+    "title": "Q-C04.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q-C04.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/Q-C04.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6419bb33b95aaa0fcd31",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C05.json",
+    "title": "Q-C05.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q-C05.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/Q-C05.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b2915e1ca8215985c17b",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/Q-C06.json",
+    "title": "Q-C06.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "Q-C06.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/Q-C06.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-deb3ccc761baa092bee7",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/baseline.json",
+    "title": "baseline.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "baseline.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/baseline.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f02914819896779c6f17",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/capacity.json",
+    "title": "capacity.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "capacity.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/capacity.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b52cfcf111c7f6c692e7",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/risks-before.json",
+    "title": "risks-before.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "risks-before.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/risks-before.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3d3055757ed22d61d825",
+    "path": "09_development/returns/reboot04_i_combat_integration/events/risks.json",
+    "title": "risks.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "risks.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/events/risks.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-adc64570b8d4c02ae46f",
+    "path": "09_development/returns/reboot04_i_combat_integration/extra.json",
+    "title": "extra.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "extra.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/extra.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-025f2f441a051521ffcc",
+    "path": "09_development/returns/reboot04_i_combat_integration/input.json",
+    "title": "input.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "input.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/input.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f4f451d34dbb3feafbd9",
+    "path": "09_development/returns/reboot04_i_combat_integration/mobile.json",
+    "title": "mobile.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "mobile.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/mobile.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3259f258cad063dfb72f",
+    "path": "09_development/returns/reboot04_i_combat_integration/offline.json",
+    "title": "offline.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "offline.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/offline.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-43caad734c3c8957264c",
+    "path": "09_development/returns/reboot04_i_combat_integration/oxygen.json",
+    "title": "oxygen.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "oxygen.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/oxygen.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a0e5eeca3b8090cf0dea",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/REBOOT_04_LEGACY_RUNBOOK.md",
+    "title": "REBOOT_04_LEGACY_RUNBOOK.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_LEGACY_RUNBOOK.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/REBOOT_04_LEGACY_RUNBOOK.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-83b82ce3ef7a4ec1a9fe",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/REBOOT_04_RUNBOOK.md",
+    "title": "REBOOT_04_RUNBOOK.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REBOOT_04_RUNBOOK.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/REBOOT_04_RUNBOOK.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3dbda40bb923eaa518b4",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/integration.css",
+    "title": "integration.css",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "integration.css"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/integration.css",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3f160cefd81787ff14a4",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-app.js",
+    "title": "reboot04-app.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-app.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-app.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3d6a2c46448155a07a21",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-battle.js",
+    "title": "reboot04-battle.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-battle.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-battle.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1e5a6693324fcebe80cb",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-transaction.js",
+    "title": "reboot04-transaction.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-transaction.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-transaction.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-815a194c97ceda3e7af0",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-ui.js",
+    "title": "reboot04-ui.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-ui.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/dist/js/reboot04-ui.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-d2731862c100a87f768f",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/scripts/reboot04-build.py",
+    "title": "reboot04-build.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-build.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/scripts/reboot04-build.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-30b213eca405efa8c050",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated-capacity.cjs",
+    "title": "integrated-capacity.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "integrated-capacity.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated-capacity.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-abf833e0d7b106317b42",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated-risks.cjs",
+    "title": "integrated-risks.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "integrated-risks.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated-risks.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-161c172734fe396b38ba",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated.test.cjs",
+    "title": "integrated.test.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "integrated.test.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/integrated.test.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-09a3f89018dd318acf7f",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-browser.cjs",
+    "title": "ri-browser.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ri-browser.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-browser.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6c39f666eeb719df7003",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-extra.cjs",
+    "title": "ri-extra.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ri-extra.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-extra.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4d5687642f15f4f47f04",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-http_check.py",
+    "title": "ri-http_check.py",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ri-http_check.py"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-http_check.py",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-c07ee4a0a70f211d6c31",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-input.cjs",
+    "title": "ri-input.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ri-input.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-input.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e1d925d333de18900811",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-sweep.cjs",
+    "title": "ri-sweep.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ri-sweep.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-sweep.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4f019b2d5d60dd6d2e46",
+    "path": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-visual.cjs",
+    "title": "ri-visual.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ri-visual.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/source_delta/tests/ri-visual.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3591d2ba84f20135058a",
+    "path": "09_development/returns/reboot04_i_combat_integration/sweep.json",
+    "title": "sweep.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "sweep.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/sweep.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7b1d1ef5b24415749463",
+    "path": "09_development/returns/reboot04_i_combat_integration/visual.json",
+    "title": "visual.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "visual.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/visual.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1d1324b2ac2f531f26c3",
+    "path": "09_development/returns/reboot04_i_combat_integration/web.json",
+    "title": "web.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "web.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/web.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bb8f127be6b5aad0358d",
+    "path": "09_development/returns/reboot04_i_combat_integration/zoom.json",
+    "title": "zoom.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "zoom.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/reboot04_i_combat_integration/zoom.json",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",

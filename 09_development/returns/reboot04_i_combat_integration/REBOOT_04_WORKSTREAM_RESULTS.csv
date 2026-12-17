@@ -1,0 +1,12 @@
+﻿id,prior,gate,this_run,scope,prior_boundary
+W01,PASS,PASS,PASS,기준 해시 및 원본 보호,승인 manifest 보조5 미포함 및 동명 README 차이는 기준 이력.
+W02,PARTIAL,PARTIAL,PARTIAL,적 피해와 실제 사건 경계,"G1 후속 조항 전체, 피해 전담·연쇄/KO·설치·적별 예외 전수 미연결."
+W03,PARTIAL,PARTIAL,PARTIAL,재생 커서와 RNG 대조,"모든 개별 효과·하위 큐의 누적 예산과 권위 요청 연결, 탐사/보상/통신 전수 통합 미완료."
+W04,PARTIAL,PARTIAL,PARTIAL,승인 스타터 6종 진입 및 실전 표본,잔여 정의/판본·패시브·기믹10·적35/시험 특성 등 전체 효과와 대상·자격은 엔진/공식 검수 미완료.
+W05,PARTIAL,PARTIAL,PARTIAL,S17과 처치 적격,실제 신109 효과 훅·획득·지참·밴·상점·S18 부모/자식의 통합 거래 미완료. 구40 자동 이전 없음.
+W06,PARTIAL,PARTIAL,PARTIAL,루이 지원 및 동료 3명,지원 전체 실제 능력/연동·통신 우선19 및 안면 재생이 전투·탐사 흐름에서 전체 실행되지 않음.
+W07,PARTIAL,PARTIAL,PARTIAL,중립 드롭과 특수 명령,공용 선택의 CARD/OPTION과 위젯10·어검방진·전체 키보드 경합 및 승인 조합 검증 필요.
+W08,PARTIAL,PARTIAL,PARTIAL,가면·포트레잇·부위,포트레잇·표정·VFX·지원 자산 전수 트리거 재생 미완료. 적 포트레잇 전환 연구 상태와 G6-A/A 유지.
+W09,PASS,PASS,PARTIAL,"4개 서체 로딩. 과거 PASS 유지, 이번 전체 회귀 PARTIAL",현재 개발 실행본 및 검수 샘플에서 G6-PLAN-05 PASS. 통합 코드 갱신 시 회귀 재실행.
+W10,PARTIAL,PARTIAL,PARTIAL,키 분리 및 무손실 기록,전체 신규 진행(다층·4 AGENT·지원·장문 통신·거래) 실측과 실제 권위 정산/손상/예외 전수 미완료.
+W11,BLOCKED,BLOCKED,BLOCKED,출시 금지,W02~W08·W10 필수 범위가 남아 REBOOT 04 구현 완료/릴리스 후보 승인 요건을 충족하지 않음.
