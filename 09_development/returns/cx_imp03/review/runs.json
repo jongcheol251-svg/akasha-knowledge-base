@@ -1,0 +1,1950 @@
+{
+ "summary": {
+  "max": 142,
+  "plays": 3245,
+  "summary": {
+   "Nwin": 111,
+   "Nloss": 2,
+   "Rwin": 16
+  },
+  "failures": 0
+ },
+ "rows": [
+  {
+   "enemy": "duelist",
+   "seed": 241202,
+   "research": false,
+   "max": 16,
+   "bytes": 9015,
+   "played": 8,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "ward_carrier",
+   "seed": 241203,
+   "research": false,
+   "max": 18,
+   "bytes": 9467,
+   "played": 10,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "fixed_shooter",
+   "seed": 241204,
+   "research": false,
+   "max": 18,
+   "bytes": 8183,
+   "played": 5,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "dormant_sentinel",
+   "seed": 241205,
+   "research": false,
+   "max": 14,
+   "bytes": 8355,
+   "played": 6,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "mimic",
+   "seed": 241206,
+   "research": false,
+   "max": 18,
+   "bytes": 10259,
+   "played": 12,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "overreactor",
+   "seed": 241207,
+   "research": false,
+   "max": 14,
+   "bytes": 8599,
+   "played": 7,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "seal_caster",
+   "seed": 241208,
+   "research": false,
+   "max": 14,
+   "bytes": 8583,
+   "played": 7,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "reconstructor",
+   "seed": 241209,
+   "research": false,
+   "max": 14,
+   "bytes": 9567,
+   "played": 10,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "spore",
+   "seed": 241210,
+   "research": false,
+   "max": 14,
+   "bytes": 8639,
+   "played": 8,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "energy_eater",
+   "seed": 241211,
+   "research": false,
+   "max": 14,
+   "bytes": 9567,
+   "played": 11,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "pattern_reader",
+   "seed": 241212,
+   "research": false,
+   "max": 26,
+   "bytes": 10551,
+   "played": 12,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "avenger",
+   "seed": 241213,
+   "research": false,
+   "max": 19,
+   "bytes": 10191,
+   "played": 14,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "armored_sentinel",
+   "seed": 241214,
+   "research": false,
+   "max": 63,
+   "bytes": 17600,
+   "played": 32,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "frenzied_fighter",
+   "seed": 241215,
+   "research": false,
+   "max": 84,
+   "bytes": 12551,
+   "played": 15,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "adaptive_subject",
+   "seed": 241216,
+   "research": false,
+   "max": 69,
+   "bytes": 19228,
+   "played": 37,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "mind_eroder",
+   "seed": 241217,
+   "research": false,
+   "max": 79,
+   "bytes": 13099,
+   "played": 18,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "pressure_colossus",
+   "seed": 241218,
+   "research": false,
+   "max": 59,
+   "bytes": 18296,
+   "played": 38,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "pressure_gatekeeper",
+   "seed": 241219,
+   "research": false,
+   "max": 19,
+   "bytes": 10327,
+   "played": 13,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "steel_diver",
+   "seed": 241220,
+   "research": false,
+   "max": 82,
+   "bytes": 23384,
+   "played": 44,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "runaway_capacitor",
+   "seed": 241221,
+   "research": false,
+   "max": 57,
+   "bytes": 14767,
+   "played": 25,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "devouring_lord",
+   "seed": 241222,
+   "research": false,
+   "max": 101,
+   "bytes": 22488,
+   "played": 41,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "deep_conductor",
+   "seed": 241223,
+   "research": false,
+   "max": 119,
+   "bytes": 32848,
+   "played": 61,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 6,
+   "result": "loss"
+  },
+  {
+   "enemy": "absolute_enforcer",
+   "seed": 241224,
+   "research": false,
+   "max": 99,
+   "bytes": 26052,
+   "played": 47,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "information_corruptor",
+   "seed": 241225,
+   "research": false,
+   "max": 98,
+   "bytes": 23744,
+   "played": 43,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "duelist_ward",
+   "seed": 241226,
+   "research": false,
+   "max": 19,
+   "bytes": 10955,
+   "played": 12,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "dormant_shooter",
+   "seed": 241227,
+   "research": false,
+   "max": 15,
+   "bytes": 9915,
+   "played": 11,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "mimic_reaction",
+   "seed": 241228,
+   "research": false,
+   "max": 63,
+   "bytes": 14483,
+   "played": 20,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "seal_eater",
+   "seed": 241229,
+   "research": false,
+   "max": 59,
+   "bytes": 13487,
+   "played": 18,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "resonant_reader",
+   "seed": 241230,
+   "research": false,
+   "max": 63,
+   "bytes": 15780,
+   "played": 23,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "spore_shooter",
+   "seed": 241231,
+   "research": false,
+   "max": 61,
+   "bytes": 12375,
+   "played": 15,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "L-C01",
+   "seed": 241232,
+   "research": false,
+   "max": 19,
+   "bytes": 9347,
+   "played": 8,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "L-C02",
+   "seed": 241233,
+   "research": false,
+   "max": 17,
+   "bytes": 10927,
+   "played": 12,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "L-C03",
+   "seed": 241234,
+   "research": false,
+   "max": 54,
+   "bytes": 13871,
+   "played": 19,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "L-C04",
+   "seed": 241235,
+   "research": false,
+   "max": 55,
+   "bytes": 13815,
+   "played": 18,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "L-C05",
+   "seed": 241236,
+   "research": false,
+   "max": 76,
+   "bytes": 15055,
+   "played": 21,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "L-C06",
+   "seed": 241237,
+   "research": false,
+   "max": 53,
+   "bytes": 14335,
+   "played": 17,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "H-C01",
+   "seed": 241238,
+   "research": false,
+   "max": 15,
+   "bytes": 8591,
+   "played": 5,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "H-C02",
+   "seed": 241239,
+   "research": false,
+   "max": 58,
+   "bytes": 13927,
+   "played": 19,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "H-C03",
+   "seed": 241240,
+   "research": false,
+   "max": 57,
+   "bytes": 13951,
+   "played": 19,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "H-C04",
+   "seed": 241241,
+   "research": false,
+   "max": 62,
+   "bytes": 14423,
+   "played": 20,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "H-C05",
+   "seed": 241242,
+   "research": false,
+   "max": 61,
+   "bytes": 15872,
+   "played": 26,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "H-C06",
+   "seed": 241243,
+   "research": false,
+   "max": 68,
+   "bytes": 21832,
+   "played": 39,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "Q-C01",
+   "seed": 241244,
+   "research": false,
+   "max": 17,
+   "bytes": 9191,
+   "played": 7,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "Q-C02",
+   "seed": 241245,
+   "research": false,
+   "max": 17,
+   "bytes": 10539,
+   "played": 12,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "Q-C03",
+   "seed": 241246,
+   "research": false,
+   "max": 66,
+   "bytes": 16003,
+   "played": 24,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "Q-C04",
+   "seed": 241247,
+   "research": false,
+   "max": 15,
+   "bytes": 10083,
+   "played": 10,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "Q-C05",
+   "seed": 241248,
+   "research": false,
+   "max": 59,
+   "bytes": 15379,
+   "played": 24,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "Q-C06",
+   "seed": 241249,
+   "research": false,
+   "max": 99,
+   "bytes": 19992,
+   "played": 32,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-L-01",
+   "seed": 241250,
+   "research": false,
+   "max": 56,
+   "bytes": 14383,
+   "played": 20,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-L-02",
+   "seed": 241251,
+   "research": false,
+   "max": 54,
+   "bytes": 14831,
+   "played": 22,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-L-03",
+   "seed": 241252,
+   "research": false,
+   "max": 93,
+   "bytes": 17732,
+   "played": 25,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-L-04",
+   "seed": 241253,
+   "research": false,
+   "max": 77,
+   "bytes": 17184,
+   "played": 28,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-H-01",
+   "seed": 241254,
+   "research": false,
+   "max": 55,
+   "bytes": 14239,
+   "played": 20,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-H-02",
+   "seed": 241255,
+   "research": false,
+   "max": 70,
+   "bytes": 16716,
+   "played": 26,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-H-03",
+   "seed": 241256,
+   "research": false,
+   "max": 74,
+   "bytes": 20128,
+   "played": 32,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-H-04",
+   "seed": 241257,
+   "research": false,
+   "max": 76,
+   "bytes": 23188,
+   "played": 40,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-Q-01",
+   "seed": 241258,
+   "research": false,
+   "max": 80,
+   "bytes": 15956,
+   "played": 23,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-Q-02",
+   "seed": 241259,
+   "research": false,
+   "max": 60,
+   "bytes": 13499,
+   "played": 17,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-Q-03",
+   "seed": 241260,
+   "research": false,
+   "max": 76,
+   "bytes": 18944,
+   "played": 28,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC4-Q-04",
+   "seed": 241261,
+   "research": false,
+   "max": 71,
+   "bytes": 23936,
+   "played": 44,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-L-01",
+   "seed": 241262,
+   "research": false,
+   "max": 55,
+   "bytes": 15095,
+   "played": 22,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-L-02",
+   "seed": 241263,
+   "research": false,
+   "max": 58,
+   "bytes": 13139,
+   "played": 15,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-L-03",
+   "seed": 241264,
+   "research": false,
+   "max": 79,
+   "bytes": 20336,
+   "played": 34,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-L-04",
+   "seed": 241265,
+   "research": false,
+   "max": 60,
+   "bytes": 17248,
+   "played": 26,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-H-01",
+   "seed": 241266,
+   "research": false,
+   "max": 81,
+   "bytes": 15015,
+   "played": 18,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-H-02",
+   "seed": 241267,
+   "research": false,
+   "max": 62,
+   "bytes": 16240,
+   "played": 25,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-H-03",
+   "seed": 241268,
+   "research": false,
+   "max": 91,
+   "bytes": 18684,
+   "played": 28,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-H-04",
+   "seed": 241269,
+   "research": false,
+   "max": 72,
+   "bytes": 21176,
+   "played": 37,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-Q-01",
+   "seed": 241270,
+   "research": false,
+   "max": 17,
+   "bytes": 11007,
+   "played": 13,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-Q-02",
+   "seed": 241271,
+   "research": false,
+   "max": 57,
+   "bytes": 12951,
+   "played": 15,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-Q-03",
+   "seed": 241272,
+   "research": false,
+   "max": 68,
+   "bytes": 15135,
+   "played": 20,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-Q-04A",
+   "seed": 241273,
+   "research": false,
+   "max": 55,
+   "bytes": 14515,
+   "played": 21,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-Q-04B",
+   "seed": 241274,
+   "research": false,
+   "max": 77,
+   "bytes": 15711,
+   "played": 20,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "ED4-Q-05",
+   "seed": 241275,
+   "research": false,
+   "max": 61,
+   "bytes": 16272,
+   "played": 25,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-L01",
+   "seed": 241276,
+   "research": false,
+   "max": 87,
+   "bytes": 19484,
+   "played": 29,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-L02",
+   "seed": 241277,
+   "research": false,
+   "max": 81,
+   "bytes": 21764,
+   "played": 39,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-L03",
+   "seed": 241278,
+   "research": false,
+   "max": 73,
+   "bytes": 20336,
+   "played": 33,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-L04",
+   "seed": 241279,
+   "research": false,
+   "max": 87,
+   "bytes": 23184,
+   "played": 40,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-L05",
+   "seed": 241280,
+   "research": false,
+   "max": 86,
+   "bytes": 22584,
+   "played": 40,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-L06",
+   "seed": 241281,
+   "research": false,
+   "max": 68,
+   "bytes": 18832,
+   "played": 29,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-H01",
+   "seed": 241282,
+   "research": false,
+   "max": 81,
+   "bytes": 20580,
+   "played": 34,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-H02",
+   "seed": 241283,
+   "research": false,
+   "max": 87,
+   "bytes": 25452,
+   "played": 43,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-H03",
+   "seed": 241284,
+   "research": false,
+   "max": 79,
+   "bytes": 20568,
+   "played": 34,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-H04",
+   "seed": 241285,
+   "research": false,
+   "max": 96,
+   "bytes": 32560,
+   "played": 71,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 6,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-H05",
+   "seed": 241286,
+   "research": false,
+   "max": 87,
+   "bytes": 23324,
+   "played": 41,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-H06",
+   "seed": 241287,
+   "research": false,
+   "max": 73,
+   "bytes": 20024,
+   "played": 32,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-Q01",
+   "seed": 241288,
+   "research": false,
+   "max": 66,
+   "bytes": 19604,
+   "played": 31,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-Q02",
+   "seed": 241289,
+   "research": false,
+   "max": 63,
+   "bytes": 21184,
+   "played": 40,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-Q03",
+   "seed": 241290,
+   "research": false,
+   "max": 64,
+   "bytes": 19768,
+   "played": 32,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-Q04",
+   "seed": 241291,
+   "research": false,
+   "max": 117,
+   "bytes": 19956,
+   "played": 32,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-Q05",
+   "seed": 241292,
+   "research": false,
+   "max": 106,
+   "bytes": 20428,
+   "played": 31,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "EC5-Q06",
+   "seed": 241293,
+   "research": false,
+   "max": 69,
+   "bytes": 15808,
+   "played": 23,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-L01",
+   "seed": 241294,
+   "research": false,
+   "max": 79,
+   "bytes": 15239,
+   "played": 23,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-L02",
+   "seed": 241295,
+   "research": false,
+   "max": 90,
+   "bytes": 20736,
+   "played": 33,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-L03",
+   "seed": 241296,
+   "research": false,
+   "max": 82,
+   "bytes": 22264,
+   "played": 38,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-L04",
+   "seed": 241297,
+   "research": false,
+   "max": 90,
+   "bytes": 20104,
+   "played": 35,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-L05",
+   "seed": 241298,
+   "research": false,
+   "max": 106,
+   "bytes": 23488,
+   "played": 45,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-L06",
+   "seed": 241299,
+   "research": false,
+   "max": 124,
+   "bytes": 26268,
+   "played": 46,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-H01",
+   "seed": 241300,
+   "research": false,
+   "max": 66,
+   "bytes": 18700,
+   "played": 30,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-H02",
+   "seed": 241301,
+   "research": false,
+   "max": 65,
+   "bytes": 19760,
+   "played": 34,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-Q01",
+   "seed": 241302,
+   "research": false,
+   "max": 60,
+   "bytes": 24040,
+   "played": 45,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-Q02",
+   "seed": 241303,
+   "research": false,
+   "max": 59,
+   "bytes": 24260,
+   "played": 50,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-Q03",
+   "seed": 241304,
+   "research": false,
+   "max": 64,
+   "bytes": 17396,
+   "played": 25,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-Q04",
+   "seed": 241305,
+   "research": false,
+   "max": 48,
+   "bytes": 15415,
+   "played": 24,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-Q05",
+   "seed": 241306,
+   "research": false,
+   "max": 67,
+   "bytes": 19648,
+   "played": 36,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC5-Q06",
+   "seed": 241307,
+   "research": false,
+   "max": 100,
+   "bytes": 20336,
+   "played": 30,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "BC6-L01",
+   "seed": 241308,
+   "research": false,
+   "max": 95,
+   "bytes": 25704,
+   "played": 41,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "BC6-L02",
+   "seed": 241309,
+   "research": false,
+   "max": 142,
+   "bytes": 31040,
+   "played": 58,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 6,
+   "result": "loss"
+  },
+  {
+   "enemy": "BC6-H01",
+   "seed": 241310,
+   "research": false,
+   "max": 95,
+   "bytes": 13951,
+   "played": 15,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "BC6-H02",
+   "seed": 241311,
+   "research": false,
+   "max": 72,
+   "bytes": 25292,
+   "played": 48,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "BC6-H03",
+   "seed": 241312,
+   "research": false,
+   "max": 63,
+   "bytes": 16340,
+   "played": 26,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "BC6-H04",
+   "seed": 241313,
+   "research": false,
+   "max": 97,
+   "bytes": 26080,
+   "played": 54,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "BC6-Q01",
+   "seed": 241314,
+   "research": false,
+   "max": 92,
+   "bytes": 28660,
+   "played": 52,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 4,
+   "result": "win"
+  },
+  {
+   "enemy": "duelist",
+   "seed": 241202,
+   "research": true,
+   "max": 42,
+   "bytes": 9675,
+   "played": 9,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "ward_carrier",
+   "seed": 241203,
+   "research": true,
+   "max": 42,
+   "bytes": 10147,
+   "played": 10,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "fixed_shooter",
+   "seed": 241204,
+   "research": true,
+   "max": 43,
+   "bytes": 8719,
+   "played": 5,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "dormant_sentinel",
+   "seed": 241205,
+   "research": true,
+   "max": 42,
+   "bytes": 9571,
+   "played": 8,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "mimic",
+   "seed": 241206,
+   "research": true,
+   "max": 42,
+   "bytes": 9819,
+   "played": 8,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "overreactor",
+   "seed": 241207,
+   "research": true,
+   "max": 42,
+   "bytes": 10183,
+   "played": 9,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "seal_caster",
+   "seed": 241208,
+   "research": true,
+   "max": 43,
+   "bytes": 10507,
+   "played": 10,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "reconstructor",
+   "seed": 241209,
+   "research": true,
+   "max": 43,
+   "bytes": 11251,
+   "played": 13,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "spore",
+   "seed": 241210,
+   "research": true,
+   "max": 42,
+   "bytes": 10235,
+   "played": 10,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "energy_eater",
+   "seed": 241211,
+   "research": true,
+   "max": 42,
+   "bytes": 9907,
+   "played": 9,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "pattern_reader",
+   "seed": 241212,
+   "research": true,
+   "max": 49,
+   "bytes": 12355,
+   "played": 12,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "avenger",
+   "seed": 241213,
+   "research": true,
+   "max": 42,
+   "bytes": 9655,
+   "played": 9,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "armored_sentinel",
+   "seed": 241214,
+   "research": true,
+   "max": 54,
+   "bytes": 15979,
+   "played": 27,
+   "passives": [
+    "resolve",
+    "genius",
+    "experienced"
+   ],
+   "turn": 2,
+   "result": "win"
+  },
+  {
+   "enemy": "frenzied_fighter",
+   "seed": 241215,
+   "research": true,
+   "max": 42,
+   "bytes": 9823,
+   "played": 9,
+   "passives": [
+    "devotion",
+    "mischief",
+    "dance"
+   ],
+   "turn": 1,
+   "result": "win"
+  },
+  {
+   "enemy": "adaptive_subject",
+   "seed": 241216,
+   "research": true,
+   "max": 66,
+   "bytes": 21496,
+   "played": 40,
+   "passives": [
+    "resilience",
+    "efficiency",
+    "warden"
+   ],
+   "turn": 3,
+   "result": "win"
+  },
+  {
+   "enemy": "mind_eroder",
+   "seed": 241217,
+   "research": true,
+   "max": 42,
+   "bytes": 11447,
+   "played": 16,
+   "passives": [
+    "unbroken",
+    "harmony",
+    "master"
+   ],
+   "turn": 1,
+   "result": "win"
+  }
+ ],
+ "first": []
+}

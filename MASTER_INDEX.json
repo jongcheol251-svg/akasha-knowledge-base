@@ -7391,7 +7391,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/08_roadmap/RESUME.md",
     "source_sha256": null,
-    "derived_sha256": "f65eb8300664e93ce49ac07eeddff76108266accdcde1553d019899acfbe3b95",
+    "derived_sha256": "cc8e947f71dbacc6de1f4cb90b405bc9f2acefdb0b3630d43bdba369e1b3950b",
     "currency": "현행",
     "supplements": [
       "KB-0e6721e15cc1b4d5",
@@ -8408,7 +8408,7 @@
     "version": "KB 1.0",
     "source": "KB 편집/CURRENT_STATUS.md",
     "source_sha256": null,
-    "derived_sha256": "c64e9b3654ef86163445a64b797ca25bd28d20ea613c7a502d801b7d77080d92",
+    "derived_sha256": "38bd9f1066380b1b7daf09b16324de95c4be669487922138e364cf49ef931f2a",
     "currency": "현행",
     "supplements": [
       "KB-7d16064ff4ab16cb",
@@ -8613,7 +8613,7 @@
     "version": "KB v1.1",
     "source": "CURRENT_STATUS.md",
     "source_sha256": "151e15c44bbb4b2b045dbc9d5e56ee945f3130b2707b409e8b9fc4c7b5e1ae87",
-    "derived_sha256": "4e2e2648ef40188bbf392f6a3aa2aac4efa1308f7cc8178e2680618813775c66",
+    "derived_sha256": "193506a40c8925acbdc9e1f934a5c042b4f57c180cda3294952ca332c4693a94",
     "currency": "현행 열람본",
     "supplements": [
       "KB-bc321b84b62e85d2",
@@ -21304,6 +21304,1286 @@
     "approval": "관리 색인",
     "version": "",
     "source": "09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b4bc3aaefb00b4091248",
+    "path": "09_development/returns/cx_imp03/DEBT.md",
+    "title": "DEBT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "DEBT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/DEBT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a7937915595d6ab72599",
+    "path": "09_development/returns/cx_imp03/FINAL.md",
+    "title": "FINAL.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "FINAL.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/FINAL.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ee704033ef9644518f34",
+    "path": "09_development/returns/cx_imp03/GUIDE.md",
+    "title": "GUIDE.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "GUIDE.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/GUIDE.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bb5221b9db55a554b2d8",
+    "path": "09_development/returns/cx_imp03/README.md",
+    "title": "README.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "README.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/README.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f1ea9f42347eecb4337b",
+    "path": "09_development/returns/cx_imp03/review/BASE.sha256",
+    "title": "BASE.sha256",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BASE.sha256"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/BASE.sha256",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-afc39663bc30532e8ad5",
+    "path": "09_development/returns/cx_imp03/review/CHECKSUMS.json",
+    "title": "CHECKSUMS.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CHECKSUMS.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/CHECKSUMS.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4949085397888b372fa2",
+    "path": "09_development/returns/cx_imp03/review/FIXES_AND_DIFF.md",
+    "title": "FIXES_AND_DIFF.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "FIXES_AND_DIFF.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/FIXES_AND_DIFF.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6cfe238f690f91f3b5b8",
+    "path": "09_development/returns/cx_imp03/review/GUIDE.md",
+    "title": "GUIDE.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "GUIDE.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/GUIDE.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8b95912cc97f0beada2a",
+    "path": "09_development/returns/cx_imp03/review/IMP03.json",
+    "title": "IMP03.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "IMP03.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/IMP03.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-98c02c0f062061d99a26",
+    "path": "09_development/returns/cx_imp03/review/REPORT.md",
+    "title": "REPORT.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "REPORT.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/REPORT.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-f3228527467e87578777",
+    "path": "09_development/returns/cx_imp03/review/SAVE_AND_GROWTH.md",
+    "title": "SAVE_AND_GROWTH.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "SAVE_AND_GROWTH.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/SAVE_AND_GROWTH.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-333da2433994863460b6",
+    "path": "09_development/returns/cx_imp03/review/TEST_RESULTS.json",
+    "title": "TEST_RESULTS.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "TEST_RESULTS.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/TEST_RESULTS.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5ef79a039416a432999c",
+    "path": "09_development/returns/cx_imp03/review/UI.txt",
+    "title": "UI.txt",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "UI.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/UI.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1f4b195aafffc3bb2609",
+    "path": "09_development/returns/cx_imp03/review/branches.json",
+    "title": "branches.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "branches.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/branches.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5abfee7cbcfbd8ac092d",
+    "path": "09_development/returns/cx_imp03/review/clauses.json",
+    "title": "clauses.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "clauses.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/clauses.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1c017b8a55e7fc17238b",
+    "path": "09_development/returns/cx_imp03/review/contracts.json",
+    "title": "contracts.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "contracts.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/contracts.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-b67ce4c8674807482272",
+    "path": "09_development/returns/cx_imp03/review/growth.json",
+    "title": "growth.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "growth.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/growth.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-ffd08e70cac86da0a6a3",
+    "path": "09_development/returns/cx_imp03/review/legacy.json",
+    "title": "legacy.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "legacy.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/legacy.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-17569311ad5c88805a00",
+    "path": "09_development/returns/cx_imp03/review/map.json",
+    "title": "map.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "map.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/map.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-129c8a081427c7d15848",
+    "path": "09_development/returns/cx_imp03/review/runs.json",
+    "title": "runs.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "runs.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/runs.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-22ce80ef74d7d8aa795c",
+    "path": "09_development/returns/cx_imp03/review/safety.json",
+    "title": "safety.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "safety.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/safety.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3eb8875d19d6ec093b9a",
+    "path": "09_development/returns/cx_imp03/review/save.json",
+    "title": "save.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "save.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/save.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e1408b548a8b53d76bf7",
+    "path": "09_development/returns/cx_imp03/review/size.json",
+    "title": "size.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "size.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/size.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9893b9b667c3f6670478",
+    "path": "09_development/returns/cx_imp03/review/story.txt",
+    "title": "story.txt",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "story.txt"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/story.txt",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-9d849644849e8307e1cb",
+    "path": "09_development/returns/cx_imp03/review/variants.json",
+    "title": "variants.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "variants.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/review/variants.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-98ea7fa4259ff0083430",
+    "path": "09_development/returns/cx_imp03/source_delta/BUILD.md",
+    "title": "BUILD.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BUILD.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/BUILD.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-bfde568a86e5255187aa",
+    "path": "09_development/returns/cx_imp03/source_delta/branches.cjs",
+    "title": "branches.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "branches.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/branches.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-778b2dac71bd36524459",
+    "path": "09_development/returns/cx_imp03/source_delta/build.cjs",
+    "title": "build.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "build.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/build.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-174807cb4274ea1d7b78",
+    "path": "09_development/returns/cx_imp03/source_delta/clauses.cjs",
+    "title": "clauses.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "clauses.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/clauses.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-75525bb617bc1534641a",
+    "path": "09_development/returns/cx_imp03/source_delta/contracts.cjs",
+    "title": "contracts.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "contracts.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/contracts.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5a343b6b8dc49ba7a528",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/ASSET_INTEGRITY.json",
+    "title": "ASSET_INTEGRITY.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ASSET_INTEGRITY.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/ASSET_INTEGRITY.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-57c5485072f891e94dc4",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/catalog.json",
+    "title": "catalog.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "catalog.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/catalog.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-16fa81a254499adf08bf",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-app.js",
+    "title": "reboot04-app.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-app.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-app.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-377569c1b3c3deea89a1",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-battle.js",
+    "title": "reboot04-battle.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-battle.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-battle.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1885d0d3d9f3878f1527",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-engine.js",
+    "title": "reboot04-engine.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-engine.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-engine.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-8f425f923a3a2f272174",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-frontline.js",
+    "title": "reboot04-frontline.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-frontline.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-frontline.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-54d95256be8545c1f6cb",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-relics.js",
+    "title": "reboot04-relics.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-relics.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-relics.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-3db941b8ac96ea9d48ac",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-transaction.js",
+    "title": "reboot04-transaction.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-transaction.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-transaction.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-e9aef197bcd0695f139c",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-ui.js",
+    "title": "reboot04-ui.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "reboot04-ui.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/reboot04-ui.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4562c1cffccb1d0640d4",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/registry.js",
+    "title": "registry.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "registry.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/registry.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7a29c2951824487bc174",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/runtime.js",
+    "title": "runtime.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "runtime.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/runtime.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4160c7270eca6fb4da84",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/slots.js",
+    "title": "slots.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "slots.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/slots.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-061a7acf1fe655694b19",
+    "path": "09_development/returns/cx_imp03/source_delta/cx/store.js",
+    "title": "store.js",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "store.js"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/cx/store.js",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-56ca434594a372834087",
+    "path": "09_development/returns/cx_imp03/source_delta/growth.cjs",
+    "title": "growth.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "growth.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/growth.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-548e32d7dd87329d228d",
+    "path": "09_development/returns/cx_imp03/source_delta/integrate.cjs",
+    "title": "integrate.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "integrate.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/integrate.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-93a9e0759724639b4b4e",
+    "path": "09_development/returns/cx_imp03/source_delta/legacy.cjs",
+    "title": "legacy.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "legacy.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/legacy.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a19d20f3747bffa95d00",
+    "path": "09_development/returns/cx_imp03/source_delta/map.cjs",
+    "title": "map.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "map.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/map.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-579b058dfa7cf7408b64",
+    "path": "09_development/returns/cx_imp03/source_delta/runs.cjs",
+    "title": "runs.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "runs.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/runs.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-4d5dada58bd4e5957ee1",
+    "path": "09_development/returns/cx_imp03/source_delta/safety.cjs",
+    "title": "safety.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "safety.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/safety.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7c082d6d19b9b2f6bad6",
+    "path": "09_development/returns/cx_imp03/source_delta/savecheck.cjs",
+    "title": "savecheck.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "savecheck.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/savecheck.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-303dfdf75a6ccac742c1",
+    "path": "09_development/returns/cx_imp03/source_delta/selected.json",
+    "title": "selected.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "selected.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/selected.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-07fb6d8baa6f909b8791",
+    "path": "09_development/returns/cx_imp03/source_delta/size.cjs",
+    "title": "size.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "size.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/size.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-497638df5116689b4456",
+    "path": "09_development/returns/cx_imp03/source_delta/variants.cjs",
+    "title": "variants.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "variants.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/source_delta/variants.cjs",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-dc35b08bc6ad0f0a625a",
+    "path": "09_development/returns/cx_imp03/spec/ART_ID_JOIN_122_242.csv",
+    "title": "ART_ID_JOIN_122_242.csv",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "ART_ID_JOIN_122_242.csv"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/ART_ID_JOIN_122_242.csv",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-6ad0b780b5526fcc8c7c",
+    "path": "09_development/returns/cx_imp03/spec/BAEKHA_V05_CX_COMBAT_TECH_SPEC.md",
+    "title": "BAEKHA_V05_CX_COMBAT_TECH_SPEC.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "BAEKHA_V05_CX_COMBAT_TECH_SPEC.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/BAEKHA_V05_CX_COMBAT_TECH_SPEC.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-5bf9b83c25476d4b84d4",
+    "path": "09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md",
+    "title": "CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-df04b32e4172d64ae062",
+    "path": "09_development/returns/cx_imp03/spec/CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md",
+    "title": "CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-7e87d9af7da8e3f77111",
+    "path": "09_development/returns/cx_imp03/spec/CX-INT_FINAL_TECH_SPEC_v1.0.md",
+    "title": "CX-INT_FINAL_TECH_SPEC_v1.0.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CX-INT_FINAL_TECH_SPEC_v1.0.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CX-INT_FINAL_TECH_SPEC_v1.0.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-a773ab589361ecb4bea0",
+    "path": "09_development/returns/cx_imp03/spec/CX-LO-08_independent_feedback_spec_v0.1(1).md",
+    "title": "CX-LO-08_independent_feedback_spec_v0.1(1).md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CX-LO-08_independent_feedback_spec_v0.1(1).md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CX-LO-08_independent_feedback_spec_v0.1(1).md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-15bc87064de69ec0402a",
+    "path": "09_development/returns/cx_imp03/spec/CX-LO_Louis_v0.6_technical_spec.md",
+    "title": "CX-LO_Louis_v0.6_technical_spec.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CX-LO_Louis_v0.6_technical_spec.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CX-LO_Louis_v0.6_technical_spec.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-1b8c6b6e0bcc1a04046b",
+    "path": "09_development/returns/cx_imp03/spec/CX-RI-08_final_design_v1.0.md",
+    "title": "CX-RI-08_final_design_v1.0.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CX-RI-08_final_design_v1.0.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CX-RI-08_final_design_v1.0.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-230e4c7530a6141ae0ee",
+    "path": "09_development/returns/cx_imp03/spec/CX_ID_REGISTRY_DESIGN.json",
+    "title": "CX_ID_REGISTRY_DESIGN.json",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "CX_ID_REGISTRY_DESIGN.json"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/CX_ID_REGISTRY_DESIGN.json",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-04367694b9e2927efed8",
+    "path": "09_development/returns/cx_imp03/spec/TECH05_FINAL.md",
+    "title": "TECH05_FINAL.md",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "TECH05_FINAL.md"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/spec/TECH05_FINAL.md",
+    "source_sha256": null,
+    "derived_sha256": null,
+    "currency": "관리 색인",
+    "supplements": [],
+    "player_disclosure": "내부 색인"
+  },
+  {
+    "id": "KB-NAV-20eefd55fe2ff0ae6f8b",
+    "path": "09_development/returns/cx_imp03/verify.cjs",
+    "title": "verify.cjs",
+    "category": "09_development",
+    "lookup_kind": "file",
+    "lookup_status": "ACTIVE_DEPENDENCY",
+    "keywords": [
+      "verify.cjs"
+    ],
+    "related": [],
+    "approval": "관리 색인",
+    "version": "",
+    "source": "09_development/returns/cx_imp03/verify.cjs",
     "source_sha256": null,
     "derived_sha256": null,
     "currency": "관리 색인",

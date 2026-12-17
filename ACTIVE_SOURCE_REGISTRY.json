@@ -1987,6 +1987,326 @@
       "scope": "승인 PNG 등록 결과와 04-G 이관 범위"
     },
     {
+      "path": "09_development/returns/cx_imp03/DEBT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/FINAL.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/GUIDE.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/README.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/BASE.sha256",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/CHECKSUMS.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/FIXES_AND_DIFF.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/GUIDE.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/IMP03.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/REPORT.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/SAVE_AND_GROWTH.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/TEST_RESULTS.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/UI.txt",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/branches.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/clauses.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/contracts.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/growth.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/legacy.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/map.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/runs.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/safety.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/save.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/size.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/story.txt",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/review/variants.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/BUILD.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/branches.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/build.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/clauses.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/contracts.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/ASSET_INTEGRITY.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/catalog.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-app.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-battle.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-engine.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-frontline.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-relics.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-transaction.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/reboot04-ui.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/registry.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/runtime.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/slots.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/cx/store.js",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/growth.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/integrate.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/legacy.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/map.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/runs.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/safety.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/savecheck.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/selected.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/size.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/source_delta/variants.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/ART_ID_JOIN_122_242.csv",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/BAEKHA_V05_CX_COMBAT_TECH_SPEC.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CX-INT_FINAL_TECH_SPEC_v1.0.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CX-LO-08_independent_feedback_spec_v0.1(1).md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CX-LO_Louis_v0.6_technical_spec.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CX-RI-08_final_design_v1.0.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/CX_ID_REGISTRY_DESIGN.json",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/spec/TECH05_FINAL.md",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
+      "path": "09_development/returns/cx_imp03/verify.cjs",
+      "status": "ACTIVE_DEPENDENCY",
+      "scope": "CX-IMP-03 · 04-I 후속 통합 개발 검토 근거 · 정식 배포 보류"
+    },
+    {
       "path": "09_development/returns/en11_combat_integration/BASELINE.tap",
       "status": "ACTIVE_DEPENDENCY",
       "scope": "EN-11 전투 시험실 개발 반환 및 실측 증빙 · 미승인"

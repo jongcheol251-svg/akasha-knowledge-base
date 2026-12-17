@@ -1,0 +1,31 @@
+{
+ "version": "159.0.4402.55",
+ "race": [
+  "세대 충돌 · 다른 탭의 저장을 보존했습니다.",
+  {
+   "ack": true,
+   "size": 3583,
+   "quality": true,
+   "token": "985c59cf-2033-4950-93b3-34e01d2044fc",
+   "generation": 1
+  }
+ ],
+ "restore": {
+  "equal": true,
+  "stale": true,
+  "verified": {
+   "ack": false,
+   "size": 3645,
+   "quality": true,
+   "token": "e58ddbc5-6b8e-4319-823d-dd7c62d55ad3",
+   "generation": 2
+  },
+  "quota": "QuotaExceededError",
+  "preserved": true,
+  "previous": true
+ },
+ "deleted": "세대 충돌 · 다른 탭의 저장을 보존했습니다.",
+ "outside": "세대 충돌 · 다른 탭의 저장을 보존했습니다.",
+ "before": 1,
+ "after": 2
+}

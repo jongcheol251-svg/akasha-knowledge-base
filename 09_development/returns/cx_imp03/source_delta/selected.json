@@ -1,0 +1,199 @@
+[
+ {
+  "ordinal": 241,
+  "title": "EN11 VX04 mandatory choice restore and duplicate rejection",
+  "body": {
+   "source_path": "tests/en11.test.cjs",
+   "line_start": 105,
+   "line_end": 105,
+   "sha256": "9fbf09e3a327df122eb8c2c3f11264b80ca3d401ca0488c5e7e9d8006892e17a",
+   "blob_if_known": "d79379135e8e7fbaa5647dd7b4d165eb783115d9",
+   "commit_if_known": null,
+   "declaration": "test('EN11 VX04 mandatory choice restore and duplicate rejection',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    106,
+    108,
+    109,
+    111
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 385,
+  "title": "CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection",
+  "body": {
+   "source_path": "tests/reboot04-cci03.test.cjs",
+   "line_start": 332,
+   "line_end": 332,
+   "sha256": "4784b8f1369e4b65fec14f11ded644df514bc3cca8cb9efecfcc28f98d9f8ff4",
+   "blob_if_known": "40ed429547349db0971eba69708bd5085349a128",
+   "commit_if_known": null,
+   "declaration": "interaction('CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    337,
+    340,
+    341,
+    342,
+    344,
+    345,
+    347
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 386,
+  "title": "CCI03 live Louis charge budget, distinct request and stale response on reopened choice",
+  "body": {
+   "source_path": "tests/reboot04-cci03.test.cjs",
+   "line_start": 351,
+   "line_end": 351,
+   "sha256": "4784b8f1369e4b65fec14f11ded644df514bc3cca8cb9efecfcc28f98d9f8ff4",
+   "blob_if_known": "40ed429547349db0971eba69708bd5085349a128",
+   "commit_if_known": null,
+   "declaration": "interaction('CCI03 live Louis charge budget, distinct request and stale response on reopened choice',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    355,
+    359,
+    360,
+    362
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 412,
+  "title": "P13 opening choice skips and replaces one exact card after save",
+  "body": {
+   "source_path": "tests/reboot04-cci05.test.cjs",
+   "line_start": 69,
+   "line_end": 69,
+   "sha256": "e06a87444e2281fd468d84ef7395aa457eb22d381b8cd8f40d98bf74d18ce4f8",
+   "blob_if_known": "371b6df18ea66c41a2d38fab4866539efa7c2af6",
+   "commit_if_known": null,
+   "declaration": "track('P13 opening choice skips and replaces one exact card after save',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    71,
+    74,
+    75,
+    77,
+    78,
+    80,
+    81,
+    82,
+    83,
+    84
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 628,
+  "title": "W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent",
+  "body": {
+   "source_path": "tests/reboot04.test.cjs",
+   "line_start": 49,
+   "line_end": 49,
+   "sha256": "d526878d53eaf5eb74617340d36f84dce7bb6ead919a76a602efedecad4984ca",
+   "blob_if_known": "9287a3858bf1d4d0ee8e7b52001049174f0e09b8",
+   "commit_if_known": null,
+   "declaration": "test('W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    56,
+    57,
+    59,
+    60,
+    61,
+    63,
+    64
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 629,
+  "title": "W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection",
+  "body": {
+   "source_path": "tests/reboot04.test.cjs",
+   "line_start": 66,
+   "line_end": 66,
+   "sha256": "d526878d53eaf5eb74617340d36f84dce7bb6ead919a76a602efedecad4984ca",
+   "blob_if_known": "9287a3858bf1d4d0ee8e7b52001049174f0e09b8",
+   "commit_if_known": null,
+   "declaration": "test('W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    80,
+    82,
+    83,
+    84
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 630,
+  "title": "W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text",
+  "body": {
+   "source_path": "tests/reboot04.test.cjs",
+   "line_start": 86,
+   "line_end": 86,
+   "sha256": "d526878d53eaf5eb74617340d36f84dce7bb6ead919a76a602efedecad4984ca",
+   "blob_if_known": "9287a3858bf1d4d0ee8e7b52001049174f0e09b8",
+   "commit_if_known": null,
+   "declaration": "test('W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    93,
+    94,
+    95
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ },
+ {
+  "ordinal": 641,
+  "title": "W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response",
+  "body": {
+   "source_path": "tests/reboot04.test.cjs",
+   "line_start": 264,
+   "line_end": 264,
+   "sha256": "d526878d53eaf5eb74617340d36f84dce7bb6ead919a76a602efedecad4984ca",
+   "blob_if_known": "9287a3858bf1d4d0ee8e7b52001049174f0e09b8",
+   "commit_if_known": null,
+   "declaration": "test('W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response',()=>{",
+   "kind": "EXACT_TITLE",
+   "assertion_candidates": [
+    272,
+    273,
+    275,
+    278,
+    280,
+    281,
+    282,
+    283,
+    284
+   ]
+  },
+  "runtime": "NOT_RUN",
+  "actual": null
+ }
+]

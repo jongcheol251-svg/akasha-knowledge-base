@@ -1,0 +1,94 @@
+{
+ "s15-mode": {
+  "used": 29,
+  "after": 31,
+  "reply": "split",
+  "same": true
+ },
+ "s15-target": {
+  "used": 31,
+  "after": 33,
+  "reply": "probe-agent-1",
+  "same": true
+ },
+ "s15-second": {
+  "used": 33,
+  "after": 53,
+  "reply": "probe-agent-2",
+  "same": true
+ },
+ "omen": {
+  "used": 20,
+  "after": 36,
+  "reply": "C11",
+  "same": true
+ },
+ "replay": true,
+ "OP11": true,
+ "m02": {
+  "used": 5,
+  "after": 12,
+  "reply": "probe-agent-2-card-0",
+  "same": true
+ },
+ "m04": {
+  "used": 12,
+  "after": 28,
+  "reply": "probe-agent-2-card-0",
+  "same": true
+ },
+ "louis-charge": {
+  "used": 28,
+  "after": 33,
+  "reply": "combat",
+  "same": true
+ },
+ "p13": {
+  "used": 33,
+  "after": 39,
+  "reply": "probe-agent-2-card-0",
+  "same": true
+ },
+ "m03": {
+  "used": 4,
+  "after": 17,
+  "reply": "confirm",
+  "same": true
+ },
+ "p23": {
+  "used": 17,
+  "after": 57,
+  "reply": "probe-agent-2-card-6",
+  "same": true
+ },
+ "n04": {
+  "used": 5,
+  "after": 26,
+  "reply": "breach",
+  "same": true
+ },
+ "q01": {
+  "used": 48,
+  "after": 54,
+  "reply": "bleed",
+  "same": true
+ },
+ "h01": {
+  "used": 8,
+  "after": 13,
+  "reply": "probe-agent-1",
+  "same": true
+ },
+ "n03": {
+  "used": 8,
+  "after": 14,
+  "reply": "probe-agent-2-card-3",
+  "same": true
+ },
+ "relic-s06": {
+  "used": 2,
+  "after": 4,
+  "reply": "deck-owner",
+  "same": true
+ }
+}

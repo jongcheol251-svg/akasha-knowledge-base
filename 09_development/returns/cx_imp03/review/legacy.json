@@ -1,0 +1,117 @@
+{
+  "node": "v24.22.3",
+  "results": [
+    {
+      "ordinal": 241,
+      "title": "EN11 VX04 mandatory choice restore and duplicate rejection",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=EN11 VX04 mandatory choice restore and duplicate rejection",
+        "tests/en11.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: EN11 VX04 mandatory choice restore and duplicate rejection\nok 1 - EN11 VX04 mandatory choice restore and duplicate rejection\n  ---\n  duration_ms: 36.1897\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 197.1514\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 385,
+      "title": "CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection",
+        "tests/reboot04-cci03.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection\nok 1 - CCI03-CH06-08 two diagnostic pauses, persisted budget and stale choice rejection\n  ---\n  duration_ms: 29.9728\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 188.6881\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 386,
+      "title": "CCI03 live Louis charge budget, distinct request and stale response on reopened choice",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=CCI03 live Louis charge budget, distinct request and stale response on reopened choice",
+        "tests/reboot04-cci03.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: CCI03 live Louis charge budget, distinct request and stale response on reopened choice\nok 1 - CCI03 live Louis charge budget, distinct request and stale response on reopened choice\n  ---\n  duration_ms: 32.7805\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 176.4457\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 412,
+      "title": "P13 opening choice skips and replaces one exact card after save",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=P13 opening choice skips and replaces one exact card after save",
+        "tests/reboot04-cci05.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: P13 opening choice skips and replaces one exact card after save\nok 1 - P13 opening choice skips and replaces one exact card after save\n  ---\n  duration_ms: 24.9002\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 159.1724\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 628,
+      "title": "W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent",
+        "tests/reboot04.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent\nok 1 - W03/G7-T04/05 required response restores with accumulated 4096 and preserves committed parent\n  ---\n  duration_ms: 2.0605\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 111.5683\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 629,
+      "title": "W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection",
+        "tests/reboot04.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection\nok 1 - W10/G7-T02 11 isolated slots, no automatic overwrite on manual load, stale/quota protection\n  ---\n  duration_ms: 29.6414\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 144.0297\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 630,
+      "title": "W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text",
+        "tests/reboot04.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text\nok 1 - W10/G7-T10 A-option 131071, 131072, 131073 UTF-8 bytes with multibyte text\n  ---\n  duration_ms: 16.804\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 141.2876\n",
+      "stderr": ""
+    },
+    {
+      "ordinal": 641,
+      "title": "W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response",
+      "status": "PASS",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response",
+        "tests/reboot04.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "TAP version 13\n# Subtest: W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response\nok 1 - W03/W05 actual S05/S06 command port commits a 0-card deck, restores a mandatory choice and rejects stale response\n  ---\n  duration_ms: 17.3535\n  type: 'test'\n  ...\n1..1\n# tests 1\n# suites 0\n# pass 1\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 159.8848\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -25,3 +25,10 @@
 PR #20 일반 병합 7bd32ae로 EN-11 기술 자료를 인수했다. 기존 전술 단말기에서 연구 전투를 실행한다. [착수 지시](09_development/checkpoint/REBOOT_04_I_IMPLEMENTATION_DIRECTIVE_V01.md) · [통합 검수](09_development/returns/reboot04_i_combat_integration/REBOOT_04_INTEGRATION_REPORT.md) · [재개](09_development/returns/reboot04_i_combat_integration/REBOOT_04_RESUME_CHECKPOINT.md).
 
 I0 PASS, I1~I6 PARTIAL. W01·W09 기존 PASS 유지, 이번 서체 검사는 일부다. W02~W08·W10 및 EN-11 PARTIAL, W11 BLOCKED. D01~16 미결. 정식 배치·출시·후속 개발 미승인.
+
+
+## CX-IMP-03 · 04-I 후속 개발 검토
+
+[세 카드셋 통합 기준선 후보](09_development/returns/cx_imp03/README.md) · [회귀 결과](09_development/returns/cx_imp03/FINAL.md) · [후속 7개 카드셋 지침](09_development/returns/cx_imp03/GUIDE.md) · [공통 기술 부채](09_development/returns/cx_imp03/DEBT.md)
+
+PR #21 기반의 별도 검토 분기다. 공통 UI 33건 통과. 정식 항행·배포와 병합은 보류하며 W11 및 역사 저장 실패를 유지한다.

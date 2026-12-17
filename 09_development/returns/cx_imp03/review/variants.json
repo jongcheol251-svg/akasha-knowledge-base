@@ -1,0 +1,1452 @@
+[
+ {
+  "id": "cx2-risha-c01-face-base",
+  "result": "played",
+  "bytes": 17550,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c01-face-upgraded",
+  "result": "played",
+  "bytes": 17554,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c02-face-base",
+  "result": "played",
+  "bytes": 16691,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c02-face-upgraded",
+  "result": "played",
+  "bytes": 16695,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c03-face-base",
+  "result": "played",
+  "bytes": 17730,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c03-face-upgraded",
+  "result": "played",
+  "bytes": 17734,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c04-face-base",
+  "result": "played",
+  "bytes": 17938,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c04-face-upgraded",
+  "result": "played",
+  "bytes": 17954,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c05-face-base",
+  "result": "played",
+  "bytes": 18150,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c05-face-upgraded",
+  "result": "played",
+  "bytes": 18154,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c06-face-base",
+  "result": "played",
+  "bytes": 17239,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c06-face-upgraded",
+  "result": "played",
+  "bytes": 17613,
+  "cost": 8
+ },
+ {
+  "id": "cx2-risha-c07-face-base",
+  "result": "played",
+  "bytes": 17256,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c07-face-upgraded",
+  "result": "played",
+  "bytes": 17260,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c08-face-base",
+  "result": "played",
+  "bytes": 16752,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c08-face-upgraded",
+  "result": "played",
+  "bytes": 17136,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c09-face-base",
+  "result": "played",
+  "bytes": 16631,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c09-face-upgraded",
+  "result": "played",
+  "bytes": 16635,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c10-face-base",
+  "result": "played",
+  "bytes": 18147,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c10-face-upgraded",
+  "result": "played",
+  "bytes": 18150,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c11-face-base",
+  "result": "played",
+  "bytes": 16625,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c11-face-upgraded",
+  "result": "played",
+  "bytes": 16629,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c12-face-base",
+  "result": "played",
+  "bytes": 17550,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c12-face-upgraded",
+  "result": "played",
+  "bytes": 17566,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c13-face-base",
+  "result": "played",
+  "bytes": 18151,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c13-face-upgraded",
+  "result": "played",
+  "bytes": 18167,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c14-face-base",
+  "result": "played",
+  "bytes": 18618,
+  "cost": 17
+ },
+ {
+  "id": "cx2-risha-c14-face-upgraded",
+  "result": "played",
+  "bytes": 18622,
+  "cost": 17
+ },
+ {
+  "id": "cx2-risha-c15-face-base",
+  "result": "played",
+  "bytes": 17550,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c15-face-upgraded",
+  "result": "played",
+  "bytes": 17566,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c16-face-base",
+  "result": "played",
+  "bytes": 16887,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c16-face-upgraded",
+  "result": "played",
+  "bytes": 16891,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c17-face-base",
+  "result": "played",
+  "bytes": 17163,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c17-face-upgraded",
+  "result": "played",
+  "bytes": 17167,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c18-face-base",
+  "result": "played",
+  "bytes": 17101,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c18-face-upgraded",
+  "result": "played",
+  "bytes": 17105,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c19-face-base",
+  "result": "played",
+  "bytes": 18255,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c19-face-upgraded",
+  "result": "played",
+  "bytes": 18259,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c20-face-base",
+  "result": "played",
+  "bytes": 17112,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c20-face-upgraded",
+  "result": "played",
+  "bytes": 17116,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c21-face-base",
+  "result": "played",
+  "bytes": 17945,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c21-face-upgraded",
+  "result": "played",
+  "bytes": 17961,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c22-face-base",
+  "result": "played",
+  "bytes": 16917,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c22-face-upgraded",
+  "result": "played",
+  "bytes": 16921,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c23-face-base",
+  "result": "played",
+  "bytes": 17120,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c23-face-upgraded",
+  "result": "played",
+  "bytes": 17124,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c24-face-base",
+  "result": "played",
+  "bytes": 16893,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c24-face-upgraded",
+  "result": "played",
+  "bytes": 16897,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c25-face-base",
+  "result": "played",
+  "bytes": 17550,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c25-face-upgraded",
+  "result": "played",
+  "bytes": 17554,
+  "cost": 11
+ },
+ {
+  "id": "cx2-risha-c26-face-base",
+  "result": "played",
+  "bytes": 17942,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c26-face-upgraded",
+  "result": "played",
+  "bytes": 17945,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c27-face-base",
+  "result": "played",
+  "bytes": 17071,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c27-face-upgraded",
+  "result": "played",
+  "bytes": 17444,
+  "cost": 8
+ },
+ {
+  "id": "cx2-risha-c28-face-base",
+  "result": "played",
+  "bytes": 17702,
+  "cost": 9
+ },
+ {
+  "id": "cx2-risha-c28-face-upgraded",
+  "result": "played",
+  "bytes": 17706,
+  "cost": 9
+ },
+ {
+  "id": "cx2-risha-c29-face-base",
+  "result": "played",
+  "bytes": 18378,
+  "cost": 16
+ },
+ {
+  "id": "cx2-risha-c29-face-upgraded",
+  "result": "played",
+  "bytes": 18381,
+  "cost": 16
+ },
+ {
+  "id": "cx2-risha-c30-face-base",
+  "result": "played",
+  "bytes": 16691,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c30-face-upgraded",
+  "result": "played",
+  "bytes": 16695,
+  "cost": 6
+ },
+ {
+  "id": "cx2-risha-c31-face-base",
+  "result": "played",
+  "bytes": 18169,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c31-face-upgraded",
+  "result": "played",
+  "bytes": 18185,
+  "cost": 13
+ },
+ {
+  "id": "cx2-risha-c32-face-base",
+  "result": "played",
+  "bytes": 16919,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c32-face-upgraded",
+  "result": "played",
+  "bytes": 16911,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c33-face-base",
+  "result": "played",
+  "bytes": 16907,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c33-face-upgraded",
+  "result": "played",
+  "bytes": 16911,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c34-face-base",
+  "result": "played",
+  "bytes": 16563,
+  "cost": 5
+ },
+ {
+  "id": "cx2-risha-c34-face-upgraded",
+  "result": "played",
+  "bytes": 16567,
+  "cost": 5
+ },
+ {
+  "id": "cx2-risha-c35-face-base",
+  "result": "played",
+  "bytes": 16563,
+  "cost": 5
+ },
+ {
+  "id": "cx2-risha-c35-face-upgraded",
+  "result": "played",
+  "bytes": 16567,
+  "cost": 5
+ },
+ {
+  "id": "cx2-risha-c36-face-base",
+  "result": "played",
+  "bytes": 16564,
+  "cost": 5
+ },
+ {
+  "id": "cx2-risha-c36-face-upgraded",
+  "result": "played",
+  "bytes": 16567,
+  "cost": 5
+ },
+ {
+  "id": "cx2-risha-c37-face-base",
+  "result": "played",
+  "bytes": 17066,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c37-face-upgraded",
+  "result": "played",
+  "bytes": 17070,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c38-face-base",
+  "result": "played",
+  "bytes": 18912,
+  "cost": 20
+ },
+ {
+  "id": "cx2-risha-c38-face-upgraded",
+  "result": "played",
+  "bytes": 18916,
+  "cost": 20
+ },
+ {
+  "id": "cx2-risha-c39-face-base",
+  "result": "played",
+  "bytes": 17175,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c39-face-upgraded",
+  "result": "played",
+  "bytes": 17179,
+  "cost": 7
+ },
+ {
+  "id": "cx2-risha-c40-face-base",
+  "result": "played",
+  "bytes": 17777,
+  "cost": 12
+ },
+ {
+  "id": "cx2-risha-c40-face-upgraded",
+  "result": "played",
+  "bytes": 17780,
+  "cost": 12
+ },
+ {
+  "id": "cx2-louis-c01-face-base",
+  "result": "played",
+  "bytes": 18128,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c01-face-upgraded",
+  "result": "played",
+  "bytes": 18144,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c02-face-base",
+  "result": "played",
+  "bytes": 16651,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c02-face-upgraded",
+  "result": "played",
+  "bytes": 16655,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c03-face-base",
+  "result": "played",
+  "bytes": 16589,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c03-face-upgraded",
+  "result": "played",
+  "bytes": 16593,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c04-face-base",
+  "result": "played",
+  "bytes": 18983,
+  "cost": 19
+ },
+ {
+  "id": "cx2-louis-c04-face-upgraded",
+  "result": "played",
+  "bytes": 18987,
+  "cost": 19
+ },
+ {
+  "id": "cx2-louis-c05-face-base",
+  "result": "played",
+  "bytes": 16404,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c05-face-upgraded",
+  "result": "played",
+  "bytes": 16408,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c06-face-base",
+  "result": "played",
+  "bytes": 16388,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c06-face-upgraded",
+  "result": "played",
+  "bytes": 16392,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c07-face-base",
+  "result": "played",
+  "bytes": 16664,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c07-face-upgraded",
+  "result": "played",
+  "bytes": 16668,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c08-face-base",
+  "result": "played",
+  "bytes": 16589,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c08-face-upgraded",
+  "result": "played",
+  "bytes": 16593,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c09-face-base",
+  "result": "played",
+  "bytes": 16676,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c09-face-upgraded",
+  "result": "played",
+  "bytes": 16680,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c10-face-base",
+  "result": "played",
+  "bytes": 16466,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c10-face-upgraded",
+  "result": "played",
+  "bytes": 16470,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c11-face-base",
+  "result": "played",
+  "bytes": 16600,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c11-face-upgraded",
+  "result": "played",
+  "bytes": 16604,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c12-face-base",
+  "result": "played",
+  "bytes": 17863,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c12-face-upgraded",
+  "result": "played",
+  "bytes": 17867,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c13-face-base",
+  "result": "played",
+  "bytes": 17720,
+  "cost": 12
+ },
+ {
+  "id": "cx2-louis-c13-face-upgraded",
+  "result": "played",
+  "bytes": 17736,
+  "cost": 12
+ },
+ {
+  "id": "cx2-louis-c14-face-base",
+  "result": "played",
+  "bytes": 19154,
+  "cost": 21
+ },
+ {
+  "id": "cx2-louis-c14-face-upgraded",
+  "result": "played",
+  "bytes": 19164,
+  "cost": 21
+ },
+ {
+  "id": "cx2-louis-c15-face-base",
+  "result": "played",
+  "bytes": 18128,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c15-face-upgraded",
+  "result": "played",
+  "bytes": 18132,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c16-face-base",
+  "result": "played",
+  "bytes": 18576,
+  "cost": 17
+ },
+ {
+  "id": "cx2-louis-c16-face-upgraded",
+  "result": "played",
+  "bytes": 18580,
+  "cost": 17
+ },
+ {
+  "id": "cx2-louis-c17-face-base",
+  "result": "played",
+  "bytes": 19360,
+  "cost": 21
+ },
+ {
+  "id": "cx2-louis-c17-face-upgraded",
+  "result": "played",
+  "bytes": 19706,
+  "cost": 23
+ },
+ {
+  "id": "cx2-louis-c18-face-base",
+  "result": "played",
+  "bytes": 16523,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c18-face-upgraded",
+  "result": "played",
+  "bytes": 16527,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c19-face-base",
+  "result": "played",
+  "bytes": 16676,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c19-face-upgraded",
+  "result": "played",
+  "bytes": 16680,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c20-face-base",
+  "result": "played",
+  "bytes": 17928,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c20-face-upgraded",
+  "result": "played",
+  "bytes": 18274,
+  "cost": 15
+ },
+ {
+  "id": "cx2-louis-c21-face-base",
+  "result": "played",
+  "bytes": 20766,
+  "cost": 30
+ },
+ {
+  "id": "cx2-louis-c21-face-upgraded",
+  "result": "played",
+  "bytes": 20770,
+  "cost": 30
+ },
+ {
+  "id": "cx2-louis-c22-face-base",
+  "result": "played",
+  "bytes": 16801,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c22-face-upgraded",
+  "result": "played",
+  "bytes": 16805,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c23-face-base",
+  "result": "played",
+  "bytes": 18110,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c23-face-upgraded",
+  "result": "played",
+  "bytes": 18114,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c24-face-base",
+  "result": "played",
+  "bytes": 17069,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c24-face-upgraded",
+  "result": "played",
+  "bytes": 17073,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c25-face-base",
+  "result": "played",
+  "bytes": 17031,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c25-face-upgraded",
+  "result": "played",
+  "bytes": 17035,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c26-face-base",
+  "result": "played",
+  "bytes": 16943,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c26-face-upgraded",
+  "result": "played",
+  "bytes": 17189,
+  "cost": 8
+ },
+ {
+  "id": "cx2-louis-c27-face-base",
+  "result": "played",
+  "bytes": 16892,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c27-face-upgraded",
+  "result": "played",
+  "bytes": 17133,
+  "cost": 8
+ },
+ {
+  "id": "cx2-louis-c28-face-base",
+  "result": "played",
+  "bytes": 16676,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c28-face-upgraded",
+  "result": "played",
+  "bytes": 16680,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c29-face-base",
+  "result": "played",
+  "bytes": 17670,
+  "cost": 9
+ },
+ {
+  "id": "cx2-louis-c29-face-upgraded",
+  "result": "played",
+  "bytes": 17674,
+  "cost": 9
+ },
+ {
+  "id": "cx2-louis-c30-face-base",
+  "result": "played",
+  "bytes": 17537,
+  "cost": 10
+ },
+ {
+  "id": "cx2-louis-c30-face-upgraded",
+  "result": "played",
+  "bytes": 17541,
+  "cost": 10
+ },
+ {
+  "id": "cx2-louis-c31-face-base",
+  "result": "played",
+  "bytes": 17085,
+  "cost": 8
+ },
+ {
+  "id": "cx2-louis-c31-face-upgraded",
+  "result": "played",
+  "bytes": 17089,
+  "cost": 8
+ },
+ {
+  "id": "cx2-louis-c32-face-base",
+  "result": "played",
+  "bytes": 17702,
+  "cost": 11
+ },
+ {
+  "id": "cx2-louis-c32-face-upgraded",
+  "result": "played",
+  "bytes": 17943,
+  "cost": 12
+ },
+ {
+  "id": "cx2-louis-c33-face-base",
+  "result": "played",
+  "bytes": 17209,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c33-face-upgraded",
+  "result": "played",
+  "bytes": 17213,
+  "cost": 7
+ },
+ {
+  "id": "cx2-louis-c34-face-base",
+  "result": "played",
+  "bytes": 17185,
+  "cost": 8
+ },
+ {
+  "id": "cx2-louis-c34-face-upgraded",
+  "result": "played",
+  "bytes": 17189,
+  "cost": 8
+ },
+ {
+  "id": "cx2-louis-c35-face-base",
+  "result": "played",
+  "bytes": 18822,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c35-face-upgraded",
+  "result": "played",
+  "bytes": 18826,
+  "cost": 13
+ },
+ {
+  "id": "cx2-louis-c36-face-base",
+  "result": "played",
+  "bytes": 18548,
+  "cost": 17
+ },
+ {
+  "id": "cx2-louis-c36-face-upgraded",
+  "result": "played",
+  "bytes": 18552,
+  "cost": 17
+ },
+ {
+  "id": "cx2-louis-c37-face-base",
+  "result": "played",
+  "bytes": 16698,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c37-face-upgraded",
+  "result": "played",
+  "bytes": 16420,
+  "cost": 5
+ },
+ {
+  "id": "cx2-louis-c38-face-base",
+  "result": "played",
+  "bytes": 16694,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c38-face-upgraded",
+  "result": "played",
+  "bytes": 16698,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c39-face-base",
+  "result": "played",
+  "bytes": 16614,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c39-face-upgraded",
+  "result": "played",
+  "bytes": 16618,
+  "cost": 6
+ },
+ {
+  "id": "cx2-louis-c40-face-base",
+  "result": "played",
+  "bytes": 18860,
+  "cost": 18
+ },
+ {
+  "id": "cx2-louis-c40-face-upgraded",
+  "result": "played",
+  "bytes": 18864,
+  "cost": 18
+ },
+ {
+  "id": "cx2-baekha-c01-face-base",
+  "result": "played",
+  "bytes": 17500,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c01-face-upgraded",
+  "result": "played",
+  "bytes": 17504,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c02-face-base",
+  "result": "played",
+  "bytes": 16637,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c02-face-upgraded",
+  "result": "played",
+  "bytes": 16641,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c03-face-base",
+  "result": "played",
+  "bytes": 16167,
+  "cost": 4
+ },
+ {
+  "id": "cx2-baekha-c03-face-upgraded",
+  "result": "played",
+  "bytes": 16171,
+  "cost": 4
+ },
+ {
+  "id": "cx2-baekha-c04-face-base",
+  "result": "played",
+  "bytes": 18104,
+  "cost": 14
+ },
+ {
+  "id": "cx2-baekha-c04-face-upgraded",
+  "result": "played",
+  "bytes": 18120,
+  "cost": 14
+ },
+ {
+  "id": "cx2-baekha-c05-face-base",
+  "result": "played",
+  "bytes": 17399,
+  "cost": 9
+ },
+ {
+  "id": "cx2-baekha-c05-face-upgraded",
+  "result": "played",
+  "bytes": 17403,
+  "cost": 9
+ },
+ {
+  "id": "cx2-baekha-c06-face-base",
+  "result": "played",
+  "bytes": 17500,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c06-face-upgraded",
+  "result": "played",
+  "bytes": 17504,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c07-face-base",
+  "result": "played",
+  "bytes": 16637,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c07-face-upgraded",
+  "result": "played",
+  "bytes": 16641,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c08-face-base",
+  "result": "played",
+  "bytes": 16927,
+  "cost": 7
+ },
+ {
+  "id": "cx2-baekha-c08-face-upgraded",
+  "result": "played",
+  "bytes": 16931,
+  "cost": 7
+ },
+ {
+  "id": "cx2-baekha-c09-face-base",
+  "result": "played",
+  "bytes": 17011,
+  "cost": 7
+ },
+ {
+  "id": "cx2-baekha-c09-face-upgraded",
+  "result": "played",
+  "bytes": 17015,
+  "cost": 7
+ },
+ {
+  "id": "cx2-baekha-c10-face-base",
+  "result": "played",
+  "bytes": 17500,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c10-face-upgraded",
+  "result": "played",
+  "bytes": 17504,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c11-face-base",
+  "result": "played",
+  "bytes": 17904,
+  "cost": 13
+ },
+ {
+  "id": "cx2-baekha-c11-face-upgraded",
+  "result": "played",
+  "bytes": 18284,
+  "cost": 15
+ },
+ {
+  "id": "cx2-baekha-c12-face-base",
+  "result": "played",
+  "bytes": 17427,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c12-face-upgraded",
+  "result": "played",
+  "bytes": 17812,
+  "cost": 12
+ },
+ {
+  "id": "cx2-baekha-c13-face-base",
+  "result": "played",
+  "bytes": 17612,
+  "cost": 11
+ },
+ {
+  "id": "cx2-baekha-c13-face-upgraded",
+  "result": "played",
+  "bytes": 17994,
+  "cost": 13
+ },
+ {
+  "id": "cx2-baekha-c14-face-base",
+  "result": "played",
+  "bytes": 16663,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c14-face-upgraded",
+  "result": "played",
+  "bytes": 16667,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c15-face-base",
+  "result": "played",
+  "bytes": 16665,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c15-face-upgraded",
+  "result": "played",
+  "bytes": 16669,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c16-face-base",
+  "result": "played",
+  "bytes": 16367,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c16-face-upgraded",
+  "result": "played",
+  "bytes": 16371,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c17-face-base",
+  "result": "played",
+  "bytes": 17616,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c17-face-upgraded",
+  "result": "played",
+  "bytes": 17620,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c18-face-base",
+  "result": "played",
+  "bytes": 16665,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c18-face-upgraded",
+  "result": "played",
+  "bytes": 16669,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c19-face-base",
+  "result": "played",
+  "bytes": 16451,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c19-face-upgraded",
+  "result": "played",
+  "bytes": 16455,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c20-face-base",
+  "result": "played",
+  "bytes": 17576,
+  "cost": 9
+ },
+ {
+  "id": "cx2-baekha-c20-face-upgraded",
+  "result": "played",
+  "bytes": 17580,
+  "cost": 9
+ },
+ {
+  "id": "cx2-baekha-c21-face-base",
+  "result": "played",
+  "bytes": 17754,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c21-face-upgraded",
+  "result": "played",
+  "bytes": 17758,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c22-face-base",
+  "result": "played",
+  "bytes": 17754,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c22-face-upgraded",
+  "result": "played",
+  "bytes": 17764,
+  "cost": 10
+ },
+ {
+  "id": "cx2-baekha-c23-face-base",
+  "result": "played",
+  "bytes": 16451,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c23-face-upgraded",
+  "result": "played",
+  "bytes": 16171,
+  "cost": 4
+ },
+ {
+  "id": "cx2-baekha-c24-face-base",
+  "result": "played",
+  "bytes": 16451,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c24-face-upgraded",
+  "result": "played",
+  "bytes": 16455,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c25-face-base",
+  "result": "played",
+  "bytes": 16836,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c25-face-upgraded",
+  "result": "played",
+  "bytes": 16840,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c26-face-base",
+  "result": "played",
+  "bytes": 18757,
+  "cost": 18
+ },
+ {
+  "id": "cx2-baekha-c26-face-upgraded",
+  "result": "played",
+  "bytes": 18774,
+  "cost": 18
+ },
+ {
+  "id": "cx2-baekha-c27-face-base",
+  "result": "played",
+  "bytes": 18282,
+  "cost": 15
+ },
+ {
+  "id": "cx2-baekha-c27-face-upgraded",
+  "result": "played",
+  "bytes": 18676,
+  "cost": 17
+ },
+ {
+  "id": "cx2-baekha-c28-face-base",
+  "result": "played",
+  "bytes": 16451,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c28-face-upgraded",
+  "result": "played",
+  "bytes": 16455,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c29-face-base",
+  "result": "played",
+  "bytes": 16663,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c29-face-upgraded",
+  "result": "played",
+  "bytes": 16667,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c30-face-base",
+  "result": "played",
+  "bytes": 16661,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c30-face-upgraded",
+  "result": "played",
+  "bytes": 16665,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c31-face-base",
+  "result": "played",
+  "bytes": 16667,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c31-face-upgraded",
+  "result": "played",
+  "bytes": 16671,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c32-face-base",
+  "result": "played",
+  "bytes": 16667,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c32-face-upgraded",
+  "result": "played",
+  "bytes": 16671,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c33-face-base",
+  "result": "played",
+  "bytes": 16508,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c33-face-upgraded",
+  "result": "played",
+  "bytes": 16512,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c34-face-base",
+  "result": "played",
+  "bytes": 16663,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c34-face-upgraded",
+  "result": "played",
+  "bytes": 16667,
+  "cost": 6
+ },
+ {
+  "id": "cx2-baekha-c35-face-base",
+  "result": "played",
+  "bytes": 19157,
+  "cost": 21
+ },
+ {
+  "id": "cx2-baekha-c35-face-upgraded",
+  "result": "played",
+  "bytes": 19161,
+  "cost": 21
+ },
+ {
+  "id": "cx2-baekha-c36-face-base",
+  "result": "played",
+  "bytes": 16508,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c36-face-upgraded",
+  "result": "played",
+  "bytes": 16512,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c37-face-base",
+  "result": "played",
+  "bytes": 16508,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c37-face-upgraded",
+  "result": "played",
+  "bytes": 16512,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c38-face-base",
+  "result": "played",
+  "bytes": 16508,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c38-face-upgraded",
+  "result": "played",
+  "bytes": 16512,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c39-face-base",
+  "result": "played",
+  "bytes": 16451,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c39-face-upgraded",
+  "result": "played",
+  "bytes": 16455,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c40-face-base",
+  "result": "played",
+  "bytes": 16508,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-c40-face-upgraded",
+  "result": "played",
+  "bytes": 16512,
+  "cost": 5
+ },
+ {
+  "id": "cx2-baekha-g01-face-generated",
+  "result": "played",
+  "bytes": 19949,
+  "cost": 10
+ },
+ {
+  "id": "cx2-louis-g01-face-generated",
+  "result": "generated"
+ }
+]

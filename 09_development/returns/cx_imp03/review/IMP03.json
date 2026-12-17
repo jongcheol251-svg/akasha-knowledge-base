@@ -1,0 +1,13 @@
+{
+  "definitions": 122,
+  "variants": 242,
+  "uniqueIds": 608,
+  "activeImages": 122,
+  "passives": 12,
+  "relics": 9,
+  "prior": "far-light-reboot04-dev-v1",
+  "current": "far-light-reboot04-cx-v2",
+  "legacyRejected": true,
+  "html": "be487c3099475ae98c78604b61cd4ccf74f7bdbeb10a23f061e9935d257e866b",
+  "source": "8194db0dd9b7b7a22bbed6329e510dc41fa22ef0a9a99d8c6a123cdc6e5d5728"
+}

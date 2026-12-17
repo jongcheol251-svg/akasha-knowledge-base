@@ -277,7 +277,7 @@
 - [tools/kb_relic_assets.py](<tools/kb_relic_assets.py>) — 유물 자산 검증 도구
 - [tools/kb_validate.py](<tools/kb_validate.py>) — kb_validate
 
-## ACTIVE_DEPENDENCY (559)
+## ACTIVE_DEPENDENCY (623)
 
 - [02_characters/CHARACTER_BIBLE_REDACTED.md](<02_characters/CHARACTER_BIBLE_REDACTED.md>) — > 개인정보 제거 열람본 · KB-915391c8276355ab · 원문 순서와 판본을 유지했다.
 - [02_characters/COMBAT_DESIGN.md](<02_characters/COMBAT_DESIGN.md>) — 초기 동료 전열 설계 — 최신 승인 인덱스 (v1.1)
@@ -571,6 +571,70 @@
 - [09_development/history/reboot04_g3_closeout/CHECKPOINT_FINAL_APPROVED.md](<09_development/history/reboot04_g3_closeout/CHECKPOINT_FINAL_APPROVED.md>) — CHECKPOINT_FINAL_APPROVED.md
 - [09_development/history/reboot04_g3_closeout/SHA256SUMS_FINAL_APPROVED.txt](<09_development/history/reboot04_g3_closeout/SHA256SUMS_FINAL_APPROVED.txt>) — SHA256SUMS_FINAL_APPROVED.txt
 - [09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md](<09_development/returns/REBOOT_04_C_CARD_ASSET_CLOSEOUT_REPORT_V12.md>) — REBOOT 04-C 카드 자산 감사 마감 v1.2
+- [09_development/returns/cx_imp03/DEBT.md](<09_development/returns/cx_imp03/DEBT.md>) — DEBT.md
+- [09_development/returns/cx_imp03/FINAL.md](<09_development/returns/cx_imp03/FINAL.md>) — FINAL.md
+- [09_development/returns/cx_imp03/GUIDE.md](<09_development/returns/cx_imp03/GUIDE.md>) — GUIDE.md
+- [09_development/returns/cx_imp03/README.md](<09_development/returns/cx_imp03/README.md>) — README.md
+- [09_development/returns/cx_imp03/review/BASE.sha256](<09_development/returns/cx_imp03/review/BASE.sha256>) — BASE.sha256
+- [09_development/returns/cx_imp03/review/CHECKSUMS.json](<09_development/returns/cx_imp03/review/CHECKSUMS.json>) — CHECKSUMS.json
+- [09_development/returns/cx_imp03/review/FIXES_AND_DIFF.md](<09_development/returns/cx_imp03/review/FIXES_AND_DIFF.md>) — FIXES_AND_DIFF.md
+- [09_development/returns/cx_imp03/review/GUIDE.md](<09_development/returns/cx_imp03/review/GUIDE.md>) — GUIDE.md
+- [09_development/returns/cx_imp03/review/IMP03.json](<09_development/returns/cx_imp03/review/IMP03.json>) — IMP03.json
+- [09_development/returns/cx_imp03/review/REPORT.md](<09_development/returns/cx_imp03/review/REPORT.md>) — REPORT.md
+- [09_development/returns/cx_imp03/review/SAVE_AND_GROWTH.md](<09_development/returns/cx_imp03/review/SAVE_AND_GROWTH.md>) — SAVE_AND_GROWTH.md
+- [09_development/returns/cx_imp03/review/TEST_RESULTS.json](<09_development/returns/cx_imp03/review/TEST_RESULTS.json>) — TEST_RESULTS.json
+- [09_development/returns/cx_imp03/review/UI.txt](<09_development/returns/cx_imp03/review/UI.txt>) — UI.txt
+- [09_development/returns/cx_imp03/review/branches.json](<09_development/returns/cx_imp03/review/branches.json>) — branches.json
+- [09_development/returns/cx_imp03/review/clauses.json](<09_development/returns/cx_imp03/review/clauses.json>) — clauses.json
+- [09_development/returns/cx_imp03/review/contracts.json](<09_development/returns/cx_imp03/review/contracts.json>) — contracts.json
+- [09_development/returns/cx_imp03/review/growth.json](<09_development/returns/cx_imp03/review/growth.json>) — growth.json
+- [09_development/returns/cx_imp03/review/legacy.json](<09_development/returns/cx_imp03/review/legacy.json>) — legacy.json
+- [09_development/returns/cx_imp03/review/map.json](<09_development/returns/cx_imp03/review/map.json>) — map.json
+- [09_development/returns/cx_imp03/review/runs.json](<09_development/returns/cx_imp03/review/runs.json>) — runs.json
+- [09_development/returns/cx_imp03/review/safety.json](<09_development/returns/cx_imp03/review/safety.json>) — safety.json
+- [09_development/returns/cx_imp03/review/save.json](<09_development/returns/cx_imp03/review/save.json>) — save.json
+- [09_development/returns/cx_imp03/review/size.json](<09_development/returns/cx_imp03/review/size.json>) — size.json
+- [09_development/returns/cx_imp03/review/story.txt](<09_development/returns/cx_imp03/review/story.txt>) — story.txt
+- [09_development/returns/cx_imp03/review/variants.json](<09_development/returns/cx_imp03/review/variants.json>) — variants.json
+- [09_development/returns/cx_imp03/source_delta/BUILD.md](<09_development/returns/cx_imp03/source_delta/BUILD.md>) — BUILD.md
+- [09_development/returns/cx_imp03/source_delta/branches.cjs](<09_development/returns/cx_imp03/source_delta/branches.cjs>) — branches.cjs
+- [09_development/returns/cx_imp03/source_delta/build.cjs](<09_development/returns/cx_imp03/source_delta/build.cjs>) — build.cjs
+- [09_development/returns/cx_imp03/source_delta/clauses.cjs](<09_development/returns/cx_imp03/source_delta/clauses.cjs>) — clauses.cjs
+- [09_development/returns/cx_imp03/source_delta/contracts.cjs](<09_development/returns/cx_imp03/source_delta/contracts.cjs>) — contracts.cjs
+- [09_development/returns/cx_imp03/source_delta/cx/ASSET_INTEGRITY.json](<09_development/returns/cx_imp03/source_delta/cx/ASSET_INTEGRITY.json>) — ASSET_INTEGRITY.json
+- [09_development/returns/cx_imp03/source_delta/cx/catalog.json](<09_development/returns/cx_imp03/source_delta/cx/catalog.json>) — catalog.json
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-app.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-app.js>) — reboot04-app.js
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-battle.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-battle.js>) — reboot04-battle.js
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-engine.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-engine.js>) — reboot04-engine.js
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-frontline.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-frontline.js>) — reboot04-frontline.js
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-relics.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-relics.js>) — reboot04-relics.js
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-transaction.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-transaction.js>) — reboot04-transaction.js
+- [09_development/returns/cx_imp03/source_delta/cx/reboot04-ui.js](<09_development/returns/cx_imp03/source_delta/cx/reboot04-ui.js>) — reboot04-ui.js
+- [09_development/returns/cx_imp03/source_delta/cx/registry.js](<09_development/returns/cx_imp03/source_delta/cx/registry.js>) — registry.js
+- [09_development/returns/cx_imp03/source_delta/cx/runtime.js](<09_development/returns/cx_imp03/source_delta/cx/runtime.js>) — runtime.js
+- [09_development/returns/cx_imp03/source_delta/cx/slots.js](<09_development/returns/cx_imp03/source_delta/cx/slots.js>) — slots.js
+- [09_development/returns/cx_imp03/source_delta/cx/store.js](<09_development/returns/cx_imp03/source_delta/cx/store.js>) — store.js
+- [09_development/returns/cx_imp03/source_delta/growth.cjs](<09_development/returns/cx_imp03/source_delta/growth.cjs>) — growth.cjs
+- [09_development/returns/cx_imp03/source_delta/integrate.cjs](<09_development/returns/cx_imp03/source_delta/integrate.cjs>) — integrate.cjs
+- [09_development/returns/cx_imp03/source_delta/legacy.cjs](<09_development/returns/cx_imp03/source_delta/legacy.cjs>) — legacy.cjs
+- [09_development/returns/cx_imp03/source_delta/map.cjs](<09_development/returns/cx_imp03/source_delta/map.cjs>) — map.cjs
+- [09_development/returns/cx_imp03/source_delta/runs.cjs](<09_development/returns/cx_imp03/source_delta/runs.cjs>) — runs.cjs
+- [09_development/returns/cx_imp03/source_delta/safety.cjs](<09_development/returns/cx_imp03/source_delta/safety.cjs>) — safety.cjs
+- [09_development/returns/cx_imp03/source_delta/savecheck.cjs](<09_development/returns/cx_imp03/source_delta/savecheck.cjs>) — savecheck.cjs
+- [09_development/returns/cx_imp03/source_delta/selected.json](<09_development/returns/cx_imp03/source_delta/selected.json>) — selected.json
+- [09_development/returns/cx_imp03/source_delta/size.cjs](<09_development/returns/cx_imp03/source_delta/size.cjs>) — size.cjs
+- [09_development/returns/cx_imp03/source_delta/variants.cjs](<09_development/returns/cx_imp03/source_delta/variants.cjs>) — variants.cjs
+- [09_development/returns/cx_imp03/spec/ART_ID_JOIN_122_242.csv](<09_development/returns/cx_imp03/spec/ART_ID_JOIN_122_242.csv>) — ART_ID_JOIN_122_242.csv
+- [09_development/returns/cx_imp03/spec/BAEKHA_V05_CX_COMBAT_TECH_SPEC.md](<09_development/returns/cx_imp03/spec/BAEKHA_V05_CX_COMBAT_TECH_SPEC.md>) — BAEKHA_V05_CX_COMBAT_TECH_SPEC.md
+- [09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md](<09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md>) — CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md
+- [09_development/returns/cx_imp03/spec/CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md](<09_development/returns/cx_imp03/spec/CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md>) — CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md
+- [09_development/returns/cx_imp03/spec/CX-INT_FINAL_TECH_SPEC_v1.0.md](<09_development/returns/cx_imp03/spec/CX-INT_FINAL_TECH_SPEC_v1.0.md>) — CX-INT_FINAL_TECH_SPEC_v1.0.md
+- [09_development/returns/cx_imp03/spec/CX-LO-08_independent_feedback_spec_v0.1(1).md](<09_development/returns/cx_imp03/spec/CX-LO-08_independent_feedback_spec_v0.1(1).md>) — CX-LO-08_independent_feedback_spec_v0.1(1).md
+- [09_development/returns/cx_imp03/spec/CX-LO_Louis_v0.6_technical_spec.md](<09_development/returns/cx_imp03/spec/CX-LO_Louis_v0.6_technical_spec.md>) — CX-LO_Louis_v0.6_technical_spec.md
+- [09_development/returns/cx_imp03/spec/CX-RI-08_final_design_v1.0.md](<09_development/returns/cx_imp03/spec/CX-RI-08_final_design_v1.0.md>) — CX-RI-08_final_design_v1.0.md
+- [09_development/returns/cx_imp03/spec/CX_ID_REGISTRY_DESIGN.json](<09_development/returns/cx_imp03/spec/CX_ID_REGISTRY_DESIGN.json>) — CX_ID_REGISTRY_DESIGN.json
+- [09_development/returns/cx_imp03/spec/TECH05_FINAL.md](<09_development/returns/cx_imp03/spec/TECH05_FINAL.md>) — TECH05_FINAL.md
+- [09_development/returns/cx_imp03/verify.cjs](<09_development/returns/cx_imp03/verify.cjs>) — verify.cjs
 - [09_development/returns/en11_combat_integration/BASELINE.tap](<09_development/returns/en11_combat_integration/BASELINE.tap>) — BASELINE.tap
 - [09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv](<09_development/returns/en11_combat_integration/EN11_ASSET_MAPPING.csv>) — EN11_ASSET_MAPPING.csv
 - [09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md](<09_development/returns/en11_combat_integration/EN11_ASSET_QC_REPORT.md>) — EN11_ASSET_QC_REPORT.md
