@@ -1,5 +1,5 @@
 {
-  "source_commit": "befbc424ddd8488d1fb66386ff51ea2040f71e25",
+  "source_commit": "e97cfbf0598bebe8bf5bdfe94f21bae8f87be852",
   "previous_approved_profile_commit": "e3fc39963a249f8227ccb4ce7037c757da9e46f7",
   "source_selectors": {
     "07_approvals/CONSISTENCY": "07_approvals/REBOOT_04_CONSISTENCY_AUDIT_APPROVED_V01.md",
@@ -840,7 +840,7 @@
     "09_development/returns/cx_imp03/source_delta/variants.cjs": "af757b220772c51cc2c866ca258de65f0a5da62d",
     "09_development/returns/cx_imp03/spec/ART_ID_JOIN_122_242.csv": "e58dc1a8c8b70a71675662254d5b715262277e7d",
     "09_development/returns/cx_imp03/spec/BAEKHA_V05_CX_COMBAT_TECH_SPEC.md": "0c408a6800a18b3db08badb4148ef84765fd234c",
-    "09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md": "1b242f58b1d517bba6dac53ce36e42a28d6cb024",
+    "09_development/returns/cx_imp03/spec/CARD_KEYWORD_ENHANCEMENT_CX_DESIGN.md": "f0d70351beb5b5808e051a19147f2419ef3e0a56",
     "09_development/returns/cx_imp03/spec/CX-INT_APPROVED_EVENT_CONTRACT_v1.2.md": "6820a8994ee3a4663f53162c30cfc53e5dd7f195",
     "09_development/returns/cx_imp03/spec/CX-INT_FINAL_TECH_SPEC_v1.0.md": "2bafec9765d15a6dd0dc4d6c71d7da6f1552b0ec",
     "09_development/returns/cx_imp03/spec/CX-LO-08_independent_feedback_spec_v0.1(1).md": "3cc4fa34381d065bb40c5c60e49e8c27551151f0",
