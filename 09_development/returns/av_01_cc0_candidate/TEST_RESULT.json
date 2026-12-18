@@ -1,0 +1,23 @@
+{
+  "status": "SIMULATED_PASS",
+  "assetHashChecks": 19,
+  "audioMimeChecks": 18,
+  "tests": [
+    "muted",
+    "disabled",
+    "zero volume",
+    "throttle",
+    "five-channel cap",
+    "stop",
+    "hidden tab",
+    "application cue",
+    "atlas sequence cleanup"
+  ],
+  "browser": "BLOCKED: Edge headless terminated during crashpad initialization; actual game event/replay/audio output not verified",
+  "stats": {
+    "requested": 5,
+    "started": 5,
+    "rejected": 0,
+    "playing": 0
+  }
+}

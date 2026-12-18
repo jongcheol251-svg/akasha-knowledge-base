@@ -1,0 +1,20 @@
+{
+  "baseline": "CX-COM-TECH.html",
+  "baselineSha256": "5296bff3eae75b171ad91c9573a2d21a4998ccfa19989f13eab60bcffee3acb2",
+  "bytes": 801162699,
+  "output": "CX-COM-TECH-AV-CANDIDATE.html",
+  "outputBytes": 801782298,
+  "outputSha256": "7894bd249819d7d529a5663265a41ee6d1bed16211c08ed9335516037a919b17",
+  "patched": [
+    {
+      "name": "effects",
+      "before": "4c191249237c66fcbbda824e2ef0d561daac56f009a51404f25e0b27ed13ec74",
+      "after": "9a958ca28e868459ad778745fe52b81b9004d5191becded02508da2898404860"
+    },
+    {
+      "name": "app",
+      "before": "e8f61b0def3d66e1d3b8732185d2a0e4e91434f3f1e33686fd618c9981c67886",
+      "after": "12f41b2a86fd326eba9498b285d9da02f5046b1c236a3eae237eca2365b85618"
+    }
+  ]
+}

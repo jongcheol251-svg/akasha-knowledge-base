@@ -1,0 +1,16 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),{createRequire}=require('module');
+const req=createRequire(process.argv[2]||'C:/Users/Laptop/Documents/ChatGPT/캐릭터 카드 개편/COMTECH/WORK/com-ui.cjs');
+const {chromium}=req('playwright-core');
+(async()=>{const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true});const result={errors:[]};
+try{const p=await browser.newPage({offline:true,viewport:{width:1280,height:800}});p.on('pageerror',e=>result.errors.push(e.message));p.on('dialog',d=>d.accept(d.defaultValue()||'1'));p.setDefaultTimeout(12000);
+await p.goto(require('url').pathToFileURL(path.join(__dirname,'CX-COM-TECH-AV-CANDIDATE.html')).href,{timeout:180000});
+result.decoded=await p.evaluate(async()=>{const results={};const ac=new AudioContext();for(const [k,v] of Object.entries(AV_DATA)){if(v.startsWith('data:audio')){const b=Uint8Array.from(atob(v.split(',')[1]),c=>c.charCodeAt(0));const decoded=await ac.decodeAudioData(b.buffer);results[k]=decoded.duration;}else{const im=new Image();im.src=v;await im.decode();results[k]=[im.naturalWidth,im.naturalHeight];}}await ac.close();return results;});assert.equal(Object.keys(result.decoded).length,19);
+const button=n=>p.getByRole('button',{name:n,exact:true}).first();await button('주인공 · CX 전투').click();
+await button('메뉴').click();const checkbox=p.getByLabel('효과음 요청',{exact:true});await checkbox.check();
+result.before=await p.evaluate(()=>AVRuntime.stats());await button('보든 · 시리우스 · 루벨리아 전투').click();await p.waitForTimeout(500);
+const c=p.locator('[data-card-id]:visible').first();const mode=await c.getAttribute('data-mode');await c.click();if(mode==='AUTO'){const use=button('사용');if(await use.isVisible())await use.click();}else if(mode==='ENEMY')await p.locator('article.r04-enemy').first().click();else if(mode==='ALLY')await p.locator('article.r04-agent').first().click();
+await p.waitForTimeout(1000);result.after=await p.evaluate(()=>AVRuntime.stats());
+assert.ok(result.after.requested>result.before.requested,'real battle did not request audio');assert.ok(result.after.started>result.before.started,'real battle did not start audio');
+result.silence=await p.evaluate(()=>{const a=AVRuntime.stats().requested;AVRuntime.cue('impact',{sound:false,volume:100});AVRuntime.cue('impact',{sound:true,muted:true,volume:100});AVRuntime.cue('impact',{sound:true,volume:0});return AVRuntime.stats().requested===a;});assert.equal(result.silence,true);
+result.vfx=await p.evaluate(async()=>{const wrapper=document.createElement('div'),track=new Set();document.body.append(wrapper);AVRuntime.recovery({x:200,y:200},wrapper,track,setTimeout);const present=wrapper.querySelector('.r04-av-recovery')?.style.backgroundImage.startsWith('url(');await new Promise(r=>setTimeout(r,600));const cleaned=track.size===0&&wrapper.childElementCount===0;wrapper.remove();return {present,cleaned};});assert.ok(result.vfx.present&&result.vfx.cleaned);assert.equal(result.errors.length,0);result.status='PASS_LIMITED';
+}catch(e){result.status='PARTIAL';result.failure=e.stack;process.exitCode=1;}finally{await browser.close();fs.writeFileSync(path.join(__dirname,'TEST_RESULT.json'),JSON.stringify(result,null,2));console.log(result);}})();
