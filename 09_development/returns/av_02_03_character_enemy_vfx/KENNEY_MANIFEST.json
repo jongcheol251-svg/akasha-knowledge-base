@@ -1,0 +1,121 @@
+{
+  "source": "https://kenney.nl/assets/particle-pack",
+  "mirror": "Tiddybub/2d-assets",
+  "license": "CC0-1.0",
+  "assets": [
+    {
+      "name": "dirt_01.png",
+      "size": 47313,
+      "path": "effects/particle-pack/PNG (Transparent)/dirt_01.png",
+      "sha": "63f8fd57844c484f5ba99dee0103ea1bbba656d5"
+    },
+    {
+      "name": "circle_02.png",
+      "size": 43380,
+      "path": "effects/particle-pack/PNG (Transparent)/circle_02.png",
+      "sha": "a4c3140275ec501cf2fb78df1ac8905d9e44d1e7"
+    },
+    {
+      "name": "circle_04.png",
+      "size": 59557,
+      "path": "effects/particle-pack/PNG (Transparent)/circle_04.png",
+      "sha": "3982b0313da1d2f5b98896e3793a8ecb59039d95"
+    },
+    {
+      "name": "flame_01.png",
+      "size": 54099,
+      "path": "effects/particle-pack/PNG (Transparent)/flame_01.png",
+      "sha": "6ad670b94f9c1526e5f657959484222b3d96c474"
+    },
+    {
+      "name": "fire_01.png",
+      "size": 99891,
+      "path": "effects/particle-pack/PNG (Transparent)/fire_01.png",
+      "sha": "a83b6db8947cf7ea1c541d7184c160cde4da3339"
+    },
+    {
+      "name": "twirl_01.png",
+      "size": 51060,
+      "path": "effects/particle-pack/PNG (Transparent)/twirl_01.png",
+      "sha": "aac777e3ecd3c1f69048f0f4ce6e128a83109dde"
+    },
+    {
+      "name": "twirl_03.png",
+      "size": 81463,
+      "path": "effects/particle-pack/PNG (Transparent)/twirl_03.png",
+      "sha": "e73fe05282a556b4abc5e854983756b87090c19c"
+    },
+    {
+      "name": "spark_01.png",
+      "size": 95070,
+      "path": "effects/particle-pack/PNG (Transparent)/spark_01.png",
+      "sha": "4b51c0946d91a51914a1de612a81998c94c2b7e0"
+    },
+    {
+      "name": "spark_06.png",
+      "size": 46347,
+      "path": "effects/particle-pack/PNG (Transparent)/spark_06.png",
+      "sha": "217d40a9a34d600d97ca2ff763b9af2fcfb6b5cc"
+    },
+    {
+      "name": "muzzle_01.png",
+      "size": 81811,
+      "path": "effects/particle-pack/PNG (Transparent)/muzzle_01.png",
+      "sha": "27a2f4cfb3a2230ca7554650ea771f62c4c073d9"
+    },
+    {
+      "name": "slash_01.png",
+      "size": 25465,
+      "path": "effects/particle-pack/PNG (Transparent)/slash_01.png",
+      "sha": "c04fa2d3938827da63105172748851db86735aa6"
+    },
+    {
+      "name": "slash_03.png",
+      "size": 16634,
+      "path": "effects/particle-pack/PNG (Transparent)/slash_03.png",
+      "sha": "9241004baa7b65f83de959d8e87b88e021748446"
+    },
+    {
+      "name": "magic_01.png",
+      "size": 81687,
+      "path": "effects/particle-pack/PNG (Transparent)/magic_01.png",
+      "sha": "3c69391e1c9801c11cad46f56447ff1c873e573c"
+    },
+    {
+      "name": "magic_04.png",
+      "size": 50082,
+      "path": "effects/particle-pack/PNG (Transparent)/magic_04.png",
+      "sha": "3c5092c088f511617c84eca53ca84f476b88c2e0"
+    },
+    {
+      "name": "trace_02.png",
+      "size": 39395,
+      "path": "effects/particle-pack/PNG (Transparent)/trace_02.png",
+      "sha": "da7d5493a3a6e2b4e84ba2a6b5c580cbb6fa689f"
+    },
+    {
+      "name": "smoke_03.png",
+      "size": 39737,
+      "path": "effects/particle-pack/PNG (Transparent)/smoke_03.png",
+      "sha": "909717ab5c5e5d58842fa5401bf07764d6194074"
+    },
+    {
+      "name": "flare_01.png",
+      "size": 42886,
+      "path": "effects/particle-pack/PNG (Transparent)/flare_01.png",
+      "sha": "fb452a14c4097aabf7d17d339ef23c3175affe5e"
+    },
+    {
+      "name": "star_04.png",
+      "size": 30613,
+      "path": "effects/particle-pack/PNG (Transparent)/star_04.png",
+      "sha": "5e241c665ecfc6b4ba00cbb17cbefcc7bee5202d"
+    },
+    {
+      "name": "light_01.png",
+      "size": 93470,
+      "path": "effects/particle-pack/PNG (Transparent)/light_01.png",
+      "sha": "71f8f0f9ce3cc88bd9188dae224c68741c9ed0b6"
+    }
+  ]
+}

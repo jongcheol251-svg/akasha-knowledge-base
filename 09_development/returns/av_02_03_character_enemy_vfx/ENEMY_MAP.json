@@ -1,0 +1,639 @@
+{
+  "status": "candidate_not_runtime_bound",
+  "source": "EN-10/EN_MECHANIC_IMPLEMENTATION_TRACE.csv",
+  "note": "State-based suggestions only; no inferred enemy mechanics. Missing/ambiguous events require review.",
+  "asset_pool": [
+    [
+      "telegraphs/aoe-circle-warn",
+      "광역 예고"
+    ],
+    [
+      "telegraphs/lock-on-reticle",
+      "단일 대상 조준"
+    ],
+    [
+      "telegraphs/boss-roar-wave",
+      "보스 위협"
+    ],
+    [
+      "telegraphs/enrage-flare",
+      "격노·강화"
+    ],
+    [
+      "impacts/armor-break-shards",
+      "방어 파괴"
+    ],
+    [
+      "nature/spore-burst",
+      "포자"
+    ],
+    [
+      "nature/poison-cloud",
+      "독성"
+    ],
+    [
+      "scifi/mech-explosion",
+      "기계 폭발"
+    ],
+    [
+      "scifi/emp-pulse",
+      "전자 교란"
+    ],
+    [
+      "shadow/void-rift",
+      "균열"
+    ],
+    [
+      "ice/ice-shatter",
+      "결빙 파쇄"
+    ],
+    [
+      "melee/heavy-cleave",
+      "적 강공"
+    ],
+    [
+      "holy/regen-aura",
+      "재생"
+    ],
+    [
+      "status/stun-stars",
+      "기절"
+    ]
+  ],
+  "enemy_trace": [
+    {
+      "plan": "L-N01",
+      "engine": "dormant_sentinel",
+      "source_states": "BASE,BLINK,HIT,KO,SLEEP",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N02",
+      "engine": null,
+      "source_states": "BASE,BLINK,CHARGE,HIT,KO,STAGGER",
+      "proposed": [
+        {
+          "state": "CHARGE",
+          "asset": "telegraphs/aoe-circle-warn"
+        },
+        {
+          "state": "STAGGER",
+          "asset": "status/stun-stars"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N03",
+      "engine": null,
+      "source_states": "BASE,BLINK,FOLD,HIT,KO,OPEN",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N04",
+      "engine": "reconstructor",
+      "source_states": "BASE,HIT,KO,REPAIR",
+      "proposed": [
+        {
+          "state": "REPAIR",
+          "asset": "holy/regen-aura"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N05",
+      "engine": "spore",
+      "source_states": "BASE,HIT,KO,SPORE",
+      "proposed": [
+        {
+          "state": "SPORE",
+          "asset": "nature/spore-burst"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N06",
+      "engine": null,
+      "source_states": "BASE,DEPLOY,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N07",
+      "engine": null,
+      "source_states": "BASE,BLINK,HIT,KO,LISTEN,LUNGE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N08",
+      "engine": "resonant_pair",
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-N09",
+      "engine": null,
+      "source_states": "BASE,BLINK,HIT,KO,STORE0,STORE0BLINK,STORE0HIT,STORE1,STORE1BLINK,STORE1HIT",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-E01",
+      "engine": "adaptive_subject",
+      "source_states": "BASE,HIT,KO,RES_ATTACK,RES_INDIRECT",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-E02",
+      "engine": null,
+      "source_states": "BASE,BLINK,HIT,KO,REST,SHELTER",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-E03",
+      "engine": null,
+      "source_states": "BASE,BLINK,CAST,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B01",
+      "engine": null,
+      "source_states": "BASE,BLINK,CHARGE,CROSS,HIT,KO,SWEEP",
+      "proposed": [
+        {
+          "state": "CHARGE",
+          "asset": "telegraphs/aoe-circle-warn"
+        },
+        {
+          "state": "SWEEP",
+          "asset": "melee/heavy-cleave"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B02",
+      "engine": null,
+      "source_states": "ATTACK,BASE,HIT,KO,SOW",
+      "proposed": [
+        {
+          "state": "SOW",
+          "asset": "nature/spore-burst"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B03",
+      "engine": "devouring_lord",
+      "source_states": "ABSORB,BASE,BLINK,EMPOWER,HIT,KO,REVIVE",
+      "proposed": [
+        {
+          "state": "EMPOWER",
+          "asset": "telegraphs/enrage-flare"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B04",
+      "engine": "deep_conductor",
+      "source_states": "BASE,COMMAND,HIT,KO,WAVE2_BASE,WAVE2_COMMAND,WAVE2_HIT",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B05",
+      "engine": null,
+      "source_states": "BASE,BLINK,HIT,KO,RELEASE,SWELL",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B03/M04",
+      "engine": "tribute_minion",
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B04/M05",
+      "engine": "deep_executor",
+      "source_states": "BASE,HIT,KO,WAVE2",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B04/M06",
+      "engine": "deep_breaker",
+      "source_states": "BASE,HIT,KO,WAVE2",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B04/M07",
+      "engine": "deep_eroder",
+      "source_states": "BASE,HIT,KO,WAVE2",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B02/M01",
+      "engine": null,
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "L-B02/M02",
+      "engine": null,
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N01",
+      "engine": "ward_carrier",
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N02",
+      "engine": "fixed_shooter",
+      "source_states": "BASE,DRILL,HIT,KO,RECOIL",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N03",
+      "engine": "overreactor",
+      "source_states": "BASE,HIT,KO,MEASURE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N04",
+      "engine": "seal_caster",
+      "source_states": "BASE,HIT,JAM,KO",
+      "proposed": [
+        {
+          "state": "JAM",
+          "asset": "scifi/emp-pulse"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N05",
+      "engine": "energy_eater",
+      "source_states": "BASE,DISCHARGE,HIT,KO,STORE",
+      "proposed": [
+        {
+          "state": "DISCHARGE",
+          "asset": "scifi/emp-pulse"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N06",
+      "engine": null,
+      "source_states": "BASE,BLINK,HIT,KO,SHAKE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N07",
+      "engine": null,
+      "source_states": "BASE,CUT,HIT,KO,SHIELD",
+      "proposed": [
+        {
+          "state": "CUT",
+          "asset": "melee/heavy-cleave"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N08",
+      "engine": null,
+      "source_states": "ALARM,BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-N09",
+      "engine": null,
+      "source_states": "BASE,HIT,KO,PLATE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-E01",
+      "engine": "armored_sentinel",
+      "source_states": "ARMOR_MID,ARMOR_MID_HIT,ARMOR_OPEN,ARMOR_OPEN_HIT,BASE,HIT,KO",
+      "proposed": [
+        {
+          "state": "ARMOR_OPEN",
+          "asset": "impacts/armor-break-shards"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-E02",
+      "engine": "pressure_colossus",
+      "source_states": "BASE,CHARGE,CRITICAL,HIT,KO,RELEASE",
+      "proposed": [
+        {
+          "state": "CHARGE",
+          "asset": "telegraphs/aoe-circle-warn"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-E03",
+      "engine": null,
+      "source_states": "BASE,HIT,KO,ORDER,SERVICE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B01",
+      "engine": "pressure_gatekeeper",
+      "source_states": "BASE,HIT,KO,LOW,MID",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B02",
+      "engine": "steel_diver",
+      "source_states": "ATTACK,BASE,HIT,KO,ZONE_A_DOWN,ZONE_B_DOWN,ZONE_C_DOWN",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B03",
+      "engine": "runaway_capacitor",
+      "source_states": "BASE,CHARGED,HIT,KO,OVERLOAD",
+      "proposed": [
+        {
+          "state": "CHARGED",
+          "asset": "telegraphs/aoe-circle-warn"
+        },
+        {
+          "state": "OVERLOAD",
+          "asset": "scifi/emp-pulse"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B04",
+      "engine": "information_corruptor",
+      "source_states": "BASE,CORRUPT,ECHO,HIT,KO",
+      "proposed": [
+        {
+          "state": "CORRUPT",
+          "asset": "shadow/void-rift"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B05",
+      "engine": null,
+      "source_states": "ASSEMBLE,BASE,COMMAND,FULL,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B02/M01",
+      "engine": "diver_armor",
+      "source_states": "ZONE_A_DOWN",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B02/M02",
+      "engine": "diver_counter",
+      "source_states": "ZONE_B_DOWN",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B02/M03",
+      "engine": "diver_power",
+      "source_states": "ZONE_C_DOWN",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "H-B05/M01",
+      "engine": null,
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N01",
+      "engine": "duelist",
+      "source_states": "BASE,BLINK,GUARD,HIT,KO,OPEN",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N02",
+      "engine": "mimic",
+      "source_states": "BASE,BLINK,DEFENSIVE,HIT,KO,OFFENSIVE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N03",
+      "engine": "pattern_reader",
+      "source_states": "BASE,BLINK,COMBO,HIT,INTERRUPTED,KO",
+      "proposed": [
+        {
+          "state": "INTERRUPTED",
+          "asset": "status/stun-stars"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N04",
+      "engine": "avenger",
+      "source_states": "BASE,BLINK,HIT,KO,TRACK",
+      "proposed": [
+        {
+          "state": "TRACK",
+          "asset": "telegraphs/lock-on-reticle"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N05",
+      "engine": null,
+      "source_states": "BASE,BLINK,CHASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N06",
+      "engine": null,
+      "source_states": "BASE,BLINK,BRACE,BROKEN_STANCE,HIT,KO",
+      "proposed": [
+        {
+          "state": "BROKEN_STANCE",
+          "asset": "impacts/armor-break-shards"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N07",
+      "engine": null,
+      "source_states": "BASE,BLINK,FOLLOW,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N08",
+      "engine": null,
+      "source_states": "BASE,BRAKE,HIT,KO,RAM",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-N09",
+      "engine": null,
+      "source_states": "BASE,BLINK,BRISTLE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-E01",
+      "engine": "frenzied_fighter",
+      "source_states": "BASE,BLINK,BURST,FATIGUE,HIT,KO,RAGE",
+      "proposed": [
+        {
+          "state": "RAGE",
+          "asset": "telegraphs/enrage-flare"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-E02",
+      "engine": "mind_eroder",
+      "source_states": "BASE,BLINK,HIT,KO,LOCK,STICKY",
+      "proposed": [
+        {
+          "state": "LOCK",
+          "asset": "telegraphs/lock-on-reticle"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-E03",
+      "engine": null,
+      "source_states": "BASE,BLINK,COMMAND,HIT,KO,LUNGE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B01",
+      "engine": null,
+      "source_states": "BASE,BLINK,CAPTURE,HIT,KO,STRIKE",
+      "proposed": [
+        {
+          "state": "STRIKE",
+          "asset": "melee/heavy-cleave"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B02",
+      "engine": "absolute_enforcer",
+      "source_states": "BASE,DECREE,HIT,KO,PHASE2,SUMMON",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B03",
+      "engine": null,
+      "source_states": "BASE,BLINK,CHECKED,HIT,KO,PURSUE",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B04",
+      "engine": null,
+      "source_states": "BASE,HIT,KO,MASKED,RENEW",
+      "proposed": [
+        {
+          "state": "RENEW",
+          "asset": "holy/regen-aura"
+        }
+      ],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B05",
+      "engine": null,
+      "source_states": "BASE,BLINK,CURSE_ATTACK,HIT,KO,OMEN,WARD",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B02/M08",
+      "engine": "enforcer_watch",
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B02/M09",
+      "engine": "enforcer_strike",
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B02/M10",
+      "engine": "enforcer_guard",
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B01/M01",
+      "engine": null,
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    },
+    {
+      "plan": "Q-B04/M01",
+      "engine": null,
+      "source_states": "BASE,HIT,KO",
+      "proposed": [],
+      "status": "review_required"
+    }
+  ]
+}

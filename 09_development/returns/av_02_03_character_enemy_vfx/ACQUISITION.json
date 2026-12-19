@@ -1,0 +1,553 @@
+{
+  "source": "https://nerijs.itch.io/pvfx-foundry",
+  "version": "1.4.0",
+  "zip_sha256": "6ba6150d8680e1847db6c8b198c06db4022b79107732ce915f276f97e8a7cf25",
+  "count": 68,
+  "bytes": 1333440.0,
+  "files": [
+    {
+      "group": "characters",
+      "id": "impacts/heavy-punch-ring",
+      "file": "sprite-sheet.png",
+      "source": "effects/impacts/heavy-punch-ring/lit/grid/sprite-sheet.png",
+      "sha256": "5672ba504bf6c1f085ab6472ce961bf56ed8ba011d7381f19dca15c86d9f8066",
+      "bytes": 10503
+    },
+    {
+      "group": "characters",
+      "id": "impacts/heavy-punch-ring",
+      "file": "manifest.json",
+      "source": "effects/impacts/heavy-punch-ring/lit/grid/manifest.json",
+      "sha256": "38c587fb83e5f2d1401e7b8cc72c236171ad08bc991688f424e9bffffec2970a",
+      "bytes": 5809
+    },
+    {
+      "group": "characters",
+      "id": "impacts/ground-slam",
+      "file": "sprite-sheet.png",
+      "source": "effects/impacts/ground-slam/lit/grid/sprite-sheet.png",
+      "sha256": "fa272dcbc2e070a07a8b4b412a56076b3831c85f0f491887e416b55aca371071",
+      "bytes": 33318
+    },
+    {
+      "group": "characters",
+      "id": "impacts/ground-slam",
+      "file": "manifest.json",
+      "source": "effects/impacts/ground-slam/lit/grid/manifest.json",
+      "sha256": "f233906c23dcfda5807e163c5fabe825f9f2ac6d46745da224b3bcded1b03b05",
+      "bytes": 11631
+    },
+    {
+      "group": "characters",
+      "id": "holy/aegis-ward",
+      "file": "sprite-sheet.png",
+      "source": "effects/holy/aegis-ward/lit/grid/sprite-sheet.png",
+      "sha256": "610d31bf7c6d07fadec705ce39e560260ce059e5eced6fbadc8d1637ffdb34dc",
+      "bytes": 50338
+    },
+    {
+      "group": "characters",
+      "id": "holy/aegis-ward",
+      "file": "manifest.json",
+      "source": "effects/holy/aegis-ward/lit/grid/manifest.json",
+      "sha256": "3b7d90213604a6308841194e90b30923a14c2b561e7c10c9b259632eebe31aff",
+      "bytes": 12269
+    },
+    {
+      "group": "characters",
+      "id": "status/reflect-barrier",
+      "file": "sprite-sheet.png",
+      "source": "effects/status/reflect-barrier/lit/grid/sprite-sheet.png",
+      "sha256": "4f5a898ca329e25ffcb557693e6f9537c5d4304fba8e20a34ff1d7aa0a3648b4",
+      "bytes": 34883
+    },
+    {
+      "group": "characters",
+      "id": "status/reflect-barrier",
+      "file": "manifest.json",
+      "source": "effects/status/reflect-barrier/lit/grid/manifest.json",
+      "sha256": "746d4ed02a5932758ba8484fe46a17f9c9718713b76fcb7d16b9d690ff0ecc14",
+      "bytes": 9911
+    },
+    {
+      "group": "characters",
+      "id": "fire/fireball-impact",
+      "file": "sprite-sheet.png",
+      "source": "effects/fire/fireball-impact/lit/grid/sprite-sheet.png",
+      "sha256": "93757785c1fdd84176fb1b4c9fa87909aa32f5d39aed06f172170f7cd0a5f13b",
+      "bytes": 16476
+    },
+    {
+      "group": "characters",
+      "id": "fire/fireball-impact",
+      "file": "manifest.json",
+      "source": "effects/fire/fireball-impact/lit/grid/manifest.json",
+      "sha256": "2f5a7130833502014622759a69e9b31c4a7646e64c871ba93e614e874f5cd99f",
+      "bytes": 9309
+    },
+    {
+      "group": "characters",
+      "id": "fire/flame-ring",
+      "file": "sprite-sheet.png",
+      "source": "effects/fire/flame-ring/lit/grid/sprite-sheet.png",
+      "sha256": "c16c317ff309eaedbf78e3b615aad9de45fec97f84bc8c578ef83f3be184e260",
+      "bytes": 41021
+    },
+    {
+      "group": "characters",
+      "id": "fire/flame-ring",
+      "file": "manifest.json",
+      "source": "effects/fire/flame-ring/lit/grid/manifest.json",
+      "sha256": "8f306814e5535d7475c376c47b99c364b5e47bf89790135199e3166efb53944f",
+      "bytes": 10519
+    },
+    {
+      "group": "characters",
+      "id": "arcane/gravity-well",
+      "file": "sprite-sheet.png",
+      "source": "effects/arcane/gravity-well/lit/grid/sprite-sheet.png",
+      "sha256": "2da2406f71e7213c254678a6dad933490d2e5360e5d7893579e17bdffe3154fe",
+      "bytes": 39580
+    },
+    {
+      "group": "characters",
+      "id": "arcane/gravity-well",
+      "file": "manifest.json",
+      "source": "effects/arcane/gravity-well/lit/grid/manifest.json",
+      "sha256": "d009fbf43b6ac202d144f403ec052d39ee2137ba55a2617c832730be705b098f",
+      "bytes": 14726
+    },
+    {
+      "group": "characters",
+      "id": "explosions/implosion",
+      "file": "sprite-sheet.png",
+      "source": "effects/explosions/implosion/lit/grid/sprite-sheet.png",
+      "sha256": "1fefaf5d15dbcbe5bd23117558571e9f958bf1bd0d5649ad501047fe6e2e1cfb",
+      "bytes": 89869
+    },
+    {
+      "group": "characters",
+      "id": "explosions/implosion",
+      "file": "manifest.json",
+      "source": "effects/explosions/implosion/lit/grid/manifest.json",
+      "sha256": "9d1c6697b1dfe5f362e41efad224dbbd6d94455bc72c81eeddd5afb105ca6cb3",
+      "bytes": 16905
+    },
+    {
+      "group": "characters",
+      "id": "melee/shield-bash",
+      "file": "sprite-sheet.png",
+      "source": "effects/melee/shield-bash/lit/grid/sprite-sheet.png",
+      "sha256": "b23348a61d51fe4b40a1767515a5fc2809a1185b237ab0cc0af47bf39b028dce",
+      "bytes": 6899
+    },
+    {
+      "group": "characters",
+      "id": "melee/shield-bash",
+      "file": "manifest.json",
+      "source": "effects/melee/shield-bash/lit/grid/manifest.json",
+      "sha256": "cbcfaefe850eee94ccf4cc188b1c7a8133a8bb19e329c78facd505f15216644d",
+      "bytes": 9778
+    },
+    {
+      "group": "characters",
+      "id": "status/berserk",
+      "file": "sprite-sheet.png",
+      "source": "effects/status/berserk/lit/grid/sprite-sheet.png",
+      "sha256": "b01c43d003eaebef7f0433dde169cef9b3a0a381eba33819241370ae3a5985ec",
+      "bytes": 10623
+    },
+    {
+      "group": "characters",
+      "id": "status/berserk",
+      "file": "manifest.json",
+      "source": "effects/status/berserk/lit/grid/manifest.json",
+      "sha256": "de4ebe3f5269d2b0b68dbc11bb2ca24c5b02880f8f00a52597f88139e48e2cc9",
+      "bytes": 9949
+    },
+    {
+      "group": "characters",
+      "id": "lightning/overcharge-aura",
+      "file": "sprite-sheet.png",
+      "source": "effects/lightning/overcharge-aura/lit/grid/sprite-sheet.png",
+      "sha256": "68cf70114ef9b55507e5e321e99f7dfc31332502422f4eb3b8a482a1237ad2c2",
+      "bytes": 25037
+    },
+    {
+      "group": "characters",
+      "id": "lightning/overcharge-aura",
+      "file": "manifest.json",
+      "source": "effects/lightning/overcharge-aura/lit/grid/manifest.json",
+      "sha256": "3b3c54468d9b7ef8491ecac1f7841b4eb417450f3989264a9e241a22516fee52",
+      "bytes": 9942
+    },
+    {
+      "group": "characters",
+      "id": "scifi/laser-impact",
+      "file": "sprite-sheet.png",
+      "source": "effects/scifi/laser-impact/lit/grid/sprite-sheet.png",
+      "sha256": "26a3dc1099a768befe164a6f10532ae165beedb28061a876ab2474d2c4b57df5",
+      "bytes": 11589
+    },
+    {
+      "group": "characters",
+      "id": "scifi/laser-impact",
+      "file": "manifest.json",
+      "source": "effects/scifi/laser-impact/lit/grid/manifest.json",
+      "sha256": "e529041c3bfd754abf31f34a340575c9bc5db8d20b36b48e06340cacc674fd53",
+      "bytes": 11068
+    },
+    {
+      "group": "characters",
+      "id": "melee/blade-beam-slash",
+      "file": "sprite-sheet.png",
+      "source": "effects/melee/blade-beam-slash/lit/grid/sprite-sheet.png",
+      "sha256": "5c0d787032be5886500d6d274968996a05a0564ad8c286527c607d7921d11251",
+      "bytes": 8013
+    },
+    {
+      "group": "characters",
+      "id": "melee/blade-beam-slash",
+      "file": "manifest.json",
+      "source": "effects/melee/blade-beam-slash/lit/grid/manifest.json",
+      "sha256": "2b1021b6294089362e366afe9132ed94ecbddaf811ab507e4e49e2337a852a53",
+      "bytes": 6974
+    },
+    {
+      "group": "characters",
+      "id": "melee/x-slash",
+      "file": "sprite-sheet.png",
+      "source": "effects/melee/x-slash/lit/grid/sprite-sheet.png",
+      "sha256": "4bb019bb3700e928e52dd246f9cf8703e1e8f2b0a516c881ad61415c17ffb5ce",
+      "bytes": 10093
+    },
+    {
+      "group": "characters",
+      "id": "melee/x-slash",
+      "file": "manifest.json",
+      "source": "effects/melee/x-slash/lit/grid/manifest.json",
+      "sha256": "28a4af6e0ef6989a5d27d7e7641dd187afdff3bcc38f020c4a1afbed4e9599b4",
+      "bytes": 6982
+    },
+    {
+      "group": "characters",
+      "id": "ui/card-reveal-flash",
+      "file": "sprite-sheet.png",
+      "source": "effects/ui/card-reveal-flash/lit/grid/sprite-sheet.png",
+      "sha256": "e821adfe3acc4bf0194353bd4a0decf6c1853a89540fec47a06d8450f57a6b96",
+      "bytes": 14528
+    },
+    {
+      "group": "characters",
+      "id": "ui/card-reveal-flash",
+      "file": "manifest.json",
+      "source": "effects/ui/card-reveal-flash/lit/grid/manifest.json",
+      "sha256": "2098410dc5bdfcc86570e1823bd10b7ffb91558cda9f3f695e121a30bcc1c42a",
+      "bytes": 8705
+    },
+    {
+      "group": "characters",
+      "id": "ui/debuff-arrow",
+      "file": "sprite-sheet.png",
+      "source": "effects/ui/debuff-arrow/lit/grid/sprite-sheet.png",
+      "sha256": "00eaa8fbd95636c079fa487639c709d037ee51f2430d35f1111a3afe3a5d3d70",
+      "bytes": 3322
+    },
+    {
+      "group": "characters",
+      "id": "ui/debuff-arrow",
+      "file": "manifest.json",
+      "source": "effects/ui/debuff-arrow/lit/grid/manifest.json",
+      "sha256": "8495a924c6b545fba47116cab0f9af5adb06a7a8e959ce504f71f1ac5ade9675",
+      "bytes": 8131
+    },
+    {
+      "group": "characters",
+      "id": "scifi/hologram-glitch",
+      "file": "sprite-sheet.png",
+      "source": "effects/scifi/hologram-glitch/lit/grid/sprite-sheet.png",
+      "sha256": "8fc2130dfc10333c3302299ff100de7a69a7123e7195f1dec25bfa2a8826fbe1",
+      "bytes": 17397
+    },
+    {
+      "group": "characters",
+      "id": "scifi/hologram-glitch",
+      "file": "manifest.json",
+      "source": "effects/scifi/hologram-glitch/lit/grid/manifest.json",
+      "sha256": "5edcdc4ce17a9e9aa28f242d272d46d3089ad8f1e47c0d9e0a8c94bc7e2cebb2",
+      "bytes": 9940
+    },
+    {
+      "group": "characters",
+      "id": "impacts/punch-hit",
+      "file": "sprite-sheet.png",
+      "source": "effects/impacts/punch-hit/lit/grid/sprite-sheet.png",
+      "sha256": "38352106288cb47d57708f7a68fb34736a67fe8c1f02a132a373957f9e78be82",
+      "bytes": 10538
+    },
+    {
+      "group": "characters",
+      "id": "impacts/punch-hit",
+      "file": "manifest.json",
+      "source": "effects/impacts/punch-hit/lit/grid/manifest.json",
+      "sha256": "3e67ad456f81d5306bdcfee5491d615dd0b64948ce747d90e61d9e7b25b344ad",
+      "bytes": 6953
+    },
+    {
+      "group": "characters",
+      "id": "arcane/portal-summon",
+      "file": "sprite-sheet.png",
+      "source": "effects/arcane/portal-summon/lit/grid/sprite-sheet.png",
+      "sha256": "a1521fb9a4343b01ceeb20b4e18015f8eb97f192d807ce3ac1ec76713192cc5b",
+      "bytes": 46501
+    },
+    {
+      "group": "characters",
+      "id": "arcane/portal-summon",
+      "file": "manifest.json",
+      "source": "effects/arcane/portal-summon/lit/grid/manifest.json",
+      "sha256": "8ccdf084ea990e224a4b1ce5546b59a85eadca8c574f2ac2089a0a1a70435074",
+      "bytes": 13532
+    },
+    {
+      "group": "characters",
+      "id": "shadow/hex-sigil",
+      "file": "sprite-sheet.png",
+      "source": "effects/shadow/hex-sigil/lit/grid/sprite-sheet.png",
+      "sha256": "385e0ad17d5346bb68767fbf160c16c7728788ef3479f9339bc9e271dcc28ae3",
+      "bytes": 28571
+    },
+    {
+      "group": "characters",
+      "id": "shadow/hex-sigil",
+      "file": "manifest.json",
+      "source": "effects/shadow/hex-sigil/lit/grid/manifest.json",
+      "sha256": "3e12cb5a21fe46e753706a6d31ade1c2871896c92e7d8a4c304321c7b4a20e8a",
+      "bytes": 13240
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/aoe-circle-warn",
+      "file": "sprite-sheet.png",
+      "source": "effects/telegraphs/aoe-circle-warn/lit/grid/sprite-sheet.png",
+      "sha256": "37d2c730356de8096abfbc47a4ce88814a514e2ff259298c02c6c3cd75372b12",
+      "bytes": 42024
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/aoe-circle-warn",
+      "file": "manifest.json",
+      "source": "effects/telegraphs/aoe-circle-warn/lit/grid/manifest.json",
+      "sha256": "5b6b6a16eac286f864b21d53ee56cb809378b2f8cb859738e888ceccfd0f4304",
+      "bytes": 11613
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/lock-on-reticle",
+      "file": "sprite-sheet.png",
+      "source": "effects/telegraphs/lock-on-reticle/lit/grid/sprite-sheet.png",
+      "sha256": "9b048fe6b42cb9f3f8fc51ff1cd0bfd148c07e9b07cc5a51d47b2ea2df74c394",
+      "bytes": 5686
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/lock-on-reticle",
+      "file": "manifest.json",
+      "source": "effects/telegraphs/lock-on-reticle/lit/grid/manifest.json",
+      "sha256": "e151996fc2f2c7786e8e992192e4677c4d532ada9813d221842920c7475e53f9",
+      "bytes": 7549
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/boss-roar-wave",
+      "file": "sprite-sheet.png",
+      "source": "effects/telegraphs/boss-roar-wave/lit/grid/sprite-sheet.png",
+      "sha256": "91c087728220952c314f46615d43bb8453b56b8bff667fda014c012374982c52",
+      "bytes": 46999
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/boss-roar-wave",
+      "file": "manifest.json",
+      "source": "effects/telegraphs/boss-roar-wave/lit/grid/manifest.json",
+      "sha256": "ee6e2f12e17a635260487640b50d0f6513c492fca43b9af7a52569d000cb8e68",
+      "bytes": 9391
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/enrage-flare",
+      "file": "sprite-sheet.png",
+      "source": "effects/telegraphs/enrage-flare/lit/grid/sprite-sheet.png",
+      "sha256": "db62482c23ab470202a3825d0a4ea824ae085a2e3585fba337c8f2d94324bbc9",
+      "bytes": 28093
+    },
+    {
+      "group": "enemy",
+      "id": "telegraphs/enrage-flare",
+      "file": "manifest.json",
+      "source": "effects/telegraphs/enrage-flare/lit/grid/manifest.json",
+      "sha256": "8aee5d8bb603d943a822845988d67f9336ea7bd489ced62362d91ea341d5820f",
+      "bytes": 7592
+    },
+    {
+      "group": "enemy",
+      "id": "impacts/armor-break-shards",
+      "file": "sprite-sheet.png",
+      "source": "effects/impacts/armor-break-shards/lit/grid/sprite-sheet.png",
+      "sha256": "1f230d775fceffbc9bf07781406cc4798abf84dc7e26925d86b10fd10324e2ae",
+      "bytes": 9760
+    },
+    {
+      "group": "enemy",
+      "id": "impacts/armor-break-shards",
+      "file": "manifest.json",
+      "source": "effects/impacts/armor-break-shards/lit/grid/manifest.json",
+      "sha256": "a6711a03d615d1647e7b6d4782f9e3b08146994d512d69b09fb2eb3620f9eb3e",
+      "bytes": 6972
+    },
+    {
+      "group": "enemy",
+      "id": "nature/spore-burst",
+      "file": "sprite-sheet.png",
+      "source": "effects/nature/spore-burst/lit/grid/sprite-sheet.png",
+      "sha256": "75ea9014467851635a943cc6add8a4e3cb23353d2ba3584de40f70c5c6ef4230",
+      "bytes": 23049
+    },
+    {
+      "group": "enemy",
+      "id": "nature/spore-burst",
+      "file": "manifest.json",
+      "source": "effects/nature/spore-burst/lit/grid/manifest.json",
+      "sha256": "74a2ad6d66b6a8d03b5f95e3c4cab6f5cabae1a2bdb12d7a127905a02a9b6b0e",
+      "bytes": 12203
+    },
+    {
+      "group": "enemy",
+      "id": "nature/poison-cloud",
+      "file": "sprite-sheet.png",
+      "source": "effects/nature/poison-cloud/lit/grid/sprite-sheet.png",
+      "sha256": "eaf56beab9e16adad69b55b5ed893e4690bc907a19e8c4ff9da2bc2df57bfbbd",
+      "bytes": 72648
+    },
+    {
+      "group": "enemy",
+      "id": "nature/poison-cloud",
+      "file": "manifest.json",
+      "source": "effects/nature/poison-cloud/lit/grid/manifest.json",
+      "sha256": "5207c776ee58154048df8e1c6d9bee3816a90254ca27b8f6ad3a0c2c3dd0dd0b",
+      "bytes": 14575
+    },
+    {
+      "group": "enemy",
+      "id": "scifi/mech-explosion",
+      "file": "sprite-sheet.png",
+      "source": "effects/scifi/mech-explosion/lit/grid/sprite-sheet.png",
+      "sha256": "2987a0e81e42d80a79ab7c9116926f0a90ca2f21b6dfeb2b8ca58d975aa0240c",
+      "bytes": 56547
+    },
+    {
+      "group": "enemy",
+      "id": "scifi/mech-explosion",
+      "file": "manifest.json",
+      "source": "effects/scifi/mech-explosion/lit/grid/manifest.json",
+      "sha256": "e2d783fd6cc37b25a4b2e624d078ab9edb41c87bc0b7537f1e307c2e246ff2c5",
+      "bytes": 11779
+    },
+    {
+      "group": "enemy",
+      "id": "scifi/emp-pulse",
+      "file": "sprite-sheet.png",
+      "source": "effects/scifi/emp-pulse/lit/grid/sprite-sheet.png",
+      "sha256": "8beceed54ce056c77226577faea647e585a2df32da4be477a7dbc7ac9aeb8bf2",
+      "bytes": 62252
+    },
+    {
+      "group": "enemy",
+      "id": "scifi/emp-pulse",
+      "file": "manifest.json",
+      "source": "effects/scifi/emp-pulse/lit/grid/manifest.json",
+      "sha256": "13f2167e3f61dd994ca1376a7750ed3da76aec4a098a0db5af50b291b80e4889",
+      "bytes": 8786
+    },
+    {
+      "group": "enemy",
+      "id": "shadow/void-rift",
+      "file": "sprite-sheet.png",
+      "source": "effects/shadow/void-rift/lit/grid/sprite-sheet.png",
+      "sha256": "3f9933194a6103387a712fd013466e715613904565e41ae3c89e45f6b87f22d7",
+      "bytes": 46214
+    },
+    {
+      "group": "enemy",
+      "id": "shadow/void-rift",
+      "file": "manifest.json",
+      "source": "effects/shadow/void-rift/lit/grid/manifest.json",
+      "sha256": "2e00c32236f176ce8dd92f910a57434bd0608062af1358b84a61c8d579220a69",
+      "bytes": 14592
+    },
+    {
+      "group": "enemy",
+      "id": "ice/ice-shatter",
+      "file": "sprite-sheet.png",
+      "source": "effects/ice/ice-shatter/lit/grid/sprite-sheet.png",
+      "sha256": "2e36f9d90a4d9b6275e8878be202e9d7eb6662ad8b1ce7999693ef80e2a45178",
+      "bytes": 17100
+    },
+    {
+      "group": "enemy",
+      "id": "ice/ice-shatter",
+      "file": "manifest.json",
+      "source": "effects/ice/ice-shatter/lit/grid/manifest.json",
+      "sha256": "3d086b011fc0b8fdb9ff965552a2dc50c4c523838c6b6c664411d825758d11df",
+      "bytes": 13983
+    },
+    {
+      "group": "enemy",
+      "id": "melee/heavy-cleave",
+      "file": "sprite-sheet.png",
+      "source": "effects/melee/heavy-cleave/lit/grid/sprite-sheet.png",
+      "sha256": "a85d54ed9a94ed233be2841d2dcc7b33fce1fbba24097dcd87d07671901d28a9",
+      "bytes": 10114
+    },
+    {
+      "group": "enemy",
+      "id": "melee/heavy-cleave",
+      "file": "manifest.json",
+      "source": "effects/melee/heavy-cleave/lit/grid/manifest.json",
+      "sha256": "ff4646627fa7fc67cad73acc98c6d4564b2764bbeee6c4f3d857898e4010203d",
+      "bytes": 8730
+    },
+    {
+      "group": "enemy",
+      "id": "holy/regen-aura",
+      "file": "sprite-sheet.png",
+      "source": "effects/holy/regen-aura/lit/grid/sprite-sheet.png",
+      "sha256": "1db887129a531e0112ed81be2f1329ec983a3e2aea3124b5dd10bae721d87398",
+      "bytes": 30365
+    },
+    {
+      "group": "enemy",
+      "id": "holy/regen-aura",
+      "file": "manifest.json",
+      "source": "effects/holy/regen-aura/lit/grid/manifest.json",
+      "sha256": "370dac755c80871a6528a95aee1ad4a6103a514b0a9b379efcb8f660c8670792",
+      "bytes": 9932
+    },
+    {
+      "group": "enemy",
+      "id": "status/stun-stars",
+      "file": "sprite-sheet.png",
+      "source": "effects/status/stun-stars/lit/grid/sprite-sheet.png",
+      "sha256": "651f532e17511c676fabc7f15647bd361c08cbbb496d351ca9d5a562b7c5c339",
+      "bytes": 19624
+    },
+    {
+      "group": "enemy",
+      "id": "status/stun-stars",
+      "file": "manifest.json",
+      "source": "effects/status/stun-stars/lit/grid/manifest.json",
+      "sha256": "bc2c8098ff22bb15c7ed1b30f11e1f16484240f5ae6ad8de6ad67e6dafbb035e",
+      "bytes": 9896
+    }
+  ]
+}
