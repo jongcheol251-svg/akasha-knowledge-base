@@ -1,0 +1,106 @@
+{
+  "status": "candidate_not_runtime_bound",
+  "note": "Event labels are concept-level, not canonical card IDs. Confirm against CX-FINAL baseline.",
+  "characters": {
+    "초근력": [
+      [
+        "impacts/heavy-punch-ring",
+        "추진력 타격"
+      ],
+      [
+        "impacts/ground-slam",
+        "강공 충격파"
+      ]
+    ],
+    "편광막": [
+      [
+        "holy/aegis-ward",
+        "광막 생성"
+      ],
+      [
+        "status/reflect-barrier",
+        "광막 반사"
+      ]
+    ],
+    "잔화": [
+      [
+        "fire/fireball-impact",
+        "화상 타격"
+      ],
+      [
+        "fire/flame-ring",
+        "재점화"
+      ]
+    ],
+    "중력매듭": [
+      [
+        "arcane/gravity-well",
+        "붕괴 부여"
+      ],
+      [
+        "explosions/implosion",
+        "붕괴 소비"
+      ]
+    ],
+    "리샤": [
+      [
+        "melee/shield-bash",
+        "방패 공격"
+      ],
+      [
+        "status/berserk",
+        "끈기·광전사"
+      ]
+    ],
+    "루이": [
+      [
+        "lightning/overcharge-aura",
+        "증폭·과충전"
+      ],
+      [
+        "scifi/laser-impact",
+        "전투 모드 공격"
+      ]
+    ],
+    "백하": [
+      [
+        "melee/blade-beam-slash",
+        "어검술"
+      ],
+      [
+        "melee/x-slash",
+        "연속 참격"
+      ]
+    ],
+    "보든": [
+      [
+        "ui/card-reveal-flash",
+        "카드 연계·자동 사용"
+      ],
+      [
+        "ui/debuff-arrow",
+        "약화 부여"
+      ]
+    ],
+    "시리우스": [
+      [
+        "scifi/hologram-glitch",
+        "교란 생성·소멸"
+      ],
+      [
+        "impacts/punch-hit",
+        "무투 공격"
+      ]
+    ],
+    "루벨리아": [
+      [
+        "arcane/portal-summon",
+        "정령 소환·협동"
+      ],
+      [
+        "shadow/hex-sigil",
+        "주술"
+      ]
+    ]
+  }
+}
